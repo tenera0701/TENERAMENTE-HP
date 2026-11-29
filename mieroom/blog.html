@@ -1321,10 +1321,12 @@ function apply(scroll){
     if(show) matched.push(p);
   });
 
-  var totalPages=Math.max(1,Math.ceil(matched.length/PER_PAGE));
+  // 横長の「まず読んでほしい記事」は1段まるごと使うので件数に数えない（普通の記事が毎ページ 3列×4段 でそろう。2026-11-29）
+  var pageOf=[], n=0;
+  matched.forEach(function(p){ var wide=p.classList.contains('feat')&&!p.classList.contains('feat-off'); pageOf.push(Math.floor(n/PER_PAGE)+1); if(!wide) n++; });
+  var totalPages=Math.max(1,Math.ceil(n/PER_PAGE));
   if(curPage>totalPages) curPage=totalPages;
-  var start=(curPage-1)*PER_PAGE;
-  matched.forEach(function(p,i){ p.classList.toggle('page-off', i<start || i>=start+PER_PAGE); });
+  matched.forEach(function(p,i){ p.classList.toggle('page-off', pageOf[i]!==curPage); });
 
   noresult.classList.toggle('show',matched.length===0);
   renderPager(totalPages);
