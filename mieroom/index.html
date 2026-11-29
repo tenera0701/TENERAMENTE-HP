@@ -508,7 +508,7 @@ section{padding:88px 0}
 @media(max-width:680px){.final h2{font-size:27px}}
 
 /* footer */
-footer{background:#0a201c;color:#eef5f2;padding:54px 0 30px;font-size:13px}
+footer{background:#001c0e;color:#eef5f2;padding:54px 0 30px;font-size:13px}
 .foot-logo{display:flex;align-items:center;gap:8px;margin-bottom:14px}
 .foot-logo img{width:68px;height:68px;object-fit:contain}
 .foot-logo .name{font-family:"Zen Kaku Gothic New";font-weight:900;font-size:21px;color:#fff}
@@ -894,10 +894,10 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
    背景は assets/bp-bg.js が body の先頭に差し込む固定の層（.bpbg）。各段の地は透明にして、その層を見せる。
    カードは背景と同化しないよう、少し濃い深緑の板（--card）にする（濃くしすぎない）。淡い色のぼかし・丸・波の飾りは使わない
    =================================================================== */
-:root{--bp-deep:#0b211d;--bp-deep2:#0f2a25;--bp-line:rgba(160,230,212,.09);--bp-line2:rgba(160,230,212,.17);--bp-ac:#3fd1b2;
-  --card:rgba(20,60,52,.9);--card-2:rgba(26,74,64,.94);--card-line:rgba(160,230,212,.22);
-  --blue-d:#5fdcc1;--ink:#eef5f2;--ink-2:#c3d6cf;--ink-3:#97b0a8;--line:rgba(160,230,212,.18);
-  --bg:var(--card);--bg-soft:transparent;--sky:rgba(63,209,178,.14);--sky-2:rgba(63,209,178,.3);--cream:rgba(255,255,255,.04);
+:root{--bp-deep:#00331a;--bp-deep2:#003d20;--bp-line:rgba(0,255,127,.07);--bp-line2:rgba(0,255,127,.14);--bp-ac:#00FF7F;
+  --card:rgba(0,74,38,.9);--card-2:rgba(0,90,46,.94);--card-line:rgba(0,255,127,.22);
+  --blue-d:#4dffa6;--blue:#00a352;--blue-l:#00cc66;--ink:#eef5f2;--ink-2:#c3d6cf;--ink-3:#97b0a8;--line:rgba(0,255,127,.18);
+  --bg:var(--card);--bg-soft:transparent;--sky:rgba(0,255,127,.14);--sky-2:rgba(0,255,127,.3);--cream:rgba(255,255,255,.04);
   --peach-soft:rgba(240,160,141,.16);--red-soft:rgba(232,99,74,.18);--amber-soft:rgba(232,155,28,.18);--green-soft:rgba(22,160,90,.2);
   --paper:var(--card);--paper2:rgba(255,255,255,.03);
   --shadow-sm:0 2px 10px rgba(0,0,0,.25);--shadow:0 18px 50px -14px rgba(0,0,0,.55);--shadow-lg:0 40px 90px -24px rgba(0,0,0,.6)}
@@ -916,11 +916,11 @@ body::before{display:none}
 section,.marquee-band,.statbar,.cases,.blogteaser,.newf,.pain,.coreband,.story,.ba,.sol,.final,.mf-stage,.mf.mf--static,html:not(.js) .mf{
   background-color:transparent!important;background-image:none!important}
 .hero::after,.sol::before,.final::after,.mf-stage::after{display:none!important}
-header{background:rgba(11,33,29,.95);border-bottom:1px solid rgba(160,230,212,.14);-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+header{background:rgba(0,51,26,.95);border-bottom:1px solid rgba(0,255,127,.14);-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .mobile-cta{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 /* 導入前後の8行は上から順に出す */
 .ba-rows>li:nth-child(1){transition-delay:0.00s!important}.ba-rows>li:nth-child(2){transition-delay:0.07s!important}.ba-rows>li:nth-child(3){transition-delay:0.14s!important}.ba-rows>li:nth-child(4){transition-delay:0.21s!important}.ba-rows>li:nth-child(5){transition-delay:0.28s!important}.ba-rows>li:nth-child(6){transition-delay:0.35s!important}.ba-rows>li:nth-child(7){transition-delay:0.42s!important}.ba-rows>li:nth-child(8){transition-delay:0.49s!important}
-.eyebrow{background:rgba(63,209,178,.12);color:var(--bp-ac)}
+.eyebrow{background:rgba(0,255,127,.12);color:var(--bp-ac)}
 /* 見出し・文の色 */
 h1,h2,h3,h4{color:var(--ink)}
 .sec-head p,.lead{color:var(--ink-2)}
@@ -935,26 +935,26 @@ h1,h2,h3,h4{color:var(--ink)}
 .nc-more{background:var(--card-2)!important}
 .nc-more li{color:var(--ink)}
 .statcell:hover{background:rgba(255,255,255,.04)}
-.sec-head .seeall{background:transparent;color:var(--bp-ac);border-color:rgba(63,209,178,.45)}
+.sec-head .seeall{background:transparent;color:var(--bp-ac);border-color:rgba(0,255,127,.45)}
 /* 3D の最初の画面: 文字を明るく、左の膜を深緑に（霧の色は hero-flow.js が --mf-fog を読む） */
-.mf{--mf-fog:#0b211d}
-.mf-veil{background:linear-gradient(90deg,rgba(11,33,29,.95) 0%,rgba(11,33,29,.8) 32%,rgba(11,33,29,.3) 50%,rgba(11,33,29,0) 62%)}
+.mf{--mf-fog:#00331a}
+.mf-veil{background:linear-gradient(90deg,rgba(0,51,26,.95) 0%,rgba(0,51,26,.8) 32%,rgba(0,51,26,.3) 50%,rgba(0,51,26,0) 62%)}
 .mf h1,.mf-h,.mf-h span{color:#f2f7f5!important;-webkit-text-fill-color:#f2f7f5!important}
 .mf h1 span[style]{color:var(--bp-ac)!important;-webkit-text-fill-color:var(--bp-ac)!important}
 .mf-h .u-peach{color:#f5a083!important;-webkit-text-fill-color:#f5a083!important}
 .mf .lead,.mf-p{color:#c3d6cf}.mf .lead b{color:#fff}
 .mf .micro{color:#a9c1b9}.mf .micro .tick{color:var(--bp-ac)}
-.mf .eyebrow,.mf-no{color:var(--bp-ac);background:rgba(63,209,178,.12)}
-.mf-nav span{background:rgba(11,33,29,.7);border-color:rgba(160,230,212,.24);color:#c3d6cf}
-.mf-nav span:hover{color:#fff;border-color:rgba(160,230,212,.5)}
+.mf .eyebrow,.mf-no{color:var(--bp-ac);background:rgba(0,255,127,.12)}
+.mf-nav span{background:rgba(0,51,26,.7);border-color:rgba(0,255,127,.24);color:#c3d6cf}
+.mf-nav span:hover{color:#fff;border-color:rgba(0,255,127,.5)}
 .mf-nav span.on{background:var(--blue);border-color:var(--blue);color:#fff}
 .mf-nav span i{color:var(--bp-ac)}.mf-nav span.on i{color:#d8f8ee}
 .mf .ph{display:inline-block}
-.mf-say{background:#fff!important;color:#12302b!important;border-color:rgba(63,209,178,.5)!important}  /* マスコットの吹き出しは白地に濃い文字 */
+.mf-say{background:#fff!important;color:#12302b!important;border-color:rgba(0,255,127,.5)!important}  /* マスコットの吹き出しは白地に濃い文字 */
 .mf .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
 .mf .btn-ghost .sub{color:#c3d6cf}
 @media (max-aspect-ratio: 21/20), (max-width: 760px) and (max-aspect-ratio: 13/10){
-  .mf-veil{background:linear-gradient(0deg,rgba(11,33,29,.96) 0,rgba(11,33,29,.88) calc(var(--veil-h,58%) - 44px),rgba(11,33,29,0) var(--veil-h,58%))}
+  .mf-veil{background:linear-gradient(0deg,rgba(0,51,26,.96) 0,rgba(0,51,26,.88) calc(var(--veil-h,58%) - 44px),rgba(0,51,26,0) var(--veil-h,58%))}
 }
 /* 枠なしの白いボタンは、深緑の上では縁取りの形に */
 .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
@@ -963,7 +963,7 @@ h1,h2,h3,h4{color:var(--ink)}
 /* お悩み4つ（深緑の板に、明るい見出し帯＋ChatGPTの絵） */
 .pain4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .p4card{border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.p4h{background:rgba(63,209,178,.16);color:#fff;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;text-align:center;padding:14px 10px;line-height:1.4;border-bottom:1px solid var(--card-line)}
+.p4h{background:rgba(0,255,127,.16);color:#fff;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;text-align:center;padding:14px 10px;line-height:1.4;border-bottom:1px solid var(--card-line)}
 .p4i{aspect-ratio:3/2}
 .p4i img{width:100%;height:100%;object-fit:cover}
 .p4card p{padding:16px 18px 20px;font-size:14px;line-height:1.8;font-weight:500}
@@ -984,17 +984,18 @@ h1,h2,h3,h4{color:var(--ink)}
   --peach-soft:#fdeee7;--red-soft:#fdeee9;--amber-soft:#fdf3e0;--green-soft:#e7f6ee;--paper:#fff;--paper2:#f6faf8;--cream:#fbf7f0;color:var(--ink)}
 /* 深緑の上の小さな緑の文字は、明るい緑に */
 .mq-chip,.cp-ic,.fnum{color:var(--bp-ac)!important}
+nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!important}
 /* 解決の段のカード（画像2）: 背景と同化しないよう、少し濃い深緑の板に（濃くしすぎない） */
 .feat-card{background:var(--card)!important;border:1px solid var(--card-line)!important;box-shadow:0 18px 40px -26px rgba(0,0,0,.7)}
-.feat-card:hover{background:var(--card-2)!important;border-color:rgba(63,209,178,.45)!important}
-.mobile-cta{background:rgba(11,33,29,.94)!important;border-top:1px solid var(--card-line)!important;box-shadow:0 -10px 30px rgba(0,0,0,.4)!important}
-.mq-chip{background:rgba(63,209,178,.12)!important;border-color:rgba(63,209,178,.3)!important}
+.feat-card:hover{background:var(--card-2)!important;border-color:rgba(0,255,127,.45)!important}
+.mobile-cta{background:rgba(0,51,26,.94)!important;border-top:1px solid var(--card-line)!important;box-shadow:0 -10px 30px rgba(0,0,0,.4)!important}
+.mq-chip{background:rgba(0,255,127,.12)!important;border-color:rgba(0,255,127,.3)!important}
 /* 導入前と導入後（2026-11-28 作り直し: 上に効果の要点3つ、下にテーマごとの「前 → 後」を1行ずつ） */
 .ba .ph{display:inline-block}
 .ba-b>span:last-child,.ba-a>span:last-child,.ba-t{word-break:auto-phrase;text-wrap:pretty}
 .ba-key{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1060px;margin:0 auto 40px}
 .bk{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px 24px 24px;border-radius:16px;overflow:hidden;
-  background:var(--card);border:1px solid rgba(63,209,178,.45);border-top:3px solid var(--bp-ac)}
+  background:var(--card);border:1px solid rgba(0,255,127,.45);border-top:3px solid var(--bp-ac)}
 .bk-b{font-size:13px;font-weight:700;color:#a9bdb6;text-decoration:line-through;text-decoration-color:rgba(240,138,116,.9);text-decoration-thickness:2px}
 .bk b{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:clamp(19px,2vw,24px);line-height:1.35;color:#fff}
 .bk b::before{content:"→ ";color:var(--bp-ac)}
@@ -1004,23 +1005,23 @@ h1,h2,h3,h4{color:var(--ink)}
 .ba-rows{list-style:none;max-width:1060px;margin:0 auto;padding:0;display:flex;flex-direction:column;gap:10px}
 .ba-row{align-items:stretch}
 .ba-t{display:flex;align-items:center;gap:10px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:15px;color:var(--ink)}
-.ba-t i{font-style:normal;font-size:11px;letter-spacing:.1em;color:var(--bp-ac);border:1px solid rgba(63,209,178,.45);border-radius:7px;padding:3px 7px}
+.ba-t i{font-style:normal;font-size:11px;letter-spacing:.1em;color:var(--bp-ac);border:1px solid rgba(0,255,127,.45);border-radius:7px;padding:3px 7px}
 .ba-b,.ba-a{display:flex;gap:10px;align-items:center;border-radius:12px;line-height:1.6;font-weight:600}
 .ba-b{padding:14px 16px;background:rgba(0,0,0,.24);border:1px dashed rgba(240,160,141,.38);color:#a9bdb6;font-size:13.5px}
 .ba-b .m{flex:none;color:#f08a74;font-weight:900}
-.ba-a{padding:14px 18px;background:var(--card);border:1px solid rgba(63,209,178,.45);color:var(--ink);font-size:15px;
+.ba-a{padding:14px 18px;background:var(--card);border:1px solid rgba(0,255,127,.45);color:var(--ink);font-size:15px;
   transition:transform .3s var(--ease-soft),border-color .3s}
-.ba-a .m{flex:none;width:22px;height:22px;border-radius:50%;background:var(--bp-ac);color:#0b211d;display:grid;place-items:center;font-size:12px;font-weight:900}
+.ba-a .m{flex:none;width:22px;height:22px;border-radius:50%;background:var(--bp-ac);color:#00331a;display:grid;place-items:center;font-size:12px;font-weight:900}
 .ba-a b{color:var(--bp-ac);font-weight:900}
 .ba-row:hover .ba-a{border-color:var(--bp-ac);transform:translateX(4px)}
 .ba-ar{position:relative}
-.ba-ar::before{content:"";position:absolute;left:2px;right:10px;top:50%;height:2px;background:linear-gradient(90deg,rgba(63,209,178,.15),var(--bp-ac))}
+.ba-ar::before{content:"";position:absolute;left:2px;right:10px;top:50%;height:2px;background:linear-gradient(90deg,rgba(0,255,127,.15),var(--bp-ac))}
 .ba-ar::after{content:"";position:absolute;right:4px;top:50%;width:9px;height:9px;border-top:2px solid var(--bp-ac);border-right:2px solid var(--bp-ac);transform:translateY(-50%) rotate(45deg)}
 @media(max-width:860px){
   .ba-key{grid-template-columns:1fr;gap:10px;margin-bottom:28px}
   .bk{padding:16px 18px}
   .ba-head{display:none}
-  .ba-row{grid-template-columns:minmax(0,1fr);gap:6px;padding:14px;border:1px solid var(--card-line);border-radius:14px;background:rgba(11,33,29,.7)}
+  .ba-row{grid-template-columns:minmax(0,1fr);gap:6px;padding:14px;border:1px solid var(--card-line);border-radius:14px;background:rgba(0,51,26,.7)}
   .ba-t{font-size:14px}
   .ba-ar{height:16px}
   .ba-ar::before{left:calc(50% - 1px);right:auto;top:0;width:2px;height:10px;background:var(--bp-ac)}
