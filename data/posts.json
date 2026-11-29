@@ -72,7 +72,9 @@
     ],
     "visual": "default",
     "number": "01",
-    "image": "assets/img/covers/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.png"
+    "image": "assets/img/covers/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.png",
+    "imageHero": "assets/img/covers/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.webp",
+    "imageCard": "assets/img/covers/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu-card.webp"
   },
   {
     "slug": "2026-11-29-prompt-kata-gyomu",
@@ -147,7 +149,9 @@
     ],
     "visual": "v-violet",
     "number": "02",
-    "image": "assets/img/covers/2026-11-29-prompt-kata-gyomu.png"
+    "image": "assets/img/covers/2026-11-29-prompt-kata-gyomu.png",
+    "imageHero": "assets/img/covers/2026-11-29-prompt-kata-gyomu.webp",
+    "imageCard": "assets/img/covers/2026-11-29-prompt-kata-gyomu-card.webp"
   },
   {
     "slug": "2026-11-28-seisei-ai-kenshu-oshieru-naiyo",

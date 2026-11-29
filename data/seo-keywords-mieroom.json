@@ -919,7 +919,8 @@
       ],
       "status": "done",
       "slug": "madorizu-tsukurikata",
-      "doneAt": "2026-10-13"
+      "doneAt": "2026-10-13",
+      "coverTitle": "賃貸仲介の間取り図を自分で作る手順｜見やすい図面にそろえる基準"
     },
     {
       "id": "m049",
@@ -938,7 +939,8 @@
       ],
       "status": "done",
       "slug": "nippou-kakikata",
-      "doneAt": "2026-10-14"
+      "doneAt": "2026-10-14",
+      "coverTitle": "賃貸仲介の日報の書き方｜翌日の動きが決まる項目と運用"
     },
     {
       "id": "m050",
@@ -957,7 +959,8 @@
       ],
       "status": "done",
       "slug": "hajimete-staff-saiyo",
-      "doneAt": "2026-10-15"
+      "doneAt": "2026-10-15",
+      "coverTitle": "一人店舗が初めてスタッフを雇うとき｜判断の目安と任せる順番"
     },
     {
       "id": "m051",
@@ -1837,7 +1840,8 @@
       ],
       "status": "done",
       "slug": "chintai-keiri-yarikata",
-      "doneAt": "2026-11-28"
+      "doneAt": "2026-11-28",
+      "coverTitle": "賃貸仲介の経理のやり方｜預り金・立替金・入金照合で月末に慌てない"
     },
     {
       "id": "m212",
@@ -1856,7 +1860,8 @@
       ],
       "status": "done",
       "slug": "chintai-shokai-repeat-fuyasu",
-      "doneAt": "2026-11-29"
+      "doneAt": "2026-11-29",
+      "coverTitle": "賃貸仲介で紹介とリピートを増やす入居後フォロー｜契約後に店舗がやること"
     }
   ]
 }
