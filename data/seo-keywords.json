@@ -1757,7 +1757,9 @@
       "related": [
         "2026-06-20-chatgpt-gyomu-katsuyo"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-11-29-prompt-kata-gyomu",
+      "doneAt": "2026-11-28"
     },
     {
       "id": "k124",

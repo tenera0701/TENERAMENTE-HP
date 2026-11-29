@@ -1819,6 +1819,25 @@
       "slug": "gyomu-system-demo-kakunin",
       "doneAt": "2026-11-27",
       "coverTitle": "業務管理システムのデモで確かめること｜賃貸仲介の店舗が見るべき場面"
+    },
+    {
+      "id": "m211",
+      "category": "売上管理",
+      "keyword": "賃貸仲介 経理 やり方",
+      "sub": [
+        "不動産仲介 預り金 管理",
+        "賃貸仲介 入金 照合 月次"
+      ],
+      "title": "賃貸仲介の経理のやり方｜預り金・立替金・入金照合で月末に慌てない",
+      "intent": "小さな賃貸仲介店舗で、日々の経理と月末の締めを整えたい（料金は書かない・数字は書かない・他社を批判しない・税務の断定はしない）",
+      "pillar": "../features.html",
+      "related": [
+        "go-ad-nyukin-kanrihyo",
+        "futai-shueki-kanri"
+      ],
+      "status": "done",
+      "slug": "chintai-keiri-yarikata",
+      "doneAt": "2026-11-28"
     }
   ]
 }
