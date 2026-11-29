@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="業務アプリの開発期間は、画面の数よりも「依頼の時点で何が決まっているか」で大きく変わります。工程ごとの時間のかかり方、期間が延びる理由、見積もりの読み方、発注側が期間を短くするためにできる準備をチェックリストつきで整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策" />
+<meta property="og:description" data-meta="og:description" content="業務アプリの開発期間は、画面の数よりも「依頼の時点で何が決まっているか」で大きく変わります。工程ごとの時間のかかり方、期間が延びる理由、見積もりの読み方、発注側が期間を短くするためにできる準備をチェックリストつきで整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策" />
+<meta name="twitter:description" data-meta="twitter:description" content="業務アプリの開発期間は、画面の数よりも「依頼の時点で何が決まっているか」で大きく変わります。工程ごとの時間のかかり方、期間が延びる理由、見積もりの読み方、発注側が期間を短くするためにできる準備をチェックリストつきで整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-11-30-gyomu-app-kaihatsu-kikan-meyasu";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策","description":"業務アプリの開発期間は、画面の数よりも「依頼の時点で何が決まっているか」で大きく変わります。工程ごとの時間のかかり方、期間が延びる理由、見積もりの読み方、発注側が期間を短くするためにできる準備をチェックリストつきで整理しました。","datePublished":"2026-11-30","dateModified":"2026-11-30","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.html","image":"https://teneramente.jp/assets/img/covers/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.png","articleSection":"Web App","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"業務アプリ開発, 開発期間, システム開発, 発注準備, 要件定義"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策","item":"https://teneramente.jp/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"業務アプリの開発期間は、どのくらいを見ておけばよいですか？","acceptedAnswer":{"@type":"Answer","text":"作る範囲と、依頼の時点で何が決まっているかによって大きく変わるため、一概には言えません。業務の流れと必要な機能が整理できていれば、開発会社から具体的な期間の見積もりを受けやすくなります。まずは最初に使い始めたい範囲を絞って相談するのがおすすめです。"}},{"@type":"Question","name":"急ぎで作ってもらうことはできますか？","acceptedAnswer":{"@type":"Answer","text":"最初に作る範囲を絞れば、早く使い始められることはあります。ただし、急ぐほど発注側の確認や判断も早く行う必要があります。社内で確認する人の予定を確保できるかどうかも、あわせて考えておきましょう。"}},{"@type":"Question","name":"開発の途中で仕様を変えると、期間はどのくらい延びますか？","acceptedAnswer":{"@type":"Answer","text":"変更の内容と、どの工程で変更するかによって変わります。画面の文言を変える程度なら影響は小さいですが、データの持ち方や業務の流れに関わる変更は、設計からやり直しになることがあります。変更の扱いは、契約の前に開発会社と確認しておくと安心です。"}},{"@type":"Question","name":"AIを使った開発なら、期間は短くなりますか？","acceptedAnswer":{"@type":"Answer","text":"AIを使うと、画面や機能を作る作業そのものは速くなる場面があります。ただ、何を作るかを決める時間や、発注側の確認にかかる時間はAIでは短くなりません。期間を短くするには、作る速さと同じくらい、決める速さが大切です。"}},{"@type":"Question","name":"相談の時点で、仕様が固まっていなくても大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"大丈夫です。仕様を固めること自体を開発会社と一緒に進めるのが一般的です。ただ、困っていることや今の業務の流れを説明できる資料があると、最初の打ち合わせから具体的な話ができ、全体の期間も短くなります。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">WEB APP</span></div>
+  <span class="post-cat" data-post="category">Web App</span>
+  <h1 class="post-title" data-post="title">業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Nov 30, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.png" alt="業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>業務アプリの開発期間は「規模」より「決まっていること」で変わる</a><a href="#h2"><span class="n">02</span>開発期間の内訳：どの工程に時間がかかるのか</a><a href="#h3"><span class="n">03</span>開発期間が長くなる主な理由</a><a href="#h4"><span class="n">04</span>期間の見積もりを読むときに確かめること</a><a href="#h5"><span class="n">05</span>発注側が期間を短くするためにできること</a><a href="#h6"><span class="n">06</span>依頼前のチェックリスト</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：期間を決めるのは「決める速さ」。発注側の準備から始める</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">業務アプリの開発にどのくらいの期間を見ておけばよいかは、依頼を考え始めた方が最初に気にする点です。結論から言うと、<strong>業務アプリの開発期間の目安は、作るものの大きさよりも、依頼の時点で何が決まっているかで決まります</strong>。この記事では、工程ごとに時間がかかる理由、期間が延びる典型的な原因、見積もりの読み方、そして発注側が期間を短くするためにできる準備を順に整理します。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>開発期間の多くは、作る作業そのものより「決める」「確かめる」「直す」の往復に使われます。<strong>業務の流れと優先順位を発注側で先に決めておく</strong>ことが、期間を短くするいちばん確かな方法です。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>業務アプリの開発期間は「規模」より「決まっていること」で変わる</h2>
+<p>業務アプリの開発期間というと、画面の数や機能の数に比例すると考えがちです。もちろん作る量が多ければ時間はかかりますが、実際の現場で期間を大きく左右するのは、量よりも「どこまで決まっているか」です。</p>
+<p>たとえば同じ「案件管理のアプリ」でも、次の2つでは進み方がまったく違います。</p>
+<ul>
+<li>今のExcelの管理表があり、どの列を誰がいつ入力しているかが分かっている</li>
+<li>「案件の状況を見えるようにしたい」という目的はあるが、誰が何を入力するかはまだ決まっていない</li>
+</ul>
+<p>前者は、今の業務をアプリに置き換える作業から始められます。後者は、まず業務のやり方そのものを決める話し合いから始まり、その結論が出るまで画面を作り始められません。作るものの大きさは同じでも、後者のほうが期間は長くなります。</p>
+<p>もう一つ期間を左右するのが、<strong>確認と判断にかかる時間</strong>です。開発側が画面を作っても、発注側の担当者が見て「これでよい」と判断するまで次に進めない場面は多くあります。社内の確認に時間がかかる会社では、作業そのものは早く終わっていても、全体の期間は延びていきます。</p>
+<p>つまり、開発期間を見積もるときは「何を作るか」と同じくらい「何が決まっていて、誰がどのくらいの速さで判断できるか」を見る必要があります。</p>
+<h2 id="h2"><span class="h-num">02</span>開発期間の内訳：どの工程に時間がかかるのか</h2>
+<p>業務アプリの開発は、大きく分けると次のような工程で進みます。それぞれの工程で、何に時間がかかるのかを整理しておくと、見積もりの期間が妥当かどうかを判断しやすくなります。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>工程</th>
+<th>やること</th>
+<th>時間がかかる原因</th>
+<th>発注側の関わり</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>要件の整理</td>
+<td>業務の流れ、必要な画面と項目、優先順位を決める</td>
+<td>社内で意見が割れる、担当者が業務を把握していない</td>
+<td>業務の説明、優先順位の判断</td>
+</tr>
+<tr>
+<td>設計</td>
+<td>画面の流れ、データの持ち方、権限を決める</td>
+<td>例外の処理が後から出てくる</td>
+<td>例外の洗い出し、画面案の確認</td>
+</tr>
+<tr>
+<td>開発</td>
+<td>画面と機能を作る</td>
+<td>途中の仕様変更、外部サービスとの連携</td>
+<td>途中の画面の確認</td>
+</tr>
+<tr>
+<td>テスト</td>
+<td>実際の業務の流れで動かして確かめる</td>
+<td>本番に近いデータが用意できない</td>
+<td>実データでの確認、不具合の報告</td>
+</tr>
+<tr>
+<td>導入・移行</td>
+<td>既存データの取り込み、使い方の説明</td>
+<td>既存データの形がそろっていない</td>
+<td>データの整理、社内への周知</td>
+</tr>
+</tbody></table></div>
+<p>どの工程にも発注側が関わりますが、特に見落とされがちなのが、最初の「要件の整理」と最後の「導入・移行」です。要件の整理は、業務を知っている社内の人の時間を使います。導入・移行は、既存のExcelや紙のデータをアプリに入れられる形にそろえる作業で、データが散らばっているほど時間がかかります。要件の整理の進め方は、<a href="2026-10-28-yoken-teigi-uchiawase.html">要件定義の打ち合わせの記事</a>で詳しく扱っています。</p>
+<h2 id="h3"><span class="h-num">03</span>開発期間が長くなる主な理由</h2>
+<p>開発期間が当初の予定より延びるとき、原因はいくつかの典型に分かれます。依頼の前に知っておくと、多くは避けられます。</p>
+<h3>途中で「やっぱりこうしたい」が出る</h3>
+<p>画面ができてから「この項目も欲しい」「この流れは現場と違う」と分かると、設計からやり直しになります。仕様変更そのものは悪いことではありませんが、変更が重なるほど期間は延びます。原因の多くは、最初の段階で現場の担当者の意見を聞けていなかったことです。</p>
+<h3>判断する人が決まっていない</h3>
+<p>「部長に確認します」「現場の意見を聞いてから」と判断が先送りになると、その間は開発が止まります。誰が最終的に決めるのかが曖昧だと、確認のたびに時間がかかります。</p>
+<h3>例外の処理が後から見つかる</h3>
+<p>通常の流れは説明できても、「この取引先だけ締め日が違う」「この場合は上長の承認が要る」といった例外は、テストの段階で初めて出てくることがよくあります。例外への対応は、設計の見直しにつながりやすい部分です。</p>
+<h3>既存データや外部サービスとのつなぎ込み</h3>
+<p>既存のシステムや外部サービスとデータをやり取りする場合、相手側の仕様の確認や、つないだうえでの動作確認に時間がかかります。既存データの形がばらばらだと、取り込むための整理にも手間がかかります。</p>
+<blockquote>
+<p>開発期間は、作る速さではなく、決める速さで決まります。</p>
+</blockquote>
+<h2 id="h4"><span class="h-num">04</span>期間の見積もりを読むときに確かめること</h2>
+<p>開発会社から期間の見積もりを受け取ったら、合計の期間だけでなく、その中身を確かめます。同じ期間でも、何が含まれているかで意味が変わるからです。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>確かめる点</th>
+<th>なぜ確かめるか</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>どの工程までが期間に含まれているか</td>
+<td>テストや導入・移行が含まれていないと、使い始めるまでの期間はさらに延びる</td>
+</tr>
+<tr>
+<td>発注側の確認に何日を見込んでいるか</td>
+<td>確認の期間が短く見積もられていると、社内の都合で遅れる</td>
+</tr>
+<tr>
+<td>最初に使える形になるのはいつか</td>
+<td>完成を一度に目指すのか、段階的に使い始めるのかで、効果が出る時期が変わる</td>
+</tr>
+<tr>
+<td>仕様変更があった場合の扱い</td>
+<td>変更がどの程度まで期間内に吸収されるのかを知っておく</td>
+</tr>
+<tr>
+<td>前提としている条件</td>
+<td>「既存データは発注側で整理済み」などの前提が崩れると、期間が変わる</td>
+</tr>
+</tbody></table></div>
+<p>見積もりに書かれた期間は、たいてい何らかの前提の上に成り立っています。その前提を自社が満たせるかどうかを確認しておくと、後から「こんなはずではなかった」と感じることが減ります。</p>
+<p>また、複数の会社から見積もりを取った場合、期間の長さだけで比べないことも大切です。短い期間を示す会社は、作る範囲を絞っていたり、テストや移行を含めていなかったりすることがあります。期間を比べるときは、<strong>同じ範囲の作業を比べているかどうか</strong>をそろえてから見ます。</p>
+<h2 id="h5"><span class="h-num">05</span>発注側が期間を短くするためにできること</h2>
+<p>開発期間を短くするために、発注側ができることは意外に多くあります。どれも特別な知識は要らず、依頼の前に社内で進められることです。</p>
+<figure class="fig"><img src="assets/img/figures/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.png" alt="今の業務の流れを書き出す、最初に作る範囲を絞る、判断する人と窓口を決める、例外を先に洗い出す、既存データを整理しておくという、業務アプリの開発期間を短くするために発注側ができる5つの準備を横に並べた図" width="1600" height="552" loading="lazy" decoding="async"><figcaption>どれも依頼の前に社内で進められます。既存データの整理は開発と並行して進めても間に合います。</figcaption></figure>
+
+<h3>今の業務の流れを書き出す</h3>
+<p>まず、アプリで置き換えたい業務が今どう回っているかを書き出します。誰が、いつ、何を見て、何を入力し、次に誰へ渡すのか。紙やExcelの実物があれば、それも用意します。これがあるだけで、要件の整理にかかる時間は大きく減ります。</p>
+<h3>最初に作る範囲を絞る</h3>
+<p>すべての機能を一度にそろえようとすると、決めることが増え、期間も延びます。最初は「これが無いと業務が回らない」という範囲だけを作り、使いながら足していく進め方にすると、早く使い始められます。小さな試作で操作感を確かめてから本格的に作る方法もあります。</p>
+<h3>判断する人と窓口を決める</h3>
+<p>開発会社とのやり取りの窓口と、最終的に判断する人を決めておきます。窓口が現場の声を集め、判断する人が決める、という役割を最初に決めておくと、確認待ちで止まる時間が減ります。</p>
+<h3>例外を先に洗い出す</h3>
+<p>「通常はこうだが、この場合だけ違う」という例外を、思いつく限り書き出しておきます。テストの段階で見つかるより、最初に分かっているほうが、設計に反映しやすくなります。</p>
+<h3>既存データを整理しておく</h3>
+<p>アプリに移したいデータがあるなら、どこに何があるかを一覧にし、項目の名前や形をそろえておきます。開発と並行して進められる作業なので、早めに始めるほど全体の期間は短くなります。</p>
+<h2 id="h6"><span class="h-num">06</span>依頼前のチェックリスト</h2>
+<p>開発会社に相談する前に、次の項目を確認しておくと、期間の見積もりが正確になり、着手後の手戻りも減ります。</p>
+<ul>
+<li>アプリで解決したい困りごとを、一文で説明できる</li>
+<li>置き換えたい業務の流れ（誰が、いつ、何をするか）を書き出してある</li>
+<li>今使っているExcelや紙の書式など、業務の実物を用意してある</li>
+<li>「最初に必ず欲しい機能」と「後からでよい機能」を分けてある</li>
+<li>通常と違う処理になる例外を、思いつく範囲で書き出してある</li>
+<li>開発会社とのやり取りの窓口になる人を決めてある</li>
+<li>最終的に仕様を決める人を決めてある</li>
+<li>使い始めたい時期と、その理由（繁忙期の前など）を伝えられる</li>
+<li>既存データの置き場所と、おおよその形を把握している</li>
+<li>外部のサービスや既存システムとつなぐ必要があるかを確認してある</li>
+</ul>
+<p>すべてがそろっていなくても相談はできます。ただ、そろっていない項目が多いほど、最初の打ち合わせはそれを決める時間になり、開発に入るまでの期間が延びることは意識しておくとよいでしょう。</p>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<p>業務アプリの開発で期間が延びる失敗には、よく似た形がいくつかあります。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>よくある失敗</th>
+<th>起きること</th>
+<th>避け方</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>現場の担当者を打ち合わせに入れない</td>
+<td>完成後に「実際の業務と合わない」と分かり、作り直しになる</td>
+<td>実際に入力する人に、要件の整理と画面の確認に参加してもらう</td>
+</tr>
+<tr>
+<td>最初から全部の機能を入れようとする</td>
+<td>決めることが増え、使い始めるまでが長くなる</td>
+<td>必須の機能だけで使い始め、使いながら足す</td>
+</tr>
+<tr>
+<td>確認を後回しにする</td>
+<td>開発が止まり、期限直前に確認が集中する</td>
+<td>確認の日程を最初に決め、社内の予定に入れておく</td>
+</tr>
+<tr>
+<td>期間だけで開発会社を選ぶ</td>
+<td>含まれる作業が少なく、結局ほかの工程で時間がかかる</td>
+<td>工程ごとの内訳と前提をそろえて比べる</td>
+</tr>
+<tr>
+<td>既存データの整理を最後に回す</td>
+<td>完成したのにデータが入らず使えない</td>
+<td>開発と並行して早めにデータを整理する</td>
+</tr>
+</tbody></table></div>
+<p>どの失敗も、原因は開発の技術ではなく、進め方にあります。開発会社に任せきりにせず、発注側が決めるべきことを先に決めておくことが、結果として期間を短くします。開発がうまくいかない原因については、<a href="2026-11-09-gyomu-app-kaihatsu-shippai-genin.html">業務アプリ開発が失敗する原因の記事</a>でも詳しく整理しています。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>業務アプリは、ノーコードツールや表計算ソフトの機能を使って、社内で作ることもできます。社内で進めるか、専門家に任せるかの判断は、次のような基準で考えると整理しやすくなります。</p>
+<p>社内で進めやすいのは、次のような場合です。</p>
+<ul>
+<li>使う人が少人数で、業務の流れが単純である</li>
+<li>社内に、ツールの操作に慣れていて時間を割ける人がいる</li>
+<li>外部のサービスや既存システムとつなぐ必要がない</li>
+<li>多少使いにくくても、自分たちで直しながら使えればよい</li>
+</ul>
+<p>一方、専門家に任せたほうがよいのは、次のような場合です。</p>
+<ul>
+<li>複数の部署や拠点で使い、権限の分け方が必要になる</li>
+<li>既存のシステムや外部サービスとのデータ連携が必要になる</li>
+<li>使い始めたい時期が決まっていて、社内の担当者だけでは間に合わない</li>
+<li>業務の流れそのものを見直しながら作りたい</li>
+</ul>
+<p>判断の目安は、<strong>作ったあとに誰が直し続けられるか</strong>です。社内で作ったアプリは、作った人が異動や退職をすると直せなくなることがあります。長く使う業務の中心になるアプリほど、作り方と保守の体制を最初に考えておく必要があります。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>業務アプリの開発期間は、どのくらいを見ておけばよいですか？</summary><div class="faq-a">作る範囲と、依頼の時点で何が決まっているかによって大きく変わるため、一概には言えません。業務の流れと必要な機能が整理できていれば、開発会社から具体的な期間の見積もりを受けやすくなります。まずは最初に使い始めたい範囲を絞って相談するのがおすすめです。</div></details>
+
+<details class="faq"><summary>急ぎで作ってもらうことはできますか？</summary><div class="faq-a">最初に作る範囲を絞れば、早く使い始められることはあります。ただし、急ぐほど発注側の確認や判断も早く行う必要があります。社内で確認する人の予定を確保できるかどうかも、あわせて考えておきましょう。</div></details>
+
+<details class="faq"><summary>開発の途中で仕様を変えると、期間はどのくらい延びますか？</summary><div class="faq-a">変更の内容と、どの工程で変更するかによって変わります。画面の文言を変える程度なら影響は小さいですが、データの持ち方や業務の流れに関わる変更は、設計からやり直しになることがあります。変更の扱いは、契約の前に開発会社と確認しておくと安心です。</div></details>
+
+<details class="faq"><summary>AIを使った開発なら、期間は短くなりますか？</summary><div class="faq-a">AIを使うと、画面や機能を作る作業そのものは速くなる場面があります。ただ、何を作るかを決める時間や、発注側の確認にかかる時間はAIでは短くなりません。期間を短くするには、作る速さと同じくらい、決める速さが大切です。</div></details>
+
+<details class="faq"><summary>相談の時点で、仕様が固まっていなくても大丈夫ですか？</summary><div class="faq-a">大丈夫です。仕様を固めること自体を開発会社と一緒に進めるのが一般的です。ただ、困っていることや今の業務の流れを説明できる資料があると、最初の打ち合わせから具体的な話ができ、全体の期間も短くなります。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：期間を決めるのは「決める速さ」。発注側の準備から始める</h2>
+<p>業務アプリの開発期間は、作る量よりも、依頼の時点で何が決まっているか、そして発注側がどのくらいの速さで判断できるかで決まります。今の業務の流れを書き出し、最初に作る範囲を絞り、判断する人と窓口を決め、例外と既存データを先に整理しておくことが、期間を短くするいちばん確かな方法です。見積もりを受け取ったら、合計の期間だけでなく、含まれる工程と前提を確かめてから比べましょう。</p>
+<p>TENERAMENTEなら、3回のミーティングで業務の流れと優先順位を一緒に整理しながら、最初に使う範囲を絞ってアプリを形にしていきます。小さな試作であれば最短2週間で触れる形を用意できるため、画面が完成してから「業務と合わない」と分かる手戻りを、早い段階の確認で防げます。社内で要件をまとめきってから相談する負担がなくなり、使い始めるまでの見通しを最初の打ち合わせから持てるようになります。進め方の詳細は<a href="lp-ai-app.html">業務アプリ開発のページ</a>にまとめています。「どの業務から作ればいいか」という段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#業務アプリ開発</span><span>#開発期間</span><span>#システム開発</span><span>#発注準備</span><span>#要件定義</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI×WEBアプリ開発</span>
+    <p class="svc-card-title">Excelと属人化を、御社専用のアプリに</p>
+    <p class="svc-card-text">Excel・属人化・既製SaaSのすき間を埋める、御社専用の業務アプリを短い工期で開発します。初期費用は30万円から。まずは今の業務の流れをお聞きするところから始めます。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=app" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-app.html" class="btn btn--ghost btn--lg">AI×WEBアプリ開発を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-11-27-juhatchu-kanri-system-chusho.html">
+        <span class="cat">Web App</span>
+        <h4>受発注管理システムを中小企業が小さく始める手順と費用の考え方</h4>
+      </a>
+      <a class="related-card" href="2026-11-24-gyomu-app-hoshu-hiyo-uchiwake.html">
+        <span class="cat">Web App</span>
+        <h4>業務アプリの保守・運用費に何が含まれるか｜月額で見るべきポイント</h4>
+      </a>
+      <a class="related-card" href="2026-11-23-mitsumori-seikyu-jidosakusei.html">
+        <span class="cat">Web App</span>
+        <h4>見積書・請求書を自動作成するシステム｜転記ミスをなくす仕組み</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

@@ -1838,6 +1838,25 @@
       "status": "done",
       "slug": "chintai-keiri-yarikata",
       "doneAt": "2026-11-28"
+    },
+    {
+      "id": "m212",
+      "category": "集客・広告",
+      "keyword": "賃貸仲介 紹介 リピート 増やす",
+      "sub": [
+        "賃貸 入居後 フォロー",
+        "不動産仲介 紹介客 増やし方"
+      ],
+      "title": "賃貸仲介で紹介とリピートを増やす入居後フォロー｜契約後に店舗がやること",
+      "intent": "反響を広告だけに頼らず、紹介や再来店を増やしたい店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "chintai-tsuikyaku-line-jidoka",
+        "chintai-kokyaku-kanrihyo-koumoku"
+      ],
+      "status": "done",
+      "slug": "chintai-shokai-repeat-fuyasu",
+      "doneAt": "2026-11-29"
     }
   ]
 }
