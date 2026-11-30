@@ -824,7 +824,8 @@
       ],
       "status": "done",
       "slug": "gyomu-manual-tsukurikata",
-      "doneAt": "2026-10-08"
+      "doneAt": "2026-10-08",
+      "coverTitle": "賃貸仲介の業務マニュアルの作り方｜使われる粒度と置き場所の決め方"
     },
     {
       "id": "m044",
@@ -843,7 +844,8 @@
       ],
       "status": "done",
       "slug": "moushikomi-cancel-shori",
-      "doneAt": "2026-10-09"
+      "doneAt": "2026-10-09",
+      "coverTitle": "申込キャンセルが出たときの処理｜売上の戻し方と記録の残し方"
     },
     {
       "id": "m045",
@@ -862,7 +864,8 @@
       ],
       "status": "done",
       "slug": "tencho-shigoto-dandori",
-      "doneAt": "2026-10-10"
+      "doneAt": "2026-10-10",
+      "coverTitle": "賃貸仲介の店長がやること｜一日・一週間・一か月の見る順番"
     },
     {
       "id": "m046",
@@ -881,7 +884,8 @@
       ],
       "status": "done",
       "slug": "tantou-hikitsugi-kiroku",
-      "doneAt": "2026-10-11"
+      "doneAt": "2026-10-11",
+      "coverTitle": "賃貸仲介の引き継ぎで困らない記録の残し方｜属人化を防ぐ5項目"
     },
     {
       "id": "m047",
@@ -900,7 +904,8 @@
       ],
       "status": "done",
       "slug": "keisai-bukken-torisage",
-      "doneAt": "2026-10-12"
+      "doneAt": "2026-10-12",
+      "coverTitle": "成約済み物件の掲載を止める運用｜おとり物件を防ぐ棚卸しの手順"
     },
     {
       "id": "m048",
