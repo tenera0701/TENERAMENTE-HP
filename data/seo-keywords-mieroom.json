@@ -1867,6 +1867,25 @@
       "slug": "chintai-shokai-repeat-fuyasu",
       "doneAt": "2026-11-29",
       "coverTitle": "賃貸仲介で紹介とリピートを増やす入居後フォロー｜契約後に店舗がやること"
+    },
+    {
+      "id": "m213",
+      "category": "組織・育成",
+      "keyword": "賃貸仲介 営業会議 進め方",
+      "sub": [
+        "不動産 営業会議 議題",
+        "賃貸仲介 ミーティング 数字"
+      ],
+      "title": "賃貸仲介の営業会議の進め方｜数字を見て次の一手を決める週次ミーティング",
+      "intent": "営業会議が報告だけで終わり、次の行動が決まらない店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "chintai-chukai-kpi",
+        "staff-seiseki-kanri"
+      ],
+      "status": "done",
+      "slug": "chintai-eigyo-kaigi-susumekata",
+      "doneAt": "2026-12-01"
     }
   ]
 }

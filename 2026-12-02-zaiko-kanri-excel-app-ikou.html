@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="在庫管理のExcelが限界になったとき、Webアプリへ移す前に決めておくこと、移行の手順、Excelとアプリの違い、よくある失敗をチェックリストつきで整理しました。在庫の数が合わなくなる原因を、移行の順番で防ぐための記事です。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番" />
+<meta property="og:description" data-meta="og:description" content="在庫管理のExcelが限界になったとき、Webアプリへ移す前に決めておくこと、移行の手順、Excelとアプリの違い、よくある失敗をチェックリストつきで整理しました。在庫の数が合わなくなる原因を、移行の順番で防ぐための記事です。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-02-zaiko-kanri-excel-app-ikou.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-02-zaiko-kanri-excel-app-ikou.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-02-zaiko-kanri-excel-app-ikou.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番" />
+<meta name="twitter:description" data-meta="twitter:description" content="在庫管理のExcelが限界になったとき、Webアプリへ移す前に決めておくこと、移行の手順、Excelとアプリの違い、よくある失敗をチェックリストつきで整理しました。在庫の数が合わなくなる原因を、移行の順番で防ぐための記事です。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-02-zaiko-kanri-excel-app-ikou.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-02-zaiko-kanri-excel-app-ikou";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番","description":"在庫管理のExcelが限界になったとき、Webアプリへ移す前に決めておくこと、移行の手順、Excelとアプリの違い、よくある失敗をチェックリストつきで整理しました。在庫の数が合わなくなる原因を、移行の順番で防ぐための記事です。","datePublished":"2026-12-02","dateModified":"2026-12-02","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-02-zaiko-kanri-excel-app-ikou.html","image":"https://teneramente.jp/assets/img/covers/2026-12-02-zaiko-kanri-excel-app-ikou.png","articleSection":"Web App","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"在庫管理, 脱Excel, 業務アプリ開発, システム移行, 在庫管理システム"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番","item":"https://teneramente.jp/2026-12-02-zaiko-kanri-excel-app-ikou.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"在庫管理のExcelから移行するのに、よい時期はありますか？","acceptedAnswer":{"@type":"Answer","text":"棚卸しの時期に合わせるのがおすすめです。棚卸しで在庫の数を確定させた直後に切り替えると、アプリの最初の在庫数を正しく登録でき、移行後のずれの原因もたどりやすくなります。繁忙期の直前は、現場が新しい操作に慣れる時間を取りにくいので避けたほうが無難です。"}},{"@type":"Question","name":"今のExcelのデータは、アプリに取り込めますか？","acceptedAnswer":{"@type":"Answer","text":"商品マスタや取引先の一覧など、整理されたデータであれば取り込めることが多いです。ただし、品番の表記ゆれや重複があるとそのまま取り込めないため、事前の整理が必要です。在庫数そのものは、棚卸しで確定させた数を登録するほうが確実です。"}},{"@type":"Question","name":"在庫管理のシステムを自作するのと、市販のサービスを使うのでは、どちらがよいですか？","acceptedAnswer":{"@type":"Answer","text":"業務の流れを市販のサービスに合わせられるなら、市販のサービスのほうが早く始められます。拠点間の移動、ほかのシステムとの連携、業種に特有の管理項目など、市販のサービスでは足りない部分がある場合は、業務に合わせて作る方法を検討します。まずは必要な機能を書き出し、市販のサービスでどこまで足りるかを確かめるのがおすすめです。"}},{"@type":"Question","name":"スマートフォンから入力できるようにしたほうがよいですか？","acceptedAnswer":{"@type":"Answer","text":"倉庫や店舗の現場で入出庫を登録する場合は、スマートフォンやタブレットから入力できると便利です。パソコンのある場所まで戻って入力する手間がなくなり、入力が後回しになることを防げます。事務所でまとめて入力する運用であれば、最初はパソコンだけでも困りません。"}},{"@type":"Question","name":"移行のあと、Excelはすぐに消してよいですか？","acceptedAnswer":{"@type":"Answer","text":"すぐに消さず、読み取り専用にして一定の期間残しておくのが安全です。過去の数字を確かめたいときや、移行の内容を見直したいときに参照できます。入力だけは確実にやめ、どちらが正しい数かで迷わないようにしておきます。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">WEB APP</span></div>
+  <span class="post-cat" data-post="category">Web App</span>
+  <h1 class="post-title" data-post="title">在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 2, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-02-zaiko-kanri-excel-app-ikou.png" alt="在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>在庫管理のExcelが限界になるのはどんなときか</a><a href="#h2"><span class="n">02</span>移行の前に決めること：在庫の数をどこで動かすか</a><a href="#h3"><span class="n">03</span>在庫管理をExcelからWebアプリへ移す手順</a><a href="#h4"><span class="n">04</span>Excelとアプリで何が変わるか</a><a href="#h5"><span class="n">05</span>在庫管理のアプリ化に必要な画面と機能</a><a href="#h6"><span class="n">06</span>移行前のチェックリスト</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：在庫の数を動かす操作を決めてから、アプリに移す</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">在庫管理をExcelからWebアプリへ移すときに大切なのは、画面を作ることよりも<strong>移行の順番</strong>です。結論から言うと、在庫の数を「どこで、誰が、いつ動かすか」を先に決め、商品マスタを整え、棚卸しで数を確定させてから切り替えれば、移行で在庫が合わなくなる事故はほとんど防げます。この記事では、在庫管理のExcelが限界になるサイン、移行前に決めること、具体的な手順、よくある失敗を順に整理します。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>在庫管理のアプリ化は、機能を増やすより先に「在庫の数を動かす操作」を入庫・出庫・移動・調整の4つに絞って決めることから始めます。<strong>棚卸しで数を確定させた日を切り替え日にする</strong>のが、失敗しない移行の基本です。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>在庫管理のExcelが限界になるのはどんなときか</h2>
+<p>在庫管理 Excel 脱却を考え始めるきっかけは、会社によってさまざまです。ただ、現場で起きていることを並べてみると、限界のサインはだいたい次のような形で表れます。</p>
+<ul>
+<li>帳簿の在庫数と、棚にある実際の数が合わないことが増えてきた</li>
+<li>同じファイルを複数人で開くと、誰かの入力が消えたり上書きされたりする</li>
+<li>「今いくつあるか」を確かめるのに、担当者に電話やチャットで聞いている</li>
+<li>入庫と出庫をシートごとに分けていて、合計を出す数式が複雑になっている</li>
+<li>倉庫や店舗が増え、拠点ごとのファイルを月末にまとめる作業が重い</li>
+<li>数式を作った人しか直せず、その人が休むと更新が止まる</li>
+</ul>
+<p>Excelは、在庫の数が少なく、触る人が一人か二人のうちはとても便利な道具です。限界が来るのは、<strong>在庫を動かす人と場所が増えたとき</strong>です。入力する人が増えるほど「誰がいつ数を変えたか」が分からなくなり、数が合わないときに原因をたどれなくなります。</p>
+<p>在庫のスプレッドシートの限界は、ファイルの重さや行数よりも、この「履歴をたどれない」ことにあります。Excel全般の限界のサインは<a href="2026-06-11-excel-kanri-genkai-systemka.html">Excel管理の限界はどこ？システム化すべき5つのサインと移行の進め方</a>でも整理しているので、在庫以外の管理表も含めて見直したい方はあわせてご覧ください。</p>
+<h2 id="h2"><span class="h-num">02</span>移行の前に決めること：在庫の数をどこで動かすか</h2>
+<p>アプリを作り始める前に、まず決めておきたいのは「在庫の数を動かしてよい操作は何か」です。Excelでは、在庫数のセルを直接書き換えることができます。これが便利な反面、数が合わない原因の多くを生んでいます。</p>
+<p>アプリに移すときは、在庫の数を直接書き換えるのではなく、数を動かす操作を記録として残す形にするのが基本です。多くの業務では、次の4つに整理できます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>在庫の動き</th>
+<th>主に誰が行うか</th>
+<th>記録しておきたいこと</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>入庫</td>
+<td>増える</td>
+<td>倉庫・受け入れ担当</td>
+<td>仕入れ先、日付、数量、ロットや入荷番号</td>
+</tr>
+<tr>
+<td>出庫</td>
+<td>減る</td>
+<td>出荷・販売担当</td>
+<td>出荷先、日付、数量、元になった注文</td>
+</tr>
+<tr>
+<td>移動</td>
+<td>拠点間で動く（合計は変わらない）</td>
+<td>倉庫・店舗担当</td>
+<td>移動元、移動先、数量</td>
+</tr>
+<tr>
+<td>調整</td>
+<td>増える・減る（理由つき）</td>
+<td>責任者</td>
+<td>棚卸しの差、破損、紛失などの理由</td>
+</tr>
+</tbody></table></div>
+<p>この4つに絞ると、「今の在庫数」は、ある時点の数に入庫と出庫と調整を足し引きした結果として、いつでも計算し直せるようになります。数が合わないときは、どの操作で、誰が、いつ動かしたかをたどれます。</p>
+<p>もう一つ先に決めたいのが、<strong>調整を誰が行えるか</strong>です。調整は在庫の数を理由つきで直す操作なので、誰でもできるようにすると、Excelで数を直接書き換えていた頃と同じ状態に戻ってしまいます。調整は責任者だけ、あるいは責任者の承認つきにするのが一般的です。</p>
+<h2 id="h3"><span class="h-num">03</span>在庫管理をExcelからWebアプリへ移す手順</h2>
+<p>移行は、次の5つの手順で進めると手戻りが少なくなります。順番を入れ替えると、切り替えたあとに数が合わない原因をたどれなくなるので、できるだけこの順で進めてください。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-02-zaiko-kanri-excel-app-ikou.png" alt="今の運用を書き出す、商品マスタを整える、最初に作る範囲を絞る、棚卸しで数を確定させる、並行期間を短く決めて切り替えるという、在庫管理をExcelからWebアプリへ移す5つの手順を横に並べた図" width="1600" height="588" loading="lazy" decoding="async"><figcaption>順番を入れ替えると、切り替えたあとに数が合わない原因をたどれなくなります。</figcaption></figure>
+
+<ol>
+<li><strong>今の運用を書き出す</strong>：誰が、いつ、どのファイルのどの列を更新しているかを一覧にします。Excelのシート名や列名をそのまま書き出すだけでも十分です。「この場合だけ別のシートに書く」といった例外もここで拾います。</li>
+<li><strong>商品マスタを整える</strong>：品番、品名、単位、保管場所を1つの表にまとめ、同じ商品が別の名前で登録されていないかを確認します。品番の付け方がばらばらなら、この段階でそろえます。</li>
+<li><strong>最初に作る範囲を絞る</strong>：入庫・出庫・在庫数の確認の3つだけを先に作り、発注の提案や分析の画面は後回しにします。最初から全部を作ろうとすると、使い始めるまでの期間が延びます。</li>
+<li><strong>棚卸しで数を確定させる</strong>：切り替えの直前に実際の数を数え、その数をアプリの最初の在庫数として登録します。Excelの数をそのまま移すと、もともとのずれまで引き継いでしまいます。</li>
+<li><strong>並行期間を短く決めて切り替える</strong>：一定の期間だけExcelとアプリの両方に入力し、数が一致することを確かめたら、Excelは読み取り専用にして入力をやめます。</li>
+</ol>
+<p>この中で特に大切なのは、2番目の商品マスタと4番目の棚卸しです。商品マスタが整っていないと、アプリに移しても同じ商品の在庫が2つに分かれて表示されます。棚卸しをせずに切り替えると、移行のせいで数がずれたのか、もともとずれていたのかが分からなくなります。</p>
+<h2 id="h4"><span class="h-num">04</span>Excelとアプリで何が変わるか</h2>
+<p>移行を社内で説明するときは、「何が楽になるのか」を具体的に伝えると理解を得やすくなります。Excelでの在庫管理と、在庫管理のWebアプリとの主な違いを整理すると、次のとおりです。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>観点</th>
+<th>Excelでの管理</th>
+<th>Webアプリでの管理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>同時に入力する</td>
+<td>上書きや入力の消失が起きやすい</td>
+<td>複数人が同時に入力しても記録が残る</td>
+</tr>
+<tr>
+<td>履歴</td>
+<td>誰がいつ数を変えたか追いにくい</td>
+<td>操作ごとに担当者と日時が残る</td>
+</tr>
+<tr>
+<td>拠点が増えたとき</td>
+<td>拠点ごとのファイルを集計する必要がある</td>
+<td>拠点別と全体を同じ画面で見られる</td>
+</tr>
+<tr>
+<td>入力の間違い</td>
+<td>数式や入力規則で防ぐが、壊れやすい</td>
+<td>入力できる値や操作を画面で制限できる</td>
+</tr>
+<tr>
+<td>権限</td>
+<td>ファイル単位でしか分けにくい</td>
+<td>調整は責任者だけ、などの権限を分けられる</td>
+</tr>
+<tr>
+<td>修正のしやすさ</td>
+<td>社内ですぐに直せる</td>
+<td>直すには開発側の対応が必要になる</td>
+</tr>
+<tr>
+<td>始めやすさ</td>
+<td>今日からでも始められる</td>
+<td>作る期間と費用がかかる</td>
+</tr>
+</tbody></table></div>
+<p>アプリに移すと、履歴と権限の面で大きく変わります。一方で、<strong>Excelのほうが手軽に直せる</strong>のも事実です。項目を1つ足すだけでも、アプリでは作り直しの手間がかかることがあります。移行の判断では、この差を受け入れてでも履歴と権限がほしいかどうかを考えます。</p>
+<p>共有ファイルの同時編集が主な悩みであれば、<a href="2026-10-11-excel-kyoyu-doji-henshu-genkai.html">Excelの共有・同時編集の限界｜壊れる前に移行を判断する基準</a>も判断の材料になります。</p>
+<h2 id="h5"><span class="h-num">05</span>在庫管理のアプリ化に必要な画面と機能</h2>
+<p>在庫管理のシステムを自作する場合も、開発会社に依頼する場合も、最初に作る画面を決めておくと話が進みやすくなります。最初の段階で必要になることが多いのは、次の画面です。</p>
+<h3>最初に作る画面</h3>
+<ul>
+<li><strong>在庫一覧</strong>：品番・品名・拠点ごとの現在の在庫数を一覧で見る画面。検索と絞り込みができれば十分です</li>
+<li><strong>入庫の登録</strong>：入荷した商品と数量を登録する画面。取引先や入荷日もここで入力します</li>
+<li><strong>出庫の登録</strong>：出荷や販売で減った数量を登録する画面。元になった注文と結びつけられると後で追いやすくなります</li>
+<li><strong>履歴</strong>：商品ごとに、いつ、誰が、どの操作で数を動かしたかを時系列で見る画面</li>
+</ul>
+<h3>後から足すことが多い機能</h3>
+<ul>
+<li>在庫が一定の数を下回ったときの通知</li>
+<li>発注の提案や発注書の作成</li>
+<li>バーコードやQRコードの読み取り</li>
+<li>販売管理や会計のシステムとの連携</li>
+<li>月末の在庫金額の集計</li>
+</ul>
+<p>後から足す機能は、使い始めてから「本当に必要か」が分かるものが多いです。最初に作る範囲を絞り、使いながら足していくほうが、結果として現場に合った形になります。</p>
+<h2 id="h6"><span class="h-num">06</span>移行前のチェックリスト</h2>
+<p>切り替えの日を決める前に、次の項目を確認しておきましょう。すべてに答えられれば、移行の準備はほぼ整っています。</p>
+<ul>
+<li>在庫を更新している人と、更新しているファイル・シートを一覧にした</li>
+<li>「この場合だけ別の書き方をする」という例外を書き出した</li>
+<li>品番の付け方をそろえ、同じ商品が別名で登録されていないことを確認した</li>
+<li>単位（個・箱・ケースなど）の換算をどう扱うか決めた</li>
+<li>在庫の数を動かす操作を、入庫・出庫・移動・調整に整理した</li>
+<li>調整を行える人を決めた</li>
+<li>最初に作る画面と、後回しにする機能を分けた</li>
+<li>棚卸しの日と、切り替えの日を決めた</li>
+<li>並行入力の期間と、Excelの入力をやめる日を決めた</li>
+<li>切り替えたあとに困ったときの問い合わせ先を社内で決めた</li>
+</ul>
+<p>特に見落としやすいのが単位の換算です。仕入れは箱、出荷は個という商品は、換算のルールを決めておかないと数が合わなくなります。</p>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<p>在庫管理のアプリ化でつまずく場面は、ある程度決まっています。代表的な失敗と、その避け方を整理します。</p>
+<h3>Excelの数をそのまま移してしまう</h3>
+<p>Excelの在庫数をそのままアプリに取り込むと、もともとあったずれまで引き継ぎます。切り替えたあとで数が合わないとき、移行のせいなのか、前からなのかを判断できません。<strong>切り替えの直前に棚卸しをして、その数を最初の在庫数にする</strong>ことで避けられます。</p>
+<h3>並行期間がずるずる続く</h3>
+<p>「念のため」とExcelとアプリの両方に入力する期間を延ばすと、二重入力の手間で現場が疲れ、どちらかの入力が漏れて両方の数が合わなくなります。並行期間は最初に終わりの日を決め、その日が来たらExcelは読み取り専用にします。</p>
+<h3>最初から全部の機能を作ろうとする</h3>
+<p>発注の提案や分析画面まで最初に作ろうとすると、使い始めるまでの期間が延び、その間もExcelでの運用が続きます。まずは入庫・出庫・在庫一覧・履歴だけで使い始め、足りない機能は現場の声を聞きながら足していきます。</p>
+<h3>現場の入力の手間が増える</h3>
+<p>アプリにしたことで、現場の入力の手間がExcelより増えると、入力が後回しになって数がずれます。入力の画面は、現場の作業の順番に合わせて作り、入力する項目は必要なものだけに絞ります。作る前に、実際に入力する担当者に画面の案を見てもらうことが大切です。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>在庫管理のアプリ化は、社内で進められる場合と、専門家に任せたほうがよい場合があります。判断の基準を整理すると、次のようになります。</p>
+<p>自分たちで進めやすいのは、次のような場合です。</p>
+<ul>
+<li>拠点が一つで、在庫を更新する人が少ない</li>
+<li>品目の数が多くなく、単位の換算や例外が少ない</li>
+<li>市販の在庫管理サービスの機能で業務がほぼ足りる</li>
+<li>社内に、ツールの設定やノーコードの操作に慣れた人がいる</li>
+</ul>
+<p>一方、専門家に任せたほうがよいのは、次のような場合です。</p>
+<ul>
+<li>複数の倉庫や店舗があり、拠点間の移動を管理したい</li>
+<li>販売管理や受発注、会計など、ほかの仕組みとデータをつなぎたい</li>
+<li>ロットや使用期限など、業種に特有の管理項目がある</li>
+<li>権限の分け方や承認の流れを業務に合わせて作りたい</li>
+<li>市販のサービスを試したが、業務に合わずに使われなくなった</li>
+</ul>
+<p>判断の目安は、<strong>市販のサービスに業務を合わせられるかどうか</strong>です。業務の流れを少し変えるだけで市販のサービスが使えるなら、まずはそちらを試すのが近道です。業務の流れそのものが会社の強みになっていて変えられない場合や、ほかの仕組みとの連携が欠かせない場合は、自社の業務に合わせて作るほうが、長く使える仕組みになります。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>在庫管理のExcelから移行するのに、よい時期はありますか？</summary><div class="faq-a">棚卸しの時期に合わせるのがおすすめです。棚卸しで在庫の数を確定させた直後に切り替えると、アプリの最初の在庫数を正しく登録でき、移行後のずれの原因もたどりやすくなります。繁忙期の直前は、現場が新しい操作に慣れる時間を取りにくいので避けたほうが無難です。</div></details>
+
+<details class="faq"><summary>今のExcelのデータは、アプリに取り込めますか？</summary><div class="faq-a">商品マスタや取引先の一覧など、整理されたデータであれば取り込めることが多いです。ただし、品番の表記ゆれや重複があるとそのまま取り込めないため、事前の整理が必要です。在庫数そのものは、棚卸しで確定させた数を登録するほうが確実です。</div></details>
+
+<details class="faq"><summary>在庫管理のシステムを自作するのと、市販のサービスを使うのでは、どちらがよいですか？</summary><div class="faq-a">業務の流れを市販のサービスに合わせられるなら、市販のサービスのほうが早く始められます。拠点間の移動、ほかのシステムとの連携、業種に特有の管理項目など、市販のサービスでは足りない部分がある場合は、業務に合わせて作る方法を検討します。まずは必要な機能を書き出し、市販のサービスでどこまで足りるかを確かめるのがおすすめです。</div></details>
+
+<details class="faq"><summary>スマートフォンから入力できるようにしたほうがよいですか？</summary><div class="faq-a">倉庫や店舗の現場で入出庫を登録する場合は、スマートフォンやタブレットから入力できると便利です。パソコンのある場所まで戻って入力する手間がなくなり、入力が後回しになることを防げます。事務所でまとめて入力する運用であれば、最初はパソコンだけでも困りません。</div></details>
+
+<details class="faq"><summary>移行のあと、Excelはすぐに消してよいですか？</summary><div class="faq-a">すぐに消さず、読み取り専用にして一定の期間残しておくのが安全です。過去の数字を確かめたいときや、移行の内容を見直したいときに参照できます。入力だけは確実にやめ、どちらが正しい数かで迷わないようにしておきます。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：在庫の数を動かす操作を決めてから、アプリに移す</h2>
+<p>在庫管理をExcelからWebアプリへ移すときは、画面を作る前に、在庫の数を動かす操作を入庫・出庫・移動・調整に整理し、調整を誰が行えるかを決めることから始めます。そのうえで今の運用を書き出し、商品マスタを整え、最初に作る範囲を絞り、棚卸しで数を確定させてから、短い並行期間を経て切り替えます。この順番を守ることが、移行で在庫が合わなくなる事故を防ぐいちばん確かな方法です。</p>
+<p>TENERAMENTEなら、3回のミーティングで今の在庫の運用とExcelの使い方を一緒に整理し、入庫・出庫・在庫一覧・履歴といった最初に使う範囲に絞ってアプリを形にしていきます。最短2週間のPoCで実際に触れる画面を用意できるので、現場の担当者に入力の手間を確かめてもらいながら進められ、完成してから「現場で使われない」と分かる手戻りを防げます。月末に拠点ごとのファイルを集めて数を突き合わせる作業や、数が合わない原因を担当者に聞いて回る手間から離れられるようになります。進め方の詳細は<a href="lp-ai-app.html">業務アプリ開発のページ</a>にまとめています。「どこから手をつければいいか分からない」という段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#在庫管理</span><span>#脱Excel</span><span>#業務アプリ開発</span><span>#システム移行</span><span>#在庫管理システム</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI×WEBアプリ開発</span>
+    <p class="svc-card-title">Excelと属人化を、御社専用のアプリに</p>
+    <p class="svc-card-text">Excel・属人化・既製SaaSのすき間を埋める、御社専用の業務アプリを短い工期で開発します。初期費用は30万円から。まずは今の業務の流れをお聞きするところから始めます。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=app" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-app.html" class="btn btn--ghost btn--lg">AI×WEBアプリ開発を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.html">
+        <span class="cat">Web App</span>
+        <h4>業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策</h4>
+      </a>
+      <a class="related-card" href="2026-11-27-juhatchu-kanri-system-chusho.html">
+        <span class="cat">Web App</span>
+        <h4>受発注管理システムを中小企業が小さく始める手順と費用の考え方</h4>
+      </a>
+      <a class="related-card" href="2026-11-24-gyomu-app-hoshu-hiyo-uchiwake.html">
+        <span class="cat">Web App</span>
+        <h4>業務アプリの保守・運用費に何が含まれるか｜月額で見るべきポイント</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>
