@@ -72,7 +72,9 @@
     ],
     "visual": "default",
     "number": "01",
-    "image": "assets/img/covers/2026-12-02-zaiko-kanri-excel-app-ikou.png"
+    "image": "assets/img/covers/2026-12-02-zaiko-kanri-excel-app-ikou.png",
+    "imageHero": "assets/img/covers/2026-12-02-zaiko-kanri-excel-app-ikou.webp",
+    "imageCard": "assets/img/covers/2026-12-02-zaiko-kanri-excel-app-ikou-card.webp"
   },
   {
     "slug": "2026-11-30-gyomu-app-kaihatsu-kikan-meyasu",

@@ -1801,7 +1801,8 @@
       ],
       "status": "done",
       "slug": "2026-12-02-zaiko-kanri-excel-app-ikou",
-      "doneAt": "2026-12-01"
+      "doneAt": "2026-12-01",
+      "coverTitle": "在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番"
     },
     {
       "id": "k125",

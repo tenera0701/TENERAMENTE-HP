@@ -748,7 +748,8 @@
       ],
       "status": "done",
       "slug": "houjin-keiyaku-shataku-taio",
-      "doneAt": "2026-10-04"
+      "doneAt": "2026-10-04",
+      "coverTitle": "賃貸の法人契約・社宅対応の進め方｜個人契約との違いと必要書類"
     },
     {
       "id": "m040",
@@ -767,7 +768,8 @@
       ],
       "status": "done",
       "slug": "denshi-keiyaku-donyu",
-      "doneAt": "2026-10-05"
+      "doneAt": "2026-10-05",
+      "coverTitle": "賃貸契約の電子化はどこから始めるか｜電子契約・IT重説の進め方"
     },
     {
       "id": "m041",
@@ -786,7 +788,8 @@
       ],
       "status": "done",
       "slug": "chintai-kuremu-taio",
-      "doneAt": "2026-10-06"
+      "doneAt": "2026-10-06",
+      "coverTitle": "賃貸仲介のクレーム対応｜一次対応の型と、店舗で記録を残す範囲"
     },
     {
       "id": "m042",
@@ -805,7 +808,8 @@
       ],
       "status": "done",
       "slug": "kushitsu-boshu-joken-minaoshi",
-      "doneAt": "2026-10-07"
+      "doneAt": "2026-10-07",
+      "coverTitle": "空室が動かないときの募集条件の見直し｜オーナーへの提案の組み立て方"
     },
     {
       "id": "m043",
@@ -1885,7 +1889,8 @@
       ],
       "status": "done",
       "slug": "chintai-eigyo-kaigi-susumekata",
-      "doneAt": "2026-12-01"
+      "doneAt": "2026-12-01",
+      "coverTitle": "賃貸仲介の営業会議の進め方｜数字を見て次の一手を決める週次ミーティング"
     }
   ]
 }
