@@ -28,12 +28,20 @@
 
   /* 日本語のぶら下がり防止: 段落の末尾4文字（＋句読点）をひと固まりにして、
      「す。」だけが次の行に落ちるのを防ぐ。幅に依存せず全ページで効く。 */
-  var OG_SEL = '.lead, .cell p, .row .d, .prod .desc, .checks li, .faq-list p, .faq-list .faq-a, .post-row p, .article-card p, .cta-band p, .dcard li, .biz-block .desc, .site-footer .desc, .mani-body p, .meaning, .sq-note, .sq-lead-head p, .sq-done-body, .step-sub, .cinfo .note, .post-body p, .post-body li, .seo-note p, .callout p, .conclusion p, .price-note, .cap, .flow p, .fcard p, .spec .v, .hero-foot .v, .o-d, .promo p, .hx-p, .dl .v, .faq-list summary > .q, .index, .wk .desc, .wk .ai, .wk-card p';
+  var OG_SEL = '.lead, .cell p, .row .d, .prod .desc, .checks li, .faq-list p, .faq-list .faq-a, .post-row p, .article-card p, .cta-band p, .dcard li, .biz-block .desc, .site-footer .desc, .mani-body p, .meaning, .sq-note, .sq-lead-head p, .sq-done-body, .step-sub, .cinfo .note, .post-body p, .post-body li, .seo-note p, .callout p, .conclusion p, .price-note, .cap, .flow p, .fcard p, .spec .v, .hero-foot .v, .o-d, .promo p, .hx-p, .dl .v, .faq-list summary > .q, .index, .wk .desc, .wk .ai, .wk-card p, p, li, td, th, h2, h3, figcaption, summary';
   function orphanGuard(el) {
     if (el.dataset.og) return;
     el.dataset.og = '1';
+    /* 表として並んでいるセル（table-cell）では触らない。かたまりで列の最小幅が広がり、隣の列が1文字ずつに潰れるため */
+    if (/^T[DH]$/.test(el.tagName) && window.getComputedStyle(el).display === 'table-cell') return;
     var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n, last = null;
-    while ((n = w.nextNode())) { if (n.nodeValue.trim()) last = n; }
+    while ((n = w.nextNode())) {
+      if (!n.nodeValue.trim()) continue;
+      /* 本文の下に別の行で出す小さな注記（display:block の small）は除き、本文の末尾を対象にする */
+      var sm = n.parentElement && n.parentElement.closest('small');
+      if (sm && el.contains(sm) && window.getComputedStyle(sm).display === 'block') continue;
+      last = n;
+    }
     if (!last) return;
     /* 横並び（flex・grid）の部品の中でそのまま切り分けると、切った部分が別の部品になって間に空きが入る（リンクの「詳　しく見る」）。
        その場合は、最後の文字のかたまりを1つの span に包んでから、その中で切り分ける */
@@ -48,8 +56,17 @@
     if (chars.length < 7) return;
     var m = t.match(/(.{4}[。、」』）!?！？]*)$/u);
     if (!m) return;
-    var tail = m[1];
+    var tail = m[1].replace(/^\s+/, '');   /* 先頭の空白はかたまりに入れない（空白で折り返せるように） */
     if (Array.from(tail).length > 8) return;
+    /* かたまりの頭が単語の途中（カタカナ・漢字・英数字が前から続いている）なら、単語の頭まで広げる（「フォー／ム」「短工／期」を防ぐ）。8文字を超えるなら広げない */
+    var cls = function (c) { return /[゠-ヿ]/.test(c) ? 'k' : /[一-鿿々]/.test(c) ? 'h' : /[A-Za-z0-9]/.test(c) ? 'a' : ''; };
+    var head = Array.from(t.slice(0, t.length - tail.length)), ext = tail;
+    while (head.length) {
+      var f = Array.from(ext)[0], p = head[head.length - 1];
+      if (/[・）」』、。]/.test(f) || (cls(p) && cls(p) === cls(f))) ext = head.pop() + ext; else break;   /* 「・」や閉じかっこは行頭に来ないので、前の言葉とつなげる */
+    }
+    ext = ext.replace(/^\s+/, '');
+    if (Array.from(ext).length <= 8) tail = ext;
     var span = document.createElement('span');
     span.className = 'og';
     span.textContent = tail;
