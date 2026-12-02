@@ -58,7 +58,7 @@ window.GOLF_AFFILIATES = {
       note: '家で振って、力まないリズムを覚える',
       button: '楽天で見る',
       asp: '楽天アフィリエイト',
-      url: '',
+      url: 'https://hb.afl.rakuten.co.jp/hgc/5a41a612.7d5c9707.5a41a613.54467c21/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B4%25A0%25E6%258C%25AF%25E3%2582%258A%25E6%25A3%2592%2B%25E3%2582%25B4%25E3%2583%25AB%25E3%2583%2595%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9',
       fromParam: ''
     },
     putter_mat: {
@@ -76,7 +76,7 @@ window.GOLF_AFFILIATES = {
       note: '家で振り幅と、ボールの先を擦る練習',
       button: '楽天で見る',
       asp: '楽天アフィリエイト',
-      url: '',
+      url: 'https://hb.afl.rakuten.co.jp/hgc/5a41a612.7d5c9707.5a41a613.54467c21/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AD%25E3%2583%25BC%25E3%2583%2581%2B%25E7%25B7%25B4%25E7%25BF%2592%25E3%2583%258D%25E3%2583%2583%25E3%2583%2588%2B%25E3%2582%25B4%25E3%2583%25AB%25E3%2583%2595%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9',
       fromParam: ''
     },
     launch_monitor: {
@@ -114,7 +114,7 @@ window.GOLF_AFFILIATES = {
       note: '買う前にショップで打ちくらべを',
       button: '楽天で見る',
       asp: '楽天アフィリエイト',
-      url: '',
+      url: 'https://hb.afl.rakuten.co.jp/hgc/5a41a612.7d5c9707.5a41a613.54467c21/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B4%25E3%2583%25AB%25E3%2583%2595%2B%25E3%2583%2589%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2590%25E3%2583%25BC%2B%25E5%2588%259D%25E5%25BF%2583%25E8%2580%2585%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9',
       fromParam: ''
     },
     driver_compare: {
@@ -132,7 +132,7 @@ window.GOLF_AFFILIATES = {
       note: '芯の広いヘッド',
       button: '楽天で見る',
       asp: '楽天アフィリエイト',
-      url: '',
+      url: 'https://hb.afl.rakuten.co.jp/hgc/5a41a612.7d5c9707.5a41a613.54467c21/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B4%25E3%2583%25AB%25E3%2583%2595%2B%25E3%2582%25A2%25E3%2582%25A4%25E3%2582%25A2%25E3%2583%25B3%2B%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2593%25E3%2583%2586%25E3%2582%25A3%2B%25E5%2588%259D%25E5%25BF%2583%25E8%2580%2585%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9',
       fromParam: ''
     },
     utility: {
@@ -141,7 +141,7 @@ window.GOLF_AFFILIATES = {
       note: '長いアイアンの代わりに',
       button: '楽天で見る',
       asp: '楽天アフィリエイト',
-      url: '',
+      url: 'https://hb.afl.rakuten.co.jp/hgc/5a41a612.7d5c9707.5a41a613.54467c21/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B4%25E3%2583%25AB%25E3%2583%2595%2B%25E3%2583%25A6%25E3%2583%25BC%25E3%2583%2586%25E3%2582%25A3%25E3%2583%25AA%25E3%2583%2586%25E3%2582%25A3%2B%25E5%2588%259D%25E5%25BF%2583%25E8%2580%2585%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9',
       fromParam: ''
     },
 
@@ -150,9 +150,9 @@ window.GOLF_AFFILIATES = {
       kind: 'gear',
       name: 'ゴルフ場の予約',
       note: '次のラウンドで、直す順番を試す',
-      button: '予約サイトを見る',
-      asp: '',
-      url: '',
+      button: '楽天GORAで見る',
+      asp: '楽天アフィリエイト（楽天GORA）',
+      url: 'https://hb.afl.rakuten.co.jp/hgc/5a41a612.7d5c9707.5a41a613.54467c21/?pc=https%3A%2F%2Fgora.golf.rakuten.co.jp%2F&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9',
       fromParam: ''
     }
   }
