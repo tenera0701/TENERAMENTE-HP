@@ -34,11 +34,11 @@ window.GOLF_AFFILIATES = {
     /* ---------- レッスン ---------- */
     rizap_golf_trial: {
       kind: 'lesson',
-      name: 'ライザップゴルフの体験レッスン',
+      name: 'ライザップゴルフの無料カウンセリング',
       note: 'マンツーマンで、自分のスイングの原因を見てもらう',
-      button: '体験レッスンを見る',
+      button: 'カウンセリングを見る',
       asp: 'A8.net',
-      url: '',
+      url: 'https://px.a8.net/svt/ejp?a8mat=4BIH3K+RZFR6+CW6+BF23HE',
       fromParam: ''
     },
     online_lesson: {
