@@ -87,8 +87,7 @@
     var keys = (lesson ? [lesson] : []).concat(gear);
     if (!keys.length) return '';
     return '<section class="pr-box" aria-labelledby="pr-h">' +
-      '<h3 class="h3" id="pr-h"><span class="pr-badge">PR</span>改善の方法（広告）</h3>' +
-      '<p class="pr-note">ここから下は広告です。リンク先で申し込み・購入があると、当アカウントに報酬が入ることがあります。</p>' +
+      '<h3 class="h3" id="pr-h"><span class="pr-badge">PR</span>改善の方法</h3>' +
       keys.map(function (k) {
         var it = AFF.items[k];
         return '<div class="pr-item">' +
@@ -96,7 +95,7 @@
           '<p class="pr-name">' + esc(it.name) + '</p>' +
           (it.note ? '<p class="pr-desc">' + esc(it.note) + '</p>' : '') +
           '<a class="btn btn-pr" href="' + esc(affUrl(k)) + '" rel="sponsored nofollow noopener" target="_blank">' +
-          esc(it.button || '詳しく見る') + '<span class="sr-only">（広告・新しいタブで開きます）</span></a>' +
+          esc(it.button || '詳しく見る') + '<span class="sr-only">（新しいタブで開きます）</span></a>' +
           '</div>';
       }).join('') +
       '</section>';
@@ -1015,7 +1014,7 @@
   /* ============================================================ フッター */
   function renderFoot() {
     var f = '<div class="foot-in">';
-    if (anyAffActive()) {
+    if (anyAffActive() && ((AFF.settings && AFF.settings.disclosure) || []).length) {
       f += '<div class="disclosure">' + ((AFF.settings && AFF.settings.disclosure) || []).map(function (t) { return '<p><span class="pr-badge">PR</span>' + esc(t) + '</p>'; }).join('') + '</div>';
     }
     f += '<p>ルールはゴルフ規則（R&amp;A・JGA）にもとづく一般的な内容です。コースのローカルルールがあれば、そちらが優先です。</p>';
