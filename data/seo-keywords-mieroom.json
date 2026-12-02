@@ -672,7 +672,8 @@
       ],
       "status": "done",
       "slug": "hanbouki-shift-jinin-keikaku",
-      "doneAt": "2026-09-30"
+      "doneAt": "2026-09-30",
+      "coverTitle": "繁忙期のシフトと人員計画｜今から決めておく体制と役割分担"
     },
     {
       "id": "m037",
@@ -691,7 +692,8 @@
       ],
       "status": "done",
       "slug": "kami-excel-konzai-ikou",
-      "doneAt": "2026-10-01"
+      "doneAt": "2026-10-01",
+      "coverTitle": "紙とExcelが混在する店舗の移行手順｜何から電子化するかの順番"
     },
     {
       "id": "m022",
@@ -710,7 +712,8 @@
       ],
       "status": "done",
       "slug": "kaigyo-ichinenme-yarukoto",
-      "doneAt": "2026-10-02"
+      "doneAt": "2026-10-02",
+      "coverTitle": "不動産仲介の開業一年目にやること｜月ごとの優先順位と数字の見方"
     },
     {
       "id": "m038",
@@ -729,7 +732,8 @@
       ],
       "status": "done",
       "slug": "raiten-cancel-herasu",
-      "doneAt": "2026-10-03"
+      "doneAt": "2026-10-03",
+      "coverTitle": "来店予約のキャンセルを減らす方法｜予約から当日までの連絡の組み方"
     },
     {
       "id": "m039",
@@ -1909,7 +1913,8 @@
       ],
       "status": "done",
       "slug": "shinsa-tsuka-kagiwatashi-dandori",
-      "doneAt": "2026-12-02"
+      "doneAt": "2026-12-02",
+      "coverTitle": "賃貸仲介の審査通過から鍵渡しまでの段取り｜引き渡し当日に慌てない進め方"
     }
   ]
 }
