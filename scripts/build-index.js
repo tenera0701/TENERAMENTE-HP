@@ -62,7 +62,7 @@ const SERVICE_CARDS = {
   },
 };
 const PILLAR_TO_CARD = {
-  'lp-meo.html': 'meo', 'lp-ai.html': 'ai', 'lp-ai-kenshu.html': 'kenshu', 'lp-ai-donyu.html': 'donyu', 'lp-ai-app.html': 'app', 'lp-ldash.html': 'app', 'lp-igdash.html': 'app',
+  'lp-meo.html': 'meo', 'lp-ai.html': 'ai', 'lp-ai-kenshu.html': 'kenshu', 'lp-ai-donyu.html': 'donyu', 'ai-donyu-nagoya.html': 'donyu', 'system-kaihatsu-nagoya.html': 'app', 'works.html': 'app', 'lp-ai-app.html': 'app', 'lp-ldash.html': 'app', 'lp-igdash.html': 'app',
   'lp-hplp.html': 'hp', 'lp-milpage.html': 'hp',
 };
 const CATEGORY_TO_CARD = { meo: 'meo', aio: 'meo', ai: 'ai', app: 'app', hp: 'hp' };
@@ -412,7 +412,7 @@ function main() {
   // 「毎日全ページを更新している」と誤って伝わるので、日付が分かる記事にだけ付ける。
   const staticUrls = [
     '', 'services.html', 'company.html', 'contact.html', 'blog.html', 'shindan.html',
-    'lp-ai-app.html', 'lp-ai.html', 'lp-ai-donyu.html', 'lp-ai-kenshu.html', 'lp-hplp.html', 'lp-meo.html',
+    'lp-ai-app.html', 'lp-ai.html', 'lp-ai-donyu.html', 'lp-ai-kenshu.html', 'ai-donyu-nagoya.html', 'system-kaihatsu-nagoya.html', 'works.html', 'lp-hplp.html', 'lp-meo.html',
     'lp-milpage.html', 'lp-ldash.html', 'lp-igdash.html', 'mieroom/',
     'mieroom/features.html', 'mieroom/compare.html', 'mieroom/blog.html',
     'mieroom/request.html', 'privacy.html',

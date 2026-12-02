@@ -1805,6 +1805,40 @@
       "coverTitle": "在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番"
     },
     {
+      "id": "k131",
+      "category": "ai",
+      "keyword": "AI導入支援 名古屋",
+      "sub": [
+        "名古屋 AI 導入",
+        "愛知 生成AI 導入 支援"
+      ],
+      "title": "名古屋でAI導入支援を頼む前に｜相談の前に整理しておく3つのこと",
+      "intent": "名古屋・愛知でAI導入の相談先を探している（他社を批判しない）",
+      "pillar": "ai-donyu-nagoya.html",
+      "related": [
+        "2026-11-03-ai-donyu-sodansaki",
+        "2026-09-04-ai-kaihatsu-kigyo-erabikata"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k142",
+      "category": "app",
+      "keyword": "AI アプリ開発 会社 名古屋",
+      "sub": [
+        "名古屋 AI 開発会社",
+        "名古屋 アプリ開発 依頼"
+      ],
+      "title": "名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方",
+      "intent": "名古屋でAIを使ったアプリ開発の依頼先を探している（他社を批判しない）",
+      "pillar": "system-kaihatsu-nagoya.html",
+      "related": [
+        "2026-09-04-ai-kaihatsu-kigyo-erabikata",
+        "2026-11-05-nagoya-gyomu-system-kaihatsu"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "k125",
       "category": "ai",
       "keyword": "AI導入支援 中小企業 流れ",
@@ -1999,23 +2033,6 @@
       "pillar": "lp-hplp.html",
       "related": [
         "2026-06-25-kozoka-data-json-ld-guide"
-      ],
-      "status": "todo"
-    },
-    {
-      "id": "k131",
-      "category": "ai",
-      "keyword": "AI導入支援 名古屋",
-      "sub": [
-        "名古屋 AI 導入",
-        "愛知 生成AI 導入 支援"
-      ],
-      "title": "名古屋でAI導入支援を頼む前に｜相談の前に整理しておく3つのこと",
-      "intent": "名古屋・愛知でAI導入の相談先を探している（他社を批判しない）",
-      "pillar": "lp-ai-donyu.html",
-      "related": [
-        "2026-11-03-ai-donyu-sodansaki",
-        "2026-09-04-ai-kaihatsu-kigyo-erabikata"
       ],
       "status": "todo"
     },
@@ -2364,23 +2381,6 @@
       "pillar": "lp-ai-donyu.html",
       "related": [
         "2026-06-14-ai-donyu-shippai-kaihi"
-      ],
-      "status": "todo"
-    },
-    {
-      "id": "k142",
-      "category": "app",
-      "keyword": "AI アプリ開発 会社 名古屋",
-      "sub": [
-        "名古屋 AI 開発会社",
-        "名古屋 アプリ開発 依頼"
-      ],
-      "title": "名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方",
-      "intent": "名古屋でAIを使ったアプリ開発の依頼先を探している（他社を批判しない）",
-      "pillar": "lp-ai-app.html",
-      "related": [
-        "2026-09-04-ai-kaihatsu-kigyo-erabikata",
-        "2026-11-05-nagoya-gyomu-system-kaihatsu"
       ],
       "status": "todo"
     },

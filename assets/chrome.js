@@ -87,6 +87,7 @@
         </div>
         <div class="fcol"><h4>Company</h4>
           <a href="company.html">会社概要</a>
+          <a href="works.html">開発事例</a>
           <a href="blog.html">ブログ</a>
           <a href="shindan.html">AI無料診断</a>
           <a href="contact.html">お問い合わせ</a>

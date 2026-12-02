@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>開発事例｜自社開発の業務システム・SaaS - 株式会社TENERAMENTE（名古屋）</title>
+<meta name="description" content="株式会社TENERAMENTEが自社で開発し、毎日の業務や販売に使っているシステムの事例です。業務管理ポータル「ATLAS」、賃貸仲介の業務管理「ミエルーム」、LINE運用の「LDash」、Instagram運用の「IGDash」、MEOツールなどを実画面でご紹介します。" />
+<link rel="canonical" href="https://teneramente.jp/works.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:title" content="開発事例｜自社開発の業務システム・SaaS - 株式会社TENERAMENTE（名古屋）" />
+<meta property="og:description" content="ATLAS・ミエルーム・LDash・IGDash・MEOツールなど、自社で開発・運用しているシステムを実画面でご紹介します。" />
+<meta property="og:url" content="https://teneramente.jp/works.html" />
+<meta property="og:image" content="https://teneramente.jp/assets/img/ogp.png?v=202609" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://teneramente.jp/assets/img/ogp.png?v=202609" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://teneramente.jp/"}, {"@type": "ListItem", "position": 2, "name": "開発事例", "item": "https://teneramente.jp/works.html"}]}]}
+</script>
+<style>
+.hero-2 { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 4vw, 72px); align-items: center; }
+@media (max-width: 860px) { .hero-2 { grid-template-columns: 1fr; } }
+.spec-card { border: 1px solid var(--line-2); border-radius: 6px; padding: clamp(22px, 2.6vw, 34px); background: var(--card); }
+.spec-card .index { margin-bottom: 14px; }
+.spec-card .dl .r { grid-template-columns: 96px 1fr; padding: 14px 0; }
+.spec-card .dl .v { font-size: 14.5px; }
+@media (max-width: 420px) { .spec-card .dl .r { grid-template-columns: 76px 1fr; gap: 12px; } }
+
+.wk { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(28px, 4vw, 64px); align-items: start; padding: clamp(44px, 6vw, 88px) 0; border-top: 1px solid var(--line); }
+.wk:first-child { border-top: 0; padding-top: 0; }
+.wk.rev .wk-shot { order: 2; }
+.wk-shot .frame .shot { --ar: 16 / 10; }
+.wk .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.wk h2 { margin-top: 10px; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.45; }
+.wk .desc { margin-top: 14px; font-size: 15px; line-height: 1.95; color: var(--fg-2); }
+.wk .checks { margin-top: 18px; }
+.wk .ai { margin-top: 20px; padding: 14px 16px; border-left: 2px solid var(--accent); background: var(--card); font-size: 14px; line-height: 1.85; }
+.wk .ai b { display: block; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; color: var(--accent); margin-bottom: 4px; font-weight: 500; }
+.wk .more { margin-top: 20px; }
+@media (max-width: 860px) { .wk { grid-template-columns: minmax(0, 1fr); } .wk.rev .wk-shot { order: 0; } }
+.wk-others { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2vw, 24px); }
+@media (max-width: 760px) { .wk-others { grid-template-columns: 1fr; } }
+.wk-others .prod { border: 1px solid var(--line-2); border-radius: 6px; padding: 22px; background: var(--card); }
+.wk-others .prod .desc .ph { display: inline-block; }
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];function go(){if(t)return;t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+/* 本体はページの読み込みが終わってから取りに行く（表示を速くするため。計測の呼び出しは上の queue に貯まる）。外部の読み込みが遅れて読み込み完了が来ないときも、4秒たったら取りに行く */
+if(b.readyState==='complete')setTimeout(go,0);else{f.addEventListener('load',function(){setTimeout(go,0)});setTimeout(go,4000)}}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body data-active="products">
+
+<div data-chrome="header"></div>
+
+<!-- Hero -->
+<section class="lp-hero" data-screen-label="開発事例:ヒーロー">
+  <div class="wrap">
+    <div class="crumb reveal"><a href="index.html">Home</a><i></i><span>Works</span></div>
+    <span class="index reveal">Works — 自社で開発・運用しているシステム</span>
+    <h1 class="lines">
+      <span class="line"><span>つくれることは、</span></span>
+      <span class="line"><span>自分たちの製品で。</span></span>
+    </h1>
+    <p class="lead reveal d2" style="max-width:760px;">受託でシステムを作る前に、まず自分たちで作り、<strong class="hl">毎日の業務や販売に使っています</strong>。ここに載せているのは、当社が自社で開発・運用しているシステムです。画面はすべて実際のものです（ATLAS・ミエルーム・IGDash の数字や名前はデモのデータ）。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html?svc=app" class="btn btn--primary btn--lg">開発の相談をする<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="system-kaihatsu-nagoya.html" class="btn btn--ghost btn--lg">名古屋のシステム開発</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-screen-label="開発事例:事例">
+  <div class="wrap">
+    <article class="wk" id="atlas">
+      <div class="wk-shot reveal">
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><span>atlas — 業務管理ポータル / dashboard</span></div><div class="shot"><img src="assets/img/atlas-dash-1600.webp" alt="ATLAS の実画面（数字はデモのデータ）" width="1600" height="1000" loading="eager" decoding="async" /></div></div>
+        <p class="cap">ATLAS の実画面（数字はデモのデータ）</p>
+      </div>
+      <div class="reveal d1">
+        <span class="role">Case 01 — 社内システム<span class="og">（自社で使用）</span></span>
+        <h2>業務管理ポータル「ATLAS」</h2>
+        <p class="desc">顧客・営業・契約・請求から、HPの分析やSNSとの連携まで、会社の業務を1つの画面に集めた社内システムです。AIを使った開発（Claude Code）で作り、当社が毎日使っています。</p>
+        <ul class="checks">
+          <li>顧客管理・営業管理・タスク管理</li>
+          <li>契約・経理・請求</li>
+          <li>カレンダー・名刺管理</li>
+          <li>HPの問い合わせの取り込み（フォーム管理）</li>
+          <li>サイト分析（Google アナリティクス・Search Console の数字を1画面に）</li>
+          <li>LINE・Instagram との連携</li>
+        </ul>
+        <div class="ai"><b>AI・自動化の使いどころ</b>営業の配信に届いた返信を、AIが「興味あり」「資料請求」などに仕分けて集計します。</div>
+      </div>
+    </article>
+    <article class="wk rev" id="mieroom">
+      <div class="wk-shot reveal">
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><span>mieroom — 申込管理表</span></div><div class="shot"><img src="assets/img/mieroom-app-1600.webp" alt="ミエルームの実画面（名前・数字はデモのデータ）" width="1600" height="762" loading="lazy" decoding="async" /></div></div>
+        <p class="cap">ミエルームの実画面（名前・数字はデモのデータ）</p>
+      </div>
+      <div class="reveal d1">
+        <span class="role">Case 02 — SaaS<span class="og">（賃貸仲介の会社向け）</span></span>
+        <h2>賃貸仲介の業務管理「ミエルーム」</h2>
+        <p class="desc">反響・接客・売上・申込・契約書類までをひとつにまとめた、賃貸仲介に特化した業務管理ツールです。Excel・LINEのバラバラ管理をやめられるように作りました。</p>
+        <ul class="checks">
+          <li>申込から入金までの管理</li>
+          <li>契約書・重要事項説明書・取引台帳などの書類の自動作成</li>
+          <li>お客様がLINEで申込物件や契約書類を確認できるマイページ</li>
+          <li>物件の自動入力・物確・初期費用の自動計算・物件資料の作成（拡張機能）</li>
+          <li>店舗集客のためのMEO・AIO対策の機能</li>
+        </ul>
+        <div class="more"><a class="link" href="mieroom/">ミエルームを詳しく見る<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div>
+      </div>
+    </article>
+    <article class="wk" id="ldash">
+      <div class="wk-shot reveal">
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><span>ldash — ダッシュボード</span></div><div class="shot"><img src="assets/img/ldash-app.webp" alt="LDash の実画面（ダッシュボード）" width="1917" height="890" loading="lazy" decoding="async" /></div></div>
+        <p class="cap">LDash の実画面（ダッシュボード）</p>
+      </div>
+      <div class="reveal d1">
+        <span class="role">Case 03 — SaaS<span class="og">（LINEの運用）</span></span>
+        <h2>LINE運用のCRM「LDash」</h2>
+        <p class="desc">ステップ配信・セグメント・リッチメニュー・フォーム・自動化を一つにまとめた、LINE公式アカウントの運用ツールです。</p>
+        <ul class="checks">
+          <li>ステップ配信・一斉配信</li>
+          <li>タグ付け・セグメント</li>
+          <li>リッチメニューの自動切り替え</li>
+          <li>フォーム・予約（LIFF）</li>
+          <li>チャット・受信箱</li>
+          <li>条件で動く自動化（IF-THEN）</li>
+        </ul>
+        <div class="ai"><b>AI・自動化の使いどころ</b>MCPサーバーに対応していて、AIから直接操作できます。</div>
+        <div class="more"><a class="link" href="lp-ldash.html">LDashを詳しく見る<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div>
+      </div>
+    </article>
+    <article class="wk rev" id="igdash">
+      <div class="wk-shot reveal">
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><span>igdash — DM受信箱</span></div><div class="shot"><img src="assets/img/igdash-app.webp" alt="IGDash の実画面（デモのアカウント）" width="1600" height="1000" loading="lazy" decoding="async" /></div></div>
+        <p class="cap">IGDash の実画面（デモのアカウント）</p>
+      </div>
+      <div class="reveal d1">
+        <span class="role">Case 04 — SaaS<span class="og">（Instagramの運用）</span></span>
+        <h2>Instagram運用のCRM「IGDash」</h2>
+        <p class="desc">DM受信箱・コメントDM・予約投稿・分析を一つにまとめ、複数アカウントのInstagram運用をチームで管理できるツールです。</p>
+        <ul class="checks">
+          <li>DM受信箱・顧客管理</li>
+          <li>コメントDM・自動応答</li>
+          <li>一斉配信</li>
+          <li>予約投稿・カレンダー</li>
+          <li>分析・同業アカウントの分析</li>
+          <li>月次レポート</li>
+        </ul>
+        <div class="ai"><b>AI・自動化の使いどころ</b>投稿の文・DMの返信案・ハッシュタグを、AIが作成します。</div>
+        <div class="more"><a class="link" href="lp-igdash.html">IGDashを詳しく見る<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div>
+      </div>
+    </article>
+    <article class="wk" id="meo">
+      <div class="wk-shot reveal">
+        <div class="frame"><div class="bar"><i></i><i></i><i></i><span>map next — 順位グラフ</span></div><div class="shot"><img src="assets/img/meo-app.webp" alt="MEOツールの実画面（キーワード別の順位推移）" width="1570" height="738" loading="lazy" decoding="async" /></div></div>
+        <p class="cap">MEOツールの実画面（キーワード別の順位推移）</p>
+      </div>
+      <div class="reveal d1">
+        <span class="role">Case 05 — 運用ツール<span class="og">（MEO運用代行で使用）</span></span>
+        <h2>MEO順位計測・運用ツール</h2>
+        <p class="desc">Googleマップ・ローカル検索の掲載順位を毎日計測し、運用までを<span class="og">1つの画面</span>で行うためのツールです。当社のMEO運用代行で使っています。</p>
+        <ul class="checks">
+          <li>エリアを地図で計測する順位ジオグリッド</li>
+          <li>キーワード別の順位グラフ・カレンダー</li>
+          <li>急上昇・急降下のアラート通知</li>
+          <li>口コミ管理・口コミ依頼フォーム</li>
+          <li>Googleビジネスプロフィールの予約投稿</li>
+          <li>レポートの自動配信</li>
+        </ul>
+        <div class="ai"><b>AI・自動化の使いどころ</b>口コミへの返信・投稿文・月次の総評を、AIが下書きします。</div>
+        <div class="more"><a class="link" href="lp-meo.html">MEO/AIO運用代行を見る<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec sec--alt" data-screen-label="開発事例:ほかの製品">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="index">Products</span>
+      <div>
+        <h2 class="h2">ほかにも、<br class="br-sp" />自社で<span class="og">運用している製品。</span></h2>
+      </div>
+    </div>
+    <div class="wk-others">
+      <a class="prod reveal" href="lp-milpage.html">
+        <span class="logo"><img src="assets/img/logo-milpage.webp" alt="ミルページ ロゴ" width="240" height="240" loading="lazy" /></span>
+        <div><span class="role">店舗HP運用ツール</span><div class="name">ミルページ</div><p class="desc">店舗オーナー自身がHPを運用できるCMS。AIがブログの下書きとアイキャッチ画像を作り、自動で投稿します。</p></div>
+        <span class="go">詳しく見る<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></span>
+      </a>
+      <a class="prod reveal" href="https://www.misemawashi.com/" target="_blank" rel="noopener">
+        <span class="logo"><img src="assets/img/logo-misemawashi.webp" alt="ミセマワシ ロゴ" width="240" height="240" loading="lazy" /></span>
+        <div><span class="role">飲食店の経営アプリ</span><div class="name">ミセマワシ</div><p class="desc">レジ・原価・予約・シフト・給与から、LINEやインスタの集客まで。飲食店の経営を、ひとつのアプリで回せます。</p></div>
+        <span class="go">詳しく見る<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-screen-label="開発事例:サービス">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="index">Services</span>
+      <div>
+        <h2 class="h2">同じ作り方で、<br class="br-sp" />御社専用のシステムを。</h2>
+        <p class="lead">業務の流れに合わせた専用のシステムを、相談から保守まで同じチームでお作りします。</p>
+      </div>
+    </div>
+    <div class="rows">
+      <a class="row reveal" href="system-kaihatsu-nagoya.html">
+        <span class="n">01</span>
+        <span class="t">名古屋の<span class="og">システム開発</span><small>System Development</small></span>
+        <span class="d">愛知・岐阜・三重は訪問対応。画面で触れる試作から、公開後の保守まで。</span>
+        <span class="a"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></span>
+      </a>
+      <a class="row reveal" href="lp-ai-app.html">
+        <span class="n">02</span>
+        <span class="t">AI×WEB<span class="og">アプリ開発</span><small>Web Application</small></span>
+        <span class="d">つくれるシステムの種類、業種ごとの例、費用の目安。</span>
+        <span class="a"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></span>
+      </a>
+      <a class="row reveal" href="ai-donyu-nagoya.html">
+        <span class="n">03</span>
+        <span class="t">名古屋の<span class="og">AI導入支援</span><small>AI Implementation</small></span>
+        <span class="d">システムにする前に、まずAIの使い方を社内で固めたいときに。</span>
+        <span class="a"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="開発事例:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact — 60 min free consultation</span>
+    <h2 class="reveal d1">まずは、60分の<br class="br-sp" />無料相談から。</h2>
+    <p class="reveal d2">「この作り方で、うちのシステムも？」── 業務の流れをお聞きするところから、はじめましょう。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html?svc=app" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
