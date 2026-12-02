@@ -1891,6 +1891,25 @@
       "slug": "chintai-eigyo-kaigi-susumekata",
       "doneAt": "2026-12-01",
       "coverTitle": "賃貸仲介の営業会議の進め方｜数字を見て次の一手を決める週次ミーティング"
+    },
+    {
+      "id": "m214",
+      "category": "業務効率化",
+      "keyword": "賃貸 契約 鍵渡し 流れ",
+      "sub": [
+        "賃貸仲介 審査通過後 段取り",
+        "賃貸 契約日 調整"
+      ],
+      "title": "賃貸仲介の審査通過から鍵渡しまでの段取り｜引き渡し当日に慌てない進め方",
+      "intent": "審査が通ってから契約・入金・鍵渡しまでの段取りで、連絡漏れや当日の慌てが起きている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "chintai-keiyakusho-jusetsu-jitan",
+        "kagi-kanri-hoho"
+      ],
+      "status": "done",
+      "slug": "shinsa-tsuka-kagiwatashi-dandori",
+      "doneAt": "2026-12-02"
     }
   ]
 }
