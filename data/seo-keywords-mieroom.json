@@ -515,7 +515,8 @@
       ],
       "status": "done",
       "slug": "bukken-shokaibun-kakikata",
-      "doneAt": "2026-09-22"
+      "doneAt": "2026-09-22",
+      "coverTitle": "物件紹介文の書き方｜問い合わせにつながる情報の並べ方"
     },
     {
       "id": "m031",
@@ -533,7 +534,8 @@
       ],
       "status": "done",
       "slug": "bukken-shashin-torikata",
-      "doneAt": "2026-09-23"
+      "doneAt": "2026-09-23",
+      "coverTitle": "賃貸物件の写真の撮り方｜反響が変わる撮影の順番とNG"
     },
     {
       "id": "m020",
@@ -615,7 +617,8 @@
       ],
       "status": "done",
       "slug": "tenpo-soneki-arari-handan",
-      "doneAt": "2026-09-27"
+      "doneAt": "2026-09-27",
+      "coverTitle": "店舗の損益の見方｜売上ではなく粗利で判断するための整理"
     },
     {
       "id": "m021",
@@ -634,7 +637,8 @@
       ],
       "status": "done",
       "slug": "chintai-crm-erabikata",
-      "doneAt": "2026-09-28"
+      "doneAt": "2026-09-28",
+      "coverTitle": "賃貸仲介の顧客管理（CRM）の選び方｜反響から契約・入金までつながる条件"
     },
     {
       "id": "m035",
@@ -653,7 +657,8 @@
       ],
       "status": "done",
       "slug": "shinjin-ikusei-junban",
-      "doneAt": "2026-09-29"
+      "doneAt": "2026-09-29",
+      "coverTitle": "賃貸仲介の新人育成｜繁忙期までに戦力にする教育の順番"
     },
     {
       "id": "m036",
