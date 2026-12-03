@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="名古屋でAIを使ったアプリ開発を頼む前に、AIを入れる作業の見分け方、相談に持っていく資料と「正解の例」、人が確かめる場面の決め方、試作から公開までの進み方を、チェックリストとよくある失敗つきで整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方" />
+<meta property="og:description" data-meta="og:description" content="名古屋でAIを使ったアプリ開発を頼む前に、AIを入れる作業の見分け方、相談に持っていく資料と「正解の例」、人が確かめる場面の決め方、試作から公開までの進み方を、チェックリストとよくある失敗つきで整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-04-nagoya-ai-app-kaihatsu-irai.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-04-nagoya-ai-app-kaihatsu-irai.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-04-nagoya-ai-app-kaihatsu-irai.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方" />
+<meta name="twitter:description" data-meta="twitter:description" content="名古屋でAIを使ったアプリ開発を頼む前に、AIを入れる作業の見分け方、相談に持っていく資料と「正解の例」、人が確かめる場面の決め方、試作から公開までの進み方を、チェックリストとよくある失敗つきで整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-04-nagoya-ai-app-kaihatsu-irai.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-04-nagoya-ai-app-kaihatsu-irai";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方","description":"名古屋でAIを使ったアプリ開発を頼む前に、AIを入れる作業の見分け方、相談に持っていく資料と「正解の例」、人が確かめる場面の決め方、試作から公開までの進み方を、チェックリストとよくある失敗つきで整理しました。","datePublished":"2026-12-04","dateModified":"2026-12-04","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-04-nagoya-ai-app-kaihatsu-irai.html","image":"https://teneramente.jp/assets/img/covers/2026-12-04-nagoya-ai-app-kaihatsu-irai.png","articleSection":"Web App","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"AIアプリ開発, 名古屋, 業務アプリ, システム開発, 発注"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方","item":"https://teneramente.jp/2026-12-04-nagoya-ai-app-kaihatsu-irai.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AIの機能は、必ず入れなければいけませんか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。AIが役に立つのは、毎回違う文章を読んでまとめたり、分けたり、下書きしたりする場面です。集計や期限の管理など、ふつうの仕組みで正確にこなせる作業はAIを使わずに作るほうが安定します。相談の中で、AIを入れる場所と入れない場所を一緒に分けていくのが一般的です。"}},{"@type":"Question","name":"何をAIに任せたいか決まっていなくても相談できますか？","acceptedAnswer":{"@type":"Answer","text":"相談はできます。その場合は、時間がかかっている作業や、同じ資料を何度も読み返している作業を書き出して持っていくと、AIを入れる候補を一緒に絞り込めます。"}},{"@type":"Question","name":"社外秘の資料をAIに読ませても大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"どのAIのサービスを使い、どこに情報が送られるかで変わります。渡せない情報を先に書き出して相談先に伝え、仕組みを選ぶ段階で扱い方を確かめてください。必要に応じて、名前や番号を伏せてから読ませる作りにすることもできます。"}},{"@type":"Question","name":"試作の段階で、使えるかどうかはどう判断すればよいですか？","acceptedAnswer":{"@type":"Answer","text":"ふだんのままの資料をAIに通し、担当者が作った出来上がりの例と見比べます。外れたときに担当者がすぐ直せる程度なら使える、直すほうが手間なら範囲を見直す、というように、毎日使う人の目で判断するのが確実です。"}},{"@type":"Question","name":"名古屋以外の会社に頼むのと、何が違いますか？","acceptedAnswer":{"@type":"Answer","text":"打ち合わせの多くはオンラインでもできます。違いが出やすいのは、書類の流れや作業の様子を見てもらいたい場面です。近くの会社なら訪問して一緒に確かめられるので、資料を送りにくい業務ほど話が早く進みます。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">WEB APP</span></div>
+  <span class="post-cat" data-post="category">Web App</span>
+  <h1 class="post-title" data-post="title">名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 4, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-04-nagoya-ai-app-kaihatsu-irai.png" alt="名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>AIを使ったアプリ開発は、ふつうの業務アプリと何が違うか</a><a href="#h2"><span class="n">02</span>AIを入れる作業と、入れなくてよい作業の見分け方</a><a href="#h3"><span class="n">03</span>相談の前に用意しておく5つのもの</a><a href="#h4"><span class="n">04</span>人が確かめる場面と、間違えたときの扱いを決める</a><a href="#h5"><span class="n">05</span>相談から公開までの進み方</a><a href="#h6"><span class="n">06</span>依頼前のチェックリスト</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：作業を1つに絞り、実物の資料と出来上がりの例を持って相談する</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">名古屋でAIを使ったアプリ開発の依頼先を探すとき、最初に考えたいのは会社選びよりも、<strong>AIに任せる作業と、人が確かめる作業の境目</strong>です。AIを組み込んだアプリは、ふつうの業務アプリと違い、実物の資料と「こう出てきてほしい」という例がないと、試作の良し悪しを判断できません。この記事では、相談の前に用意するものと、相談から公開までの進め方を順に整理します。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>AIを使ったアプリ開発を頼む前に、AIに任せたい作業を1つに絞り、その作業で実際に使っている資料と、うまくいったときの出来上がりの例を数件そろえておきます。<strong>実物の資料と出来上がりの例があれば、試作の段階で使えるかどうかを自社で判断できる</strong>ので、作ってから「思っていたのと違う」となる失敗を避けられます。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>AIを使ったアプリ開発は、ふつうの業務アプリと何が違うか</h2>
+<p>業務アプリの開発では、入力する項目、画面の流れ、出したい帳票が決まれば、作るものはほぼ決まります。同じ入力をすれば、いつも同じ結果が返ってくるからです。AIを組み込んだアプリは、ここが少し違います。要約や分類、文章の下書きといった作業は、入ってくる文章が毎回違い、出てくる結果にも幅があります。</p>
+<p>そのため、AIを使ったアプリ開発では、次のような点を最初に話し合う必要があります。</p>
+<ul>
+<li>AIの出した結果を、誰が、どのタイミングで確かめるか</li>
+<li>結果が期待と違ったときに、どう直して先に進めるか</li>
+<li>どの程度の出来なら「使える」と判断するか</li>
+<li>社外に出してはいけない情報を、AIにどう扱わせるか</li>
+</ul>
+<p>どれも、仕様書に項目を並べるだけでは決まりません。実際の資料をAIに通してみて、出てきた結果を現場の担当者が見て、初めて判断できることです。依頼先を比べる前に、<strong>この判断を自社でするための材料</strong>を用意しておくと、相談の中身が具体的になります。</p>
+<p>依頼先の種類や比べ方そのものは、<a href="2026-09-04-ai-kaihatsu-kigyo-erabikata.html">AI開発企業の選び方</a>で整理しています。この記事では、名古屋・東海の会社がAIを使ったアプリを頼むときの準備と進め方に絞って説明します。</p>
+<h2 id="h2"><span class="h-num">02</span>AIを入れる作業と、入れなくてよい作業の見分け方</h2>
+<p>「AIで何かできないか」から考え始めると、どの作業にもAIが使えそうに見えてしまいます。けれども、業務アプリの中でAIが役に立つ場面は限られています。目安になるのは、<strong>毎回違う文章を読んで、決まった形にまとめ直している作業</strong>かどうかです。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>作業の特徴</th>
+<th>AIが向いている例</th>
+<th>AIでなくてよい例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>入ってくる情報</td>
+<td>毎回書き方が違う問い合わせ・報告書・議事録</td>
+<td>決まった欄に決まった値が入る入力フォーム</td>
+</tr>
+<tr>
+<td>やっていること</td>
+<td>読んで要点をまとめる、内容で分ける、下書きを作る</td>
+<td>足し算・集計・並べ替え・期限の判定</td>
+</tr>
+<tr>
+<td>間違えたときの影響</td>
+<td>人が確かめてから使えば済む</td>
+<td>そのまま請求や発注に使われてしまう</td>
+</tr>
+<tr>
+<td>探しているもの</td>
+<td>規程やマニュアルの中の該当箇所</td>
+<td>品番や顧客番号での検索</td>
+</tr>
+</tbody></table></div>
+<p>表の右側の作業は、ふつうの業務アプリの仕組みで正確にこなせます。集計や期限の判定にAIを使うと、かえって結果が安定しません。逆に左側の作業は、これまで人が時間をかけて読んでいた部分なので、AIが下書きやまとめを作り、人が確かめる形にすると手間が減ります。</p>
+<p>社内資料から必要な箇所を探して答える仕組みは <em>RAG</em>（Retrieval-Augmented Generation、検索拡張生成）と呼ばれます。規程やマニュアルが多く、問い合わせのたびに担当者が資料を探している会社では、最初の候補になりやすい作業です。仕組みの考え方は<a href="2026-06-17-rag-shanai-knowledge.html">社内ナレッジを検索できるRAGの考え方</a>にもまとめています。</p>
+<h2 id="h3"><span class="h-num">03</span>相談の前に用意しておく5つのもの</h2>
+<p>準備といっても、資料を作り込む必要はありません。次の5つを、ふだん使っている形のままそろえておけば十分です。</p>
+<h3>1. AIに任せたい作業の流れ</h3>
+<p>その作業が、どこから始まり、誰が何を見て、どこに書き込み、次に誰へ渡しているかを箇条書きにします。「問い合わせのメールを読み、内容で担当を決め、要点を社内のシートに書く」くらいの粒度で構いません。</p>
+<h3>2. 実際に使っている資料の実物</h3>
+<p>問い合わせの文面、報告書、議事録、見積の説明文など、AIに読ませたい資料の実物を数件用意します。個人名や取引先名は伏せてかまいません。<strong>整った見本ではなく、ふだんのばらつきがそのまま残った資料</strong>のほうが、試作の確かめに役立ちます。</p>
+<h3>3. うまくいったときの出来上がりの例</h3>
+<p>同じ資料について、担当者が実際にまとめた要点や、振り分けた結果、書いた返信文を並べておきます。これがあると、AIの結果と見比べて「使える・使えない」を判断できます。</p>
+<h3>4. 確かめる人と、決める人</h3>
+<p>AIの結果を毎日見る担当者と、使うかどうかを決める人を決めておきます。初回の相談から担当者に同席してもらうと、話が早く進みます。</p>
+<h3>5. AIに渡せない情報の線引き</h3>
+<p>顧客の個人情報、契約の条件、社外秘の図面など、外部のサービスに送りたくない情報を書き出しておきます。どこまでなら渡せるかで、選べる仕組みが変わります。</p>
+<h2 id="h4"><span class="h-num">04</span>人が確かめる場面と、間違えたときの扱いを決める</h2>
+<p>AIを使ったアプリで、作り始める前に必ず決めておきたいのが、<strong>人が確かめる場面をどこに置くか</strong>です。AIは便利ですが、読み違いや言い過ぎをゼロにはできません。だからこそ、結果をそのまま外に出すのか、いったん人が見てから使うのかを、作業ごとに決めておきます。</p>
+<p>決め方の目安は、間違えたときに誰が困るかです。</p>
+<ul>
+<li>社内で使う要約や下書きは、使う人がその場で直せるので、確かめる場面は軽くてよい</li>
+<li>お客様に届く返信文や、取引先に出す書類は、送る前に必ず担当者が目を通す</li>
+<li>請求・発注・契約の数字に関わる部分は、AIに判断させず、ふつうの仕組みで計算する</li>
+</ul>
+<p>あわせて、間違えたときの扱いも決めておきます。担当者が直した内容を記録しておけば、どんな資料で読み違いが起きやすいかが見えてきて、指示の書き方や読ませる資料の範囲を見直す材料になります。</p>
+<div class="callout warn">
+  <span class="ico">!</span>
+  <div>
+    <h4>AIの結果を、そのまま記録に残さない</h4>
+    <p>AIがまとめた要点を、人が確かめないまま正式な記録として保存すると、あとで読み違いに気づいても、どこから間違っていたのかをたどれなくなります。画面上で「AIの下書き」と「確定した内容」を分けて持つ作りにしておくと安心です。</p>
+  </div>
+</div>
+
+<h2 id="h5"><span class="h-num">05</span>相談から公開までの進み方</h2>
+<p>AIを使ったアプリ開発は、いきなり全体を作り込むより、画面で触れる試作を早めに作り、実際の資料を通して確かめながら進めるほうが失敗が少なくなります。一般的には次の順で進みます。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-04-nagoya-ai-app-kaihatsu-irai.png" alt="相談で困っている作業と資料を見せる、業務の流れを書き出して範囲を決める、試作に実物の資料を通して確かめる、開発・公開する、保守・改修で読み違いや直したい点に対応するという、AIを使ったアプリ開発の5つの段階を横に並べた図" width="1600" height="543" loading="lazy" decoding="async"><figcaption>3つめの試作の段階で、用意しておいた出来上がりの例と見比べて、使えるかどうかを判断します。</figcaption></figure>
+
+<ol>
+<li><strong>相談</strong>：困っている作業と、用意した資料を見せて、AIを入れる場所の候補を絞る</li>
+<li><strong>業務の流れを書き出す</strong>：どこで入力し、誰が確かめ、何に使っているかを並べ、作る範囲を決める</li>
+<li><strong>試作で確かめる</strong>：実物の資料をAIに通し、出来上がりの例と見比べて、使えるかどうかを判断する</li>
+<li><strong>開発・公開</strong>：試作で決めた形をもとに作り、テストしてから現場で使い始める</li>
+<li><strong>保守・改修</strong>：使いながら出てくる読み違いや、直したい点に対応する</li>
+</ol>
+<p>大事なのは3つめの段階です。ここで、用意しておいた出来上がりの例が生きます。AIの結果が例とどのくらい近いか、外れたときに担当者がすぐ直せる程度か、を現場の人に見てもらって判断します。ここで「使えない」と分かれば、作る範囲を変えたり、その作業はAIを使わずに進めたりと、早い段階で方向を変えられます。</p>
+<p>名古屋や東海の会社が近くの開発会社に頼むと、この試作の確かめを、訪問して現場の担当者と一緒にできるのが利点です。書類の束や作業の様子をその場で見てもらえるので、資料をすべて送らなくても話が進みます。決まったことを確かめる回はオンラインにするなど、段階で使い分けると移動の手間も抑えられます。</p>
+<h2 id="h6"><span class="h-num">06</span>依頼前のチェックリスト</h2>
+<p>相談の前に、次の項目を確かめておくと、初回の打ち合わせで作るものの輪郭まで話せます。</p>
+<ul>
+<li>AIに任せたい作業を、1つに絞れている</li>
+<li>その作業の流れを、箇条書きで書き出してある</li>
+<li>AIに読ませたい資料の実物を、数件そろえてある</li>
+<li>同じ資料について、担当者が作った出来上がりの例がある</li>
+<li>AIの結果を毎日見る担当者と、使うかどうかを決める人が決まっている</li>
+<li>外部に渡せない情報の線引きを書き出してある</li>
+<li>結果をそのまま使う作業と、人が確かめてから使う作業を分けてある</li>
+<li>今使っているExcelや既存のシステムで、つなげたいものを書き出してある</li>
+<li>試作のどの時点で「続けるかどうか」を決めるかを、社内で話してある</li>
+</ul>
+<p>すべてそろっていなくても相談はできます。足りない項目は、相談先と一緒に埋めていけば大丈夫です。ただ、2つめから4つめの「流れ・実物・出来上がりの例」は、自社でしか用意できないものなので、先に手を付けておくと進みが早くなります。</p>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<p>AIを使ったアプリ開発でつまずく場面には、いくつかの決まった形があります。</p>
+<h3>AIを入れること自体が目的になる</h3>
+<p>「せっかくだからAIで」と考えて、集計や期限の管理までAIに任せようとすると、結果が安定せず、現場で使われなくなります。避けるには、先の表で作業を見分け、<strong>AIは読む・まとめる・下書きする場面にだけ使う</strong>と決めておくことです。</p>
+<h3>整った見本の資料だけで試作を判断する</h3>
+<p>説明用にきれいに整えた資料でAIを試すと、うまく動いているように見えます。ところが本番では、書き方のばらつきや抜けのある資料が届き、結果が崩れます。試作の段階から、ふだんのままの資料を使って確かめましょう。</p>
+<h3>現場の担当者が試作を見ていない</h3>
+<p>決める人だけで試作を見て進めると、公開後に「この画面では毎日の作業が回らない」という声が出ます。試作の確認には、AIの結果を毎日見ることになる担当者に必ず入ってもらいます。</p>
+<h3>公開したら終わりだと考える</h3>
+<p>AIの結果は、届く資料の傾向や、使っているAIのサービスの更新で変わることがあります。公開後も、読み違いの記録を見ながら指示や範囲を見直す前提で、保守の相談まで含めて依頼先を選ぶと安心です。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>AIを使った作業の効率化は、必ずしも開発会社に頼む必要はありません。自社で進めるか、専門家に任せるかの分かれ目は、おおむね次のように考えられます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>判断の軸</th>
+<th>自分で進めやすい</th>
+<th>専門家に任せたほうがよい</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>使う人</td>
+<td>担当者が1人か少人数で、各自が使う</td>
+<td>部署やチームで同じ手順を共有する</td>
+</tr>
+<tr>
+<td>扱う情報</td>
+<td>外に出しても困らない文章が中心</td>
+<td>顧客情報や社外秘を含み、扱い方の設計が要る</td>
+</tr>
+<tr>
+<td>つなぐ先</td>
+<td>AIの結果をコピーして使えば済む</td>
+<td>既存のExcelやシステムに自動で書き込みたい</td>
+</tr>
+<tr>
+<td>続け方</td>
+<td>使い方を各自で工夫すればよい</td>
+<td>記録を残し、全員が同じ品質で使えるようにしたい</td>
+</tr>
+</tbody></table></div>
+<p>担当者が自分の作業で生成AIのサービスを使い、文章の下書きや要約を作る段階なら、まずは社内で試してみるのがよい進め方です。一方で、複数の人が同じ手順で使い、結果を社内の記録やほかのシステムにつなげたくなったら、画面や記録の仕組みを作る必要が出てきます。そこが、開発を頼むかどうかを考え始める目安です。また、個人情報を含む資料を扱う場合は、どこに送ってよいかの判断も含めて、早めに専門家に相談したほうが安全です。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>AIの機能は、必ず入れなければいけませんか？</summary><div class="faq-a">いいえ。AIが役に立つのは、毎回違う文章を読んでまとめたり、分けたり、下書きしたりする場面です。集計や期限の管理など、ふつうの仕組みで正確にこなせる作業はAIを使わずに作るほうが安定します。相談の中で、AIを入れる場所と入れない場所を一緒に分けていくのが一般的です。</div></details>
+
+<details class="faq"><summary>何をAIに任せたいか決まっていなくても相談できますか？</summary><div class="faq-a">相談はできます。その場合は、時間がかかっている作業や、同じ資料を何度も読み返している作業を書き出して持っていくと、AIを入れる候補を一緒に絞り込めます。</div></details>
+
+<details class="faq"><summary>社外秘の資料をAIに読ませても大丈夫ですか？</summary><div class="faq-a">どのAIのサービスを使い、どこに情報が送られるかで変わります。渡せない情報を先に書き出して相談先に伝え、仕組みを選ぶ段階で扱い方を確かめてください。必要に応じて、名前や番号を伏せてから読ませる作りにすることもできます。</div></details>
+
+<details class="faq"><summary>試作の段階で、使えるかどうかはどう判断すればよいですか？</summary><div class="faq-a">ふだんのままの資料をAIに通し、担当者が作った出来上がりの例と見比べます。外れたときに担当者がすぐ直せる程度なら使える、直すほうが手間なら範囲を見直す、というように、毎日使う人の目で判断するのが確実です。</div></details>
+
+<details class="faq"><summary>名古屋以外の会社に頼むのと、何が違いますか？</summary><div class="faq-a">打ち合わせの多くはオンラインでもできます。違いが出やすいのは、書類の流れや作業の様子を見てもらいたい場面です。近くの会社なら訪問して一緒に確かめられるので、資料を送りにくい業務ほど話が早く進みます。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：作業を1つに絞り、実物の資料と出来上がりの例を持って相談する</h2>
+<p>名古屋でAIを使ったアプリ開発を頼むときは、会社を比べる前に、AIに任せる作業を1つに絞り、その作業の流れ、実際の資料、うまくいったときの出来上がりの例をそろえておきます。人が確かめる場面と、外に渡せない情報の線引きも決めておけば、試作の段階で使えるかどうかを自社で判断できます。業務システム全体の依頼の進め方は<a href="2026-11-05-nagoya-gyomu-system-kaihatsu.html">名古屋で業務システム開発を依頼する前に</a>もあわせてご覧ください。</p>
+<p>TENERAMENTEなら、愛知・岐阜・三重の会社には伺って実際の資料や作業の流れを見せていただき、AIを入れる作業と入れない作業を分けたうえで、要約・分類・下書き・社内資料の検索を、人が確かめる場面を残した形で御社専用の業務アプリに組み込みます。画面で触れる試作で実物の資料を通して確かめてから開発に進み、公開後の保守・改修も作ったチームがそのまま担当するので、作ってから「思っていたのと違う」となる心配や、直したいときに依頼先を探し直す手間がありません。進め方の詳細は<a href="system-kaihatsu-nagoya.html">名古屋のシステム開発・業務アプリ開発のページ</a>にまとめています。初回の相談60分は無料なので、AIに任せたい作業の資料を持って、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#AIアプリ開発</span><span>#名古屋</span><span>#業務アプリ</span><span>#システム開発</span><span>#発注</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI×WEBアプリ開発</span>
+    <p class="svc-card-title">Excelと属人化を、御社専用のアプリに</p>
+    <p class="svc-card-text">Excel・属人化・既製SaaSのすき間を埋める、御社専用の業務アプリを短い工期で開発します。初期費用は30万円から。まずは今の業務の流れをお聞きするところから始めます。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=app" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-app.html" class="btn btn--ghost btn--lg">AI×WEBアプリ開発を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-02-zaiko-kanri-excel-app-ikou.html">
+        <span class="cat">Web App</span>
+        <h4>在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番</h4>
+      </a>
+      <a class="related-card" href="2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.html">
+        <span class="cat">Web App</span>
+        <h4>業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策</h4>
+      </a>
+      <a class="related-card" href="2026-11-27-juhatchu-kanri-system-chusho.html">
+        <span class="cat">Web App</span>
+        <h4>受発注管理システムを中小企業が小さく始める手順と費用の考え方</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

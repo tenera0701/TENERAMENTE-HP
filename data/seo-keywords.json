@@ -1839,7 +1839,9 @@
         "2026-09-04-ai-kaihatsu-kigyo-erabikata",
         "2026-11-05-nagoya-gyomu-system-kaihatsu"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-04-nagoya-ai-app-kaihatsu-irai",
+      "doneAt": "2026-12-03"
     },
     {
       "id": "k125",

@@ -1920,6 +1920,25 @@
       "slug": "shinsa-tsuka-kagiwatashi-dandori",
       "doneAt": "2026-12-02",
       "coverTitle": "賃貸仲介の審査通過から鍵渡しまでの段取り｜引き渡し当日に慌てない進め方"
+    },
+    {
+      "id": "m215",
+      "category": "業務効率化",
+      "keyword": "賃貸仲介 反響 割り振り",
+      "sub": [
+        "不動産仲介 反響 担当 決め方",
+        "賃貸 反響 振り分け ルール"
+      ],
+      "title": "賃貸仲介の反響の割り振り方｜担当の決め方と偏り・取りこぼしを防ぐルール",
+      "intent": "反響の担当が早い者勝ちや店長の勘で決まり、偏りや対応漏れが起きている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "hankyo-kanri-hoho",
+        "gyomu-buntan-kimekata"
+      ],
+      "status": "done",
+      "slug": "hankyo-furiwake-rule",
+      "doneAt": "2026-12-03"
     }
   ]
 }
