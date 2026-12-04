@@ -1859,7 +1859,9 @@
         "2026-11-03-ai-donyu-sodansaki",
         "2026-06-26-ai-first-step"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-05-ai-donyu-shien-nagare",
+      "doneAt": "2026-12-04"
     },
     {
       "id": "k020",

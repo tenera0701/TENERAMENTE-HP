@@ -1949,6 +1949,25 @@
       "slug": "hankyo-furiwake-rule",
       "doneAt": "2026-12-03",
       "coverTitle": "賃貸仲介の反響の割り振り方｜担当の決め方と偏り・取りこぼしを防ぐルール"
+    },
+    {
+      "id": "m216",
+      "category": "業務効率化",
+      "keyword": "賃貸仲介 学生 部屋探し 対応",
+      "sub": [
+        "賃貸 学生 保護者 対応",
+        "新生活 部屋探し 繁忙期 接客"
+      ],
+      "title": "賃貸仲介の学生・新社会人の部屋探し対応｜保護者とのやりとりと繁忙期前の準備",
+      "intent": "繁忙期に増える学生・新社会人の部屋探しで、遠方からの来店や保護者とのやりとり、契約者・連絡先の確認に手間取っている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "online-naiken-yarikata",
+        "hosho-gaisha-shinsa-nagare"
+      ],
+      "status": "done",
+      "slug": "gakusei-heyasagashi-taio",
+      "doneAt": "2026-12-04"
     }
   ]
 }
