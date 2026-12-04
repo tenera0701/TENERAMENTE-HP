@@ -190,7 +190,8 @@
       ],
       "status": "done",
       "slug": "chintai-tsuikyaku-line-jidoka",
-      "doneAt": "2026-09-05"
+      "doneAt": "2026-09-05",
+      "coverTitle": "賃貸仲介の追客をLINE・SMSで自動化する方法｜来店率を落とさない配信設計"
     },
     {
       "id": "m011",
@@ -209,7 +210,8 @@
       ],
       "status": "done",
       "slug": "go-ad-nyukin-kanrihyo",
-      "doneAt": "2026-09-06"
+      "doneAt": "2026-09-06",
+      "coverTitle": "後ADの未入金を防ぐ管理表の作り方｜案件ごとの記録と月次チェック"
     },
     {
       "id": "m012",
@@ -227,7 +229,8 @@
       ],
       "status": "done",
       "slug": "chintai-keiyakusho-jusetsu-jitan",
-      "doneAt": "2026-09-07"
+      "doneAt": "2026-09-07",
+      "coverTitle": "賃貸の契約書・重説の作成時間を短くする方法｜転記をなくす仕組み"
     },
     {
       "id": "m013",
@@ -246,7 +249,8 @@
       ],
       "status": "done",
       "slug": "kaigyo-chokugo-shukyaku",
-      "doneAt": "2026-09-08"
+      "doneAt": "2026-09-08",
+      "coverTitle": "不動産仲介を開業した直後の集客｜最初の反響を作る3つの経路の設計"
     },
     {
       "id": "m014",
@@ -1967,7 +1971,8 @@
       ],
       "status": "done",
       "slug": "gakusei-heyasagashi-taio",
-      "doneAt": "2026-12-04"
+      "doneAt": "2026-12-04",
+      "coverTitle": "賃貸仲介の学生・新社会人の部屋探し対応｜保護者とのやりとりと繁忙期前の準備"
     }
   ]
 }
