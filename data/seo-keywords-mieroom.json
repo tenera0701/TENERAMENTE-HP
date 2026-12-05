@@ -100,7 +100,8 @@
       ],
       "status": "done",
       "slug": "fudosan-kaigyo-junbi-checklist",
-      "doneAt": "2026-09-04"
+      "doneAt": "2026-09-04",
+      "coverTitle": "不動産の開業準備チェックリスト｜免許・事務所・業者間サイト・管理ツール"
     },
     {
       "id": "u-m06",
@@ -119,7 +120,8 @@
       ],
       "status": "done",
       "slug": "fudosan-ai-katsuyo-bamen",
-      "doneAt": "2026-09-04"
+      "doneAt": "2026-09-04",
+      "coverTitle": "不動産会社のAI活用｜反響対応・追客・書類作成で今すぐ使える場面と注意点"
     },
     {
       "id": "u-m07",
@@ -138,7 +140,8 @@
       ],
       "status": "done",
       "slug": "fudosan-gyomu-tool-minaoshi",
-      "doneAt": "2026-09-04"
+      "doneAt": "2026-09-04",
+      "coverTitle": "不動産の業務ツール見直しチェックリスト｜乗り換えの判断基準と移行の順番"
     },
     {
       "id": "u-m08",
@@ -157,7 +160,8 @@
       ],
       "status": "done",
       "slug": "hitori-fudosan-kaigyo-tool",
-      "doneAt": "2026-09-04"
+      "doneAt": "2026-09-04",
+      "coverTitle": "一人で始める不動産仲介の開業｜最初に揃えるツールと省力化の設計"
     },
     {
       "id": "m009",
@@ -1996,7 +2000,8 @@
       ],
       "status": "done",
       "slug": "gaikokujin-okyakusama-taio",
-      "doneAt": "2026-12-05"
+      "doneAt": "2026-12-05",
+      "coverTitle": "賃貸仲介の外国人のお客様対応｜申込前の確認と、行き違いを防ぐ伝え方"
     }
   ]
 }
