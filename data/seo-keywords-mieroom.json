@@ -20,7 +20,8 @@
       ],
       "status": "done",
       "slug": "moushikomi-kanrihyo-tsukurikata",
-      "doneAt": "2026-09-04"
+      "doneAt": "2026-09-04",
+      "coverTitle": "賃貸仲介の申込管理表の作り方｜Excelで漏れが出る原因と項目設計の正解"
     },
     {
       "id": "u-m02",
@@ -39,7 +40,8 @@
       ],
       "status": "done",
       "slug": "gyomu-kaizen-tool-teichaku",
-      "doneAt": "2026-09-04"
+      "doneAt": "2026-09-04",
+      "coverTitle": "賃貸仲介の業務改善ツール｜定着する店舗と失敗する店舗の違い・選び方"
     },
     {
       "id": "u-m03",
@@ -58,7 +60,8 @@
       ],
       "status": "done",
       "slug": "tenpo-muke-tool-hitsuyo-kino",
-      "doneAt": "2026-09-04"
+      "doneAt": "2026-09-04",
+      "coverTitle": "賃貸仲介の店舗向けツールに必要な機能｜1店舗から使える業務管理の条件"
     },
     {
       "id": "u-m04",
@@ -77,7 +80,8 @@
       ],
       "status": "done",
       "slug": "fudosan-chukai-gyomu-kaizen-tool-donyu",
-      "doneAt": "2026-09-04"
+      "doneAt": "2026-09-04",
+      "coverTitle": "不動産仲介の業務改善ツール導入ガイド｜バラバラ管理から抜け出す手順"
     },
     {
       "id": "u-m05",
@@ -172,7 +176,8 @@
       ],
       "status": "done",
       "slug": "hankyo-kanri-hoho",
-      "doneAt": "2026-09-05"
+      "doneAt": "2026-09-05",
+      "coverTitle": "賃貸仲介の反響管理の方法｜取りこぼしをなくす記録と追客の型"
     },
     {
       "id": "m010",
