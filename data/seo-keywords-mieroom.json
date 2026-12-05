@@ -1978,6 +1978,25 @@
       "slug": "gakusei-heyasagashi-taio",
       "doneAt": "2026-12-04",
       "coverTitle": "賃貸仲介の学生・新社会人の部屋探し対応｜保護者とのやりとりと繁忙期前の準備"
+    },
+    {
+      "id": "m217",
+      "category": "業務効率化",
+      "keyword": "賃貸仲介 外国人 対応",
+      "sub": [
+        "外国人 賃貸 申込 必要書類",
+        "外国人 入居 審査 仲介 注意点"
+      ],
+      "title": "賃貸仲介の外国人のお客様対応｜申込前の確認と、行き違いを防ぐ伝え方",
+      "intent": "外国人のお客様の部屋探しで、書類の確認や審査、費用・生活ルールの説明に手間取り、申込後の差し戻しや入居後の行き違いが起きている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "hosho-gaisha-shinsa-nagare",
+        "shokihiyo-uchiwake-setsumei"
+      ],
+      "status": "done",
+      "slug": "gaikokujin-okyakusama-taio",
+      "doneAt": "2026-12-05"
     }
   ]
 }
