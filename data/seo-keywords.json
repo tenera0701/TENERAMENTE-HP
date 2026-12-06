@@ -1898,7 +1898,9 @@
         "2026-06-20-chatgpt-gyomu-katsuyo",
         "2026-09-06-seisei-ai-shanai-rule-template"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-07-chatgpt-kenshu-kigyo-susumekata",
+      "doneAt": "2026-12-06"
     },
     {
       "id": "k023",
