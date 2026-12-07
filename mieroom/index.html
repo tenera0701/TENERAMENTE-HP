@@ -1029,6 +1029,15 @@ section.inv .core-badge{background:#e07a5f}   /* 「最大の特長」の札は�
   .ba-a{font-size:14px}
   .ba-row:hover .ba-a{transform:none}
 }
+/* 機能紹介の段: スマホの1列表示で、中の長い1行（アドレス欄など）に押されて画面より広がらないようにする */
+@media(max-width:920px){.fblock{grid-template-columns:minmax(0,1fr)}}
+.ftext,.fvisual{min-width:0}
+.coreband .ph,.feat-card .ph,.ftext .ph,.mf-body .ph,.blogteaser .ph,.cpoint .ph{display:inline-block}
+/* 説明文は、言葉の切れ目で折り返す（行末に1〜2文字だけ落ちないように） */
+.feat-card p,.ftext p,.mf-body p,.cpoint p,.sec-head p{word-break:auto-phrase;text-wrap:pretty}
+.ftext h2,.sec-head h2{word-break:auto-phrase;text-wrap:balance}   /* 見出しは、行の長さをそろえて折り返す */
+/* 狭いスマホでは、1行に固定した見出し・文を折り返す（右が切れないように） */
+@media(max-width:380px){.ftext h2 span,.coreband .sec-head p span,.story .sec-head h2{white-space:normal!important}}
 /* 資料請求のボタンは LINE と同じ緑（2026-11-29 社長の指示） */
 .btn-doc{background:#06C755!important;border-color:#06C755!important;color:#fff!important;box-shadow:0 14px 28px -12px rgba(6,199,85,.55)!important}
 .btn-doc:hover{background:#05b34c!important;border-color:#05b34c!important}
@@ -1047,14 +1056,13 @@ section.inv{--ink-rev:#0c1110}
 @keyframes fxVeilOut{0%,15%{transform:translateY(0)}100%{transform:translateY(-101%)}}
 @keyframes fxVeilIn{0%{transform:translateY(101%)}100%{transform:translateY(0)}}
 @media print{body::after{display:none!important}}
-/* 段の見出し: 大きな英字（線だけの文字）＋斜めの線。英字はスクロールで横に流れる（fx.js が --dx を動かす） */
+/* 段の見出し: 大きな英字（線だけの文字）。英字はスクロールで横に流れる（fx.js が --dx を動かす）。斜めの線は 2026-12-08 に社長の指示でやめた */
 .sec-head .eyebrow{display:block;position:relative;left:50%;width:max-content;margin:0;padding:0;border-radius:0;background:none!important;
   font-family:"Oswald","Zen Kaku Gothic New",sans-serif;font-weight:600;font-size:clamp(34px,7.4vw,104px);line-height:1;letter-spacing:.05em;white-space:nowrap;text-transform:uppercase;
   color:transparent!important;-webkit-text-stroke:1.4px rgba(15,40,30,.24);transform:translateX(calc(-50% + var(--dx,0px)));will-change:transform}
 section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
-.sec-head .eyebrow::after{content:"";display:block;width:2px;height:34px;margin:14px auto 0;background:var(--bp-ac);transform:rotate(38deg)}
-.sec-head h2{margin-top:8px}
-@media(max-width:600px){.sec-head .eyebrow{-webkit-text-stroke-width:1.1px}.sec-head .eyebrow::after{height:26px;margin-top:10px}}
+.sec-head h2{margin-top:6px}
+@media(max-width:600px){.sec-head .eyebrow{-webkit-text-stroke-width:1.1px}}
 /* 出現の動きを大きく・キレよく（もとからある .reveal・.r-left・.r-right・.stagger の動き幅を広げる） */
 @media(prefers-reduced-motion:no-preference){
   .reveal{transform:translateY(56px);transition:opacity .9s var(--ease-soft),transform 1s cubic-bezier(.22,1,.36,1)}
@@ -1099,8 +1107,8 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
 .feat-grid.cf-on{margin-top:26px!important}
 .feat-grid.cf-on .feat-card{padding:18px 18px 22px;background:#151b1a!important}
 .feat-grid.cf-on .feat-card h3{font-size:20px;margin-top:4px}
-.feat-grid.cf-on .feat-card p{font-size:14.5px;line-height:1.8;margin-top:6px;min-height:3.6em}
-@media(max-width:700px){.feat-grid.cf-on .feat-card{padding:12px 12px 16px}.feat-grid.cf-on .feat-card h3{font-size:17px}.feat-grid.cf-on .feat-card p{font-size:13px;min-height:5.4em}}
+.feat-grid.cf-on .feat-card p{font-size:14.5px;line-height:1.8;margin-top:6px;min-height:1.8em}
+@media(max-width:700px){.feat-grid.cf-on .feat-card{padding:12px 12px 16px}.feat-grid.cf-on .feat-card h3{font-size:17px}.feat-grid.cf-on .feat-card p{font-size:13px;min-height:3.6em}}
 /* 最新機能: PC でも横に流れるカルーセル（つかんで動かせる・自動で送る） */
 @media(min-width:641px){
   .ngrid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:8px 2px 14px;margin:0 -2px}
@@ -1398,48 +1406,48 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
     <div class="sec-head reveal">
       <span class="eyebrow on-dark" data-fx-drift aria-hidden="true">SOLUTION</span>
       <h2>「ミエルーム」が、<br class="sol-pc">店舗経営を<br class="sol-sp">“<span style="color:#f7b89f">数字</span>”で見える化する。</h2>
-      <p>売上・反響・顧客・広告——バラバラだった賃貸仲介の業務を、ひとつのWEBアプリに。<br>AIが、次に打つべき一手まで教えてくれます。</p>
+      <p><span class="ph">バラバラだった</span><span class="ph">賃貸仲介の業務を、</span><span class="ph">ひとつのWEBアプリに。</span></p>
     </div>
     <div class="feat-grid" data-fx-cover>
       <div class="feat-card">
         <div class="fshot"><img src="assets/guide/moushikomi-list.webp" alt="申込管理表の実画面" width="1400" height="875" loading="lazy" decoding="async"></div>
         <h3>申込管理表</h3>
-        <p>後AD・一部入金まで含めた“本当の売上”を1件ずつ確実に管理。</p>
+        <p><span class="ph">後AD・一部入金まで、</span><span class="ph">“本当の売上”を</span><span class="ph">1件ずつ管理。</span></p>
       </div>
       <div class="feat-card">
         <div class="fshot"><img src="assets/app-uriage-hd.webp" alt="売上分析の実画面" width="1600" height="764" loading="lazy" decoding="async"></div>
         <h3>売上管理</h3>
-        <p>店舗・担当・日次の売上をリアルタイム集計。目標との差も一目で。</p>
+        <p><span class="ph">店舗・担当・日次の</span><span class="ph">売上を</span><span class="ph">リアルタイム集計。</span></p>
       </div>
       <div class="feat-card">
         <div class="fshot"><img src="assets/app-bunseki.webp" alt="反響分析の実画面" width="1600" height="1029" loading="lazy" decoding="async"></div>
         <h3>反響分析</h3>
-        <p>媒体別の反響〜成約〜費用対効果を自動で紐づけ。配分の根拠に。</p>
+        <p><span class="ph">媒体別の</span><span class="ph">反響〜成約〜費用対効果を</span><span class="ph">自動で紐づけ。</span></p>
       </div>
       <div class="feat-card">
         <div class="fshot"><img src="assets/guide/sekkyaku-list.webp" alt="接客管理表の実画面" width="1400" height="875" loading="lazy" decoding="async"></div>
         <h3>接客管理</h3>
-        <p>来店からの接客状況・申込率を一覧で管理。誰の接客が成果につながっているかが見える。</p>
+        <p><span class="ph">来店からの</span><span class="ph">接客状況・申込率を</span><span class="ph">一覧で管理。</span></p>
       </div>
       <div class="feat-card">
         <div class="fshot"><img src="assets/app-linestep.webp" alt="LINEステップ配信の実画面" width="1600" height="813" loading="lazy" decoding="async"></div>
         <h3>LINE自動配信</h3>
-        <p>友だち追加をきっかけに自動で配信。</p>
+        <p><span class="ph">友だち追加を</span><span class="ph">きっかけに</span><span class="ph">自動で配信。</span></p>
       </div>
       <div class="feat-card">
         <div class="fshot"><img src="assets/app-bukkaku.webp" alt="物件確認の実画面" width="1600" height="1089" loading="lazy" decoding="async"></div>
         <h3>物確・掲載ウォッチ</h3>
-        <p>募集状況の変化を自動でキャッチ。</p>
+        <p><span class="ph">募集状況の変化を</span><span class="ph">自動でキャッチ。</span></p>
       </div>
       <div class="feat-card">
         <div class="fshot"><img src="assets/app-shokihiyo.webp" alt="初期費用の見積の実画面" width="1100" height="726" loading="lazy" decoding="async"></div>
         <h3>初期費用の見積</h3>
-        <p>接客中に作って、URLでお客様へ。</p>
+        <p><span class="ph">接客中に作って、</span><span class="ph">URLでお客様へ。</span></p>
       </div>
       <div class="feat-card">
         <div class="fshot"><img src="assets/app-keiri.webp" alt="経理・月次PLの実画面" width="1600" height="933" loading="lazy" decoding="async"></div>
         <h3>経理・勤怠・給与</h3>
-        <p>月次PLから給与計算まで。</p>
+        <p><span class="ph">月次PLから</span><span class="ph">給与計算まで。</span></p>
       </div>
     </div>
   </div>
@@ -1577,7 +1585,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
     <div class="sec-head reveal">
       <span class="core-badge">最大の特長</span>
       <h2>賃貸仲介の“最難関”だった<br class="kbr"><span class="u-blue">申込管理表</span>を、ついに攻略。</h2>
-      <p><span style="white-space:nowrap">契約しても、入金が終わるまで売上は確定しない。</span><br>「後AD」「一部入金」という賃貸仲介ならではの落とし穴を、はじめから設計に組み込みました。</p>
+      <p><span style="white-space:nowrap">契約しても、入金が終わるまで売上は確定しない。</span><br><span class="ph">だから「後AD」「一部入金」まで、</span><span class="ph">はじめから設計に。</span></p>
     </div>
 
     <div class="shotwrap reveal">
@@ -1600,18 +1608,17 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
       <div class="cpoint">
         <div class="cp-ic" style="background:var(--green-soft);color:var(--green)">後AD</div>
         <h3>後ADを案件ごとに記録</h3>
-        <p>「いつ・いくら入る予定か」を見込みと実績で管理。AD入金日まで紐づけて、計上漏れをゼロに。
-繰越もすべて自動で行います！</p>
+        <p><span class="ph">「いつ・いくら入るか」を</span><span class="ph">見込みと実績で管理。</span><span class="ph">繰越も自動です。</span></p>
       </div>
       <div class="cpoint">
         <div class="cp-ic" style="background:var(--amber-soft);color:var(--amber)">一部入金</div>
         <h3>一部入金・分割入金に対応</h3>
-        <p>仲手・その他費用・ADのどれが未入金かを色で判別。残額と入金期日を取りこぼさない。</p>
+        <p><span class="ph">どれが未入金かを</span><span class="ph">色で判別。</span><span class="ph">残額と入金期日を</span><span class="ph">取りこぼさない。</span></p>
       </div>
       <div class="cpoint">
         <div class="cp-ic" style="background:var(--peach-soft);color:var(--peach-d)">本当の売上</div>
         <h3>確定売上と見込みを分離</h3>
-        <p>「売上（入金済み）」と「見込み売上」を別々に集計。経営判断に使える“本物の数字”だけが残る。</p>
+        <p><span class="ph">入金済みと見込みを</span><span class="ph">別々に集計。</span><span class="ph">“本物の数字”だけが</span><span class="ph">残る。</span></p>
       </div>
     </div>
   </div>
@@ -1623,13 +1630,8 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
     <div class="fblock rev">
       <div class="ftext r-right">
         <div class="fnum">FEATURE 01</div>
-        <h2 style="font-size:clamp(19px,2.6vw,32px)"><span style="display:block;white-space:nowrap;color:var(--ink) !important">店舗も、担当も、日次も。</span><span style="display:block;white-space:nowrap">売上が“今この瞬間”で分かる。</span></h2>
-        <p>誰かが月末にExcelをまとめるのを待つ時代は終わり。入力した瞬間にダッシュボードへ反映。目標との差、前月比、着地見込みまでミエルームが自動で計算します。</p>
-        <ul>
-          <li><span class="ck">✓</span><span><b>店舗別・担当別</b>、成果と課題が即わかる。</span></li>
-          <li><span class="ck">✓</span><span><b>目標・着地見込み</b>を月中でも軌道修正できる。</span></li>
-          <li><span class="ck">✓</span><span><b>確定売上のみ集計</b>だから、実際の数字で分析できる。</span></li>
-        </ul>
+        <h2 style="font-size:clamp(19px,2.6vw,32px)"><span style="display:block;white-space:nowrap;color:var(--ink) !important">店舗も、担当も、日次も。</span><span style="display:block;white-space:nowrap">全ての数字が“この瞬間”で分かる。</span></h2>
+        <p><span class="ph">入力した瞬間に、</span><span class="ph">ダッシュボードへ反映。</span><span class="ph">目標との差も</span><span class="ph">着地見込みも、</span><span class="ph">自動で計算します。</span></p>
       </div>
       <div class="fvisual r-left">
         <div class="shotframe">
@@ -1648,12 +1650,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
       <div class="ftext r-left">
         <div class="fnum">FEATURE 02</div>
         <h2 style="font-size:clamp(19px,2.6vw,32px)"><span style="display:block;white-space:nowrap;color:var(--ink) !important">広告費は、“勘”ではなくデータで。</span><span style="display:block;white-space:nowrap">媒体別の費用対効果で決める。</span></h2>
-        <p>SUUMO・HOMES・at home…どの媒体から反響が来て、いくら成約し、結局いくら利益が出たのか。ミエルームは反響と売上を自動で紐づけ、媒体ごとのROIを可視化。来月の予算配分まで根拠を持って決められます。</p>
-        <ul>
-          <li><span class="ck">✓</span><span><span style="white-space:nowrap"><b>媒体別 反響 → 成約 → 利益</b>を自動集計。</span><span style="white-space:nowrap">CPAも一目。</span></span></li>
-          <li><span class="ck">✓</span><span><span style="white-space:nowrap"><b>「効いてない媒体」を即発見</b>。</span><span style="white-space:nowrap">ムダな出稿を止められる。</span></span></li>
-          <li><span class="ck">✓</span><span><span style="white-space:nowrap"><b>CPA・CPO・ROASを自動計算</b>。</span><span style="white-space:nowrap">費用対効果の高い媒体へ。</span></span></li>
-        </ul>
+        <p><span class="ph">反響と売上を</span><span class="ph">自動で紐づけ、</span><span class="ph">媒体ごとの</span><span class="ph">費用対効果が見えます。</span><span class="ph">来月の予算配分に、</span><span class="ph">根拠を。</span></p>
       </div>
       <div class="fvisual r-right">
         <div class="shotframe">
@@ -1672,12 +1669,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
       <div class="ftext r-right">
         <div class="fnum">FEATURE 03</div>
         <h2 style="font-size:clamp(19px,2.6vw,32px)"><span style="display:block;white-space:nowrap;color:var(--ink) !important">物確、物件自動入力、初期費用も。</span><span style="display:block;white-space:nowrap">業者間サイトと自動で“つながる”。</span></h2>
-        <p>Chrome拡張「ミエルーム連携ツール」を入れると、いつもの業者間サイトの上でミエルームが動きます。電話とメモで回していた確認作業・物件の入力・見積作成が、ワンクリックで終わります。</p>
-        <ul>
-          <li><span class="ck">✓</span><span><b>物確・物件ウォッチ</b>。募集状況の一括確認と、<br class="sp-br">新着・掲載終了の自動キャッチ。</span></li>
-          <li><span class="ck">✓</span><span><b>46サイトを一括検索</b>。<br class="sp-br">業者間サイトとポータルの物件をまとめて探せる。</span></li>
-          <li><span class="ck">✓</span><span><b>初期費用の見積をその場で作成</b>。<br class="sp-br">物件写真つきのURLでお客様へ。</span></li>
-        </ul>
+        <p><span class="ph">いつもの業者間サイトの上で</span><span class="ph">ミエルームが動きます。</span><span class="ph">物件の入力・見積作成が、</span><span class="ph">ワンクリックで終わります。</span><span class="ph">SUUMOなどの他社掲載も、</span><span class="ph">掲載件数や賃料相場まで</span><span class="ph">分析できます。</span></p>
       </div>
       <div class="fvisual r-left">
         <div class="shotframe">
@@ -1696,12 +1688,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
       <div class="ftext r-left">
         <div class="fnum">FEATURE 04</div>
         <h2 style="font-size:clamp(19px,2.6vw,32px)">追客は、ミエルームが24時間<br class="spbr">自動でやってくれる。</h2>
-        <p>反響が届いた瞬間に自動返信メール・自動SMSで一次対応。その後はテンプレを決めた日数で順番に自動送信し、送り切ったらAIが文面を生成して追客を続けます。</p>
-        <ul>
-          <li><span class="ck">✓</span><span><b>自動返信・自動SMS</b>が反響の瞬間に一次対応。<br class="sp-br">夜間や休日も逃さない。</span></li>
-          <li><span class="ck">✓</span><span><b>テンプレ順送り→AI追客</b>。<br class="sp-br">メールの開封・URLクリックまで計測。</span></li>
-          <li><span class="ck">✓</span><span><b>LINEステップ配信</b>で、契約2年後の更新案内・<br class="sp-br">引越し訴求まで自動。</span></li>
-        </ul>
+        <p><span class="ph">反響が届いた瞬間に、</span><span class="ph">自動返信メールとSMSで</span><span class="ph">一次対応。</span><span class="ph">その後は決めた日数で</span><span class="ph">自動送信し、</span><span class="ph">送り切ったら</span><span class="ph">AIが文面を作って</span><span class="ph">追客を続けます。</span></p>
       </div>
       <div class="fvisual r-right">
         <div class="shotframe">
@@ -1720,12 +1707,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
       <div class="ftext r-right">
         <div class="fnum">FEATURE 05</div>
         <h2 style="font-size:clamp(19px,2.6vw,32px)"><span style="display:block;white-space:nowrap;color:var(--ink) !important">売上だけじゃない。</span><span style="display:block;white-space:nowrap">経理・勤怠・給与まで、ひとつに。</span></h2>
-        <p>現場の数字は自動で経理へ。領収書・請求書は撮影するだけでAIが読み取り、月次PLに反映されます。勤怠・有休・給与計算までまとめて管理できるので、バックオフィスのExcelも卒業できます。</p>
-        <ul>
-          <li><span class="ck">✓</span><span><b>月次PL（損益）を自動集計</b>。<br class="sp-br">広告費は反響分析と連動し、二重計上なし。</span></li>
-          <li><span class="ck">✓</span><span><b>領収書・請求書はAIが読取り</b>。<br class="sp-br">経費申請→承認までアプリ内で完結。</span></li>
-          <li><span class="ck">✓</span><span><b>勤怠・有休・給与計算</b>まで対応。<br class="sp-br">歩合給も会社ごとに設定できる。</span></li>
-        </ul>
+        <p><span class="ph">領収書・請求書は、</span><span class="ph">撮影するだけで</span><span class="ph">AIが読み取り、</span><span class="ph">月次PLへ。</span><span class="ph">勤怠・有休・給与計算まで、</span><span class="ph">まとめて管理できます。</span></p>
       </div>
       <div class="fvisual r-left">
         <div class="shotframe">
@@ -1752,8 +1734,8 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
       <span class="deco ring" style="width:90px;height:90px;bottom:-24px;right:6%;border-width:7px;border-color:rgba(111,227,200,.12);animation:swayRing 12s ease-in-out infinite"></span>
       <h3 class="mf-head" style="max-width: 790px"><span>市販のツールは、<span class="u-peach">後ADも一部入金も</span><br class="mfbr">管理できなかった。</span><br>だから、<span class="u-tealb">自分たちで作った</span>。</h3>
       <div class="mf-body">
-        <p>私たちは賃貸仲介の店舗を複数運営する、<em>現役のプレイヤー</em>です。既存のCRMや管理ソフトを片っ端から試しましたが、賃貸仲介特有の「後AD」「一部入金」「媒体別の費用対効果」を本当の意味で管理できるものはありませんでした。</p>
-        <p>毎月、Excelとにらめっこして“合わない数字”を追う日々。<em>「これ、自分たちで作った方が早い」</em>そうして、自社の全店舗で毎日使い倒しながら磨き上げたのがミエルームです。机上ではなく、<em>現場の実務から生まれた</em>WEBアプリです。</p>
+        <p><span class="ph">私たちは賃貸仲介の店舗を</span><span class="ph">複数運営する、</span><span class="ph"><em>現役のプレイヤー</em>です。</span><span class="ph">既存のツールでは、</span><span class="ph">「後AD」「一部入金」</span><span class="ph">「媒体別の費用対効果」を</span><span class="ph">管理しきれませんでした。</span></p>
+        <p><span class="ph">だから、自社の全店舗で</span><span class="ph">毎日使いながら</span><span class="ph">磨き上げました。</span><span class="ph"><em>現場の実務から生まれた</em></span><span class="ph">WEBアプリです。</span></p>
         <p class="mf-punch">一度使ったらわかる!!<br><em>もうこれ無しでは営業ができなくなります。</em></p>
       </div>
       <div class="mf-sign">
@@ -1774,7 +1756,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
     <div class="sec-head reveal">
       <span class="eyebrow" data-fx-drift aria-hidden="true">BEFORE / AFTER</span>
       <h2><span class="ph">ミエルームで、</span><span class="ph">毎日の仕事は</span><span class="ph">こう変わる。</span></h2>
-      <p><span class="ph">「どんぶり勘定」から、</span><span class="ph">“見える経営”へ。</span><br><span class="ph">手作業と探し物の時間が、</span><span class="ph">接客と追客の時間に変わります。</span></p>
+      <p><span class="ph">手作業と探し物の時間が、</span><span class="ph">接客と追客の時間に変わります。</span></p>
     </div>
     <div class="ba-key stagger">
       <div class="bk"><span class="bk-b">月末の手集計</span><b><span class="ph">いつでも</span><span class="ph">自動で集計</span></b></div>
@@ -1807,7 +1789,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
     <div class="sec-head reveal">
       <span class="eyebrow" data-fx-drift aria-hidden="true">BLOG</span>
       <h2>ブログ・お役立ち記事</h2>
-      <p>賃貸仲介の業務効率化・反響/広告の費用対効果に役立つ情報をお届けしています。</p>
+      <p><span class="ph">現場で使える、</span><span class="ph">業務改善のヒントを</span><span class="ph">お届けします。</span></p>
       <a class="seeall" href="blog.html">ブログをすべて見る <span class="arr">→</span></a>
     </div>
     <div class="bt-grid stagger">

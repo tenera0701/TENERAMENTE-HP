@@ -637,14 +637,13 @@ article:not(.g-page)+footer{margin-top:72px}   /* 自動で作る記事: 黒い�
 @keyframes fxVeilOut{0%,15%{transform:translateY(0)}100%{transform:translateY(-101%)}}
 @keyframes fxVeilIn{0%{transform:translateY(101%)}100%{transform:translateY(0)}}
 @media print{body::after{display:none!important}}
-/* 英字のラベル: 大きな英字（線だけの文字）＋斜めの線（トップの段の見出しと同じ型） */
+/* 英字のラベル: 大きな英字（線だけの文字。トップの段の見出しと同じ型）。斜めの線は 2026-12-08 に社長の指示でやめた */
 .sec-head .eyebrow,.bl-hero .eyebrow,.fl-hero .eyebrow,.cta-band .eyebrow{display:block;position:relative;left:50%;width:max-content;margin:0;padding:0;border-radius:0;background:none!important;
   font-family:"Oswald","Zen Kaku Gothic New",sans-serif;font-weight:600;font-size:clamp(34px,7.4vw,104px);line-height:1;letter-spacing:.05em;white-space:nowrap;text-transform:uppercase;
   color:transparent!important;-webkit-text-stroke:1.4px rgba(15,40,30,.24);transform:translateX(calc(-50% + var(--dx,0px)))}
 .fl-hero .eyebrow{font-size:clamp(20px,5.4vw,80px)}
 .cta-band .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28);font-size:clamp(30px,5.6vw,80px)}
-.sec-head .eyebrow::after,.bl-hero .eyebrow::after,.fl-hero .eyebrow::after,.cta-band .eyebrow::after{content:"";display:block;width:2px;height:30px;margin:12px auto 0;background:var(--bp-ac);transform:rotate(38deg)}
-.sec-head h2,.bl-hero h1,.fl-hero h1,.cta-band h2{margin-top:8px}
+.sec-head h2,.bl-hero h1,.fl-hero h1,.cta-band h2{margin-top:6px}
 /* 出現の動きを大きく・キレよく */
 @media(prefers-reduced-motion:no-preference){
   html,body{overflow-x:clip}
