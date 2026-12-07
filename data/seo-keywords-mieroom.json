@@ -2002,6 +2002,26 @@
       "slug": "gaikokujin-okyakusama-taio",
       "doneAt": "2026-12-05",
       "coverTitle": "賃貸仲介の外国人のお客様対応｜申込前の確認と、行き違いを防ぐ伝え方"
+    },
+    {
+      "id": "m218",
+      "category": "業務効率化",
+      "keyword": "賃貸仲介 年末年始 休業 準備",
+      "sub": [
+        "不動産 年末年始 反響 対応",
+        "賃貸 年末年始 休み 申込 審査"
+      ],
+      "title": "賃貸仲介の年末年始休業の準備｜休み中の反響と申込中の案件、年明けの立ち上げ",
+      "intent": "年末年始の休業中に入る反響や、審査・入金が止まる申込中の案件の扱い、年明けの初日の段取りに不安がある店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "eigyo-jikangai-hankyo",
+        "hanbouki-mae-junbi-checklist"
+      ],
+      "status": "done",
+      "slug": "nenmatsu-nenshi-kyugyo-junbi",
+      "doneAt": "2026-12-06",
+      "coverTitle": "賃貸仲介の年末年始休業の準備｜休み中の反響と申込中の案件、年明けの立ち上げ"
     }
   ]
 }
