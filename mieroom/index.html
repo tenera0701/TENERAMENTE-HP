@@ -33,8 +33,8 @@
 <link rel="stylesheet" href="assets/hero-flow.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Oswald:wght@500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Oswald:wght@500;600&display=swap"></noscript>
 <style>
 :root{
   --blue:#14a085;
@@ -508,7 +508,7 @@ section{padding:88px 0}
 @media(max-width:680px){.final h2{font-size:27px}}
 
 /* footer */
-footer{background:#001c0e;color:#eef5f2;padding:54px 0 30px;font-size:13px}
+footer{background:#0c1110;color:#eef5f2;padding:54px 0 30px;font-size:13px}
 .foot-logo{display:flex;align-items:center;gap:8px;margin-bottom:14px}
 .foot-logo img{width:68px;height:68px;object-fit:contain}
 .foot-logo .name{font-family:"Zen Kaku Gothic New";font-weight:900;font-size:21px;color:#fff}
@@ -890,84 +890,88 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 }
 
 /* ===================================================================
-   全ページ深緑（2026-11-28 社長の指示「全ページ・全画面を、深緑の方眼＋間取りの背景に。スクロールやマウスで背景が動くように」）
-   背景は assets/bp-bg.js が body の先頭に差し込む固定の層（.bpbg）。各段の地は透明にして、その層を見せる。
-   カードは背景と同化しないよう、少し濃い深緑の板（--card）にする（濃くしすぎない）。淡い色のぼかし・丸・波の飾りは使わない
+   白×緑・要所だけ黒に反転（2026-12-07 社長が3案から選択「案C 白×緑（要所だけ黒に反転）」。前の深緑一色は「濃すぎる」）
+   - 地は白（--paper）。背景の層（assets/bp-bg.js の .bpbg：薄い方眼＋間取りの線画。スクロールとマウスで動く）は残す
+   - 要所の段（section.inv）だけ黒に反転し、その中は色の変数を暗い地用に切り替える。薄いグレーの段は section.tone
+   - 動き（幕・縮むヘッダー・英字の見出し・すべり込み・カーソルを追う光・カバーフロー）は assets/fx.js と、この段の下の「動き」
+   - 淡い色のぼかし・丸・波の飾りは使わない
    =================================================================== */
-:root{--bp-deep:#00331a;--bp-deep2:#003d20;--bp-line:rgba(0,255,127,.07);--bp-line2:rgba(0,255,127,.14);--bp-ac:#00FF7F;
-  --card:rgba(0,74,38,.9);--card-2:rgba(0,90,46,.94);--card-line:rgba(0,255,127,.22);
-  --blue-d:#4dffa6;--blue:#00a352;--blue-l:#00cc66;--ink:#eef5f2;--ink-2:#c3d6cf;--ink-3:#97b0a8;--line:rgba(0,255,127,.18);
-  --bg:var(--card);--bg-soft:transparent;--sky:rgba(0,255,127,.14);--sky-2:rgba(0,255,127,.3);--cream:rgba(255,255,255,.04);
-  --peach-soft:rgba(240,160,141,.16);--red-soft:rgba(232,99,74,.18);--amber-soft:rgba(232,155,28,.18);--green-soft:rgba(22,160,90,.2);
-  --paper:var(--card);--paper2:rgba(255,255,255,.03);
-  --shadow-sm:0 2px 10px rgba(0,0,0,.25);--shadow:0 18px 50px -14px rgba(0,0,0,.55);--shadow-lg:0 40px 90px -24px rgba(0,0,0,.6)}
-html{background-color:var(--bp-deep);background-image:linear-gradient(var(--bp-line2) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line2) 1px,transparent 1px),linear-gradient(var(--bp-line) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+:root{--paper:#f5f6f2;--paper2:#e9ece5;--inv:#0c1110;
+  --bp-line:rgba(15,40,30,.04);--bp-line2:rgba(15,40,30,.075);--bp-ac:#0a9a6c;
+  --ink:#0f1f1a;--ink-2:#3c4d47;--ink-3:#66766f;--line:rgba(15,40,30,.13);
+  --card:#fff;--card-2:#fbfcfa;--card-line:rgba(15,40,30,.13);--bg:#fff;--bg-soft:var(--paper2);
+  --shadow-sm:0 2px 10px rgba(15,40,30,.06);--shadow:0 18px 44px -18px rgba(15,40,30,.22);--shadow-lg:0 40px 90px -30px rgba(15,40,30,.3)}
+html{background-color:var(--paper);background-image:linear-gradient(var(--bp-line2) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line2) 1px,transparent 1px),linear-gradient(var(--bp-line) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
 body{background:transparent!important;color:var(--ink)}
 body::before{display:none}
 .blob,.deco,.sec-wave{display:none!important}
 /* 背景の層（方眼は大きい目 120px・小さい目 24px。間取りの線画は bp-bg.js が置いて動かす） */
-.bpbg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:var(--bp-deep)}
+.bpbg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:var(--paper)}
 .bpbg-grid{position:absolute;inset:-130px;will-change:transform;
   background-image:linear-gradient(var(--bp-line2) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line2) 1px,transparent 1px),
     linear-gradient(var(--bp-line) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line) 1px,transparent 1px);
   background-size:120px 120px,120px 120px,24px 24px,24px 24px}
 .bpbg-plan{position:absolute;left:0;top:0;max-width:none;height:auto;will-change:transform;transform-origin:50% 50%}
-/* 各段の地は透明に（背景の層を見せる） */
+/* 各段の地: 基本は透明（背景の層を見せる）／薄いグレーの段（.tone）／黒に反転する段（.inv） */
 section,.marquee-band,.statbar,.cases,.blogteaser,.newf,.pain,.coreband,.story,.ba,.sol,.final,.mf-stage,.mf.mf--static,html:not(.js) .mf{
   background-color:transparent!important;background-image:none!important}
 .hero::after,.sol::before,.final::after,.mf-stage::after{display:none!important}
-header{background:rgba(0,51,26,.95);border-bottom:1px solid rgba(0,255,127,.14);-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+section.tone,section[style*="bg-soft"]{background-color:rgba(233,236,229,.74)!important}
+section.inv{background-color:var(--inv)!important;position:relative;overflow:hidden;color:var(--ink);
+  background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px),
+    linear-gradient(rgba(255,255,255,.024) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.024) 1px,transparent 1px)!important;
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px!important;
+  --ink:#eef5f2;--ink-2:#c3d6cf;--ink-3:#97b0a8;--line:rgba(255,255,255,.14);
+  --card:rgba(255,255,255,.055);--card-2:rgba(255,255,255,.095);--card-line:rgba(255,255,255,.15);--bg:var(--card);--bg-soft:rgba(255,255,255,.04);
+  --bp-ac:#3ee6a8;--blue-d:#6ff0c0;--sky:rgba(62,230,168,.13);--sky-2:rgba(62,230,168,.32);--green:#5fe39a;--amber:#f5b94a;--peach-d:#f5a083;
+  --peach-soft:rgba(240,160,141,.16);--red-soft:rgba(232,99,74,.18);--amber-soft:rgba(232,155,28,.18);--green-soft:rgba(22,160,90,.22);
+  --shadow-sm:none;--shadow:0 18px 50px -14px rgba(0,0,0,.6);--shadow-lg:0 40px 90px -24px rgba(0,0,0,.7)}
+section.inv::after{content:"";display:block!important;position:absolute;right:-70px;bottom:-60px;width:min(620px,60vw);aspect-ratio:640/440;
+  background:url(assets/bp-plan.svg) no-repeat center/contain;opacity:.22;filter:brightness(2.4) saturate(.5);pointer-events:none;z-index:0}
+section.inv>.wrap{position:relative;z-index:1}
+section.inv+section.inv{border-top:1px solid rgba(255,255,255,.09)}
+header{background:#fff;border-bottom:1px solid rgba(15,40,30,.1);-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .mobile-cta{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+footer{background:var(--inv)!important}
 /* 導入前後の8行は上から順に出す */
 .ba-rows>li:nth-child(1){transition-delay:0.00s!important}.ba-rows>li:nth-child(2){transition-delay:0.07s!important}.ba-rows>li:nth-child(3){transition-delay:0.14s!important}.ba-rows>li:nth-child(4){transition-delay:0.21s!important}.ba-rows>li:nth-child(5){transition-delay:0.28s!important}.ba-rows>li:nth-child(6){transition-delay:0.35s!important}.ba-rows>li:nth-child(7){transition-delay:0.42s!important}.ba-rows>li:nth-child(8){transition-delay:0.49s!important}
-.eyebrow{background:rgba(0,255,127,.12);color:var(--bp-ac)}
 /* 見出し・文の色 */
-h1,h2,h3,h4{color:var(--ink)}
 .sec-head p,.lead{color:var(--ink-2)}
 .u-blue,.t-blue{color:var(--bp-ac)!important}
-/* カード（背景と同化しないよう、少し濃い深緑の板に） */
-.fcard,.ncard,.ccard,.btcard,.faq-item,.p4card,.trial-card,.kpi,.cpoint,.statgrid,.manifesto,.pain-card{
-  background:var(--card)!important;border:1px solid var(--card-line)!important;color:var(--ink);box-shadow:0 18px 40px -26px rgba(0,0,0,.7)}
+/* カード（白い板に細い線。黒の段の中ではうす白の板） */
+.fcard,.ncard,.ccard,.btcard,.faq-item,.p4card,.trial-card,.kpi,.cpoint,.statgrid,.pain-card,.feat-card{
+  background:var(--card)!important;border:1px solid var(--card-line)!important;color:var(--ink);box-shadow:0 14px 34px -24px rgba(15,40,30,.35)}
+section.inv .fcard,section.inv .feat-card,section.inv .cpoint{box-shadow:none}
+.feat-card:hover{background:var(--card-2)!important}
 .fc-art,.nc-art,.p4i{background:#fff!important}
-.fcard h3,.ncard h3,.ccard h3,.btcard h3{color:var(--ink)}
-.fcard p,.ncard p,.ccard p,.p4card p{color:var(--ink-2)}
-.fc-no,.ccard .cno,.ccard .more,.btcard .more,.btcard .bcat{color:var(--bp-ac)}
-.nc-more{background:var(--card-2)!important}
+.fcard h3,.ncard h3,.ccard h3,.btcard h3,.feat-card h3{color:var(--ink)}
+.fcard p,.ncard p,.ccard p,.p4card p,.feat-card p{color:var(--ink-2)}
+.nc-more{background:var(--paper2)!important}
 .nc-more li{color:var(--ink)}
-.statcell:hover{background:rgba(255,255,255,.04)}
-.sec-head .seeall{background:transparent;color:var(--bp-ac);border-color:rgba(0,255,127,.45)}
-/* 3D の最初の画面: 文字を明るく、左の膜を深緑に（霧の色は hero-flow.js が --mf-fog を読む） */
-.mf{--mf-fog:#00331a}
-.mf-veil{background:linear-gradient(90deg,rgba(0,51,26,.95) 0%,rgba(0,51,26,.8) 32%,rgba(0,51,26,.3) 50%,rgba(0,51,26,0) 62%)}
-.mf h1,.mf-h,.mf-h span{color:#f2f7f5!important;-webkit-text-fill-color:#f2f7f5!important}
+.statcell:hover{background:var(--paper2)}
+section.inv .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+section.inv .btn-ghost:hover{background:rgba(255,255,255,.1);color:#fff}
+section.inv .btn-ghost .sub{color:#c3d6cf}
+/* ストーリー: 薄いグレーの段に、黒く反転したカード */
+.manifesto{background:var(--inv)!important;border:1px solid rgba(255,255,255,.08)!important;box-shadow:0 34px 70px -36px rgba(15,40,30,.6)}
+/* 3D の最初の画面: 白い地（霧の色は hero-flow.js が --mf-fog を読む） */
+.mf{--mf-fog:#f5f6f2}
+.mf-veil{background:linear-gradient(90deg,rgba(245,246,242,.97) 0%,rgba(245,246,242,.86) 32%,rgba(245,246,242,.32) 50%,rgba(245,246,242,0) 62%)}
 .mf h1 span[style]{color:var(--bp-ac)!important;-webkit-text-fill-color:var(--bp-ac)!important}
-.mf-h .u-peach{color:#f5a083!important;-webkit-text-fill-color:#f5a083!important}
-.mf .lead,.mf-p{color:#c3d6cf}.mf .lead b{color:#fff}
-.mf .micro{color:#a9c1b9}.mf .micro .tick{color:var(--bp-ac)}
-.mf .eyebrow,.mf-no{color:var(--bp-ac);background:rgba(0,255,127,.12)}
-.mf-nav span{background:rgba(0,51,26,.7);border-color:rgba(0,255,127,.24);color:#c3d6cf}
-.mf-nav span:hover{color:#fff;border-color:rgba(0,255,127,.5)}
-.mf-nav span.on{background:var(--blue);border-color:var(--blue);color:#fff}
-.mf-nav span i{color:var(--bp-ac)}.mf-nav span.on i{color:#d8f8ee}
 .mf .ph{display:inline-block}
-.mf-say{background:#fff!important;color:#12302b!important;border-color:rgba(0,255,127,.5)!important}  /* マスコットの吹き出しは白地に濃い文字 */
-.mf .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
-.mf .btn-ghost .sub{color:#c3d6cf}
+.mf-say{background:#fff!important;color:#12302b!important}
+.mf-nav span{background:rgba(255,255,255,.9)}
 @media (max-aspect-ratio: 21/20), (max-width: 760px) and (max-aspect-ratio: 13/10){
-  .mf-veil{background:linear-gradient(0deg,rgba(0,51,26,.96) 0,rgba(0,51,26,.88) calc(var(--veil-h,58%) - 44px),rgba(0,51,26,0) var(--veil-h,58%))}
+  .mf-veil{background:linear-gradient(0deg,rgba(245,246,242,.98) 0,rgba(245,246,242,.92) calc(var(--veil-h,58%) - 44px),rgba(245,246,242,0) var(--veil-h,58%))}
 }
-/* 枠なしの白いボタンは、深緑の上では縁取りの形に */
-.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
-.btn-ghost:hover{background:rgba(255,255,255,.08);color:#fff}
-.btn-ghost .sub{color:#c3d6cf}
-/* お悩み4つ（深緑の板に、明るい見出し帯＋ChatGPTの絵） */
+/* お悩み4つ（白い板に、黒い見出し帯＋ChatGPTの絵） */
 .pain4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .p4card{border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.p4h{background:rgba(0,255,127,.16);color:#fff;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;text-align:center;padding:14px 10px;line-height:1.4;border-bottom:1px solid var(--card-line)}
-.p4i{aspect-ratio:3/2}
+.p4h{background:var(--inv);color:#fff;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:16px;text-align:center;padding:14px 10px;line-height:1.4}
+.p4i{aspect-ratio:3/2;border-bottom:1px solid var(--card-line)}
 .p4i img{width:100%;height:100%;object-fit:cover}
 .p4card p{padding:16px 18px 20px;font-size:14px;line-height:1.8;font-weight:500}
-.pain-bridge .arrow{color:var(--peach)}
+.pain-bridge .arrow{color:var(--peach-d)}
 .pain-bridge .big{color:var(--ink)}
 .pain .ph{display:inline-block}
 .p4h,.p4card p,.pain .sec-head h2,.pain-bridge .big{word-break:auto-phrase;text-wrap:pretty}
@@ -977,51 +981,47 @@ h1,h2,h3,h4{color:var(--ink)}
 .sol .sec-head p.oneline{white-space:nowrap;letter-spacing:0;font-size:min(17px,calc((100vw - 50px) / 28.5))}  /* PC・タブレットは1行 */
 .sol .sec-head p.oneline .sp-br{display:none}
 @media(max-width:600px){.sol .sec-head p.oneline{white-space:normal;font-size:15px}.sol .sec-head p.oneline .sp-br{display:inline}}  /* スマホは1行だと読めない大きさになるので、読点で2行に */
-/* 最後の段 */
-.final p{color:#c3d6cf}
-/* アプリの画面を模した部品は、中を明るい配色のまま（実際のアプリの画面が明るいため） */
+/* 黒の段の中の文字 */
+section.inv .sec-head h2{color:#fff}
+section.inv .sec-head p,.final p{color:var(--ink-2)}
+section.inv .fc-no,section.inv .fnum{color:var(--bp-ac)}
+section.inv .core-badge{background:#e07a5f}   /* 「最大の特長」の札は、もとの濃いピーチの地のまま（黒の段で明るくした色を使わない） */
+/* アプリの画面を模した部品は、黒の段の中でも明るい配色のまま（実際のアプリの画面が明るいため） */
 .device,.window,.shotframe,.dash{--ink:#12302b;--ink-2:#3a544c;--ink-3:#6f847b;--line:#e6ece9;--bg:#fff;--bg-soft:#f6faf8;--sky:#e4f5f0;--sky-2:#c9ebe2;
-  --peach-soft:#fdeee7;--red-soft:#fdeee9;--amber-soft:#fdf3e0;--green-soft:#e7f6ee;--paper:#fff;--paper2:#f6faf8;--cream:#fbf7f0;color:var(--ink)}
-/* 深緑の上の小さな緑の文字は、明るい緑に */
-.mq-chip,.cp-ic,.fnum{color:var(--bp-ac)!important}
-nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!important}
-/* 解決の段のカード（画像2）: 背景と同化しないよう、少し濃い深緑の板に（濃くしすぎない） */
-.feat-card{background:var(--card)!important;border:1px solid var(--card-line)!important;box-shadow:0 18px 40px -26px rgba(0,0,0,.7)}
-.feat-card:hover{background:var(--card-2)!important;border-color:rgba(0,255,127,.45)!important}
-.mobile-cta{background:rgba(0,51,26,.94)!important;border-top:1px solid var(--card-line)!important;box-shadow:0 -10px 30px rgba(0,0,0,.4)!important}
-.mq-chip{background:rgba(0,255,127,.12)!important;border-color:rgba(0,255,127,.3)!important}
-/* 導入前と導入後（2026-11-28 作り直し: 上に効果の要点3つ、下にテーマごとの「前 → 後」を1行ずつ） */
+  --peach-soft:#fdeee7;--red-soft:#fdeee9;--amber-soft:#fdf3e0;--green-soft:#e7f6ee;--card:#fff;--card-line:#e6ece9;color:var(--ink)}
+/* 導入前と導入後（上に効果の要点3つ、下にテーマごとの「前 → 後」を1行ずつ） */
 .ba .ph{display:inline-block}
 .ba-b>span:last-child,.ba-a>span:last-child,.ba-t{word-break:auto-phrase;text-wrap:pretty}
 .ba-key{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1060px;margin:0 auto 40px}
 .bk{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px 24px 24px;border-radius:16px;overflow:hidden;
-  background:var(--card);border:1px solid rgba(0,255,127,.45);border-top:3px solid var(--bp-ac)}
-.bk-b{font-size:13px;font-weight:700;color:#a9bdb6;text-decoration:line-through;text-decoration-color:rgba(240,138,116,.9);text-decoration-thickness:2px}
+  background:var(--inv);border:1px solid var(--inv);border-top:3px solid #3ee6a8}
+.bk-b{font-size:13px;font-weight:700;color:#93a8a0;text-decoration:line-through;text-decoration-color:rgba(240,138,116,.9);text-decoration-thickness:2px}
 .bk b{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:clamp(19px,2vw,24px);line-height:1.35;color:#fff}
-.bk b::before{content:"→ ";color:var(--bp-ac)}
+.bk b::before{content:"→ ";color:#3ee6a8}
 .ba-head,.ba-row{display:grid;grid-template-columns:170px minmax(0,1fr) 54px minmax(0,1.2fr);gap:12px}
 .ba-head{max-width:1060px;margin:0 auto 10px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:13px;letter-spacing:.1em}
-.ba-head .h-b{color:#f0a08d;padding-left:4px}.ba-head .h-a{color:var(--bp-ac);padding-left:4px}
+.ba-head .h-b{color:#c5593c;padding-left:4px}.ba-head .h-a{color:var(--blue-d);padding-left:4px}
 .ba-rows{list-style:none;max-width:1060px;margin:0 auto;padding:0;display:flex;flex-direction:column;gap:10px}
 .ba-row{align-items:stretch}
 .ba-t{display:flex;align-items:center;gap:10px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:15px;color:var(--ink)}
-.ba-t i{font-style:normal;font-size:11px;letter-spacing:.1em;color:var(--bp-ac);border:1px solid rgba(0,255,127,.45);border-radius:7px;padding:3px 7px}
+.ba-t i{font-style:normal;font-size:11px;letter-spacing:.1em;color:var(--blue-d);border:1px solid rgba(10,154,108,.5);border-radius:7px;padding:3px 7px}
 .ba-b,.ba-a{display:flex;gap:10px;align-items:center;border-radius:12px;line-height:1.6;font-weight:600}
-.ba-b{padding:14px 16px;background:rgba(0,0,0,.24);border:1px dashed rgba(240,160,141,.38);color:#a9bdb6;font-size:13.5px}
-.ba-b .m{flex:none;color:#f08a74;font-weight:900}
-.ba-a{padding:14px 18px;background:var(--card);border:1px solid rgba(0,255,127,.45);color:var(--ink);font-size:15px;
-  transition:transform .3s var(--ease-soft),border-color .3s}
-.ba-a .m{flex:none;width:22px;height:22px;border-radius:50%;background:var(--bp-ac);color:#00331a;display:grid;place-items:center;font-size:12px;font-weight:900}
-.ba-a b{color:var(--bp-ac);font-weight:900}
-.ba-row:hover .ba-a{border-color:var(--bp-ac);transform:translateX(4px)}
+.ba-b{padding:14px 16px;background:rgba(15,40,30,.045);border:1px dashed rgba(207,100,70,.5);color:#5d6d67;font-size:13.5px}
+.ba-b .m{flex:none;color:#cf6446;font-weight:900}
+.ba-a{padding:14px 18px;background:#fff;border:1px solid rgba(10,154,108,.5);color:var(--ink);font-size:15px;
+  transition:transform .3s var(--ease-soft),border-color .3s,background .3s,color .3s}
+.ba-a .m{flex:none;width:22px;height:22px;border-radius:50%;background:var(--bp-ac);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:900}
+.ba-a b{color:var(--blue-d);font-weight:900;transition:color .3s}
+.ba-row:hover .ba-a{background:var(--inv);border-color:var(--inv);color:#fff;transform:translateX(4px)}   /* マウスで白黒が反転 */
+.ba-row:hover .ba-a b{color:#3ee6a8}
 .ba-ar{position:relative}
-.ba-ar::before{content:"";position:absolute;left:2px;right:10px;top:50%;height:2px;background:linear-gradient(90deg,rgba(0,255,127,.15),var(--bp-ac))}
+.ba-ar::before{content:"";position:absolute;left:2px;right:10px;top:50%;height:2px;background:linear-gradient(90deg,rgba(10,154,108,.15),var(--bp-ac))}
 .ba-ar::after{content:"";position:absolute;right:4px;top:50%;width:9px;height:9px;border-top:2px solid var(--bp-ac);border-right:2px solid var(--bp-ac);transform:translateY(-50%) rotate(45deg)}
 @media(max-width:860px){
   .ba-key{grid-template-columns:1fr;gap:10px;margin-bottom:28px}
   .bk{padding:16px 18px}
   .ba-head{display:none}
-  .ba-row{grid-template-columns:minmax(0,1fr);gap:6px;padding:14px;border:1px solid var(--card-line);border-radius:14px;background:rgba(0,51,26,.7)}
+  .ba-row{grid-template-columns:minmax(0,1fr);gap:6px;padding:14px;border:1px solid var(--card-line);border-radius:14px;background:rgba(255,255,255,.75)}
   .ba-t{font-size:14px}
   .ba-ar{height:16px}
   .ba-ar::before{left:calc(50% - 1px);right:auto;top:0;width:2px;height:10px;background:var(--bp-ac)}
@@ -1029,10 +1029,84 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
   .ba-a{font-size:14px}
   .ba-row:hover .ba-a{transform:none}
 }
-/* 2026-11-29 社長の指示: 文字の後ろの板はうす黒に／資料請求のボタンは LINE と同じ緑に */
-:root{--card:rgba(0,0,0,.3);--card-2:rgba(0,0,0,.42);--card-line:rgba(0,255,127,.16)}
+/* 資料請求のボタンは LINE と同じ緑（2026-11-29 社長の指示） */
 .btn-doc{background:#06C755!important;border-color:#06C755!important;color:#fff!important;box-shadow:0 14px 28px -12px rgba(6,199,85,.55)!important}
 .btn-doc:hover{background:#05b34c!important;border-color:#05b34c!important}
+/* ===================================================================
+   動き（assets/fx.js と対。2026-12-07 社長の指示「面白みがない。ルームピックや逆転ホーム八丁堀のHPを参考に動きを付けて」）
+   =================================================================== */
+:root{--ink-rev:#fff}
+section.inv{--ink-rev:#0c1110}
+/* 幕: ページを開くと、ロゴの幕が上へめくれる（CSS だけで必ず消える。位置だけを動かすので、読み込みで画面が固まっても進む）。
+   出ていくときは fx.js が html に fx-leave を付けて下から閉じる（3秒たっても移っていなければ fx.js が外す） */
+@media(prefers-reduced-motion:no-preference){
+  body::after{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;will-change:transform;
+    background:#0c1110 url(assets/logo-mark-sm.webp) center/84px no-repeat;animation:fxVeilOut .45s cubic-bezier(.76,0,.24,1) both}
+  html.fx-leave body::after{animation:fxVeilIn .24s cubic-bezier(.76,0,.24,1) both;pointer-events:auto}
+}
+@keyframes fxVeilOut{0%,15%{transform:translateY(0)}100%{transform:translateY(-101%)}}
+@keyframes fxVeilIn{0%{transform:translateY(101%)}100%{transform:translateY(0)}}
+@media print{body::after{display:none!important}}
+/* 段の見出し: 大きな英字（線だけの文字）＋斜めの線。英字はスクロールで横に流れる（fx.js が --dx を動かす） */
+.sec-head .eyebrow{display:block;position:relative;left:50%;width:max-content;margin:0;padding:0;border-radius:0;background:none!important;
+  font-family:"Oswald","Zen Kaku Gothic New",sans-serif;font-weight:600;font-size:clamp(34px,7.4vw,104px);line-height:1;letter-spacing:.05em;white-space:nowrap;text-transform:uppercase;
+  color:transparent!important;-webkit-text-stroke:1.4px rgba(15,40,30,.24);transform:translateX(calc(-50% + var(--dx,0px)));will-change:transform}
+section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
+.sec-head .eyebrow::after{content:"";display:block;width:2px;height:34px;margin:14px auto 0;background:var(--bp-ac);transform:rotate(38deg)}
+.sec-head h2{margin-top:8px}
+@media(max-width:600px){.sec-head .eyebrow{-webkit-text-stroke-width:1.1px}.sec-head .eyebrow::after{height:26px;margin-top:10px}}
+/* 出現の動きを大きく・キレよく（もとからある .reveal・.r-left・.r-right・.stagger の動き幅を広げる） */
+@media(prefers-reduced-motion:no-preference){
+  .reveal{transform:translateY(56px);transition:opacity .9s var(--ease-soft),transform 1s cubic-bezier(.22,1,.36,1)}
+  .r-left{transform:translateX(-110px)}.r-right{transform:translateX(110px)}
+  .r-left,.r-right{transition:opacity .9s var(--ease-soft),transform 1.1s cubic-bezier(.22,1,.36,1)}
+  .stagger>*{transform:translateY(48px) scale(.94);transition:opacity .7s var(--ease-soft),transform .9s cubic-bezier(.22,1,.36,1)}
+  .fgrid.stagger.in>*:nth-child(4n+1){transition-delay:.04s}.fgrid.stagger.in>*:nth-child(4n+2){transition-delay:.12s}
+  .fgrid.stagger.in>*:nth-child(4n+3){transition-delay:.20s}.fgrid.stagger.in>*:nth-child(4n+4){transition-delay:.28s}
+  .fgrid.stagger.in>*:nth-child(n+5){transition-delay:.30s}.fgrid.stagger.in>*:nth-child(n+5):nth-child(4n+2){transition-delay:.38s}
+  .fgrid.stagger.in>*:nth-child(n+5):nth-child(4n+3){transition-delay:.46s}.fgrid.stagger.in>*:nth-child(n+5):nth-child(4n+4){transition-delay:.54s}
+  .fgrid.stagger.in>*:nth-child(n+9){transition-delay:.56s}.fgrid.stagger.in>*:nth-child(n+9):nth-child(4n+2){transition-delay:.64s}
+  .fgrid.stagger.in>*:nth-child(n+9):nth-child(4n+3){transition-delay:.72s}.fgrid.stagger.in>*:nth-child(n+9):nth-child(4n+4){transition-delay:.80s}
+  .fgrid.stagger.in>*:nth-child(n+13){transition-delay:.82s}.fgrid.stagger.in>*:nth-child(n+13):nth-child(4n+2){transition-delay:.90s}
+  .fgrid.stagger.in>*:nth-child(n+13):nth-child(4n+3){transition-delay:.98s}.fgrid.stagger.in>*:nth-child(n+13):nth-child(4n+4){transition-delay:1.06s}
+  /* 実画面は、傾いた状態から起き上がる */
+  .shotwrap.in .shotframe,.fvisual.in .shotframe{animation:fxRise 1.2s cubic-bezier(.22,1,.36,1) both}
+}
+/* 動きを減らす設定のときは、主要機能のカードを最初から見せる（順番に出す動きを足さない） */
+@media(prefers-reduced-motion:reduce){.fgrid.stagger>*{opacity:1!important;transform:none!important;transition:none!important}}
+@keyframes fxRise{0%{transform:perspective(1400px) rotateX(16deg) scale(.93)}100%{transform:none}}
+/* カードの絵は、マウスを載せるとゆっくり寄る */
+.p4i,.fc-art,.nc-art{overflow:hidden}
+.p4i img,.fc-art img,.nc-art img,.shot-img{transition:transform .9s cubic-bezier(.22,1,.36,1)}
+.p4card:hover .p4i img,.ncard:hover .nc-art img{transform:scale(1.07)}
+.fcard:hover .fc-art img{transform:scale(1.08)}
+.shotframe:hover .shot-img{transform:scale(1.025)}
+/* マウスで白黒が反転（逆転ホーム八丁堀の型）: よくある質問の行・縁取りのボタン・「すべて見る」 */
+.faq-item{transition:background .3s,border-color .3s,box-shadow .25s}
+.faq-item .faq-q,.faq-q .qq,.faq-q .tgl{transition:color .3s,background .3s}
+.faq-item:not([open]):hover{background:var(--inv)!important;border-color:var(--inv)!important}
+.faq-item:not([open]):hover .faq-q{color:#fff}
+.faq-item:not([open]):hover .faq-q .qq{background:#3ee6a8;color:#0c1110}
+.faq-item:not([open]):hover .faq-q .tgl{background:rgba(255,255,255,.14);color:#fff}
+.btn-ghost{transition:background .3s,color .3s,border-color .3s,transform .3s}
+.btn-ghost:hover,section.inv .btn-ghost:hover{background:var(--ink)!important;color:var(--ink-rev)!important;border-color:var(--ink)!important}
+.btn-ghost:hover .sub,section.inv .btn-ghost:hover .sub{color:inherit!important;opacity:.72}
+.sec-head .seeall{transition:background .3s,color .3s,border-color .3s,transform .3s}
+.sec-head .seeall:hover{background:var(--ink)!important;color:var(--ink-rev)!important;border-color:var(--ink)!important;box-shadow:none}
+/* 解決の段: 実画面のカバーフロー（fx.js が .cf-on を付ける。動かないときは今までどおりのカードの並び） */
+.feat-grid[data-fx-cover] .fshot{aspect-ratio:2/1;background:#fff}
+.feat-grid[data-fx-cover] .fshot img{width:100%;height:100%;object-fit:cover;object-position:left top}
+.feat-grid.cf-on{margin-top:26px!important}
+.feat-grid.cf-on .feat-card{padding:18px 18px 22px;background:#151b1a!important}
+.feat-grid.cf-on .feat-card h3{font-size:20px;margin-top:4px}
+.feat-grid.cf-on .feat-card p{font-size:14.5px;line-height:1.8;margin-top:6px;min-height:3.6em}
+@media(max-width:700px){.feat-grid.cf-on .feat-card{padding:12px 12px 16px}.feat-grid.cf-on .feat-card h3{font-size:17px}.feat-grid.cf-on .feat-card p{font-size:13px;min-height:5.4em}}
+/* 最新機能: PC でも横に流れるカルーセル（つかんで動かせる・自動で送る） */
+@media(min-width:641px){
+  .ngrid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:8px 2px 14px;margin:0 -2px}
+  .ngrid>.ncard{flex:0 0 calc((100% - 54px) / 3.2);min-width:0;scroll-snap-align:start}
+}
+@media(min-width:641px) and (max-width:920px){.ngrid>.ncard{flex-basis:calc((100% - 36px) / 2.25)}}
 </style>
 </head>
 <body>
@@ -1224,7 +1298,7 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
 <div class="statbar">
   <div class="wrap">
     <div class="statgrid reveal">
-      <div class="statcell"><div class="sv">40<span style="font-size:20px">+機能</span></div><div class="sl">業務まるごと1ツール</div></div>
+      <div class="statcell"><div class="sv"><b data-count="40" style="font-weight:inherit">40</b><span style="font-size:20px">+機能</span></div><div class="sl">業務まるごと1ツール</div></div>
       <div class="statcell"><div class="sv">1〜<span class="inf">複数店</span></div><div class="sl">対応店舗規模</div></div>
       <div class="statcell"><div class="sv">1画面</div><div class="sl">全店舗を横断把握</div></div>
       <div class="statcell"><div class="sv">即日</div><div class="sl">利用開始可能</div></div>
@@ -1285,7 +1359,7 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
 <section class="pain" id="pain">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">PROBLEM</span>
+      <span class="eyebrow" data-fx-drift aria-hidden="true">PROBLEM</span>
       <h2><span class="ph">こんなお悩み、</span><span class="ph">ありませんか？</span></h2>
     </div>
     <div class="pain4 stagger">
@@ -1318,50 +1392,70 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
 </section>
 
 <!-- ===== SOLUTION INTRO ===== -->
-<section class="sol">
+<section class="sol inv">
   <span class="blob" style="width:260px;height:260px;top:40px;right:6%;background:radial-gradient(circle,rgba(43,191,163,.5),transparent 70%);filter:blur(30px);opacity:.7;animation:blobmove 20s ease-in-out infinite"></span>
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow on-dark">SOLUTION</span>
+      <span class="eyebrow on-dark" data-fx-drift aria-hidden="true">SOLUTION</span>
       <h2>「ミエルーム」が、<br class="sol-pc">店舗経営を<br class="sol-sp">“<span style="color:#f7b89f">数字</span>”で見える化する。</h2>
       <p>売上・反響・顧客・広告——バラバラだった賃貸仲介の業務を、ひとつのWEBアプリに。<br>AIが、次に打つべき一手まで教えてくれます。</p>
     </div>
-    <div class="feat-grid stagger">
+    <div class="feat-grid" data-fx-cover>
       <div class="feat-card">
-        <div class="fshot"><img src="assets/app-moushikomi.webp" alt="申込管理表の実画面" loading="lazy"></div>
+        <div class="fshot"><img src="assets/guide/moushikomi-list.webp" alt="申込管理表の実画面" width="1400" height="875" loading="lazy" decoding="async"></div>
         <h3>申込管理表</h3>
         <p>後AD・一部入金まで含めた“本当の売上”を1件ずつ確実に管理。</p>
       </div>
       <div class="feat-card">
-        <div class="fshot"><img src="assets/app-uriage.webp" alt="売上分析の実画面" loading="lazy"></div>
+        <div class="fshot"><img src="assets/app-uriage-hd.webp" alt="売上分析の実画面" width="1600" height="764" loading="lazy" decoding="async"></div>
         <h3>売上管理</h3>
         <p>店舗・担当・日次の売上をリアルタイム集計。目標との差も一目で。</p>
       </div>
       <div class="feat-card">
-        <div class="fshot"><img src="assets/app-hankyo.webp" alt="反響管理表の実画面" loading="lazy"></div>
-        <h3>反響管理</h3>
+        <div class="fshot"><img src="assets/app-bunseki.webp" alt="反響分析の実画面" width="1600" height="1029" loading="lazy" decoding="async"></div>
+        <h3>反響分析</h3>
         <p>媒体別の反響〜成約〜費用対効果を自動で紐づけ。配分の根拠に。</p>
       </div>
       <div class="feat-card">
-        <div class="fshot"><img src="assets/app-sekkyaku.webp" alt="接客管理表の実画面" loading="lazy"></div>
+        <div class="fshot"><img src="assets/guide/sekkyaku-list.webp" alt="接客管理表の実画面" width="1400" height="875" loading="lazy" decoding="async"></div>
         <h3>接客管理</h3>
         <p>来店からの接客状況・申込率を一覧で管理。誰の接客が成果につながっているかが見える。</p>
+      </div>
+      <div class="feat-card">
+        <div class="fshot"><img src="assets/app-linestep.webp" alt="LINEステップ配信の実画面" width="1600" height="813" loading="lazy" decoding="async"></div>
+        <h3>LINE自動配信</h3>
+        <p>友だち追加をきっかけに自動で配信。</p>
+      </div>
+      <div class="feat-card">
+        <div class="fshot"><img src="assets/app-bukkaku.webp" alt="物件確認の実画面" width="1600" height="1089" loading="lazy" decoding="async"></div>
+        <h3>物確・掲載ウォッチ</h3>
+        <p>募集状況の変化を自動でキャッチ。</p>
+      </div>
+      <div class="feat-card">
+        <div class="fshot"><img src="assets/app-shokihiyo.webp" alt="初期費用の見積の実画面" width="1100" height="726" loading="lazy" decoding="async"></div>
+        <h3>初期費用の見積</h3>
+        <p>接客中に作って、URLでお客様へ。</p>
+      </div>
+      <div class="feat-card">
+        <div class="fshot"><img src="assets/app-keiri.webp" alt="経理・月次PLの実画面" width="1600" height="933" loading="lazy" decoding="async"></div>
+        <h3>経理・勤怠・給与</h3>
+        <p>月次PLから給与計算まで。</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ===== FEATURES (主要機能) ===== -->
-<section class="sol" id="features">
+<section class="sol inv" id="features">
   <span class="blob" style="width:260px;height:260px;top:40px;right:6%;background:radial-gradient(circle,rgba(43,191,163,.5),transparent 70%);filter:blur(30px);opacity:.7;animation:blobmove 20s ease-in-out infinite"></span>
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow on-dark">FEATURES</span>
+      <span class="eyebrow on-dark" data-fx-drift aria-hidden="true">FEATURES</span>
       <h2>主要機能</h2>
       <p class="oneline">賃貸仲介に必要な40個以上の機能を、<br class="sp-br">ミエルーム1本に集約</p>
       <a class="seeall" href="features.html" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff">主要機能をすべて見る <span class="arr">→</span></a>
     </div>
-    <div class="fgrid reveal">
+    <div class="fgrid stagger">
       <a class="fcard" href="guide/moushikomi-nyukin.html">
         <div class="fc-art" data-no="01"><img src="assets/icons/f01-moushikomi.webp" alt="" width="480" height="320" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg');this.remove()"></div>
         <div class="fc-body"><span class="fc-no">01</span><h3><span class="ph">申込・</span><span class="ph">入金管理</span></h3><p><span class="ph">未入金も</span><span class="ph">後ADも、</span><span class="ph">ひとつの表で。</span></p></div>
@@ -1436,11 +1530,11 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
 <section class="newf" id="new-features">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">NEW</span>
+      <span class="eyebrow" data-fx-drift aria-hidden="true">NEW</span>
       <h2>最新機能</h2>
       <p>現場の声をもとに、<br class="sp-br">機能を増やし続けています。</p>
     </div>
-    <div class="ngrid reveal">
+    <div class="ngrid reveal" data-fx-carousel data-fx-auto="4500">
       <div class="ncard">
         <div class="nc-art"><span class="nc-new">NEW</span><img src="assets/new/n1-line-mypage.webp" alt="ミエルーム お客様のLINEに、マイページの画面" width="960" height="600" loading="lazy" decoding="async"></div>
         <div class="nc-body"><h3><span class="ph">お客様の</span><span class="ph">LINEに、</span><span class="ph">マイページ</span></h3><p><span class="ph">申込の進み具合・</span><span class="ph">次のご予定・</span><span class="ph">お見積りを、</span><span class="ph">お客様が</span><span class="ph">LINEから</span><span class="ph">確かめられます。</span></p></div>
@@ -1478,7 +1572,7 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
 </section>
 
 <!-- ===== CORE: 申込管理表 ===== -->
-<section class="coreband" id="core">
+<section class="coreband inv" id="core">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="core-badge">最大の特長</span>
@@ -1644,13 +1738,13 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
 </section>
 
 <!-- ===== STORY ===== -->
-<section class="story">
+<section class="story tone">
   <span class="deco ring" style="width:140px;height:140px;top:50px;right:6%;border-width:9px;border-color:rgba(20,160,133,.14);animation:swayRing 14s ease-in-out infinite"></span>
   <span class="deco" style="width:130px;height:130px;bottom:120px;left:-30px;background:radial-gradient(circle,#74d3bd,#d8f2ea);opacity:.45;filter:blur(4px);animation:sway 11s ease-in-out infinite"></span>
   <span class="deco" style="width:18px;height:18px;top:130px;left:12%;background:var(--peach);opacity:.4;animation:sway2 8s ease-in-out infinite"></span>
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">WHY WE BUILT IT</span>
+      <span class="eyebrow" data-fx-drift aria-hidden="true">WHY WE BUILT IT</span>
       <h2 style="font-size:clamp(17px,4.7vw,36px);white-space:nowrap">現場の人が、現場のために作りました!!</h2>
     </div>
     <div class="manifesto reveal">
@@ -1678,7 +1772,7 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
 <section class="ba">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">BEFORE / AFTER</span>
+      <span class="eyebrow" data-fx-drift aria-hidden="true">BEFORE / AFTER</span>
       <h2><span class="ph">ミエルームで、</span><span class="ph">毎日の仕事は</span><span class="ph">こう変わる。</span></h2>
       <p><span class="ph">「どんぶり勘定」から、</span><span class="ph">“見える経営”へ。</span><br><span class="ph">手作業と探し物の時間が、</span><span class="ph">接客と追客の時間に変わります。</span></p>
     </div>
@@ -1708,10 +1802,10 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
 </section>
 
 <!-- ===== BLOG TEASER ===== -->
-<section class="blogteaser">
+<section class="blogteaser tone">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">BLOG</span>
+      <span class="eyebrow" data-fx-drift aria-hidden="true">BLOG</span>
       <h2>ブログ・お役立ち記事</h2>
       <p>賃貸仲介の業務効率化・反響/広告の費用対効果に役立つ情報をお届けしています。</p>
       <a class="seeall" href="blog.html">ブログをすべて見る <span class="arr">→</span></a>
@@ -1738,7 +1832,7 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
   <span class="deco ring" style="width:120px;height:120px;top:50px;right:5%;border-width:8px;border-color:rgba(20,160,133,.12);animation:swayRing 14s ease-in-out infinite"></span>
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">FAQ</span>
+      <span class="eyebrow" data-fx-drift aria-hidden="true">FAQ</span>
       <h2>よくある質問</h2>
     </div>
     <div class="faq-list reveal">
@@ -1775,7 +1869,7 @@ nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!im
 </section>
 
 <!-- ===== FINAL CTA ===== -->
-<section class="final">
+<section class="final inv">
   <span class="blob" style="width:280px;height:280px;top:-60px;left:8%;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%);filter:blur(20px);animation:blobmove 22s ease-in-out infinite"></span>
   <div class="wrap" style="position:relative;z-index:1">
     <h2>「どんぶり勘定」から、<br>“見える経営”へ。</h2>
@@ -1885,6 +1979,7 @@ window.addEventListener('scroll',()=>{
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer fetchpriority="high"></script>
 <script src="assets/bp-bg.js" defer></script>
+<script src="assets/fx.js" defer></script>
 <script src="assets/hero-flow.js?v=20261127" defer></script>
 <script src="../assets/milpage.js" async></script>
 <script src="/assets/analytics.js" defer data-analytics></script>

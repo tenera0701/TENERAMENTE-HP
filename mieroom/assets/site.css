@@ -564,102 +564,100 @@ footer.site{background:#0a201c;color:#eef5f2;padding:54px 0 30px;font-size:13px}
 }
 
 /* ===================================================================
-   全ページ深緑（2026-11-28 社長の指示「全ページ・全画面を、深緑の方眼＋間取りの背景に。スクロールやマウスで背景が動くように」）
-   トップ index.html の同じ段と同じ考え方。背景は assets/bp-bg.js が body の先頭に差し込む固定の層（.bpbg）。
-   各段の地は透明にしてその層を見せ、カード・表・注記は少し濃い深緑の板（--card）にする。
-   アプリの画面を模した部品（.window など）だけは、中を明るい配色のまま残す（実際のアプリの画面が明るいため）
+   白×緑・要所だけ黒に反転（2026-12-07 社長が3案から選択「案C 白×緑（要所だけ黒に反転）」。前の深緑一色は「濃すぎる」）
+   トップ index.html の同じ段と同じ考え方。
+   - 地は白（--paper）。背景の層（assets/bp-bg.js の .bpbg：薄い方眼＋間取りの線画。スクロールとマウスで動く）は残す
+   - 各ページの淡い色のグラデーションの段はやめて透明にし、締めの帯（.final・.cta-band・.cmp-cta）とフッターだけ黒に反転
+   - カード・表・注記・入力欄は、ページごとの CSS のもとの白い板のまま
+   - 動き（幕・縮むヘッダー・すべり込み・カーソルを追う光）は assets/fx.js
    =================================================================== */
-:root{--bp-deep:#00331a;--bp-deep2:#003d20;--bp-line:rgba(0,255,127,.07);--bp-line2:rgba(0,255,127,.14);--bp-ac:#00FF7F;
-  --card:rgba(0,74,38,.9);--card-2:rgba(0,90,46,.94);--card-line:rgba(0,255,127,.22);
-  --blue-d:#4dffa6;--blue:#00a352;--blue-l:#00cc66;--ink:#eef5f2;--ink-2:#c3d6cf;--ink-3:#97b0a8;--line:rgba(0,255,127,.18);
-  --bg:var(--card);--bg-soft:transparent;--sky:rgba(0,255,127,.14);--sky-2:rgba(0,255,127,.3);--cream:rgba(255,255,255,.04);
-  --peach-soft:rgba(240,160,141,.16);--red-soft:rgba(232,99,74,.18);--amber-soft:rgba(232,155,28,.18);--green-soft:rgba(22,160,90,.2);
-  --paper:var(--card);--paper2:rgba(255,255,255,.03);
-  --shadow-sm:0 2px 10px rgba(0,0,0,.25);--shadow:0 18px 50px -14px rgba(0,0,0,.55);--shadow-lg:0 40px 90px -24px rgba(0,0,0,.6)}
-html{background-color:var(--bp-deep);background-image:linear-gradient(var(--bp-line2) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line2) 1px,transparent 1px),linear-gradient(var(--bp-line) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+:root{--paper:#f5f6f2;--paper2:#e9ece5;--inv:#0c1110;
+  --bp-line:rgba(15,40,30,.04);--bp-line2:rgba(15,40,30,.075);--bp-ac:#0a9a6c;
+  --ink:#0f1f1a;--ink-2:#3c4d47;--ink-3:#66766f;--line:rgba(15,40,30,.13);
+  --card:#fff;--card-2:#fbfcfa;--card-line:rgba(15,40,30,.13);--bg:#fff;--bg-soft:var(--paper2);
+  --shadow-sm:0 2px 10px rgba(15,40,30,.06);--shadow:0 18px 44px -18px rgba(15,40,30,.22);--shadow-lg:0 40px 90px -30px rgba(15,40,30,.3)}
+html{background-color:var(--paper);background-image:linear-gradient(var(--bp-line2) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line2) 1px,transparent 1px),linear-gradient(var(--bp-line) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
 body{background:transparent!important;color:var(--ink)}
 body::before{display:none}
 .blob,.deco,.sec-wave{display:none!important}
-.bpbg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:var(--bp-deep)}
+.bpbg{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:var(--paper)}
 .bpbg-grid{position:absolute;inset:-130px;will-change:transform;
   background-image:linear-gradient(var(--bp-line2) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line2) 1px,transparent 1px),
     linear-gradient(var(--bp-line) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line) 1px,transparent 1px);
   background-size:120px 120px,120px 120px,24px 24px,24px 24px}
 .bpbg-plan{position:absolute;left:0;top:0;max-width:none;height:auto;will-change:transform;transform-origin:50% 50%}
-/* 各段の地は透明に */
-section,.bl-hero,.fl-hero,.cmp-hero,.dt-hero,.post-hero,.rq-hero,.bloglist,.marquee-band,.dt-problem,.xband,.ty-book,.final,.cta-band,.cmp-cta{
+/* 各段の地は透明に（方眼の層を見せる）。薄いグレーの帯だけ色を残す */
+section,.bl-hero,.fl-hero,.cmp-hero,.dt-hero,.post-hero,.rq-hero,.bloglist,.marquee-band,.dt-problem,.xband,.ty-book{
   background-color:transparent!important;background-image:none!important}
-.final::after,.cta-band::after,.cmp-cta::after,.cta-band::before,.inline-cta .box::before,.conclusion::before{display:none!important}
-header.site{background:rgba(0,51,26,.86);border-bottom-color:rgba(0,255,127,.14);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-footer,.site-footer{background:rgba(0,28,14,.8)!important}
-h1,h2,h3,h4{color:var(--ink)}
-.eyebrow{background:rgba(0,255,127,.12);color:var(--bp-ac)}
-.u-blue,.t-blue{color:var(--bp-ac)!important}
-a{color:inherit}
-.post-body a,.prose a{color:var(--bp-ac)}
-/* カード・表・注記（少し濃い深緑の板） */
-.callout,.conclusion,.post-toc,.inline-cta .box,.prob-card,.point,.rcard,.fp,.ai-note,.case-card,.faq-item,.ccard,.btcard,.bcard,.post-card,
-.post-body details.faq,.post-body .pick,.cmp-card,.rq-card,.rq-form,.ty-card,.dt-card,.gd-step,.gd-card{
-  background:var(--card)!important;border-color:var(--card-line)!important;color:var(--ink)}
-.callout{border-left:4px solid var(--bp-ac)!important}
-.callout.warn{border-left-color:var(--peach-d)!important}
-.post-body table,.cmp-table,.spec{background:var(--card)}
-.post-body thead th,.post-body .spec th{background:rgba(0,255,127,.16)!important;color:var(--ink)!important}
-.post-body tbody td{color:var(--ink-2);border-color:var(--card-line)!important}
-.post-body tbody tr:nth-child(even) td,.post-body .spec tbody tr:nth-child(even) td{background:rgba(255,255,255,.03)!important}
-.post-body strong{background:linear-gradient(transparent 62%,rgba(0,255,127,.28) 62%)!important;color:#fff}
-.case-card .visual:not(.shot){background-color:var(--bp-deep2)!important;
-  background-image:linear-gradient(var(--bp-line2) 1px,transparent 1px),linear-gradient(90deg,var(--bp-line2) 1px,transparent 1px)!important;background-size:24px 24px!important}
-.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
-.btn-ghost:hover{background:rgba(255,255,255,.08);color:#fff}
-/* アプリの画面を模した部品は、中を明るい配色のまま（実際のアプリの画面が明るいため） */
-.window,.dash,.docpage,.chat,.dt-visual .float-card,.mocktabs,.frame,.shot-frame,.gd-shot{
-  --ink:#12302b;--ink-2:#3a544c;--ink-3:#6f847b;--line:#e6ece9;--bg:#fff;--bg-soft:#f6faf8;--sky:#e4f5f0;--sky-2:#c9ebe2;
-  --peach-soft:#fdeee7;--red-soft:#fdeee9;--amber-soft:#fdf3e0;--green-soft:#e7f6ee;--paper:#fff;--paper2:#f6faf8;--cream:#fbf7f0;
-  color:var(--ink)}
-/* 各ページの部品（ページごとの CSS が白や灰色を直書きしているもの）を深緑の板に */
-.bpost,.xcard,.svc,.pick-card,.axis,.faq-list details,.disclose,.tbl-wrap,.ty-mail,.g-rel,.rq-form{
-  background:var(--card)!important;border-color:var(--card-line)!important;color:var(--ink)}
-.svc.top{border-color:rgba(0,255,127,.6)!important}
-.disclose{border-left-color:var(--peach-d)!important}
-.fchip,.cchip,.pager button,.ty-points span{background:rgba(0,51,26,.7)!important;border-color:var(--card-line)!important;color:var(--ink-2)!important}
-.fchip.on,.cchip.on,.pager button[aria-current="page"]{background:var(--blue)!important;border-color:var(--blue)!important;color:#fff!important}
-.searchbar input,.fld input[type=text],.fld input[type=tel],.fld input[type=email],.fld select,.fld textarea{
-  background:rgba(255,255,255,.06)!important;border-color:var(--card-line)!important;color:var(--ink)!important}
-.fld input::placeholder,.fld textarea::placeholder,.searchbar input::placeholder{color:#8aa39b}
-.fld.bad input,.fld.bad select,.fld.rq-privacy.bad{background:rgba(232,99,74,.12)!important}
-option{background:#003d20;color:#eef5f2}
-.cta-band .btn-primary{background:#fff;color:#0c7b66}
-/* 深緑の上の小さな緑の文字は、明るい緑に（読みやすさ） */
-.cno,.rno,.rcard .more,.toc a .n,a>span.n,.good .gt,.offi a,.post-body td a,.callout .ct,.g-rel-no,.g-where-l,.g-back a,
-.bcat,.bread,.fbadge,.rank,.axis .n,.hd,.rv-points span,.svc-head .rank,.svc h4,.svc p.src a,.cmp-main p b{color:var(--bp-ac)!important}
-.rq-hero .tag{color:#fff!important}
-.mobile-cta{background:rgba(0,51,26,.94)!important;border-top:1px solid var(--card-line)!important;box-shadow:0 -10px 30px rgba(0,0,0,.4)!important}
-p a:not(.btn){color:var(--bp-ac)}
-/* 直書きの灰色の文字は、深緑の上で読める灰色に */
-.bdate,.maker,.axis p,.g-rel-catch,.g-rel-name,.ty-mail small,.svc .src,.svc .sum,.meta span{color:var(--ink-3)!important}
-.svc-head h3,.pick-card h3,.axis h3,.xtext h2,.bbody h3,.ty-mail b{color:var(--ink)!important}
-.bbody p,.pick-card p,.xtext p,.svc li,.tbl-wrap td{color:var(--ink-2)!important}
-.tbl-wrap th{color:var(--ink)!important;background:rgba(0,255,127,.12)!important}
-/* 予約カレンダー（ATLAS の画面を埋め込む枠）は明るいまま */
-.mrv{--ink:#12302b;--ink-2:#3a544c;--ink-3:#6f847b;--line:#e6ece9;--blue-d:#0c7b66;color:var(--ink)}
-.mrv a:not(.btn),.mrv p a:not(.btn){color:#0c7b66!important}  /* 白い予約カレンダーの中のリンクは濃い緑 */
-/* 記事の中の目次・比較表（記事ごとの CSS が白を直書きしているもの） */
-.toc,.post-body table.cmp{background:var(--card)!important;border-color:var(--card-line)!important;color:var(--ink)}
-.post-body table.cmp td,.post-body table.cmp th{border-color:var(--card-line)!important}
-/* 使い方ページの「オプション」の札 */
-.g-opt{background:rgba(232,155,28,.16)!important;color:#f4c46a!important;border-color:rgba(244,196,106,.45)!important}
-/* 見出しのすりガラスは重いのでやめ、濃い地にする */
-header.site{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(0,51,26,.95)!important}
-.g-shot{--ink:#12302b;--ink-2:#3a544c;--ink-3:#6f847b}
-.cmp-eyebrow{background:rgba(0,255,127,.14)!important;color:var(--bp-ac)!important;border-color:rgba(0,255,127,.35)!important}
-.post-body table.cmp tbody td:first-child{background:rgba(0,255,127,.08)!important}
-.post-body table.cmp thead th{background:rgba(0,255,127,.16)!important}
+.xband,.ty-book{background-color:rgba(233,236,229,.74)!important}
+.cta-band::before,.inline-cta .box::before,.conclusion::before{display:none!important}
+/* 締めの帯は黒に反転（白い薄線の方眼＋間取りの線画） */
+.final,.cta-band,.cmp-cta{background-color:var(--inv)!important;position:relative;overflow:hidden;color:#fff;
+  background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px),
+    linear-gradient(rgba(255,255,255,.024) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.024) 1px,transparent 1px)!important;
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px!important;
+  --ink:#eef5f2;--ink-2:#c3d6cf;--ink-3:#97b0a8;--bp-ac:#3ee6a8}
+.final::after,.cta-band::after,.cmp-cta::after{content:"";display:block;position:absolute;right:-60px;bottom:-50px;width:min(560px,60vw);aspect-ratio:640/440;
+  background:url(bp-plan.svg) no-repeat center/contain;opacity:.22;filter:brightness(2.4) saturate(.5);pointer-events:none;z-index:0}
+.final>.wrap,.cta-band>.wrap,.cmp-cta>.wrap{position:relative;z-index:1}
+.final h2,.cta-band h2,.cmp-cta h2{color:#fff}
+.final p,.cta-band p,.cmp-cta p{color:#c3d6cf}
+.final .btn-ghost,.cta-band .btn-ghost,.cmp-cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.final .btn-ghost:hover,.cta-band .btn-ghost:hover,.cmp-cta .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+header.site{background:#fff!important;border-bottom-color:rgba(15,40,30,.1);-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .mobile-cta{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-nav.nav-links a.on,.sec-h .k,.g-label,.name b,.fnum,.fc-no{color:var(--bp-ac)!important}
-/* 2026-11-29 社長の指示: 文字の後ろの板はうす黒に／資料請求のボタンは LINE と同じ緑に */
-:root{--card:rgba(0,0,0,.3);--card-2:rgba(0,0,0,.42);--card-line:rgba(0,255,127,.16)}
+footer,.site-footer{background:var(--inv)!important}
+.final h2,.cta-band h2,.cmp-cta h2,footer h2,footer h3,footer h4{color:#fff}
+/* 記事の「結論」の箱と、記事の下の案内の箱も、深緑ではなく黒に（締めの帯・フッターと同じ色にそろえる） */
+.conclusion,.inline-cta .box{background:var(--inv)!important}
+article:not(.g-page)+footer{margin-top:72px}   /* 自動で作る記事: 黒い案内の箱が、すぐ下の黒いフッターとくっつかないように（使い方ページは .g-page の余白がある。手書きの記事は間に関連記事の段がある） */
+/* 注記の箱は白い板に左の線（淡い色の地はやめる） */
+.callout{background:#fff;border-color:var(--card-line);border-left:4px solid var(--blue)}
+.callout.warn{border-left-color:var(--peach-d)}
+.case-card .visual:not(.shot){background-color:var(--inv)!important;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px)!important;background-size:24px 24px!important}
+/* 資料請求のボタンは LINE と同じ緑（2026-11-29 社長の指示） */
 .btn-doc{background:#06C755!important;border-color:#06C755!important;color:#fff!important;box-shadow:0 14px 28px -12px rgba(6,199,85,.55)!important}
 .btn-doc:hover{background:#05b34c!important;border-color:#05b34c!important}
-/* ブログ・機能・事例: 項目と1件目のあいだを詰める */
+/* ブログ・機能・事例: 項目と1件目のあいだを詰める（2026-11-29 社長の指示） */
 .bl-hero,.fl-hero{padding-bottom:20px!important}.bloglist,.fl-hero+section{padding-top:12px!important}
+/* ===================================================================
+   動き（assets/fx.js と対。トップ index.html の同じ段と同じ考え方。2026-12-07 社長の指示
+   「面白みがない。ルームピックや逆転ホーム八丁堀のHPを参考に動きを付けて」）
+   =================================================================== */
+:root{--ink-rev:#fff}
+.final,.cta-band,.cmp-cta{--ink-rev:#0c1110}
+/* 幕: ページを開くと、ロゴの幕が上へめくれる（CSS だけで必ず消える。位置だけを動かすので、読み込みで画面が固まっても進む）。
+   出ていくときは fx.js が html に fx-leave を付けて下から閉じる（3秒たっても移っていなければ fx.js が外す） */
+@media(prefers-reduced-motion:no-preference){
+  body::after{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;will-change:transform;
+    background:#0c1110 url(logo-mark-sm.webp) center/84px no-repeat;animation:fxVeilOut .45s cubic-bezier(.76,0,.24,1) both}
+  html.fx-leave body::after{animation:fxVeilIn .24s cubic-bezier(.76,0,.24,1) both;pointer-events:auto}
+}
+@keyframes fxVeilOut{0%,15%{transform:translateY(0)}100%{transform:translateY(-101%)}}
+@keyframes fxVeilIn{0%{transform:translateY(101%)}100%{transform:translateY(0)}}
+@media print{body::after{display:none!important}}
+/* 英字のラベル: 大きな英字（線だけの文字）＋斜めの線（トップの段の見出しと同じ型） */
+.sec-head .eyebrow,.bl-hero .eyebrow,.fl-hero .eyebrow,.cta-band .eyebrow{display:block;position:relative;left:50%;width:max-content;margin:0;padding:0;border-radius:0;background:none!important;
+  font-family:"Oswald","Zen Kaku Gothic New",sans-serif;font-weight:600;font-size:clamp(34px,7.4vw,104px);line-height:1;letter-spacing:.05em;white-space:nowrap;text-transform:uppercase;
+  color:transparent!important;-webkit-text-stroke:1.4px rgba(15,40,30,.24);transform:translateX(calc(-50% + var(--dx,0px)))}
+.fl-hero .eyebrow{font-size:clamp(20px,5.4vw,80px)}
+.cta-band .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28);font-size:clamp(30px,5.6vw,80px)}
+.sec-head .eyebrow::after,.bl-hero .eyebrow::after,.fl-hero .eyebrow::after,.cta-band .eyebrow::after{content:"";display:block;width:2px;height:30px;margin:12px auto 0;background:var(--bp-ac);transform:rotate(38deg)}
+.sec-head h2,.bl-hero h1,.fl-hero h1,.cta-band h2{margin-top:8px}
+/* 出現の動きを大きく・キレよく */
+@media(prefers-reduced-motion:no-preference){
+  html,body{overflow-x:clip}
+  .reveal{transform:translateY(56px);transition:opacity .9s var(--ease-soft),transform 1s cubic-bezier(.22,1,.36,1)}
+  .r-left{transform:translateX(-110px)}.r-right{transform:translateX(110px)}
+  .r-left,.r-right{transition:opacity .9s var(--ease-soft),transform 1.1s cubic-bezier(.22,1,.36,1)}
+  .stagger>*{transform:translateY(48px) scale(.94);transition:opacity .7s var(--ease-soft),transform .9s cubic-bezier(.22,1,.36,1)}
+}
+/* カードの絵は、マウスを載せるとゆっくり寄る */
+.case-card .visual,.bpost .bcover{overflow:hidden}
+.case-card .visual img,.bpost .bcover img{transition:transform .9s cubic-bezier(.22,1,.36,1)}
+.case-card:hover .visual img,.bpost:hover .bcover img{transform:scale(1.06)}
+/* マウスで白黒が反転（逆転ホーム八丁堀の型）: 縁取りのボタン・絞り込みの札・ページ送り */
+.btn-ghost,.fchip,.cchip,.pager button{transition:background .3s,color .3s,border-color .3s,transform .3s}
+.btn-ghost:hover{background:var(--ink)!important;color:var(--ink-rev)!important;border-color:var(--ink)!important}
+.fchip:not(.on):hover,.cchip:not(.on):hover,.pager button:hover:not(:disabled):not([aria-current="page"]){background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important}

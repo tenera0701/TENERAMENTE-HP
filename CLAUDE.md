@@ -329,6 +329,12 @@ python3 -m http.server 8000
   - `mieroom/` フォルダは消さない（ATLAS の自動返信メールの資料PDF・予約ページのリンクが旧URLを指している）
   - Search Console は mieroom.cloud のドメインで別に見る（DNS の TXT で所有確認済み）
 - **ミエルームのブログのカバーはコードで描かない**（2026-11-17 社長の指示「今の画像（図形のカバー）のデザインは一切使わない。画像は毎回 ChatGPT で」）。`gen-covers-mieroom.js` は ChatGPT の画像（待ち行列の coverImage / coverTitle）がある記事だけを返し、無い記事は一覧で文字だけの表紙・記事ページは表紙なしで公開する。画像は定期タスク blog-cover-chatgpt が公開日に関係なく作って差し替える（ミエルームは1回5件まで）
+- **ミエルームHPの見た目と動き（2026-12-07〜）**: 白×緑・要所だけ黒に反転（社長が見本3案から選択。その前の深緑一色は「濃すぎる」）。
+  - 色の決めごとは、トップ `mieroom/index.html` のインライン CSS の「白×緑・要所だけ黒に反転」の段と、ほかのページが読む `mieroom/assets/site.css` の末尾の同じ段。黒に反転する段は `section.inv`（その中だけ色の変数を暗い地用に切り替える）、薄いグレーの段は `section.tone`。ほかのページは締めの帯（.final・.cta-band・.cmp-cta）とフッターだけ黒
+  - 全ページの head で `assets/bp-bg.js`（薄い方眼＋間取りの線画の背景。スクロールとマウスで動く）と `assets/fx.js`（ページを開く・移るときの幕、縮むヘッダー、読み進み具合の線、カードの光る縁、カバーフロー `[data-fx-cover]`、カルーセル `[data-fx-carousel]`）を defer で読む。記事・使い方ページ・404 は生成スクリプト（build-mieroom.js・build-mieroom-guide.js・build-mieroom-site.js）が入れる。**新しいページを手で足すときも、この2行と、Oswald 入りの文字の読み込みを入れる**
+  - 幕（ページを開くとロゴの黒い幕が上へめくれる）は CSS だけで動く（index.html と site.css の「幕」）。動きを減らす設定の人には、幕・自動送り・横流れを出さない
+  - 実画面を大きく見せる所（トップのカバーフローなど）には、管理会社・元付会社・住所をぼかした画像（`mieroom/assets/guide/`・`assets/hero/` の物）を使う。`assets/app-moushikomi-hd.webp` は管理会社名が読めるので使わない
+  - 色を変える依頼が来たら、本番のトップに色だけ当てた見本を2〜3案撮って選んでもらってから作る（11月末〜12月に、言葉だけで進めて3回やり直した）
 
 - **置き場所**: `mieroom/posts/<slug>.md`（slug は日付なしの半角英数字＋ハイフン。既存の `mieroom/articles/*.html` と重複させない）
 - **下書き置き場**: `mieroom/drafts/<slug>.md`。**ビルド対象外**（公開されない）。公開するときは `mieroom/posts/` へ移してビルドする。自動投稿ではここを読まない・書かない
