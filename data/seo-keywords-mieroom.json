@@ -2022,6 +2022,25 @@
       "slug": "nenmatsu-nenshi-kyugyo-junbi",
       "doneAt": "2026-12-06",
       "coverTitle": "賃貸仲介の年末年始休業の準備｜休み中の反響と申込中の案件、年明けの立ち上げ"
+    },
+    {
+      "id": "m219",
+      "category": "売上管理",
+      "keyword": "賃貸仲介 契約金 入金確認",
+      "sub": [
+        "賃貸 初期費用 入金 確認 漏れ",
+        "賃貸 契約金 振込 管理"
+      ],
+      "title": "賃貸仲介の契約金の入金確認｜漏れと行き違いを防ぐ記録と確認の手順",
+      "intent": "契約金（初期費用）の入金確認が担当者の記憶や通帳頼みになっていて、鍵渡しの直前に未入金や金額違いが見つかることに困っている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "go-ad-nyukin-kanrihyo",
+        "shinsa-tsuka-kagiwatashi-dandori"
+      ],
+      "status": "done",
+      "slug": "keiyakukin-nyukin-kakunin",
+      "doneAt": "2026-12-07"
     }
   ]
 }

@@ -1917,7 +1917,9 @@
       "related": [
         "2026-06-30-gyomu-app-kanzen-guide"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-08-nippo-app-ka-sekkei",
+      "doneAt": "2026-12-07"
     },
     {
       "id": "k127",
