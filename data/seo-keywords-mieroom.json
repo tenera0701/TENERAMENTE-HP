@@ -2042,6 +2042,25 @@
       "slug": "keiyakukin-nyukin-kakunin",
       "doneAt": "2026-12-07",
       "coverTitle": "賃貸仲介の契約金の入金確認｜漏れと行き違いを防ぐ記録と確認の手順"
+    },
+    {
+      "id": "m220",
+      "category": "売上管理",
+      "keyword": "賃貸仲介 売上見込み 管理",
+      "sub": [
+        "賃貸仲介 月の着地 見込み",
+        "不動産仲介 売上予測 立て方"
+      ],
+      "title": "賃貸仲介の売上見込みの管理｜申込から入金までの段階で月の着地を読む",
+      "intent": "月末にならないと売上の着地が分からず、申込中の案件がどこまで売上になるのかを担当者の感覚に頼っている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "getsumatsu-uriage-shukei-jidoka",
+        "tencho-maiasa-suji"
+      ],
+      "status": "done",
+      "slug": "uriage-mikomi-kanri",
+      "doneAt": "2026-12-08"
     }
   ]
 }

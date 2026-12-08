@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">社内システムの開発を外注する流れ｜相談から公開・保守までの7つの段階 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="初めて社内システムの開発を外注する会社に向けて、相談から公開・保守までの7つの段階と、各段階で発注する側が用意すること・決めることを、表とチェックリスト、よくある失敗の避け方つきで整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="社内システムの開発を外注する流れ｜相談から公開・保守までの7つの段階" />
+<meta property="og:description" data-meta="og:description" content="初めて社内システムの開発を外注する会社に向けて、相談から公開・保守までの7つの段階と、各段階で発注する側が用意すること・決めることを、表とチェックリスト、よくある失敗の避け方つきで整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-09-shanai-system-gaichu-nagare.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-09-shanai-system-gaichu-nagare.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-09-shanai-system-gaichu-nagare.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="社内システムの開発を外注する流れ｜相談から公開・保守までの7つの段階" />
+<meta name="twitter:description" data-meta="twitter:description" content="初めて社内システムの開発を外注する会社に向けて、相談から公開・保守までの7つの段階と、各段階で発注する側が用意すること・決めることを、表とチェックリスト、よくある失敗の避け方つきで整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-09-shanai-system-gaichu-nagare.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-09-shanai-system-gaichu-nagare";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"社内システムの開発を外注する流れ｜相談から公開・保守までの7つの段階","description":"初めて社内システムの開発を外注する会社に向けて、相談から公開・保守までの7つの段階と、各段階で発注する側が用意すること・決めることを、表とチェックリスト、よくある失敗の避け方つきで整理しました。","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-09-shanai-system-gaichu-nagare.html","image":"https://teneramente.jp/assets/img/covers/2026-12-09-shanai-system-gaichu-nagare.png","articleSection":"Web App","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"社内システム, システム開発, 外注, 業務アプリ開発, 要件定義"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"社内システムの開発を外注する流れ｜相談から公開・保守までの7つの段階","item":"https://teneramente.jp/2026-12-09-shanai-system-gaichu-nagare.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"作りたいものがはっきりしていなくても、相談できますか？","acceptedAnswer":{"@type":"Answer","text":"相談できます。困っている業務と、そこで起きていることが説明できれば十分です。何を作るかは、ヒアリングと要件定義のなかで一緒に決めていくものです。機能の一覧を先に作ろうとして相談が遅れるより、早めに話を聞いてもらうほうが、進め方の見通しが立ちます。"}},{"@type":"Question","name":"途中で仕様を変えたくなったら、どうなりますか？","acceptedAnswer":{"@type":"Answer","text":"多くの場合、変更の内容に応じて、費用と納期が見直されます。変更そのものは珍しいことではありません。契約の前に、変更の手続きと費用の考え方を確かめておき、変更したい点が出たら、今回の範囲に入れるのか、公開後に回すのかを開発会社と相談して決めます。"}},{"@type":"Question","name":"社内にITに詳しい人がいなくても、外注できますか？","acceptedAnswer":{"@type":"Answer","text":"外注できます。発注側に必要なのは、技術の知識より、自社の業務を説明できることと、決めるべきことを決められることです。分からない言葉が出てきたら、その場で意味を聞いてかまいません。専門用語をかみくだいて説明してくれるかどうかも、相談先を見る材料になります。"}},{"@type":"Question","name":"公開後に機能を足すことはできますか？","acceptedAnswer":{"@type":"Answer","text":"できます。むしろ、最初は範囲を絞って使い始め、使いながら必要な機能を足していく進め方のほうが、無駄な機能を作らずに済みます。あとから足すことを見込んでいる場合は、その考えを要件定義の段階で伝えておくと、足しやすい形で設計してもらえます。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">WEB APP</span></div>
+  <span class="post-cat" data-post="category">Web App</span>
+  <h1 class="post-title" data-post="title">社内システムの開発を外注する流れ｜相談から公開・保守までの7つの段階</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 9, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">11 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-09-shanai-system-gaichu-nagare.webp" alt="社内システムの開発を外注する流れ｜相談から公開・保守までの7つの段階" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>社内システムの開発を外注する流れ：7つの段階の全体像</a><a href="#h2"><span class="n">02</span>相談とヒアリング：最初に伝えること</a><a href="#h3"><span class="n">03</span>要件定義・見積もり・契約：作る範囲を決めて書面にする</a><a href="#h4"><span class="n">04</span>設計・開発：途中で実物を見て、早く直す</a><a href="#h5"><span class="n">05</span>受け入れテスト・公開・保守：使い始めてからが本番</a><a href="#h6"><span class="n">06</span>外注を始める前のチェックリスト</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：段階ごとの出番を知って、外注を進める</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">社内システムの開発を外注する流れは、相談、ヒアリング、要件定義と見積もり、契約、設計と開発、受け入れテストと公開、保守と運用の7つの段階に分けられます。結論から言うと、初めての外注でつまずく原因の多くは技術ではなく、<strong>各段階で発注する側が何を用意し、何を決めるのか</strong>が見えていないことにあります。この記事では、外注の流れを段階ごとに追いながら、発注側の役割、始める前のチェックリスト、よくある失敗とその避け方を整理します。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>社内システムの外注は、開発会社に任せきりにする仕事ではなく、段階ごとに発注側の出番がある共同作業です。<strong>作る範囲を小さく決め、途中で実物を見て、公開後の体制まで先に決めておく</strong>ことが、手戻りを減らすいちばんの近道です。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>社内システムの開発を外注する流れ：7つの段階の全体像</h2>
+<p>社内システムの開発を外注する流れを最初に一枚で見ておくと、いま自分たちがどこにいて、次に何を求められるのかが分かり、開発会社とのやり取りに振り回されにくくなります。段階は会社によって呼び方や区切り方が少しずつ違いますが、進む順番はほぼ共通しています。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-09-shanai-system-gaichu-nagare.png" alt="相談で困りごとを伝え相談先の進め方を知る、ヒアリングで今の業務の流れを開発側が聞き取る、要件定義と見積もりで作る範囲と優先順位を決め費用と期間を出す、契約で範囲・費用・納期・公開後の扱いを書面にする、設計と開発で画面と機能を作り途中で見せてもらう、受け入れテストと公開で実際の業務どおりに使って確かめ切り替える、保守と運用で不具合の対応・バックアップ・改修を続けるという、外注の7つの段階を縦に並べた図" width="1600" height="911" loading="lazy" decoding="async"><figcaption>どの段階にも発注する側の出番があります。次に何を求められるかを先に知っておくと、やり取りに振り回されにくくなります。</figcaption></figure>
+
+<p>それぞれの段階の内容と、発注する側が用意すること・決めることを表にまとめます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>主な内容</th>
+<th>発注側が用意すること・決めること</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. 相談</td>
+<td>困りごとを伝え、相談先の進め方を知る</td>
+<td>困っている業務と、解決したいことを短い言葉で伝える</td>
+</tr>
+<tr>
+<td>2. ヒアリング</td>
+<td>今の業務の流れを開発側が聞き取る</td>
+<td>今使っている帳票やExcel、業務をよく知る担当者の時間</td>
+</tr>
+<tr>
+<td>3. 要件定義・見積もり</td>
+<td>作る範囲と優先順位を決め、費用と期間を出す</td>
+<td>最初に作る範囲、後に回す範囲、予算の上限</td>
+</tr>
+<tr>
+<td>4. 契約</td>
+<td>範囲・費用・納期・公開後の扱いを書面にする</td>
+<td>契約書と見積書の確認、社内の決裁</td>
+</tr>
+<tr>
+<td>5. 設計・開発</td>
+<td>画面と機能を作り、途中で見せてもらう</td>
+<td>途中の確認への参加、質問への早い返事</td>
+</tr>
+<tr>
+<td>6. 受け入れテスト・公開</td>
+<td>実際の業務どおりに使って確かめ、切り替える</td>
+<td>試す人と試す内容、切り替えの日、社内への説明</td>
+</tr>
+<tr>
+<td>7. 保守・運用</td>
+<td>不具合の対応、バックアップ、改修を続ける</td>
+<td>連絡の窓口、改修したい点の取りまとめ</td>
+</tr>
+</tbody></table></div>
+<p>表の右の列を見ると、どの段階にも発注側の仕事があることが分かります。開発会社が手を動かしている間も、<strong>発注側が決めないと進まないこと</strong>が必ず出てきます。あらかじめ担当者と時間を確保しておくことが、納期を守るための前提になります。</p>
+<h2 id="h2"><span class="h-num">02</span>相談とヒアリング：最初に伝えること</h2>
+<p>最初の相談では、完成したシステムの姿を説明できなくてもかまいません。伝えるべきなのは「どんな機能がほしいか」より、「どの業務で、何に困っているか」です。たとえば「見積書を作るたびに過去のファイルを探している」「在庫の数を2つの表に書いていて、合わないことがある」といった、現場で実際に起きていることを伝えます。</p>
+<p>相談の時点で用意しておくと話が早いのは、次のようなものです。</p>
+<ul>
+<li>困っている業務の流れを、順番に書き出したメモ</li>
+<li>今使っている帳票、Excelのファイル、既存のシステムの画面</li>
+<li>その業務に関わっている人数と、それぞれの役割</li>
+<li>いつごろまでに使い始めたいか、という希望の時期</li>
+<li>予算の上限、または「まだ決まっていない」という事実</li>
+</ul>
+<p>ヒアリングでは、開発会社が今の業務を細かく聞き取ります。このとき、責任者だけでなく、<strong>毎日その業務をしている担当者</strong>に同席してもらうことが大切です。例外的な処理や、表には書かれていない暗黙の決まりは、現場の担当者しか知らないことが多いからです。ここで拾えなかった例外は、あとの段階で「これでは使えない」という形で表に出てきます。</p>
+<p>相談先をどう選ぶかについては、<a href="2026-11-05-nagoya-gyomu-system-kaihatsu.html">名古屋で業務システム開発を依頼する前に｜相談先の選び方と進め方</a>で、見るべき点を整理しています。</p>
+<h2 id="h3"><span class="h-num">03</span>要件定義・見積もり・契約：作る範囲を決めて書面にする</h2>
+<p>要件定義は、システムで何をできるようにするのかを決める段階です。外注の流れのなかで、発注側の判断がいちばん多く求められます。ここで決めるのは、機能の一覧だけではありません。誰が使うのか、どの画面で何を入力するのか、今のデータをどう移すのか、誰がどこまで見られるのかまで含みます。</p>
+<p>大切なのは、<strong>最初に作る範囲を小さく決めること</strong>です。ほしい機能をすべて並べると、費用も期間もふくらみ、使い始める時期が遠くなります。「これが無いと業務が回らないもの」と「あれば便利なもの」に分け、前者だけを最初の範囲にします。打ち合わせで決めることの一覧は、<a href="2026-10-28-yoken-teigi-uchiawase.html">小さな会社の要件定義｜3回の打ち合わせで決めることリスト</a>にまとめています。</p>
+<p>範囲が決まると、見積もりが出ます。金額の合計だけでなく、どの作業が含まれていて、何が含まれていないのかを確かめます。項目ごとの意味は、<a href="2026-10-31-app-kaihatsu-mitsumori-mikata.html">アプリ開発の見積書の見方｜項目ごとの意味と、2社を比べるときの注意点</a>で詳しく書いています。</p>
+<p>契約の前に、書面で確かめておきたいのは次の点です。</p>
+<ul>
+<li>作る範囲と、範囲に含まれないもの</li>
+<li>費用の総額と、支払いの時期</li>
+<li>納期と、遅れた場合の扱い</li>
+<li>途中で仕様を変えたいときの手続きと、費用の考え方</li>
+<li>完成したプログラムとデータを、誰が持つのか</li>
+<li>公開後に見つかった不具合を、いつまで、どこまで直してもらえるのか</li>
+<li>保守の内容と、月々の費用</li>
+</ul>
+<p>契約書の文言に不安があるときは、署名の前に専門家に確かめることをおすすめします。</p>
+<h2 id="h4"><span class="h-num">04</span>設計・開発：途中で実物を見て、早く直す</h2>
+<p>契約が済むと、設計と開発が始まります。開発会社が中心になって進みますが、この段階での発注側の関わり方が、完成したものの使いやすさを左右します。</p>
+<p>設計では、画面の並びや入力の流れ、データの持ち方が決まります。画面の案が出てきたら、実際の業務の順番どおりに目で追ってみます。「この入力のあとに、いつもこの確認をしている」「この項目は、別の担当者が後から入れる」といったことは、画面を見て初めて気づくことが多いものです。</p>
+<p>開発が進んだら、完成を待たずに、できたところから見せてもらいます。<strong>動く画面を早い段階で触ること</strong>には、仕様書を何度も読むより大きな効果があります。早く気づけば直すのは簡単ですが、完成してから気づくと、直す範囲が広がります。</p>
+<p>この段階で発注側が意識したいことは3つあります。</p>
+<ol>
+<li>質問には早く答える。答えが止まっている間、その部分の作業も止まります</li>
+<li>窓口をひとりに決める。複数の人が別々に要望を伝えると、内容が食い違います</li>
+<li>追加の要望は、まとめて伝える。思いつくたびに伝えると、範囲と費用の管理が難しくなります</li>
+</ol>
+<p>途中で出てきた新しい要望は、「今回の範囲に入れるか、公開後に回すか」をその都度決めます。入れる場合は、費用と納期への影響を確かめてから決めます。</p>
+<h2 id="h5"><span class="h-num">05</span>受け入れテスト・公開・保守：使い始めてからが本番</h2>
+<p>開発が終わると、発注側が実際に使って確かめる受け入れテストに入ります。開発会社も自分たちで試験をしていますが、それは「決めたとおりに動くか」の確認です。<strong>実際の業務で使えるか</strong>を確かめられるのは、その業務をしている発注側だけです。</p>
+<p>受け入れテストでは、ふだんの仕事を最初から最後まで、システムの上で通してみます。うまくいく場合だけでなく、入力を間違えたとき、途中でやめたとき、例外的な処理が必要なときも試します。</p>
+<p>公開の前には、次のことを決めておきます。</p>
+<ul>
+<li>今のデータを、いつ、誰が、どうやって移すか</li>
+<li>古いやり方をいつやめるか。新旧を並行して使う期間を設けるなら、その終わりの日</li>
+<li>使う人への説明を、いつ、誰がするか</li>
+<li>公開した日に困ったことが起きたときの連絡先</li>
+</ul>
+<p>使い始めると、テストでは見つからなかった点や改善の要望が必ず出てきます。その声を集めて、直す順番を決める仕組みを用意しておきます。</p>
+<p>保守では、不具合への対応、サーバーの管理、バックアップ、小さな改修などが続きます。何が月々の費用に含まれ、何が別の見積もりになるのかは、会社によって違います。詳しくは、<a href="2026-11-24-gyomu-app-hoshu-hiyo-uchiwake.html">業務アプリの保守・運用費に何が含まれるか｜月額で見るべきポイント</a>で整理しています。</p>
+<h2 id="h6"><span class="h-num">06</span>外注を始める前のチェックリスト</h2>
+<p>相談に行く前に、社内で次の点を確かめておくと、最初の打ち合わせから具体的な話ができます。</p>
+<ul>
+<li>困っている業務と、その業務で起きている問題を、具体的な場面で説明できる</li>
+<li>システムを使う人と、それぞれが何をするのかを書き出せている</li>
+<li>今使っている帳票やExcelのファイルを、見せられる状態にしてある</li>
+<li>開発会社とのやり取りの窓口になる人を、ひとり決めた</li>
+<li>現場の担当者が、ヒアリングと途中の確認に参加する時間を確保できる</li>
+<li>「無いと業務が回らないもの」と「あれば便利なもの」を、分けて考え始めている</li>
+<li>使い始めたい時期と、その時期にしたい理由を説明できる</li>
+<li>予算について、決裁する人と話ができている</li>
+<li>公開後に、社内で使い方を教えたり質問を受けたりする人を想定している</li>
+<li>今のデータのうち、新しいシステムに移したいものが分かっている</li>
+</ul>
+<p>とくに見落とされやすいのは、窓口の担当者の時間です。<strong>窓口になる人は、ふだんの仕事に加えて外注の対応をする</strong>ことになります。その人の仕事の一部をほかの人に任せるなど、時間を空ける手当てを先にしておくと、途中で返事が滞ることを防げます。</p>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<p>初めての外注で起きやすい失敗は、どの会社でも似ています。先に知っておけば、多くは避けられます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>よくある失敗</th>
+<th>起きること</th>
+<th>避け方</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ほしい機能をすべて最初の範囲に入れる</td>
+<td>費用と期間がふくらみ、使い始めが遅れる</td>
+<td>無いと回らないものだけに絞り、残りは使ってから足す</td>
+</tr>
+<tr>
+<td>現場の担当者を打ち合わせに入れない</td>
+<td>例外の処理が抜け、完成後に使えないと分かる</td>
+<td>毎日その業務をしている人に同席してもらう</td>
+</tr>
+<tr>
+<td>完成するまで実物を見ない</td>
+<td>思っていたものと違っても、直す範囲が大きい</td>
+<td>できたところから見せてもらい、早く触る</td>
+</tr>
+<tr>
+<td>窓口が決まっていない</td>
+<td>要望が食い違い、何が決まったのか分からなくなる</td>
+<td>窓口をひとりにし、決めたことを書いて残す</td>
+</tr>
+<tr>
+<td>公開後のことを決めずに契約する</td>
+<td>不具合や改修を頼む先と費用で困る</td>
+<td>保守の内容と費用を、契約の前に確かめる</td>
+</tr>
+<tr>
+<td>金額だけで相談先を選ぶ</td>
+<td>範囲の違いに気づかず、あとで追加の費用が出る</td>
+<td>見積もりに含まれるもの・含まれないものを比べる</td>
+</tr>
+</tbody></table></div>
+<p>共通しているのは、<strong>決めることを後回しにした結果、あとの段階で大きな手戻りになる</strong>という点です。早い段階ほど、直す手間は小さく済みます。発注する側の準備については、<a href="2026-11-09-gyomu-app-kaihatsu-shippai-genin.html">業務アプリ開発が失敗する原因｜発注する側が最初に決めること</a>もあわせてご覧ください。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>社内システムは、必ずしも外注しなければ作れないものではありません。既存のサービスを契約して使う、ノーコードの道具で自分たちで作る、という方法もあります。どれが合うかは、業務の中身と、社内の体制によって変わります。</p>
+<p>自分で進めやすいのは、次のような場合です。</p>
+<ul>
+<li>業務の流れが一般的で、既存のサービスの機能でほぼ足りる</li>
+<li>使う人が少なく、入力する内容も単純である</li>
+<li>ほかのシステムとデータをつなぐ必要がない</li>
+<li>設定や変更を担当できる人が社内にいて、その人が続けられる</li>
+<li>まず試してみて、合わなければやめてもよい</li>
+</ul>
+<p>専門家に任せたほうがよいのは、次のような場合です。</p>
+<ul>
+<li>自社に特有の流れや決まりがあり、既存のサービスでは合わない部分が多い</li>
+<li>複数の部門が同じデータを使い、見られる範囲を分ける必要がある</li>
+<li>顧客・受注・在庫・請求など、いくつもの情報をつなげて扱いたい</li>
+<li>止まると業務に大きな影響が出るため、保守の体制が必要である</li>
+<li>社内に作れる人がいない、またはひとりに頼りきりになりそうである</li>
+</ul>
+<p>迷うときは、<strong>その仕組みが止まったときに、誰がどうやって直すのか</strong>を考えてみると、判断しやすくなります。作った人が異動や退職でいなくなっても続けられるか、という視点です。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>作りたいものがはっきりしていなくても、相談できますか？</summary><div class="faq-a">相談できます。困っている業務と、そこで起きていることが説明できれば十分です。何を作るかは、ヒアリングと要件定義のなかで一緒に決めていくものです。機能の一覧を先に作ろうとして相談が遅れるより、早めに話を聞いてもらうほうが、進め方の見通しが立ちます。</div></details>
+
+<details class="faq"><summary>途中で仕様を変えたくなったら、どうなりますか？</summary><div class="faq-a">多くの場合、変更の内容に応じて、費用と納期が見直されます。変更そのものは珍しいことではありません。契約の前に、変更の手続きと費用の考え方を確かめておき、変更したい点が出たら、今回の範囲に入れるのか、公開後に回すのかを開発会社と相談して決めます。</div></details>
+
+<details class="faq"><summary>社内にITに詳しい人がいなくても、外注できますか？</summary><div class="faq-a">外注できます。発注側に必要なのは、技術の知識より、自社の業務を説明できることと、決めるべきことを決められることです。分からない言葉が出てきたら、その場で意味を聞いてかまいません。専門用語をかみくだいて説明してくれるかどうかも、相談先を見る材料になります。</div></details>
+
+<details class="faq"><summary>公開後に機能を足すことはできますか？</summary><div class="faq-a">できます。むしろ、最初は範囲を絞って使い始め、使いながら必要な機能を足していく進め方のほうが、無駄な機能を作らずに済みます。あとから足すことを見込んでいる場合は、その考えを要件定義の段階で伝えておくと、足しやすい形で設計してもらえます。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：段階ごとの出番を知って、外注を進める</h2>
+<p>社内システムの開発を外注する流れは、相談、ヒアリング、要件定義と見積もり、契約、設計と開発、受け入れテストと公開、保守と運用の7つの段階で進みます。どの段階にも発注する側の出番があり、とくに要件定義で作る範囲を小さく決めること、開発の途中で実物を触ること、公開後の体制を契約の前に決めておくことが、手戻りを減らします。相談の前に、困っている業務、窓口の担当者、使い始めたい時期を整理しておけば、最初の打ち合わせから具体的な話ができます。</p>
+<p>TENERAMENTEなら、3回のミーティングで今の業務と困りごとを一緒に整理し、最初に作る範囲とフェーズごとの費用を明確にしたうえで、相談から運用までを同じチームで進めます。最短2週間のPoCで触れる形を用意できるので、完成を待たずに実物で確かめながら直せ、公開後も監視・改修・バックアップを月額の保守で続けられます。初めての外注でも、次に何を決めればよいのかが分からないまま進む不安や、完成してから使えないと分かる手戻りを避けられるようになります。進め方の詳細は<a href="lp-ai-app.html">業務アプリ開発のページ</a>にまとめています。「何から決めればよいか分からない」という段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#社内システム</span><span>#システム開発</span><span>#外注</span><span>#業務アプリ開発</span><span>#要件定義</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI×WEBアプリ開発</span>
+    <p class="svc-card-title">Excelと属人化を、御社専用のアプリに</p>
+    <p class="svc-card-text">Excel・属人化・既製SaaSのすき間を埋める、御社専用の業務アプリを短い工期で開発します。初期費用は30万円から。まずは今の業務の流れをお聞きするところから始めます。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=app" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-app.html" class="btn btn--ghost btn--lg">AI×WEBアプリ開発を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-08-nippo-app-ka-sekkei.html">
+        <span class="cat">Web App</span>
+        <h4>日報をアプリ化すると何が変わるか｜集めて終わりにしない設計の手順</h4>
+      </a>
+      <a class="related-card" href="2026-12-04-nagoya-ai-app-kaihatsu-irai.html">
+        <span class="cat">Web App</span>
+        <h4>名古屋でAIを使ったアプリ開発を頼むなら｜相談の前に用意するものと進め方</h4>
+      </a>
+      <a class="related-card" href="2026-12-02-zaiko-kanri-excel-app-ikou.html">
+        <span class="cat">Web App</span>
+        <h4>在庫管理をExcelからWebアプリへ移す手順｜失敗しない移行の順番</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>
