@@ -1956,7 +1956,9 @@
       "related": [
         "2026-06-30-gyomu-app-kanzen-guide"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-10-toiawase-jido-taio-ai",
+      "doneAt": "2026-12-09"
     },
     {
       "id": "k128",

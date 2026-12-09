@@ -2062,6 +2062,25 @@
       "slug": "uriage-mikomi-kanri",
       "doneAt": "2026-12-08",
       "coverTitle": "賃貸仲介の売上見込みの管理｜申込から入金までの段階で月の着地を読む"
+    },
+    {
+      "id": "m221",
+      "category": "業務効率化",
+      "keyword": "賃貸仲介 管理会社 やりとり 管理",
+      "sub": [
+        "賃貸仲介 申込後 確認漏れ",
+        "管理会社 連絡 記録 不動産仲介"
+      ],
+      "title": "賃貸仲介の管理会社とのやりとり管理｜申込後の確認漏れを防ぐ記録の型",
+      "intent": "申込後の審査状況や契約日・必要書類の確認など、管理会社とのやりとりが担当者の記憶や個人のメールに散らばり、確認漏れや引き継ぎの抜けが起きている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "moushikomi-kanrihyo-tsukurikata",
+        "tantou-hikitsugi-kiroku"
+      ],
+      "status": "done",
+      "slug": "kanri-gaisha-yaritori-kanri",
+      "doneAt": "2026-12-09"
     }
   ]
 }

@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="問い合わせの一次対応をAIで自動化したい会社に向けて、AIに任せる問い合わせと人が受けるべき問い合わせの境界線、設計の手順、人への引き継ぎ方、公開前のチェックリストとよくある失敗を整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線" />
+<meta property="og:description" data-meta="og:description" content="問い合わせの一次対応をAIで自動化したい会社に向けて、AIに任せる問い合わせと人が受けるべき問い合わせの境界線、設計の手順、人への引き継ぎ方、公開前のチェックリストとよくある失敗を整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-10-toiawase-jido-taio-ai.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-10-toiawase-jido-taio-ai.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-10-toiawase-jido-taio-ai.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線" />
+<meta name="twitter:description" data-meta="twitter:description" content="問い合わせの一次対応をAIで自動化したい会社に向けて、AIに任せる問い合わせと人が受けるべき問い合わせの境界線、設計の手順、人への引き継ぎ方、公開前のチェックリストとよくある失敗を整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-10-toiawase-jido-taio-ai.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-10-toiawase-jido-taio-ai";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線","description":"問い合わせの一次対応をAIで自動化したい会社に向けて、AIに任せる問い合わせと人が受けるべき問い合わせの境界線、設計の手順、人への引き継ぎ方、公開前のチェックリストとよくある失敗を整理しました。","datePublished":"2026-12-10","dateModified":"2026-12-10","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-10-toiawase-jido-taio-ai.html","image":"https://teneramente.jp/assets/img/covers/2026-12-10-toiawase-jido-taio-ai.png","articleSection":"AI","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"AI活用, 問い合わせ対応, AIチャット, 業務自動化, カスタマーサポート"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線","item":"https://teneramente.jp/2026-12-10-toiawase-jido-taio-ai.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AIで自動対応すると、お客様に冷たい印象を与えませんか？","acceptedAnswer":{"@type":"Answer","text":"答えが決まっている質問に素早く答えられることは、お客様にとっても待たずに済む利点があります。冷たい印象につながりやすいのは、答えられない質問で同じ返事を繰り返すときや、人につながる道が見つからないときです。人に引き継ぐ条件と、いつでも人を選べる道を用意しておくことが大切です。"}},{"@type":"Question","name":"AIが間違った案内をしてしまったら、どうすればよいですか？","acceptedAnswer":{"@type":"Answer","text":"まず問い合わせの記録から、どの質問にどう答えたかを確かめ、必要ならお客様に訂正の連絡をします。そのうえで、回答の元になる資料が古くないか、その質問がAIに任せる範囲に入っていてよいかを見直します。金額や契約に関わる質問は、最初から人が受ける側に置いておくと、影響の大きい誤りを防げます。"}},{"@type":"Question","name":"電話の問い合わせにも使えますか？","acceptedAnswer":{"@type":"Answer","text":"音声で受け答えする仕組みもありますが、まずはチャットやメール、問い合わせフォームなど、文字で届く問い合わせから始めるほうが、記録が残り、見直しもしやすくなります。電話は、よくある質問をホームページやチャットで先に案内して件数を減らす、という使い方から考えるのが現実的です。"}},{"@type":"Question","name":"個人情報を含む問い合わせは、AIに渡しても大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"使うサービスの利用規約やデータの取り扱いを確認したうえで、渡してよい範囲を社内で決めておく必要があります。本人確認が要る照会や登録情報の変更は、AIでは受けずに人へ引き継ぐ設計にしておくと安全です。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">AI</span></div>
+  <span class="post-cat" data-post="category">AI</span>
+  <h1 class="post-title" data-post="title">問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 10, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-10-toiawase-jido-taio-ai.webp" alt="問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>問い合わせの自動対応をAIに任せると、何が変わるのか</a><a href="#h2"><span class="n">02</span>AIに任せる問い合わせ、人が受ける問い合わせの境界線</a><a href="#h3"><span class="n">03</span>一次対応の設計は「問い合わせの棚卸し」から始める</a><a href="#h4"><span class="n">04</span>回答の元になる情報を整える</a><a href="#h5"><span class="n">05</span>人に引き継ぐ条件と、引き継ぎ方を決める</a><a href="#h6"><span class="n">06</span>公開前に確かめるチェックリスト</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：AIに任せる範囲を決めてから、小さく始める</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">問い合わせの自動対応をAIに任せるとき、最初に決めるべきなのは使うツールではなく、<strong>AIが答えてよい問い合わせと、人が受けるべき問い合わせの境界線</strong>です。この線を先に引いておけば、AIは定型の質問を素早く片づけ、人は判断や気配りが要る相談に時間を使えます。この記事では、境界線の引き方、一次対応の設計手順、人への引き継ぎ方、公開前のチェックリストとよくある失敗を順にまとめます。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>AIによる問い合わせの自動対応は「全部をAIに答えさせる」仕組みではなく、<strong>答えが決まっている質問だけをAIが受け、それ以外を迷わず人に渡す仕組み</strong>として設計すると、負担が減り、お客様の不満も増えません。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>問い合わせの自動対応をAIに任せると、何が変わるのか</h2>
+<p>問い合わせ対応の負担は、件数そのものより「同じ質問に何度も答えること」と「対応中に他の仕事が止まること」から生まれます。営業時間、料金の目安、予約の変更方法、必要な書類、駐車場の有無といった質問は、答えが決まっているのに、毎回だれかが手を止めて返事をしています。</p>
+<p>AIによる一次対応は、この「答えが決まっている質問」を引き受ける役割です。AIチャットやメールの自動返信が、社内で決めた回答の範囲で答え、その範囲を超えたら人に引き継ぎます。うまく設計できれば、次のような変化が見込めます。</p>
+<ul>
+<li>営業時間外や休日でも、よくある質問にはその場で答えられる</li>
+<li>担当者が同じ説明を繰り返す時間が減り、手を止められる回数が減る</li>
+<li>問い合わせの内容が文字で残り、どんな質問が多いかを後から振り返れる</li>
+<li>人が対応する問い合わせは、要点が整理された状態で手元に届く</li>
+</ul>
+<p>一方で、AIに任せる範囲を広げすぎると、誤った案内やかみ合わない返事がお客様の不満につながります。自動対応の価値は「AIが答えた数」ではなく、<strong>人が本当に対応すべき問い合わせに集中できるようになること</strong>にあります。だからこそ、最初の設計で境界線を引くことが大切です。</p>
+<h2 id="h2"><span class="h-num">02</span>AIに任せる問い合わせ、人が受ける問い合わせの境界線</h2>
+<p>境界線は、問い合わせを「答えが決まっているか」と「間違えたときの影響が大きいか」の2つの軸で見ると引きやすくなります。答えが一つに決まっていて、間違えても後から訂正できるものはAIに任せ、答えが状況によって変わるものや、間違えると信用やお金に関わるものは人が受けます。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-10-toiawase-jido-taio-ai.png" alt="決まった情報の案内と手続きの方法はAIに任せ、個別の状況による相談、金額や契約に関わる回答、苦情やトラブル、個人情報を含むやりとりは人が受けることを、2列で対比した図" width="1600" height="610" loading="lazy" decoding="async"><figcaption>答えが決まっている質問はAIに、状況で答えが変わる質問や間違えると影響が大きい質問は人に。迷ったら人に渡すのが原則です。</figcaption></figure>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>問い合わせの種類</th>
+<th>例</th>
+<th>一次対応</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>決まった情報の案内</td>
+<td>営業時間、所在地への行き方、対応地域</td>
+<td>AI</td>
+<td>答えが一つに決まっていて、資料から引ける</td>
+</tr>
+<tr>
+<td>手続きの方法</td>
+<td>予約の変更方法、必要な書類、申込の手順</td>
+<td>AI</td>
+<td>手順が決まっていて、説明の型を作れる</td>
+</tr>
+<tr>
+<td>個別の状況による相談</td>
+<td>自社の場合はどうなるか、どれを選ぶべきか</td>
+<td>人</td>
+<td>事情を聞かないと答えが決まらない</td>
+</tr>
+<tr>
+<td>金額・契約に関わる回答</td>
+<td>個別の見積もり、値引き、契約内容の変更</td>
+<td>人</td>
+<td>誤った回答が約束として受け取られやすい</td>
+</tr>
+<tr>
+<td>苦情・トラブル</td>
+<td>不具合、対応への不満、返金の希望</td>
+<td>人</td>
+<td>気持ちを受け止める対応と判断が要る</td>
+</tr>
+<tr>
+<td>個人情報を含むやりとり</td>
+<td>登録情報の変更、本人確認が要る照会</td>
+<td>人</td>
+<td>本人確認と取り扱いの責任が伴う</td>
+</tr>
+</tbody></table></div>
+<p>表の「AI」の行も、お客様が途中で迷ったら人に渡れるようにしておきます。<strong>迷ったら人に渡す</strong>を原則にしておくと、境界線の引き方が多少粗くても大きな失敗にはなりにくくなります。</p>
+<p>境界線は一度決めて終わりではありません。運用を始めてから、AIで十分に答えられていた質問は任せる側へ、かみ合わない返事が多かった質問は人の側へと、記録を見ながら少しずつ動かしていきます。</p>
+<h2 id="h3"><span class="h-num">03</span>一次対応の設計は「問い合わせの棚卸し」から始める</h2>
+<p>AIによる自動対応の設計は、ツールを選ぶ前に、今どんな問い合わせが来ているかを棚卸しするところから始めます。手元のメール、問い合わせフォームの履歴、電話の記録を見返し、問い合わせを内容ごとに分類します。</p>
+<p>設計は次の順で進めると、手戻りが少なくなります。</p>
+<ol>
+<li><strong>棚卸し</strong>：過去の問い合わせを集め、内容ごとに分類する。多い質問、答えが決まっている質問に印を付ける</li>
+<li><strong>線引き</strong>：前の章の表を使って、AIに任せる種類と人が受ける種類を決める</li>
+<li><strong>回答づくり</strong>：AIに任せる種類ごとに、正しい回答と、その根拠になる資料をそろえる</li>
+<li><strong>引き継ぎの設計</strong>：人に渡す条件、渡し方、受け取る担当者を決める</li>
+<li><strong>小さく公開</strong>：一部の窓口や時間帯から始め、記録を見て直す</li>
+</ol>
+<p>棚卸しのときは、件数の多さだけでなく、<strong>対応に時間がかかっている質問</strong>にも印を付けます。件数は少なくても、毎回資料を探して答えている質問は、回答を整えるだけで負担が大きく減ります。</p>
+<p>業務をAIやアプリに置き換えるときの考え方は、<a href="2026-06-30-gyomu-app-kanzen-guide.html">AI業務改善アプリ開発 完全ガイド</a>でも、業務の洗い出しから順を追って整理しています。問い合わせ対応も、業務の一つとして同じ手順で考えると進めやすくなります。</p>
+<h2 id="h4"><span class="h-num">04</span>回答の元になる情報を整える</h2>
+<p>AIが正しく答えられるかどうかは、AIの性能よりも、渡している情報が正しく整っているかで決まります。古い料金表や、担当者ごとに言い方が違う説明がそのまま残っていると、AIもそのまま古い情報や食い違った説明を返してしまいます。</p>
+<p>回答の元になる情報は、次の点を意識して整えます。</p>
+<ul>
+<li><strong>一つの質問に、一つの正しい答え</strong>を用意する。同じ内容の説明が複数の資料にあるなら、どれを正とするか決める</li>
+<li>答えに条件があるときは、条件ごとに書き分ける（例：平日と休日で受付時間が違う、など）</li>
+<li>資料ごとに「最後に見直した日」と「直す担当者」を決めておく</li>
+<li>社外に出してよい情報と、社内だけの情報を分ける</li>
+<li>答えられない質問に対する返し方（人に引き継ぐ旨の文面）も用意しておく</li>
+</ul>
+<p>特に注意したいのは、社内向けの資料をそのままAIに読ませることです。社内の資料には、原価や取引先の名前、検討中の内容など、お客様に見せるべきでない情報が混ざっていることがあります。<strong>お客様向けに答えてよい情報だけを集めた資料</strong>を別に作り、それをAIの回答の元にするのが安全です。</p>
+<p>情報を整える作業は地味ですが、ここを丁寧にしておくと、公開後に「AIが変なことを言った」という事態をかなり防げます。また、整えた回答集は、人が対応するときの説明の統一にもそのまま役立ちます。</p>
+<h2 id="h5"><span class="h-num">05</span>人に引き継ぐ条件と、引き継ぎ方を決める</h2>
+<p>AIによる一次対応で、お客様の満足を左右するのは、AIが答えられないときの引き継ぎです。答えられない質問に同じ返事を繰り返したり、人につながる道が見つからなかったりすると、自動化したことがかえって不満の原因になります。</p>
+<p>引き継ぎは、次の3つを決めておきます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>決めること</th>
+<th>内容</th>
+<th>決めておかないと起きること</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>引き継ぐ条件</td>
+<td>線引きで「人」とした種類、AIが答えに自信を持てない質問、お客様が人との対応を望んだとき</td>
+<td>AIが答えるべきでない質問にまで答えてしまう</td>
+</tr>
+<tr>
+<td>引き継ぎ方</td>
+<td>会話の内容と要点を担当者に送る。お客様には、いつ・どの方法で連絡が来るかを伝える</td>
+<td>お客様が同じ説明をもう一度させられる</td>
+</tr>
+<tr>
+<td>受け取る担当</td>
+<td>種類ごとの担当者と、不在のときの代わりの人</td>
+<td>引き継いだ問い合わせが誰にも拾われず放置される</td>
+</tr>
+</tbody></table></div>
+<p>お客様がいつでも「人と話したい」と選べるようにしておくことも大切です。AIで解決できる質問でも、人に聞きたいお客様はいます。その選択肢を隠すと、AIに答えさせた件数は増えても、信頼は下がります。</p>
+<p>引き継いだ後の流れも確かめておきます。担当者に通知が届くか、営業時間外に届いた問い合わせは翌朝だれが見るか、対応が終わったことをどこに記録するか。<strong>引き継ぎの先で止まらないこと</strong>まで決めて、初めて一次対応の設計が完成します。</p>
+<h2 id="h6"><span class="h-num">06</span>公開前に確かめるチェックリスト</h2>
+<p>設計ができたら、いきなり全面公開せず、社内で試してから小さく公開します。公開前には、次の項目を一つずつ確かめてください。</p>
+<ul>
+<li>棚卸しした「AIに任せる質問」を、実際の言い回しで入力して、正しい答えが返るか</li>
+<li>同じ質問を言い換えても、答えが食い違わないか</li>
+<li>料金、契約、個人の状況など「人が受ける質問」を入力すると、答えずに人へ引き継がれるか</li>
+<li>回答の中に、社内だけの情報や、古い情報が混ざっていないか</li>
+<li>「人と話したい」と入力したときに、人につながる道が示されるか</li>
+<li>引き継いだときに、担当者へ会話の内容が届くか</li>
+<li>営業時間外に引き継いだ問い合わせを、誰がいつ確認するかが決まっているか</li>
+<li>お客様に、AIが対応していることが分かる表示になっているか</li>
+<li>問い合わせの記録が残り、後から内容を見返せるか</li>
+<li>回答の元の資料を直したとき、AIの回答にも反映される手順が決まっているか</li>
+</ul>
+<p>試すときは、設計した本人だけでなく、ふだん問い合わせに答えている担当者にも入ってもらいます。現場の担当者は、お客様が実際に使う言い回しや、聞かれやすい変化球の質問をよく知っています。<strong>現場の言葉で試すこと</strong>が、公開後のかみ合わない返事を減らす一番の近道です。</p>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<p>AIによる問い合わせの自動対応でよく見かける失敗と、その避け方をまとめます。</p>
+<p><strong>失敗1：最初から全部の問い合わせをAIに答えさせる</strong>
+範囲が広いほど、誤った案内やかみ合わない返事が増えます。避け方は、答えが決まっている質問だけで始め、記録を見ながら少しずつ範囲を広げることです。</p>
+<p><strong>失敗2：社内資料をそのまま読ませる</strong>
+お客様に見せるべきでない情報や、古い情報がそのまま答えに出てしまいます。お客様向けに答えてよい情報だけを集めた資料を別に作って使います。</p>
+<p><strong>失敗3：人につながる道を隠す</strong>
+問い合わせを減らしたいあまり、人への連絡手段を見えにくくすると、不満が別の場所で大きくなります。いつでも人を選べるようにしておきます。</p>
+<p><strong>失敗4：引き継いだ後の担当が決まっていない</strong>
+AIは引き継いだのに、誰も拾わずに返事が遅れる失敗です。種類ごとの担当と、不在時の代わり、営業時間外の扱いを決めておきます。</p>
+<p><strong>失敗5：公開したら見直さない</strong>
+料金や営業時間が変わっても回答の元の資料が古いまま、という状態はよく起きます。資料ごとに見直す担当と時期を決め、問い合わせの記録を定期的に見返して、答えられなかった質問を回答集に足していきます。</p>
+<p>どの失敗も、AIの性能ではなく設計と運用の問題です。<strong>仕組みを作った後に見直す人と時間を確保すること</strong>まで含めて計画すると、自動化の効果が長く続きます。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>問い合わせの自動対応は、規模や業務によっては自分たちで進められます。判断の目安は次のとおりです。</p>
+<p>自分たちで進めやすいのは、問い合わせの種類が少なく、よくある質問の答えがすでにまとまっている場合です。既製のチャットツールに質問と回答を登録し、答えられない質問はフォームやメールへ案内する形なら、大きな開発をしなくても始められます。</p>
+<p>一方で、専門家に相談したほうがよいのは、次のような場合です。</p>
+<ul>
+<li>問い合わせの種類が多く、棚卸しと線引きを社内だけでまとめきれない</li>
+<li>予約や顧客情報など、社内の既存のシステムとつないで答える必要がある</li>
+<li>個人情報を扱うため、どこまでAIに渡してよいかの判断に不安がある</li>
+<li>引き継ぎの通知や記録を、今の業務の流れに合わせて組み込みたい</li>
+<li>公開後の見直しを続ける担当者を、社内で確保しにくい</li>
+</ul>
+<p>迷ったときは、「回答集づくりまでは自分たちで、仕組みづくりは相談する」という分け方もできます。回答集は自社の業務を知っている人にしか作れないので、ここを社内で整えておくと、相談したときの話も早く進みます。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>AIで自動対応すると、お客様に冷たい印象を与えませんか？</summary><div class="faq-a">答えが決まっている質問に素早く答えられることは、お客様にとっても待たずに済む利点があります。冷たい印象につながりやすいのは、答えられない質問で同じ返事を繰り返すときや、人につながる道が見つからないときです。人に引き継ぐ条件と、いつでも人を選べる道を用意しておくことが大切です。</div></details>
+
+<details class="faq"><summary>AIが間違った案内をしてしまったら、どうすればよいですか？</summary><div class="faq-a">まず問い合わせの記録から、どの質問にどう答えたかを確かめ、必要ならお客様に訂正の連絡をします。そのうえで、回答の元になる資料が古くないか、その質問がAIに任せる範囲に入っていてよいかを見直します。金額や契約に関わる質問は、最初から人が受ける側に置いておくと、影響の大きい誤りを防げます。</div></details>
+
+<details class="faq"><summary>電話の問い合わせにも使えますか？</summary><div class="faq-a">音声で受け答えする仕組みもありますが、まずはチャットやメール、問い合わせフォームなど、文字で届く問い合わせから始めるほうが、記録が残り、見直しもしやすくなります。電話は、よくある質問をホームページやチャットで先に案内して件数を減らす、という使い方から考えるのが現実的です。</div></details>
+
+<details class="faq"><summary>個人情報を含む問い合わせは、AIに渡しても大丈夫ですか？</summary><div class="faq-a">使うサービスの利用規約やデータの取り扱いを確認したうえで、渡してよい範囲を社内で決めておく必要があります。本人確認が要る照会や登録情報の変更は、AIでは受けずに人へ引き継ぐ設計にしておくと安全です。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：AIに任せる範囲を決めてから、小さく始める</h2>
+<p>問い合わせの自動対応をAIに任せるときは、ツールを選ぶ前に、過去の問い合わせを棚卸しし、AIが答えてよい質問と人が受けるべき質問の境界線を引くことから始めます。答えの元になる情報を整え、人に引き継ぐ条件と担当を決め、社内で試してから小さく公開し、記録を見ながら少しずつ範囲を動かしていく。この順番を守れば、AIは定型の質問を引き受け、人は判断と気配りが要る対応に集中できるようになります。</p>
+<p>TENERAMENTEなら、過去の問い合わせの棚卸しと線引きから一緒に整理し、回答集づくり、人への引き継ぎの通知、記録の残し方までを、今の業務の流れに合わせた形で組み立てる<a href="lp-ai.html">AI活用支援</a>をご提供しています。最初は答えが決まっている質問だけで小さく始め、使いながら範囲を広げていくので、担当者が同じ説明を繰り返す時間を減らしながら、お客様への対応の質も保てます。問い合わせ対応の負担を減らしたいとお考えでしたら、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#AI活用</span><span>#問い合わせ対応</span><span>#AIチャット</span><span>#業務自動化</span><span>#カスタマーサポート</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI活用支援</span>
+    <p class="svc-card-title">社内のAI導入を、「どこから始める？」から</p>
+    <p class="svc-card-text">ChatGPT・Claudeの社内導入の設計、社員研修、社内データ検索（RAG）の構築、業務の自動化まで伴走します。自社の開発と運用で毎日AIを使っている会社として、現場で続く形に落とし込みます。初回相談は無料です。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=ai" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai.html" class="btn btn--ghost btn--lg">AI活用支援を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-07-chatgpt-kenshu-kigyo-susumekata.html">
+        <span class="cat">AI</span>
+        <h4>企業向けChatGPT研修の進め方｜受けて終わりにしない準備と研修後の動き</h4>
+      </a>
+      <a class="related-card" href="2026-12-05-ai-donyu-shien-nagare.html">
+        <span class="cat">AI</span>
+        <h4>AI導入支援とは｜依頼から社内に定着するまでの流れと頼む範囲</h4>
+      </a>
+      <a class="related-card" href="2026-12-03-nagoya-ai-donyu-shien-junbi.html">
+        <span class="cat">AI</span>
+        <h4>名古屋でAI導入支援を頼む前に｜相談前の準備と訪問・オンラインの使い分け</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>
