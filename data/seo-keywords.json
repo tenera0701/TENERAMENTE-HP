@@ -1976,7 +1976,9 @@
         "2026-11-03-ai-donyu-sodansaki",
         "2026-06-14-ai-donyu-shippai-kaihi"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-11-ai-donyu-consul-erabikata",
+      "doneAt": "2026-12-10"
     },
     {
       "id": "k026",

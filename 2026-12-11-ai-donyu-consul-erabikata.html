@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">AI導入コンサルの選び方｜研修型と仕組みづくり型の違いと確認点 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="AI導入コンサルや支援会社を比べている中小企業に向けて、研修型・助言型・仕組みづくり型という支援の型の違い、自社に合う型の見分け方、初回相談で聞く質問、提案書の読み方、よくある失敗を表とチェックリストで整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="AI導入コンサルの選び方｜研修型と仕組みづくり型の違いと確認点" />
+<meta property="og:description" data-meta="og:description" content="AI導入コンサルや支援会社を比べている中小企業に向けて、研修型・助言型・仕組みづくり型という支援の型の違い、自社に合う型の見分け方、初回相談で聞く質問、提案書の読み方、よくある失敗を表とチェックリストで整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-11-ai-donyu-consul-erabikata.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-11-ai-donyu-consul-erabikata.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-11-ai-donyu-consul-erabikata.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="AI導入コンサルの選び方｜研修型と仕組みづくり型の違いと確認点" />
+<meta name="twitter:description" data-meta="twitter:description" content="AI導入コンサルや支援会社を比べている中小企業に向けて、研修型・助言型・仕組みづくり型という支援の型の違い、自社に合う型の見分け方、初回相談で聞く質問、提案書の読み方、よくある失敗を表とチェックリストで整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-11-ai-donyu-consul-erabikata.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-11-ai-donyu-consul-erabikata";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"AI導入コンサルの選び方｜研修型と仕組みづくり型の違いと確認点","description":"AI導入コンサルや支援会社を比べている中小企業に向けて、研修型・助言型・仕組みづくり型という支援の型の違い、自社に合う型の見分け方、初回相談で聞く質問、提案書の読み方、よくある失敗を表とチェックリストで整理しました。","datePublished":"2026-12-11","dateModified":"2026-12-11","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-11-ai-donyu-consul-erabikata.html","image":"https://teneramente.jp/assets/img/covers/2026-12-11-ai-donyu-consul-erabikata.png","articleSection":"AI","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"AI導入, AIコンサル, 支援会社の選び方, 中小企業, 生成AI"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"AI導入コンサルの選び方｜研修型と仕組みづくり型の違いと確認点","item":"https://teneramente.jp/2026-12-11-ai-donyu-consul-erabikata.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AI導入コンサルに相談する前に、社内で準備しておくことはありますか？","acceptedAnswer":{"@type":"Answer","text":"完璧な準備は要りませんが、「いま時間がかかっている作業」と「AIで変えたいと思っている業務」を思いつく範囲で書き出しておくと、相談が具体的になります。誰が窓口になるかも決めておくと、その後のやりとりがスムーズです。"}},{"@type":"Question","name":"研修型と仕組みづくり型、両方を頼むべきですか？","acceptedAnswer":{"@type":"Answer","text":"必ずしも両方は要りません。社員がAIにほとんど触れていないなら研修から、やりたい業務がはっきりしているなら仕組みづくりから、と今の困りごとで決めます。仕組みを作る過程で、使う人向けの説明を一緒に用意してくれる会社もあるので、初回の相談で確かめてみてください。"}},{"@type":"Question","name":"何をしたいのかが決まっていない段階で相談してもよいのでしょうか？","acceptedAnswer":{"@type":"Answer","text":"相談して構いません。むしろ「何から始めればよいか分からない」という状態を一緒に整理してくれるかどうかは、支援会社を見極める良い機会になります。その場合は、困っていることや時間がかかっている作業を、そのまま伝えるだけで十分です。"}},{"@type":"Question","name":"複数の会社に相談して比べてもよいですか？","acceptedAnswer":{"@type":"Answer","text":"比べてかまいません。その際は、同じ困りごとと同じ範囲で相談し、提案書を同じチェックリストで読むと違いが見えやすくなります。金額だけでなく、こちらの業務についてどれだけ質問してくれたかも比べる材料になります。"}},{"@type":"Question","name":"一部分だけを依頼することはできますか？","acceptedAnswer":{"@type":"Answer","text":"支援会社によりますが、社内ルールづくりだけ、特定の業務の仕組みだけ、といった部分的な依頼を受けている会社もあります。最初から全部を頼むより、一つの業務で結果を確かめてから広げるほうが、社内の負担も小さく済みます。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">AI</span></div>
+  <span class="post-cat" data-post="category">AI</span>
+  <h1 class="post-title" data-post="title">AI導入コンサルの選び方｜研修型と仕組みづくり型の違いと確認点</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 11, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-11-ai-donyu-consul-erabikata.webp" alt="AI導入コンサルの選び方｜研修型と仕組みづくり型の違いと確認点" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>AI導入コンサルは、引き受ける範囲で3つの型に分かれる</a><a href="#h2"><span class="n">02</span>研修型・助言型・仕組みづくり型の違いを表で比べる</a><a href="#h3"><span class="n">03</span>自社に合う型は、今の困りごとから逆算する</a><a href="#h4"><span class="n">04</span>初回の相談で確かめたい質問</a><a href="#h5"><span class="n">05</span>提案書と見積もりの読み方とチェックリスト</a><a href="#h6"><span class="n">06</span>よくある失敗とその避け方</a><a href="#h7"><span class="n">07</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h8"><span class="n">08</span>よくある質問</a><a href="#h9"><span class="n">09</span>まとめ：困りごとの段階を見極め、その段階を引き受ける会社を選ぶ</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">AI導入コンサルの選び方で最初に見るべきなのは、会社の知名度や料金の安さではなく、<strong>その会社が「どこまでを引き受けてくれるのか」という支援の型</strong>です。社員にAIの使い方を教える研修が得意な会社もあれば、方針づくりの助言が中心の会社、業務の仕組みまで作り込む会社もあります。どれが良い悪いではなく、自社の困りごとと型が合っているかどうかで結果が変わります。この記事では、支援の型の違い、自社に合う型の見分け方、初回相談で聞く質問、提案書の読み方、よくある失敗を順にまとめます。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>AI導入コンサルは、研修・助言・仕組みづくりのどこまでを引き受けるかで性格が大きく違います。<strong>自社の困りごとが「使い方が分からない」のか「業務に組み込めない」のかを先に見極め、その段階を引き受けてくれる会社を選ぶ</strong>と、依頼したのに何も変わらない、という結果を避けられます。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>AI導入コンサルは、引き受ける範囲で3つの型に分かれる</h2>
+<p>AI導入コンサルや支援会社と呼ばれるサービスは、名前が似ていても中身はさまざまです。比べやすくするために、ここでは引き受ける範囲で大きく3つの型に分けて考えます。</p>
+<ul>
+<li><strong>研修型</strong>: 社員向けに生成AIの使い方を教える。ChatGPTなどの基本操作、プロンプトの書き方、部門ごとの活用例を伝えることが中心</li>
+<li><strong>助言型</strong>: AI活用の方針、社内ルール、どの業務から始めるかを一緒に考え、計画として整える。手を動かすのは社内の人が中心</li>
+<li><strong>仕組みづくり型</strong>: 業務の流れを聞き取り、AIを組み込んだ仕組み（社内資料を参照して答える仕組み、問い合わせ対応や日報集約の自動化など）を作り、社内で回るところまで付き合う</li>
+</ul>
+<p>実際には、ひとつの会社が複数の型を組み合わせていることも多く、研修から入って仕組みづくりへ進む会社もあれば、研修だけに絞って質を高めている会社もあります。大切なのは、相手の会社が<strong>どの型を得意とし、どこから先は引き受けないのか</strong>を知ったうえで依頼することです。</p>
+<p>相談先そのものの種類（ITベンダー、コンサル会社、公的な支援窓口など）を整理したい場合は、<a href="2026-11-03-ai-donyu-sodansaki.html">AI導入の相談先の種類と選ぶときの確認点</a>もあわせてご覧ください。この記事では、その中でも「AI導入コンサル」と呼ばれる支援会社を比べるときの見方に絞ってお伝えします。</p>
+<h2 id="h2"><span class="h-num">02</span>研修型・助言型・仕組みづくり型の違いを表で比べる</h2>
+<p>3つの型は、得意なこと、依頼後に社内に残るもの、社内に求められる手間がそれぞれ違います。表にすると次のようになります。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>比べる点</th>
+<th>研修型</th>
+<th>助言型</th>
+<th>仕組みづくり型</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>主にしてくれること</td>
+<td>使い方・プロンプトの型を教える</td>
+<td>方針・ルール・始める業務を一緒に決める</td>
+<td>業務の流れに合わせてAIを組み込んだ仕組みを作る</td>
+</tr>
+<tr>
+<td>依頼後に残るもの</td>
+<td>社員の知識、研修資料</td>
+<td>計画書、社内ルール</td>
+<td>実際に動く仕組み、運用の手順</td>
+</tr>
+<tr>
+<td>向いている状態</td>
+<td>社員がAIをほとんど触ったことがない</td>
+<td>何から始めるか社内で決めきれない</td>
+<td>やりたい業務は決まっているが、形にできない</td>
+</tr>
+<tr>
+<td>社内に求められる手間</td>
+<td>研修後に使い続ける場を社内で作る</td>
+<td>計画を実行する担当者を立てる</td>
+<td>業務の聞き取りと試用に時間を割く</td>
+</tr>
+<tr>
+<td>物足りなさを感じやすい場面</td>
+<td>研修後に日々の業務が変わらない</td>
+<td>計画はできたが手を動かす人がいない</td>
+<td>社員の基本的な使い方が追いついていない</td>
+</tr>
+</tbody></table></div>
+<p>表の最後の行が示すとおり、どの型にも「物足りなく感じやすい場面」があります。これは型の欠点ではなく、<strong>型と困りごとがずれたときに起きること</strong>です。研修だけを頼んで業務が変わらなかったなら、困りごとは「使い方」ではなく「業務への組み込み」にあった可能性があります。逆に、仕組みを作ってもらったのに使われないなら、社員が日常的にAIを触る土台が足りなかったのかもしれません。</p>
+<h2 id="h3"><span class="h-num">03</span>自社に合う型は、今の困りごとから逆算する</h2>
+<p>自社に合う型を選ぶには、会社の評判を調べる前に、今の困りごとを言葉にするのが近道です。よくある困りごとと、合いやすい型の関係は次のとおりです。</p>
+<h3>「社員が使い方を分からない」なら研修型から</h3>
+<p>無料版を一部の人が触っているだけで、多くの社員はAIで何ができるのかを知らない状態なら、まずは研修で共通の土台を作るのが合っています。このとき、研修のあとに社員が実際の業務で使う機会をどう作るかまで、社内で決めておくと効果が残りやすくなります。</p>
+<h3>「何から始めるか決まらない」なら助言型から</h3>
+<p>情報は集めたが、どの業務から始めるか、何を禁止して何を許すかが決まらず、話が止まっている状態なら、方針とルールを一緒に整理してくれる助言型が合っています。社内に、計画を受け取って動かす担当者がいることが前提です。</p>
+<h3>「やりたいことは決まっているが形にできない」なら仕組みづくり型</h3>
+<p>「問い合わせの一次対応を楽にしたい」「社内の規程やマニュアルを探す時間を減らしたい」のように、変えたい業務がはっきりしているなら、仕組みづくりまで引き受ける会社が合っています。ツールを渡されるだけでは業務の流れに乗らないことが多いので、運用の手順まで一緒に作ってくれるかを確かめます。</p>
+<p>困りごとが複数あるときは、いちばん業務を止めているものから選びます。全部を一度に頼もうとすると、依頼の範囲がぼやけ、どれも中途半端に終わりやすくなります。</p>
+<h2 id="h4"><span class="h-num">04</span>初回の相談で確かめたい質問</h2>
+<p>型の見当がついたら、候補の会社と話してみます。初回の相談は、相手の説明を聞く場であると同時に、こちらが相手を見極める場です。次の質問を用意しておくと、会社ごとの違いがはっきりします。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-11-ai-donyu-consul-erabikata.png" alt="支援の始まりと終わり、最初の聞き取りと提案の形、社内で割く人と時間、作ったものを社内で直せるか、データや顧客情報の扱い、途中で範囲を変えられるか、終わったあとの引き継ぎという、初回相談で確かめたい7つの質問を縦に並べた図" width="1600" height="911" loading="lazy" decoding="async"><figcaption>具体的な手順や進め方で答えてくれるかどうかが、自社の業務に合わせて考えてくれる会社かを見分ける手がかりになります。</figcaption></figure>
+
+<ol>
+<li>支援はどこから始まり、どこで終わりますか（研修だけか、仕組みの運用まで見るのか）</li>
+<li>最初に何を聞き取り、どんな形で提案が出てきますか</li>
+<li>社内では、誰がどのくらいの時間を割く必要がありますか</li>
+<li>作ったもの（資料・プロンプト・仕組み）は、依頼後に社内で自由に直せますか</li>
+<li>社内のデータや顧客情報は、どこまで扱い、どう管理しますか</li>
+<li>依頼の途中で範囲を広げたり縮めたりできますか</li>
+<li>支援が終わったあと、社内だけで回すための引き継ぎはありますか</li>
+</ol>
+<p>これらの質問に、具体的な手順や進め方で答えてくれる会社は、自社の業務に合わせて考えてくれる可能性が高いといえます。反対に、どの質問にも同じ製品やサービスの説明が返ってくる場合は、こちらの困りごとよりも売りたいものが先に立っているかもしれません。</p>
+<p>もう一つ見ておきたいのは、相手がこちらの業務について質問してくるかどうかです。業務の流れや、今いちばん時間がかかっている作業を聞かれずに提案が始まるなら、その提案は自社向けに作られたものではない可能性があります。</p>
+<h2 id="h5"><span class="h-num">05</span>提案書と見積もりの読み方とチェックリスト</h2>
+<p>相談のあとに受け取る提案書と見積もりは、会社ごとに書き方が違い、そのままでは比べにくいものです。次のチェックリストに沿って読むと、抜けている点や確かめるべき点が見えてきます。</p>
+<ul>
+<li>何を解決するための提案かが、自社の言葉で書かれている</li>
+<li>支援の範囲（研修・助言・仕組みづくりのどこまでか）が明記されている</li>
+<li>社内で用意するもの、社内の担当者がすることが書かれている</li>
+<li>段階ごとに何ができあがるかが書かれている</li>
+<li>うまくいったかを何で判断するか（どの作業がどう変わるか）が書かれている</li>
+<li>データや顧客情報の扱いが書かれている</li>
+<li>作ったものの権利と、依頼後に社内で直せるかが書かれている</li>
+<li>月々かかる費用（使うAIサービスの利用料や保守など）と、一度だけの費用が分かれている</li>
+<li>範囲を変えたいときの相談方法が書かれている</li>
+</ul>
+<p>見積もりの金額だけを並べて比べると、範囲の狭い提案ほど安く見えます。金額を比べる前に、<strong>同じ範囲の仕事に対する金額かどうか</strong>をそろえて読むことが大切です。研修の見積もりと仕組みづくりの見積もりを並べても、比べたことにはなりません。</p>
+<p>チェックリストで「書かれていない」項目があっても、すぐに候補から外す必要はありません。質問して答えが返ってくるかどうかも、その会社との相性を測る材料になります。</p>
+<h2 id="h6"><span class="h-num">06</span>よくある失敗とその避け方</h2>
+<p>AI導入コンサル選びでつまずくパターンには、いくつか共通点があります。導入そのものの失敗パターンは<a href="2026-06-14-ai-donyu-shippai-kaihi.html">中小企業のAI導入が失敗する7つのパターンと回避策</a>で詳しくまとめていますが、ここでは支援会社を選ぶ段階で起きやすいものに絞ります。</p>
+<p><strong>失敗1: 研修を受けたことで導入が終わったと考える</strong>。研修は土台づくりで、業務が変わるのはその後です。研修を頼む場合も、研修後に誰がどの業務で使い始めるかを先に決めておきます。</p>
+<p><strong>失敗2: 有名なツールの名前で選ぶ</strong>。使うツールは手段にすぎません。特定のツールを入れることが目的になると、自社の業務に合わない形で使い始めてしまいます。困りごとから話を始めてくれる会社かどうかを見ます。</p>
+<p><strong>失敗3: 範囲を決めずに「全部お任せ」で頼む</strong>。範囲があいまいなまま始めると、期待していたことと納品物がずれます。最初は一つの業務に絞り、その結果を見て次を頼むほうが、社内の納得も得やすくなります。</p>
+<p><strong>失敗4: 社内の担当者を決めずに依頼する</strong>。どの型の支援でも、社内で受け止める人がいないと、話が前に進みません。窓口になる人と、業務を説明できる人を先に決めておきます。</p>
+<p><strong>失敗5: 依頼後に社内だけで回せない形で受け取る</strong>。支援が終わった途端に止まる仕組みは、結局使われなくなります。引き継ぎの資料や、社内で直せる形で受け取れるかを契約前に確かめます。</p>
+<h2 id="h7"><span class="h-num">07</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>AIの導入は、すべてを外に頼まなければ進まないものではありません。社内で進められる部分と、専門家に任せたほうが早い部分を分けて考えると、依頼の範囲も決めやすくなります。</p>
+<p>自分たちで進めやすいのは、次のような場合です。</p>
+<ul>
+<li>社員が日常の文章作成や調べものでAIを使い始めたい</li>
+<li>使い方のルールを、社内の数人で話し合って決められる</li>
+<li>業務の手順を変えずに、個人の作業を少し楽にしたい</li>
+</ul>
+<p>一方で、専門家に任せたほうが早いのは、次のような場合です。</p>
+<ul>
+<li>社内の資料や顧客の情報とつないで、AIに答えさせたい</li>
+<li>問い合わせや日報など、複数の人が関わる業務の流れを変えたい</li>
+<li>社内にAIや仕組みづくりに詳しい人がいない、または手が回らない</li>
+<li>個人情報や社外秘の情報をどこまで扱ってよいかの判断に不安がある</li>
+</ul>
+<p>迷ったときは、「使い方の土台とルールは社内で、業務への組み込みは相談する」という分け方もできます。業務の流れを一番よく知っているのは社内の人なので、どの作業に時間がかかっているかを書き出しておくだけでも、相談したときの話がずっと早く進みます。</p>
+<h2 id="h8"><span class="h-num">08</span>よくある質問</h2>
+<details class="faq"><summary>AI導入コンサルに相談する前に、社内で準備しておくことはありますか？</summary><div class="faq-a">完璧な準備は要りませんが、「いま時間がかかっている作業」と「AIで変えたいと思っている業務」を思いつく範囲で書き出しておくと、相談が具体的になります。誰が窓口になるかも決めておくと、その後のやりとりがスムーズです。</div></details>
+
+<details class="faq"><summary>研修型と仕組みづくり型、両方を頼むべきですか？</summary><div class="faq-a">必ずしも両方は要りません。社員がAIにほとんど触れていないなら研修から、やりたい業務がはっきりしているなら仕組みづくりから、と今の困りごとで決めます。仕組みを作る過程で、使う人向けの説明を一緒に用意してくれる会社もあるので、初回の相談で確かめてみてください。</div></details>
+
+<details class="faq"><summary>何をしたいのかが決まっていない段階で相談してもよいのでしょうか？</summary><div class="faq-a">相談して構いません。むしろ「何から始めればよいか分からない」という状態を一緒に整理してくれるかどうかは、支援会社を見極める良い機会になります。その場合は、困っていることや時間がかかっている作業を、そのまま伝えるだけで十分です。</div></details>
+
+<details class="faq"><summary>複数の会社に相談して比べてもよいですか？</summary><div class="faq-a">比べてかまいません。その際は、同じ困りごとと同じ範囲で相談し、提案書を同じチェックリストで読むと違いが見えやすくなります。金額だけでなく、こちらの業務についてどれだけ質問してくれたかも比べる材料になります。</div></details>
+
+<details class="faq"><summary>一部分だけを依頼することはできますか？</summary><div class="faq-a">支援会社によりますが、社内ルールづくりだけ、特定の業務の仕組みだけ、といった部分的な依頼を受けている会社もあります。最初から全部を頼むより、一つの業務で結果を確かめてから広げるほうが、社内の負担も小さく済みます。</div></details>
+
+<h2 id="h9"><span class="h-num">09</span>まとめ：困りごとの段階を見極め、その段階を引き受ける会社を選ぶ</h2>
+<p>AI導入コンサルを選ぶときは、知名度や料金だけで比べず、研修・助言・仕組みづくりのどこまでを引き受ける会社なのかを見ます。自社の困りごとが「使い方」なのか「何から始めるか」なのか「業務への組み込み」なのかを先に言葉にし、初回の相談で支援の範囲と社内の手間を確かめ、提案書は同じ範囲どうしで読み比べる。この順番で進めれば、依頼したのに何も変わらなかった、という結果を避けやすくなります。</p>
+<p>TENERAMENTEなら、最初に試す業務とツールの選定、利用ルールづくり、1部署での試行から社内への展開までを伴走し、使い方が固まった作業は社内資料を参照して答える仕組み（RAG）や業務の自動化まで同じチームで形にする<a href="lp-ai-donyu.html">AI導入支援</a>をご提供しています。ルールづくりだけといった一部分のご依頼もお受けしているので、自社に合う進め方を決めきれない段階からでも、無理なく始められます。初回のご相談（60分）は無料ですので、AI導入の進め方に迷っていましたら、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#AI導入</span><span>#AIコンサル</span><span>#支援会社の選び方</span><span>#中小企業</span><span>#生成AI</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI導入支援</span>
+    <p class="svc-card-title">AIの社内導入を、最初の1業務から</p>
+    <p class="svc-card-text">最初に試す1業務の選定、ツール選び、利用ルールづくり、1部署での試行、社内への展開まで伴走します。使い方が固まった作業は、RAG構築や業務アプリ化まで同じチームで進められます。初回相談は無料です。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=ai" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-donyu.html" class="btn btn--ghost btn--lg">AI導入支援を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-10-toiawase-jido-taio-ai.html">
+        <span class="cat">AI</span>
+        <h4>問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線</h4>
+      </a>
+      <a class="related-card" href="2026-12-07-chatgpt-kenshu-kigyo-susumekata.html">
+        <span class="cat">AI</span>
+        <h4>企業向けChatGPT研修の進め方｜受けて終わりにしない準備と研修後の動き</h4>
+      </a>
+      <a class="related-card" href="2026-12-05-ai-donyu-shien-nagare.html">
+        <span class="cat">AI</span>
+        <h4>AI導入支援とは｜依頼から社内に定着するまでの流れと頼む範囲</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

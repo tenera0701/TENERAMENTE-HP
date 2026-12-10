@@ -2082,6 +2082,25 @@
       "slug": "kanri-gaisha-yaritori-kanri",
       "doneAt": "2026-12-09",
       "coverTitle": "賃貸仲介の管理会社とのやりとり管理｜申込後の確認漏れを防ぐ記録の型"
+    },
+    {
+      "id": "m222",
+      "category": "集客・広告",
+      "keyword": "賃貸仲介 SNS 集客",
+      "sub": [
+        "不動産仲介 インスタ 集客",
+        "賃貸 SNS 反響 つなげ方"
+      ],
+      "title": "賃貸仲介のSNS集客｜投稿を反響と来店につなげる運用の型",
+      "intent": "Instagramなどで物件や店舗の発信を始めたが、投稿が反響や来店につながっているのか分からず、続け方に迷っている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "jisha-site-hankyo",
+        "portal-hankyo-fuyasu"
+      ],
+      "status": "done",
+      "slug": "chintai-sns-shukyaku",
+      "doneAt": "2026-12-10"
     }
   ]
 }
