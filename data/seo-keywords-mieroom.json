@@ -2102,6 +2102,25 @@
       "slug": "chintai-sns-shukyaku",
       "doneAt": "2026-12-10",
       "coverTitle": "賃貸仲介のSNS集客｜投稿を反響と来店につなげる運用の型"
+    },
+    {
+      "id": "m223",
+      "category": "業務効率化",
+      "keyword": "賃貸仲介 二重入力",
+      "sub": [
+        "不動産仲介 転記 なくす",
+        "賃貸仲介 Excel 書き写し"
+      ],
+      "title": "賃貸仲介の二重入力をなくす方法｜反響から入金まで同じ情報を書き写さない仕組み",
+      "intent": "反響・顧客台帳・申込・契約書・売上・入金で同じお客様の情報を何度も書き写しており、手間と転記ミスを減らしたい店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "chintai-gyomu-jikan-sakugen",
+        "chintai-keiyakusho-jusetsu-jitan"
+      ],
+      "status": "done",
+      "slug": "chintai-niju-nyuryoku-nakusu",
+      "doneAt": "2026-12-11"
     }
   ]
 }
