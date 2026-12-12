@@ -2015,7 +2015,9 @@
         "2026-09-04-hojin-ai-kenshu-erabikata",
         "2026-11-05-nagoya-gyomu-system-kaihatsu"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-13-nagoya-ai-kenshu-erabikata",
+      "doneAt": "2026-12-12"
     },
     {
       "id": "k030",

@@ -2122,6 +2122,25 @@
       "slug": "chintai-niju-nyuryoku-nakusu",
       "doneAt": "2026-12-11",
       "coverTitle": "賃貸仲介の二重入力をなくす方法｜反響から入金まで同じ情報を書き写さない仕組み"
+    },
+    {
+      "id": "m224",
+      "category": "DX",
+      "keyword": "賃貸仲介 システム 導入時期",
+      "sub": [
+        "繁忙期前 システム導入",
+        "不動産仲介 業務システム いつから"
+      ],
+      "title": "繁忙期前に業務システムを入れるか、春に回すか｜賃貸仲介の導入時期の決め方",
+      "intent": "繁忙期を前に、業務システムを今入れるか春まで待つかで迷っている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "moushikomi-system-ikou-timing",
+        "hanbouki-mae-junbi-checklist"
+      ],
+      "status": "done",
+      "slug": "hanbouki-mae-system-donyu-jiki",
+      "doneAt": "2026-12-12"
     }
   ]
 }
