@@ -2142,6 +2142,25 @@
       "slug": "hanbouki-mae-system-donyu-jiki",
       "doneAt": "2026-12-12",
       "coverTitle": "繁忙期前に業務システムを入れるか、春に回すか｜賃貸仲介の導入時期の決め方"
+    },
+    {
+      "id": "m225",
+      "category": "集客・広告",
+      "keyword": "反響管理システム 選び方",
+      "sub": [
+        "賃貸仲介 反響管理 システム",
+        "不動産 反響管理 ツール 比較"
+      ],
+      "title": "賃貸仲介の反響管理システムの選び方｜取り込み・担当・追客の確認点",
+      "intent": "反響の返信漏れや追客の止まりに困り、反響管理システムを探し始めた店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "hankyo-kanri-hoho",
+        "chintai-crm-erabikata"
+      ],
+      "status": "done",
+      "slug": "hankyo-kanri-system-erabikata",
+      "doneAt": "2026-12-13"
     }
   ]
 }

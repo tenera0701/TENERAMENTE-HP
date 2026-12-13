@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">生成AIの情報漏えい対策｜入力してよい情報の線引きと、会社で決めること — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="生成AIを社員に使わせたいけれど情報漏えいが心配、という会社に向けて、漏えいが起きる経路、入力してよい情報を見分ける3つの質問、業務別の線引き表、契約と設定の確認点、誤って入力したときの動き方までを整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="生成AIの情報漏えい対策｜入力してよい情報の線引きと、会社で決めること" />
+<meta property="og:description" data-meta="og:description" content="生成AIを社員に使わせたいけれど情報漏えいが心配、という会社に向けて、漏えいが起きる経路、入力してよい情報を見分ける3つの質問、業務別の線引き表、契約と設定の確認点、誤って入力したときの動き方までを整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-14-seisei-ai-joho-roei-taisaku.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-14-seisei-ai-joho-roei-taisaku.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-14-seisei-ai-joho-roei-taisaku.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="生成AIの情報漏えい対策｜入力してよい情報の線引きと、会社で決めること" />
+<meta name="twitter:description" data-meta="twitter:description" content="生成AIを社員に使わせたいけれど情報漏えいが心配、という会社に向けて、漏えいが起きる経路、入力してよい情報を見分ける3つの質問、業務別の線引き表、契約と設定の確認点、誤って入力したときの動き方までを整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-14-seisei-ai-joho-roei-taisaku.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-14-seisei-ai-joho-roei-taisaku";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"生成AIの情報漏えい対策｜入力してよい情報の線引きと、会社で決めること","description":"生成AIを社員に使わせたいけれど情報漏えいが心配、という会社に向けて、漏えいが起きる経路、入力してよい情報を見分ける3つの質問、業務別の線引き表、契約と設定の確認点、誤って入力したときの動き方までを整理しました。","datePublished":"2026-12-14","dateModified":"2026-12-14","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-14-seisei-ai-joho-roei-taisaku.html","image":"https://teneramente.jp/assets/img/covers/2026-12-14-seisei-ai-joho-roei-taisaku.png","articleSection":"AI","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"生成AI, 情報漏えい対策, ChatGPT, セキュリティ, AI導入"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"生成AIの情報漏えい対策｜入力してよい情報の線引きと、会社で決めること","item":"https://teneramente.jp/2026-12-14-seisei-ai-joho-roei-taisaku.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ChatGPTに入力した内容は、ほかの人の回答に出てしまいますか？","acceptedAnswer":{"@type":"Answer","text":"入力した内容が学習に使われるかどうかは、契約の種類と設定によって変わります。必ずほかの人に表示されるわけではありませんが、絶対に起きないとも言い切れません。契約中のプランの公式の説明を確かめたうえで、見られて困る情報は入れない、という線引きを続けるのが確実です。"}},{"@type":"Question","name":"無料版の利用は、禁止したほうがよいですか？","acceptedAnswer":{"@type":"Answer","text":"業務での利用は、会社が管理できるアカウントにまとめるのが基本です。すぐに契約できない場合は、公開済みの情報だけを扱う作業に限るなど、入力してよい範囲を狭くして認める方法もあります。理由を添えて伝えると、社員の納得も得やすくなります。"}},{"@type":"Question","name":"お客様の名前を伏せれば、相談内容を入力しても大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"名前を伏せても、地域や出来事の組み合わせで誰のことか分かる場合があります。特定につながる部分をまとめて外し、読み直しても誰か分からない状態にしてから使ってください。秘密保持の約束がある相手の内容は、伏せたとしても入れない側に置くのが安全です。"}},{"@type":"Question","name":"社員がすでに個人で使っているようです。どうすればよいですか？","acceptedAnswer":{"@type":"Answer","text":"責める前に、何の作業に使っているかを聞き取ってください。実際に役立っている使い道が分かれば、会社が用意するツールと線引きを決める材料になります。そのうえで、個人の契約から会社のアカウントへ移す日を決めて案内します。"}},{"@type":"Question","name":"対策が整うまで、AIの利用は止めておくべきですか？","acceptedAnswer":{"@type":"Answer","text":"全部が整うのを待つ必要はありません。公開してよい情報だけを扱う作業を1つ選び、少人数で始めれば、危険を抑えながら試せます。そこで出た質問を線引きの表に書き足し、扱う情報の範囲を少しずつ広げてください。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">AI</span></div>
+  <span class="post-cat" data-post="category">AI</span>
+  <h1 class="post-title" data-post="title">生成AIの情報漏えい対策｜入力してよい情報の線引きと、会社で決めること</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 14, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-14-seisei-ai-joho-roei-taisaku.webp" alt="生成AIの情報漏えい対策｜入力してよい情報の線引きと、会社で決めること" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>生成AIの情報漏えいは、どこから起きるのか</a><a href="#h2"><span class="n">02</span>入力してよい情報は、3つの質問で見分ける</a><a href="#h3"><span class="n">03</span>業務別の線引き：迷いやすい場面の判断例</a><a href="#h4"><span class="n">04</span>名前を伏せて使うときの手順と、伏せきれない情報</a><a href="#h5"><span class="n">05</span>ツールの契約と設定で確かめること</a><a href="#h6"><span class="n">06</span>誤って入力してしまったときの動き方</a><a href="#h7"><span class="n">07</span>情報漏えい対策のチェックリストと、よくある失敗</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：線引きを業務の言葉で示せば、安心して使い始められる</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">社員に生成AIを使ってほしい。けれども、お客様の情報や社内の資料が外に漏れないかが心配で、許可を出せずにいる。そうした会社は少なくありません。先に結論をお伝えすると、<strong>生成AIの情報漏えい対策は、入力してよい情報の線引き・使うツールと設定・間違えたときの動き方の3つ</strong>を決めるところから始まります。この記事では、業務ごとに迷いやすい場面を挙げながら、その決め方を順に整理します。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>全面禁止にしても、個人のスマートフォンで使われれば会社からは見えません。<strong>会社が認めたツールを用意し、入力してよい情報を業務の例で示し、間違えたらすぐ言える窓口を置く</strong>。この順番で整えると、使いながら守れる状態に近づきます。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>生成AIの情報漏えいは、どこから起きるのか</h2>
+<p>「AIに入れた情報が漏れる」と一言でいっても、経路はいくつかに分かれます。経路ごとに打つ手が違うため、まず分けて考えることが対策の出発点になります。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>経路</th>
+<th>起きること</th>
+<th>主な対策</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>入力した内容の扱い</td>
+<td>サービス側に保存され、条件によっては改善や学習に使われる</td>
+<td>契約と設定を確かめる、入れない情報を決める</td>
+</tr>
+<tr>
+<td>アカウントの管理</td>
+<td>パスワードの使い回しや共有で、過去のやりとりを他人に見られる</td>
+<td>1人1アカウント、二段階認証、退職時の停止</td>
+</tr>
+<tr>
+<td>共有機能の誤操作</td>
+<td>会話の共有リンクを、社外の人も開ける形で渡してしまう</td>
+<td>共有リンクを使う場面を決める</td>
+</tr>
+<tr>
+<td>外部サービスとの連携</td>
+<td>メールや保存場所をつなぎ、必要以上の範囲を読ませてしまう</td>
+<td>つなぐ前に、担当者が範囲を確かめる</td>
+</tr>
+<tr>
+<td>出てきた文章の転用</td>
+<td>社内向けの内容が混ざったまま、社外へ送ってしまう</td>
+<td>送る前に人が読む</td>
+</tr>
+</tbody></table></div>
+<p>心配されやすいのは1つ目ですが、<strong>アカウントの管理や共有の誤操作は、AIに限らず昔からある漏れ方</strong>です。ここは今日から手を付けられます。</p>
+<p>もう1つ見落としやすいのが、会社が把握していない利用です。決まりが無いと、社員は個人の契約で使い始めます。誰が何を入れたか分からない状態が、いちばん手を打ちにくい状態です。</p>
+<h2 id="h2"><span class="h-num">02</span>入力してよい情報は、3つの質問で見分ける</h2>
+<p>「機密情報は入力禁止」とだけ書いても、現場では判断できません。目の前の資料が機密にあたるかどうかで迷うからです。入力する前に、次の3つを順番に自分へ聞いてもらう形にすると、迷いが減ります。</p>
+<ol>
+<li><strong>特定の人や会社が分かる内容が入っていないか</strong>：氏名、連絡先、顔写真、取引先の社名、社員の評価など</li>
+<li><strong>社外に出さない約束をしている内容ではないか</strong>：秘密保持契約の対象、取引先から預かった資料、発表前の情報など</li>
+<li><strong>そのまま社外の人に見られたら困らないか</strong>：原価、仕入れの条件、未公開の計画、パスワードなど</li>
+</ol>
+<p>3つとも問題がなければ、そのまま入力できます。1つ目だけに当てはまるなら、名前や連絡先を伏せれば使える場合があります。2つ目に当てはまるものは、伏せても約束に触れるおそれがあるため、入れない側に置くのが安全です。3つ目は、困る部分を外しても作業の目的が果たせるかどうかで判断します。</p>
+<p>ポイントは、<strong>迷ったら入れずに窓口へ聞く</strong>という逃げ道を最初から用意しておくことです。無理な自己判断が減ります。</p>
+<p>個人情報については、社内の決まりだけでなく法律上の扱いも関わります。生成AIへの入力に関しては個人情報保護委員会も注意喚起を公表していますので、お客様の情報を扱う会社は、一度目を通しておくことをおすすめします。</p>
+<h2 id="h3"><span class="h-num">03</span>業務別の線引き：迷いやすい場面の判断例</h2>
+<p>3つの質問を実際の業務に当てはめると、次のようになります。自社の業務に置き換えるときのたたき台として使ってください。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>やりたいこと</th>
+<th>判断の目安</th>
+<th>使うときの工夫</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>公開済みの自社サイトの文章を直す</td>
+<td>そのまま使える</td>
+<td>とくに不要</td>
+</tr>
+<tr>
+<td>お詫びメールの下書き</td>
+<td>伏せれば使える</td>
+<td>氏名と案件名を外し、状況だけを書く</td>
+</tr>
+<tr>
+<td>打ち合わせの議事録の要約</td>
+<td>内容による</td>
+<td>社名と参加者名を記号に変える。契約の話が中心なら入れない</td>
+</tr>
+<tr>
+<td>見積書の説明文を整える</td>
+<td>伏せれば使える</td>
+<td>金額と取引先名を外し、項目の説明だけを渡す</td>
+</tr>
+<tr>
+<td>取引先から受け取った資料の要約</td>
+<td>原則として入れない</td>
+<td>契約の条件を確かめ、必要なら相手の了承を得る</td>
+</tr>
+<tr>
+<td>履歴書や面接の記録の整理</td>
+<td>入れない</td>
+<td>評価の観点づくりなど、個人が出ない作業に使う</td>
+</tr>
+<tr>
+<td>売上データの分析</td>
+<td>内容による</td>
+<td>顧客名を外した集計表にする。未公開の数字は扱いを決めてから</td>
+</tr>
+<tr>
+<td>プログラムのエラーの相談</td>
+<td>伏せれば使える</td>
+<td>接続先やパスワード、鍵になる文字列を必ず消す</td>
+</tr>
+</tbody></table></div>
+<p>この表で大切なのは、<strong>「使えない」で終わらせず、どう変えれば使えるかまで書く</strong>ことです。できることが示されていると、社員は隠れて使う必要がなくなります。</p>
+<p>表は、最初から全業務を埋めようとすると止まります。社員からよく質問が出る作業を選んで書き、質問が来るたびに1行ずつ足していくほうが、実態に合った表に育ちます。全体のルールを1枚にまとめる方法は<a href="2026-09-06-seisei-ai-shanai-rule-template.html">生成AIの社内ルールをテンプレートで作る記事</a>で紹介しています。</p>
+<h2 id="h4"><span class="h-num">04</span>名前を伏せて使うときの手順と、伏せきれない情報</h2>
+<p>「伏せれば使える」と決めても、伏せ方が人によって違うと漏れが出ます。手順をそろえておきましょう。</p>
+<ol>
+<li>元の資料を直接貼らず、必要な部分だけを別のメモに写す</li>
+<li>人名・社名・地名・商品名を「A様」などの記号に置き換える</li>
+<li>電話番号、メールアドレス、住所、契約番号を消す</li>
+<li>金額や日付が本当に必要かを考え、不要なら消す</li>
+<li>置き換えたメモを読み直してから入力する</li>
+<li>出てきた文章に、手元で正しい名前を戻す</li>
+</ol>
+<p>気を付けたいのは、<strong>名前を消しても、組み合わせで誰のことか分かる場合がある</strong>ことです。「〇〇駅前の唯一の歯科医院」「先月の事故の件」のような書き方は、名前がなくても特定できてしまいます。狭い地域や業界の話ほど注意が必要です。</p>
+<p>また、ファイルをそのまま読み込ませる使い方では、目に見えない情報にも気を配ります。表計算ファイルの隠れたシート、文書の変更履歴やコメント、写真の撮影場所などです。使う部分だけを文字で写すほうが確実です。</p>
+<h2 id="h5"><span class="h-num">05</span>ツールの契約と設定で確かめること</h2>
+<p>同じサービスでも、個人向けの契約と法人向けの契約では、入力した内容の扱いや管理の機能が違うことがあります。「有料だから安全」「有名だから安心」と考えず、契約しているプランの利用規約と公式の説明で、次の点を確かめてください。</p>
+<ul>
+<li>入力した内容が、サービスの改善や学習に使われるかどうか</li>
+<li>学習に使わない設定がある場合、会社側でまとめて設定できるか、社員が1人ずつ設定するのか</li>
+<li>会話の履歴が、どのくらいの期間残るのか。削除したあとの扱いはどうなるか</li>
+<li>管理者が、利用者の追加や停止をできるか</li>
+<li>二段階認証や、会社のアカウントでのログインに対応しているか</li>
+<li>会話の共有リンクや外部サービスとの連携を、管理者が制限できるか</li>
+</ul>
+<p>提供元の条件は変わることがあります。<strong>確かめた日付と、確かめたページを記録しておく</strong>と、次に見直すときに何が変わったかが分かります。</p>
+<div class="callout warn">
+  <span class="ico">!</span>
+  <div>
+    <h4>学習に使われない設定でも、何を入れてもよいわけではありません</h4>
+    <p>学習に使われないことと、サービス側に一切保存されないことは別の話です。取引先との約束や法律上の扱いも、設定では変わりません。設定を済ませたあとも、入れない情報の線引きは残してください。</p>
+  </div>
+</div>
+
+<p>翻訳や会議の文字起こしなど、AIと意識せずに使っているサービスも同じ基準で見直します。</p>
+<h2 id="h6"><span class="h-num">06</span>誤って入力してしまったときの動き方</h2>
+<p>どれだけ決まりを整えても、間違いは起きます。被害を小さくできるかどうかは、起きたあとの早さで決まります。次の流れを、ルールと同じ紙に書いておいてください。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-14-seisei-ai-joho-roei-taisaku.png" alt="手を止めてすぐ窓口に伝える、いつ・どのツールに・何を入れたかを記録する、共有リンクの無効化やパスワードの変更で広がりを止める、会話の履歴を削除する、連絡が必要かを責任者が判断するという、誤って入力したときの5つの手順を横に並べた図" width="1600" height="507" loading="lazy" decoding="async"><figcaption>削除より先に記録を残すと、何を入れたのかを後から確かめられます。</figcaption></figure>
+
+<ol>
+<li><strong>手を止めて、すぐ窓口に伝える</strong>：本人が消して終わりにしない</li>
+<li><strong>記録を残す</strong>：いつ、どのツールに、何を入れたか。画面を保存しておく</li>
+<li><strong>広がりを止める</strong>：共有リンクを無効にし、パスワードや鍵を入れた場合はすぐ変更する</li>
+<li><strong>消せるものを消す</strong>：会話の履歴を削除し、必要なら提供元の窓口に問い合わせる</li>
+<li><strong>連絡が必要かを判断する</strong>：個人情報や取引先の資料なら、責任者が専門家にも確かめて決める</li>
+</ol>
+<p>大切なのは、削除より先に記録を残すことです。慌てて消すと、何を入れたのかが後から確かめられず、お客様や取引先への説明ができなくなります。</p>
+<p>そして、<strong>正直に言った人を責めない</strong>と最初に決めておくことが、この流れを動かす条件になります。叱られると分かっていれば、報告は遅れます。個人情報の漏えいにあたる場合は、法律で報告や本人への通知が求められることもあるため、判断を現場の担当者だけに任せないようにしてください。</p>
+<h2 id="h7"><span class="h-num">07</span>情報漏えい対策のチェックリストと、よくある失敗</h2>
+<p>使い始める前に、次の項目がそろっているかを確かめます。</p>
+<ul>
+<li>会社として使ってよいツールと、契約の種類を一覧にした</li>
+<li>入力した内容の扱いを公式の説明で確かめ、日付を残した</li>
+<li>入力してよい情報を、自社の業務の例で示した</li>
+<li>アカウントを1人ずつ分け、二段階認証を有効にした</li>
+<li>退職や異動のときに、誰がアカウントを止めるかを決めた</li>
+<li>迷ったときの相談先と、間違えたときの連絡先を書いた</li>
+<li>線引きを見直す日を、予定に入れた</li>
+</ul>
+<p>そのうえで、次の3つの失敗に注意してください。</p>
+<h3>禁止だけを伝えて終わる</h3>
+<p>禁止の通達だけでは、便利さを知っている社員の利用は止まりません。会社が認めた使い道を1つでも示すと、利用が会社の目の届く場所に移ります。</p>
+<h3>法人向けの契約をして安心してしまう</h3>
+<p>契約はアカウントや設定の土台を整えるもので、何を入れてよいかまでは決めてくれません。契約と線引きは、必ずセットで用意します。</p>
+<h3>一度配った決まりを更新しない</h3>
+<p>新しい機能や連携が増えると、決めたときには無かった使い方が出てきます。質問が来た内容を線引きの表に足していけば、見直しの負担は小さく済みます。導入全体でつまずきやすい点は<a href="2026-06-14-ai-donyu-shippai-kaihi.html">中小企業のAI導入が失敗するパターン</a>にまとめています。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>情報漏えい対策は、社内だけで進められる部分も多くあります。次のような場合は、自社で始めて問題ありません。</p>
+<ul>
+<li>使い道が、公開してよい文章の下書きや調べものに限られている</li>
+<li>使う人が少なく、入力する内容を互いに確かめられる</li>
+<li>社内にツールの管理画面を触れる人がいて、設定を確かめられる</li>
+<li>情報の扱いを決める責任者が決まっている</li>
+</ul>
+<p>一方で、次の状態に当てはまるなら、専門家に相談したほうが早く安全に進みます。</p>
+<ul>
+<li>お客様の個人情報や、取引先から預かった資料を扱う業務で使いたい</li>
+<li>社内の規程やマニュアルをAIに読ませ、質問に答えさせたい</li>
+<li>部署ごとに別のツールを使い始めていて、全体が見えない</li>
+<li>利用規約や設定を読んでも、自社の使い方に当てはまるか判断できない</li>
+<li>決まりは作ったが、現場で守られているか分からない</li>
+</ul>
+<p>相談先も、内容によって分かれます。契約書の解釈や漏えい時の法的な対応は弁護士などの専門家、ツールの選定や設定、業務に合わせた決まりづくりはAIの導入に詳しい会社、という分け方が目安です。<strong>どちらに聞く話なのかを分けてから相談する</strong>と、話が早く進みます。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>ChatGPTに入力した内容は、ほかの人の回答に出てしまいますか？</summary><div class="faq-a">入力した内容が学習に使われるかどうかは、契約の種類と設定によって変わります。必ずほかの人に表示されるわけではありませんが、絶対に起きないとも言い切れません。契約中のプランの公式の説明を確かめたうえで、見られて困る情報は入れない、という線引きを続けるのが確実です。</div></details>
+
+<details class="faq"><summary>無料版の利用は、禁止したほうがよいですか？</summary><div class="faq-a">業務での利用は、会社が管理できるアカウントにまとめるのが基本です。すぐに契約できない場合は、公開済みの情報だけを扱う作業に限るなど、入力してよい範囲を狭くして認める方法もあります。理由を添えて伝えると、社員の納得も得やすくなります。</div></details>
+
+<details class="faq"><summary>お客様の名前を伏せれば、相談内容を入力しても大丈夫ですか？</summary><div class="faq-a">名前を伏せても、地域や出来事の組み合わせで誰のことか分かる場合があります。特定につながる部分をまとめて外し、読み直しても誰か分からない状態にしてから使ってください。秘密保持の約束がある相手の内容は、伏せたとしても入れない側に置くのが安全です。</div></details>
+
+<details class="faq"><summary>社員がすでに個人で使っているようです。どうすればよいですか？</summary><div class="faq-a">責める前に、何の作業に使っているかを聞き取ってください。実際に役立っている使い道が分かれば、会社が用意するツールと線引きを決める材料になります。そのうえで、個人の契約から会社のアカウントへ移す日を決めて案内します。</div></details>
+
+<details class="faq"><summary>対策が整うまで、AIの利用は止めておくべきですか？</summary><div class="faq-a">全部が整うのを待つ必要はありません。公開してよい情報だけを扱う作業を1つ選び、少人数で始めれば、危険を抑えながら試せます。そこで出た質問を線引きの表に書き足し、扱う情報の範囲を少しずつ広げてください。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：線引きを業務の言葉で示せば、安心して使い始められる</h2>
+<p>生成AIの情報漏えい対策は、怖いから止めるか、便利だから任せるかの二択ではありません。会社が認めたツールと設定を決め、入力してよい情報を業務の例で示し、間違えたときにすぐ言える流れを用意する。この3つがそろえば、社員は迷わず使えて、会社も何が起きているかを把握できます。まずは今日、社内でAIに任せたい作業を1つ選び、3つの質問に当てはめてみてください。</p>
+<p>TENERAMENTEなら、最初に試す1業務を一緒に選ぶところから始め、扱う情報の重さと使う人数に合わせたツールの選定、入力してよい情報としてはいけない情報を分けた利用ルールづくり、1部署での試行までを続けて支援します。「これは入れてよいのか」と社員が手を止めたり、担当者が毎回答えたりする負担が減り、安心して使える範囲を少しずつ広げていけます。ルールづくりだけのご依頼もお受けしており、進め方は<a href="lp-ai-donyu.html">AI導入支援のページ</a>にまとめています。どこまで使わせてよいか決めかねている段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#生成AI</span><span>#情報漏えい対策</span><span>#ChatGPT</span><span>#セキュリティ</span><span>#AI導入</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI導入支援</span>
+    <p class="svc-card-title">AIの社内導入を、最初の1業務から</p>
+    <p class="svc-card-text">最初に試す1業務の選定、ツール選び、利用ルールづくり、1部署での試行、社内への展開まで伴走します。使い方が固まった作業は、RAG構築や業務アプリ化まで同じチームで進められます。初回相談は無料です。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=ai" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-donyu.html" class="btn btn--ghost btn--lg">AI導入支援を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-13-nagoya-ai-kenshu-erabikata.html">
+        <span class="cat">AI</span>
+        <h4>名古屋でAI研修を頼むときの選び方｜研修会社と開発会社の向き不向き</h4>
+      </a>
+      <a class="related-card" href="2026-12-11-ai-donyu-consul-erabikata.html">
+        <span class="cat">AI</span>
+        <h4>AI導入コンサルの選び方｜研修型と仕組みづくり型の違いと確認点</h4>
+      </a>
+      <a class="related-card" href="2026-12-10-toiawase-jido-taio-ai.html">
+        <span class="cat">AI</span>
+        <h4>問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>
