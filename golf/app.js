@@ -94,21 +94,42 @@
       (it.note ? '<span class="pr-desc">' + esc(it.note) + '</span>' : '') +
       '<span class="pr-go">' + esc(it.button || '詳しく見る') + NEW_TAB + '</span>') + '</li>';
   }
+  function pixel(u) { return isUrl(u) ? '<img class="pr-px" src="' + esc(u) + '" width="1" height="1" alt="">' : ''; }
+  function priceLine() { return AFF.checked ? '<p class="pr-date">値段は' + esc(AFF.checked) + 'に見たもの。変わることがあります。</p>' : ''; }
   function gearCard(k) {
     var it = AFF.items[k];
     return '<li>' + prLink(k, 'pr-gear',
       (isUrl(it.img) ? '<span class="pr-photo"><img src="' + esc(it.img) + '" alt="" width="240" height="240" loading="lazy" decoding="async" onerror="this.parentNode.hidden=true"></span>' : '') +
       '<span class="pr-body"><span class="pr-name">' + esc(it.name) + '</span>' +
+      (it.price ? '<span class="pr-price">' + esc(it.price) + '</span>' : '') +
       (it.note ? '<span class="pr-desc">' + esc(it.note) + '</span>' : '') +
       '<span class="pr-go">' + esc(it.button || '詳しく見る') + NEW_TAB + '</span></span>') + '</li>';
   }
+  /* 横長の画像の広告（文のカードのすぐ下に置く） */
+  function bannerOf(k) {
+    var it = AFF.items[k], b = it.banner;
+    if (!b || !isUrl(b.url) || !isUrl(b.img)) return pixel(it.pixel);
+    return '<a class="pr-banner" href="' + esc(b.url) + '" rel="sponsored nofollow noopener" target="_blank">' +
+      '<img src="' + esc(b.img) + '" alt="' + esc(b.alt) + '" width="' + b.w + '" height="' + b.h + '">' + NEW_TAB + '</a>' + pixel(it.pixel) + pixel(b.pixel);
+  }
+  /* 一番上に出す物（affiliates.js の pickup） */
+  function pickKeys() { return (AFF.pickup || []).filter(affActive); }
+  function pickBlock() {
+    var keys = pickKeys();
+    if (!keys.length) return '';
+    return '<section class="pr-box pr-pick" aria-labelledby="pr-p"><h3 class="h3" id="pr-p"><span class="pr-badge">PR</span>まず見てほしい、この2つ</h3><ul class="pr-list">' +
+      keys.map(function (k) {
+        return AFF.items[k].kind === 'gear' ? gearCard(k) : lessonCard(k).replace(/<\/li>$/, bannerOf(k) + '</li>');
+      }).join('') + '</ul>' + priceLine() + '</section>';
+  }
   function prBlock(pr) {
-    var lessons = (AFF.lessonOrder || []).filter(affActive);
-    var gear = ((pr && pr.gear) || []).filter(affActive).slice(0, 4);
-    if (!lessons.length && !gear.length) return '';
+    var pick = pickKeys();
+    var rest = function (k) { return affActive(k) && pick.indexOf(k) === -1; };
+    var lessons = (AFF.lessonOrder || []).filter(rest);
+    var gear = ((pr && pr.gear) || []).filter(rest).slice(0, 4);
     /* 「無料」は、無料で体験できる物が1つでも出ているときだけ書く */
     var free = lessons.some(function (k) { return AFF.items[k].free; });
-    var h = '';
+    var h = pickBlock();
     if (lessons.length) {
       h += '<section class="pr-box" aria-labelledby="pr-h">' +
         '<h3 class="h3" id="pr-h"><span class="pr-badge">PR</span>' +
@@ -758,6 +779,7 @@
     var h = '<section class="screen">';
     h += '<h1 class="h1" tabindex="-1">ゴルフの<span class="accent">悩み診断</span></h1>';
     h += '<p class="lead">100切りをめざす人の、原因さがし。<span class="nb">登録なし・無料。</span></p>';
+    h += pickBlock();
     h += coach('悩みを1つ選んでください。5問・約1分で、原因の型と今日やる練習が分かります。');
     var last = local.get(KEY_LAST, null), lw = last && D.worries[last.w], lt = lw && lw.types[last.t];
     if (lt) {
