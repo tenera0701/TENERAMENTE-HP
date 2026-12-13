@@ -33,6 +33,8 @@
   var KEY_CHECKS = 'aigc_checks_v1';
   var KEY_MAP = 'aigc_map_v1';
   var KEY_ANS = 'aigc_answers_v1';
+  var KEY_TEST = 'aigc_test_v1';
+  var KEY_LAST = 'aigc_last_v1';
 
   function announce(t) {
     announceEl.textContent = '';
@@ -80,25 +82,46 @@
     }
     return u;
   }
+  function prLink(k, cls, inner) {
+    return '<a class="' + cls + '" href="' + esc(affUrl(k)) + '" rel="sponsored nofollow noopener" target="_blank">' + inner + '</a>';
+  }
+  var NEW_TAB = '<span class="sr-only">（新しいタブで開きます）</span>';
+  function lessonCard(k) {
+    var it = AFF.items[k];
+    return '<li>' + prLink(k, 'pr-lesson',
+      (it.free ? '<span class="pr-tag pr-tag-free">無料</span>' : (it.price ? '<span class="pr-tag">' + esc(it.price) + '</span>' : '')) +
+      '<span class="pr-name">' + esc(it.name) + '</span>' +
+      (it.note ? '<span class="pr-desc">' + esc(it.note) + '</span>' : '') +
+      '<span class="pr-go">' + esc(it.button || '詳しく見る') + NEW_TAB + '</span>') + '</li>';
+  }
+  function gearCard(k) {
+    var it = AFF.items[k];
+    return '<li>' + prLink(k, 'pr-gear',
+      (isUrl(it.img) ? '<span class="pr-photo"><img src="' + esc(it.img) + '" alt="" width="240" height="240" loading="lazy" decoding="async" onerror="this.parentNode.hidden=true"></span>' : '') +
+      '<span class="pr-body"><span class="pr-name">' + esc(it.name) + '</span>' +
+      (it.note ? '<span class="pr-desc">' + esc(it.note) + '</span>' : '') +
+      '<span class="pr-go">' + esc(it.button || '詳しく見る') + NEW_TAB + '</span></span>') + '</li>';
+  }
   function prBlock(pr) {
-    if (!pr) return '';
-    var lesson = (pr.lesson || []).filter(affActive)[0];
-    var gear = (pr.gear || []).filter(affActive).slice(0, 2);
-    var keys = (lesson ? [lesson] : []).concat(gear);
-    if (!keys.length) return '';
-    return '<section class="pr-box" aria-labelledby="pr-h">' +
-      '<h3 class="h3" id="pr-h"><span class="pr-badge">PR</span>改善の方法</h3>' +
-      keys.map(function (k) {
-        var it = AFF.items[k];
-        return '<div class="pr-item">' +
-          '<p class="pr-kind">' + (it.kind === 'lesson' ? 'レッスン' : '道具・サービス') + '</p>' +
-          '<p class="pr-name">' + esc(it.name) + '</p>' +
-          (it.note ? '<p class="pr-desc">' + esc(it.note) + '</p>' : '') +
-          '<a class="btn btn-pr" href="' + esc(affUrl(k)) + '" rel="sponsored nofollow noopener" target="_blank">' +
-          esc(it.button || '詳しく見る') + '<span class="sr-only">（新しいタブで開きます）</span></a>' +
-          '</div>';
-      }).join('') +
-      '</section>';
+    var lessons = (AFF.lessonOrder || []).filter(affActive);
+    var gear = ((pr && pr.gear) || []).filter(affActive).slice(0, 4);
+    if (!lessons.length && !gear.length) return '';
+    /* 「無料」は、無料で体験できる物が1つでも出ているときだけ書く */
+    var free = lessons.some(function (k) { return AFF.items[k].free; });
+    var h = '';
+    if (lessons.length) {
+      h += '<section class="pr-box" aria-labelledby="pr-h">' +
+        '<h3 class="h3" id="pr-h"><span class="pr-badge">PR</span>' +
+        (free ? '<span class="nb">無料の体験レッスンで、</span><span class="nb">アドバイスをもらおう</span>' : '<span class="nb">プロに見てもらって、</span><span class="nb">アドバイスをもらおう</span>') + '</h3>' +
+        '<p class="pr-note">自分のくせは、自分では見えにくい。1回見てもらうと、直す所がはっきりします。</p>' +
+        '<ul class="pr-list">' + lessons.map(lessonCard).join('') + '</ul></section>';
+    }
+    if (gear.length) {
+      h += '<section class="pr-box" aria-labelledby="pr-g">' +
+        '<h3 class="h3" id="pr-g"><span class="pr-badge">PR</span>悩みに合う練習グッズ</h3>' +
+        '<ul class="pr-list">' + gear.map(gearCard).join('') + '</ul></section>';
+    }
+    return h;
   }
 
   /* ------------------------------------------------------------ 関連リール */
@@ -552,6 +575,59 @@
       s += chip(14, 60, 'つかまるヘッド', 'good', 'start', 13);
       s += chip(14, 90, '曲がりが減ることも', 'dark', 'start', 11);
       return svg(s, '上から見た図。フェースが開いたままだとスライスするが、つかまりやすいヘッドは曲がりが減ることがある（イメージ）。');
+    },
+    short100: function () {
+      var s = bgSide(150);
+      s += '<ellipse cx="262" cy="150" rx="50" ry="7" fill="#7CCB6B"/>';
+      s += '<line x1="266" y1="150" x2="266" y2="92" stroke="#fff" stroke-width="3"/><path d="M266 92 l24 8 l-24 8z" fill="' + C.orange + '"/>';
+      s += '<path d="M28 146 Q150 -10 262 146" fill="none" stroke="' + C.good + '" stroke-width="3.5" stroke-dasharray="6 6"/>';
+      s += '<path d="M28 146 Q110 12 184 144" fill="none" stroke="' + C.yellow + '" stroke-width="4.5" stroke-linecap="round"/>';
+      s += ball(28, 144, 6) + ball(184, 144, 6);
+      s += chip(184, 158, '× 手前に落ちる', 'yellow', 'middle', 12);
+      s += chip(12, 12, '◯ 1つ長いクラブで、楽に振る', 'good', 'start', 12);
+      s += txt(266, 178, 'グリーン', 11, C.cream, 'middle');
+      return svg(s, '横から見た図。いつものクラブだとグリーンの手前に落ち、1つ長いクラブで楽に振るとグリーンに届く（イメージ）。');
+    },
+    sandline: function () {
+      var s = '<rect width="320" height="200" fill="' + C.bg + '"/>';
+      s += '<path d="M0 108 H320 V200 H0Z" fill="' + C.sand + '"/><path d="M0 108 H320" stroke="#CDB67C" stroke-width="3"/>';
+      s += '<path d="M60 36 Q112 128 168 128 Q226 126 278 50" fill="none" stroke="' + C.good + '" stroke-width="4" stroke-linecap="round"/>' + arrowHead(278, 50, -0.95, C.good, 12);
+      s += '<path d="M18 60 Q50 150 104 146" fill="none" stroke="' + C.orange + '" stroke-width="3.5" stroke-dasharray="6 5"/>';
+      s += ball(188, 101, 8);
+      [[206, 92], [214, 80], [224, 92], [232, 74], [242, 88]].forEach(function (d) { s += '<circle cx="' + d[0] + '" cy="' + d[1] + '" r="2.6" fill="' + C.sand + '"/>'; });
+      s += '<path d="M146 140 V150 H188 V140" fill="none" stroke="' + C.ink + '" stroke-width="2"/>';
+      s += chip(167, 154, ' 5〜10cm手前 ', 'good', 'middle', 12);
+      s += chip(12, 166, '× 手前すぎ', 'yellow', 'start', 12);
+      s += chip(12, 12, '砂ごと、前へ飛ばす', 'dark', 'start', 12);
+      return svg(s, 'バンカーの断面の図。球の5〜10cm手前の砂にクラブを入れ、砂ごと前へ飛ばして最後まで振る。手前すぎると砂だけ飛ぶ。');
+    },
+    sandout: function () {
+      var s = '<rect width="320" height="200" fill="' + C.rough + '"/>';
+      s += '<ellipse cx="160" cy="34" rx="84" ry="26" fill="#7CCB6B"/><line x1="160" y1="36" x2="160" y2="8" stroke="#fff" stroke-width="3"/><path d="M160 8 l20 7 l-20 7z" fill="' + C.orange + '"/>';
+      s += '<path d="M92 112 Q96 76 160 78 Q226 76 230 112 Q226 146 160 146 Q94 146 92 112Z" fill="' + C.sand + '" stroke="#CDB67C" stroke-width="3"/>';
+      s += '<path d="M98 92 Q160 58 222 92" fill="none" stroke="' + C.soil + '" stroke-width="8" stroke-linecap="round"/>';
+      s += '<line x1="160" y1="40" x2="160" y2="184" stroke="' + C.cream + '" stroke-width="2" stroke-dasharray="5 5" opacity=".8"/>';
+      s += '<line x1="170" y1="114" x2="248" y2="122" stroke="' + C.good + '" stroke-width="4"/>' + arrowHead(254, 122, 0.1, C.good, 12);
+      s += ball(160, 112, 7) + ball(160, 176, 7);
+      s += chip(312, 132, '低い横へ出す', 'good', 'end', 12);
+      s += chip(172, 166, '2打足して、外の後ろへ', 'orange', 'start', 11);
+      s += chip(12, 58, '前の土手が高い', 'yellow', 'start', 11);
+      return svg(s, '上から見たバンカーの図。前の土手が高い時は、低い横へ出すか、2打足して、穴と球を結んだ線の後ろのバンカーの外から打てる。');
+    },
+    hosel: function () {
+      var s = '<rect width="320" height="200" fill="' + C.g2 + '"/>';
+      for (var i = 0; i < 4; i++) s += '<rect x="0" y="' + (i * 50) + '" width="320" height="25" fill="' + C.g1 + '" opacity=".6"/>';
+      s += '<line x1="140" y1="104" x2="140" y2="20" stroke="' + C.cream + '" stroke-width="2" stroke-dasharray="5 6" opacity=".8"/>' + txt(134, 30, '目標', 11, C.cream, 'end');
+      s += '<path d="M146 98 L236 34" stroke="' + C.yellow + '" stroke-width="4.5" stroke-linecap="round"/>' + arrowHead(242, 30, -0.62, C.yellow, 12);
+      /* クラブ: 左（体の側）に棒、根元が球に当たっている */
+      s += '<line x1="20" y1="186" x2="126" y2="126" stroke="#D9D3C2" stroke-width="6" stroke-linecap="round"/>';
+      s += '<rect x="134" y="117" width="62" height="15" rx="5" fill="#B8BEBA" stroke="#5B605C" stroke-width="2"/><circle cx="134" cy="123" r="9" fill="' + C.orange + '" stroke="#A63D10" stroke-width="2"/>';
+      s += ball(140, 105, 8);
+      s += '<rect x="214" y="88" width="30" height="48" rx="13" fill="' + C.ink + '" stroke="' + C.good + '" stroke-width="3"/>';
+      s += chip(120, 96, '根元に当たる', 'orange', 'end', 12);
+      s += chip(229, 142, '◯ ここにカバーを置く', 'good', 'middle', 12);
+      s += chip(312, 56, '右へ飛び出す', 'yellow', 'end', 12);
+      return svg(s, '上から見た図。クラブが球の向こう側を通って根元に当たると、球は右へ飛び出す。球の向こう側にヘッドカバーを置いて、当てないように打つ練習をする。');
     }
   };
   function fig(name) { return FIGS[name] ? '<figure class="fig">' + FIGS[name]() + '</figure>' : ''; }
@@ -561,6 +637,9 @@
     var o = C.orange, y = C.yellow, c = C.cream, g = C.good;
     var m = {
       tobanai: '<path d="M6 34 Q20 6 34 26" fill="none" stroke="' + o + '" stroke-width="3.5" stroke-linecap="round"/><circle cx="36" cy="30" r="4.5" fill="#fff"/><path d="M30 10 h8" stroke="' + y + '" stroke-width="3" stroke-linecap="round"/>',
+      todokanai: '<ellipse cx="34" cy="37" rx="9" ry="3.5" fill="#7CCB6B"/><path d="M35 36 V16" stroke="#fff" stroke-width="2"/><path d="M35 16 l8 3 l-8 3z" fill="' + o + '"/><path d="M5 36 Q14 2 22 34" fill="none" stroke="' + y + '" stroke-width="3.5" stroke-linecap="round"/><circle cx="22" cy="36" r="4" fill="#fff"/>',
+      bunker: '<path d="M2 20 Q22 52 42 20Z" fill="' + C.sand + '"/><path d="M2 20 H10 M34 20 H42" stroke="#5DAF5B" stroke-width="5"/><circle cx="22" cy="26" r="5" fill="#fff"/><path d="M26 18 l5 -8 M30 21 l8 -7" stroke="' + y + '" stroke-width="2.5" stroke-linecap="round"/>',
+      shank: '<path d="M14 38 V6" stroke="' + c + '" stroke-width="2" stroke-dasharray="3 3"/><path d="M14 34 L36 12" stroke="' + o + '" stroke-width="3.5" stroke-linecap="round"/><path d="M40 8 l-9 2 l7 7z" fill="' + o + '"/><circle cx="14" cy="36" r="4.5" fill="#fff"/>',
       slice: '<path d="M14 40 Q16 16 38 6" fill="none" stroke="' + y + '" stroke-width="3.5" stroke-linecap="round"/><path d="M14 40 V6" stroke="' + c + '" stroke-width="2" stroke-dasharray="3 3"/><circle cx="14" cy="40" r="4" fill="#fff"/>',
       ob: '<rect x="10" y="8" width="6" height="32" rx="2" fill="#fff"/><rect x="28" y="8" width="6" height="32" rx="2" fill="#fff"/><text x="22" y="28" font-size="11" fill="' + y + '" text-anchor="middle" font-weight="900">OB</text>',
       duff: '<rect x="2" y="30" width="40" height="12" fill="' + C.soil + '"/><rect x="2" y="28" width="40" height="4" fill="#5DAF5B"/><path d="M4 14 Q16 40 40 12" fill="none" stroke="' + o + '" stroke-width="3"/><circle cx="28" cy="24" r="4.5" fill="#fff"/>',
@@ -592,13 +671,101 @@
     return (a && a[wid]) || [];
   }
 
+  /* 文の中に出てきた、むずかしい言葉の説明。長い言葉を先に見て、重なりは数えない */
+  function wordsBlock(texts) {
+    var W = D.words || {}, rest = texts.join('\n'), hit = [];
+    Object.keys(W).sort(function (a, b) { return b.length - a.length; }).forEach(function (k) {
+      var at = rest.indexOf(k);
+      if (at === -1) return;
+      hit.push({ k: k, at: at });
+      rest = rest.split(k).join(new Array(k.length + 1).join('\u0000'));
+    });
+    if (!hit.length) return '';
+    hit.sort(function (a, b) { return a.at - b.at; });
+    return '<details class="qa words"><summary>言葉の意味（' + hit.length + 'つ）</summary><dl>' + hit.map(function (x) {
+      return '<div><dt>' + esc(x.k) + '</dt><dd>' + esc(W[x.k]) + '</dd></div>';
+    }).join('') + '</dl></details>';
+  }
+
+  /* 10球テスト: 10球のうち何球できたかを、この端末にだけ残す */
+  function testGet(wid) { var a = (local.get(KEY_TEST, {}) || {})[wid]; return Array.isArray(a) ? a : []; }
+  function testHistory(wid) {
+    var a = testGet(wid).slice(-6);
+    if (!a.length) return '<p class="small muted">まだ記録がありません。今の数を入れておくと、次に比べられます。</p>';
+    var h = '<ol class="t10-hist">' + a.map(function (r) {
+      return '<li><span class="t10-d">' + esc(r.d) + '</span><span class="t10-bar"><span style="width:' + (r.n * 10) + '%"></span></span><b>' + r.n + '球</b></li>';
+    }).join('') + '</ol>';
+    if (a.length > 1) {
+      var diff = a[a.length - 1].n - a[a.length - 2].n;
+      h += '<p class="t10-msg">' + (diff > 0 ? '前回より ' + diff + '球ふえました。この練習を続けましょう。' : diff < 0 ? '前回より ' + (-diff) + '球へりました。調子の波はあります。また測りましょう。' : '前回と同じです。もう1回、今日の3つをやってみましょう。') + '</p>';
+    }
+    return h;
+  }
+  function testBlock(wid, w) {
+    if (!w.test) return '';
+    return '<section class="card block" aria-labelledby="t10-h"><h3 class="h3" id="t10-h">直ったかを、10球で測る</h3>' +
+      '<p class="t10-q" id="t10-q">' + esc(w.test) + '</p>' +
+      '<div class="stepper"><button type="button" class="step-btn" data-t10="-1" aria-label="1へらす">−</button>' +
+      '<output class="t10-n" id="t10-n" aria-labelledby="t10-q">5</output>' +
+      '<button type="button" class="step-btn" data-t10="1" aria-label="1ふやす">＋</button><span class="unit">球</span>' +
+      '<button type="button" class="btn t10-save" id="t10-save">記録する</button></div>' +
+      '<div id="t10-hist">' + testHistory(wid) + '</div><p class="small muted">記録はこの端末にだけ残ります。</p></section>';
+  }
+  function testBind(wid) {
+    var out = document.getElementById('t10-n');
+    if (!out) return;
+    Array.prototype.forEach.call(app.querySelectorAll('[data-t10]'), function (b) {
+      b.addEventListener('click', function () {
+        out.textContent = Math.max(0, Math.min(10, parseInt(out.textContent, 10) + parseInt(b.getAttribute('data-t10'), 10)));
+      });
+    });
+    document.getElementById('t10-save').addEventListener('click', function () {
+      var all = local.get(KEY_TEST, {}) || {}, a = testGet(wid), n = parseInt(out.textContent, 10), d = today();
+      if (a.length && a[a.length - 1].d === d) a.pop(); // 同じ日は、あとの数で上書き
+      a.push({ d: d, n: n });
+      all[wid] = a.slice(-12);
+      local.set(KEY_TEST, all);
+      document.getElementById('t10-hist').innerHTML = testHistory(wid);
+      announce('10球中 ' + n + '球で記録しました。');
+    });
+  }
+
+  /* コーチにそのまま見せられる文 */
+  function askText(w, t) {
+    return '「' + w.label + '」で悩んでいます。\nネットの診断では「' + plain(t.name) + '」と出ました。\n' +
+      (w.ask || '原因は「' + t.flow[0] + '」かなと思っています。合っているか、見てほしいです。') + '\nいちばん先に直す所を、1つ教えてください。';
+  }
+  function askBlock(w, t) {
+    return '<section class="block ask" aria-labelledby="ask-h"><h3 class="h3" id="ask-h">体験レッスンで、こう聞こう</h3>' +
+      '<p class="ask-text" id="ask-text">' + esc(askText(w, t)).replace(/\n/g, '<br>') + '</p>' +
+      '<button type="button" class="btn btn-ghost" id="ask-copy">この文をコピーする</button></section>';
+  }
+  function askBind(w, t) {
+    var b = document.getElementById('ask-copy');
+    if (!b) return;
+    function done(ok) {
+      b.textContent = ok ? 'コピーしました' : '文を長押しして、コピーしてください';
+      announce(b.textContent);
+      setTimeout(function () { b.textContent = 'この文をコピーする'; }, 2500);
+    }
+    b.addEventListener('click', function () {
+      try { navigator.clipboard.writeText(askText(w, t)).then(function () { done(true); }, function () { done(false); }); } catch (e) { done(false); }
+    });
+  }
+
   /* ============================================================ 画面: 入口 */
   function viewHome() {
     var h = '<section class="screen">';
     h += '<h1 class="h1" tabindex="-1">ゴルフの<span class="accent">悩み診断</span></h1>';
-    h += '<p class="lead">100切りをめざす人の、原因さがし。</p>';
+    h += '<p class="lead">100切りをめざす人の、原因さがし。<span class="nb">登録なし・無料。</span></p>';
     h += coach('悩みを1つ選んでください。5問・約1分で、原因の型と今日やる練習が分かります。');
-    h += '<a class="card mapcard" href="#/map">' + icon('map') +
+    var last = local.get(KEY_LAST, null), lw = last && D.worries[last.w], lt = lw && lw.types[last.t];
+    if (lt) {
+      h += '<a class="card mapcard lastcard" href="#/r/' + esc(last.w) + '/' + esc(last.t) + '">' + icon(last.w) +
+        '<span class="mapcard-text"><span class="mapcard-kicker">前回の診断（' + esc(last.d) + '）</span><span class="mapcard-title">' + phrase(lt.name) + '</span>' +
+        '<span class="mapcard-sub">練習のつづきと、' + (lw.test ? '10球の記録を見る' : 'ポイントを見る') + '</span></span><span class="chev" aria-hidden="true">›</span></a>';
+    }
+    var mapCard = '<a class="card mapcard" href="#/map">' + icon('map') +
       '<span class="mapcard-text"><span class="mapcard-kicker">数字で見る</span><span class="mapcard-title">100切りまでの<br>打数の損マップ</span>' +
       '<span class="mapcard-sub">OB・3パットなどの数を入れるだけ。どこで何打損しているかを足し算で出します。</span></span>' +
       '<span class="chev" aria-hidden="true">›</span></a>';
@@ -611,6 +778,7 @@
           '<span class="worry-meta">' + w.questions.length + '問</span></a></li>';
       });
       h += '</ul>';
+      if (gi === 0) h += mapCard;
     });
     h += '<p class="small muted">※診断は「一般に言われていること」をもとにした目安です。体に痛みがあるときは無理をしないでください。</p>';
     h += '</section>';
@@ -642,6 +810,7 @@
     });
     h += '</div>';
     if (n === 1) h += coach(w.coach, true);
+    h += wordsBlock([q.q].concat(q.choices.map(function (c) { return c.t; })));
     h += '<p class="small muted hint-keys">キーボードでは 1〜4 で選べます。</p>';
     h += '</section>';
     return {
@@ -661,9 +830,13 @@
     all[wid] = a;
     setAnswers(all);
     if (n < w.questions.length) go('w/' + wid + '/' + (n + 1));
-    else go('r/' + wid + '/' + decide(w, a));
+    else {
+      var tid = decide(w, a);
+      local.set(KEY_LAST, { w: wid, t: tid, d: today() });
+      go('r/' + wid + '/' + tid);
+    }
   }
-  function decide(w, ans) {
+  function scores(w, ans) {
     var score = {}, order = Object.keys(w.types);
     order.forEach(function (k) { score[k] = 0; });
     w.questions.forEach(function (q, i) {
@@ -671,9 +844,19 @@
       if (!c || !c.s) return;
       Object.keys(c.s).forEach(function (k) { if (k in score) score[k] += c.s[k]; });
     });
-    var best = null, bv = 0;
-    order.forEach(function (k) { if (score[k] > bv) { best = k; bv = score[k]; } });
-    return best || w.fallback || order[0];
+    return score;
+  }
+  function decide(w, ans) {
+    var score = scores(w, ans), best = null, bv = 0;
+    Object.keys(w.types).forEach(function (k) { if (score[k] > bv) { best = k; bv = score[k]; } });
+    return best || w.fallback || Object.keys(w.types)[0];
+  }
+  /* その型の点になった答え（点の多い順に3つまで） */
+  function reasons(w, ans, tid) {
+    return w.questions.map(function (q, i) {
+      var c = q.choices[ans[i]];
+      return { q: q.q, a: c ? c.t : '', p: (c && c.s && c.s[tid]) || 0, i: i };
+    }).filter(function (r) { return r.p > 0; }).sort(function (a, b) { return b.p - a.p || a.i - b.i; }).slice(0, 3);
   }
 
   /* ============================================================ 画面: 結果 */
@@ -692,7 +875,16 @@
     h += '<h2 class="result-h" tabindex="-1"><span class="pre">あなたは</span><span class="type">' + phrase(t.name) + '</span><span class="post">かもしれません</span></h2>';
     h += fig(t.fig);
     h += '<ul class="lines">' + t.lines.slice(0, 3).map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul>';
-    h += coach('ポイントは「' + t.key + '」です。まずは今日の3つから。', true);
+    // その型になった答え（クイズは下に答え合わせがある）
+    if (answered && !w.quiz) {
+      var why = reasons(w, ans, tid);
+      if (why.length) {
+        h += '<section class="block" aria-labelledby="why-h"><h3 class="h3" id="why-h">あなたの答えから</h3><ul class="why">' + why.map(function (r) {
+          return '<li><span class="why-q">' + esc(r.q) + '</span><span class="why-a">' + esc(r.a) + '</span></li>';
+        }).join('') + '</ul></section>';
+      }
+    }
+    h += coach('ポイントは「' + t.key.replace(/「/g, '『').replace(/」/g, '』') + '」です。まずは今日の3つから。', true);
 
     // 今日やる練習
     var done = t.drills.filter(function (_, i) { return ck(i); }).length;
@@ -703,6 +895,9 @@
       h += '<li><input type="checkbox" id="' + id + '" data-i="' + i + '"' + (ck(i) ? ' checked' : '') + '><label for="' + id + '"><span class="box" aria-hidden="true"></span><span>' + esc(d) + '</span></label></li>';
     });
     h += '</ul><p class="small muted">チェックはこの端末に保存されます。</p></section>';
+
+    // 10球テスト
+    h += testBlock(wid, w);
 
     // なぜそうなる
     h += '<section class="block" aria-labelledby="flow-h"><h3 class="h3" id="flow-h">なぜそうなる？</h3><ol class="flow">';
@@ -720,6 +915,19 @@
       h += '</section>';
     }
 
+    // 言葉の意味
+    h += wordsBlock([plain(t.name)].concat(t.lines, t.drills, t.flow, t.qa.map(function (x) { return x.q + x.a; })));
+
+    // ほかの可能性（2番目に点の高い型）
+    if (answered && !w.quiz) {
+      var sc = scores(w, ans);
+      var others = Object.keys(w.types).filter(function (k) { return k !== tid && sc[k] >= 2; }).sort(function (a, b) { return sc[b] - sc[a]; });
+      if (others.length) {
+        h += '<section class="block other" aria-labelledby="other-h"><h3 class="h3" id="other-h">こちらの可能性もあります</h3>' +
+          '<a class="other-link" href="#/r/' + wid + '/' + others[0] + '"><span>' + phrase(w.types[others[0]].name) + '</span><span class="chev" aria-hidden="true">›</span></a></section>';
+      }
+    }
+
     // ルールのクイズの答え合わせ
     if (w.quiz && answered) {
       var right = 0;
@@ -733,17 +941,18 @@
         '<details class="qa"><summary>答えと解説を見る</summary><ol class="answers">' + rows.join('') + '</ol></details></section>';
     }
 
+    // 関連リール
+    h += '<section class="block" aria-label="関連リール">' + reelBlock(t.reel) + '</section>';
+
+    // コーチに聞く文 → PR
+    if (!w.quiz) h += askBlock(w, t);
+    h += prBlock(t.pr);
+
     // スクショ用カード
     var cardHtml = shotCardResult(w, t, checks, wid, tid);
     h += '<section class="block" aria-labelledby="card-h"><h3 class="h3" id="card-h">次のラウンド前に見返す</h3>' +
       '<div id="shot-card-wrap">' + cardHtml + '</div>' +
       '<button type="button" class="btn btn-ghost" id="open-card">スクショ用に大きく表示</button></section>';
-
-    // 関連リール
-    h += '<section class="block" aria-label="関連リール">' + reelBlock(t.reel) + '</section>';
-
-    // PR
-    h += prBlock(t.pr);
 
     // 次へ
     h += '<div class="actions">' +
@@ -769,6 +978,8 @@
             if (n === t.drills.length) announce('3つ全部できました。');
           });
         });
+        testBind(wid);
+        askBind(w, t);
         document.getElementById('open-card').addEventListener('click', function (e) {
           openCard(shotCardResult(w, t, checksGet(), wid, tid), e.currentTarget);
         });

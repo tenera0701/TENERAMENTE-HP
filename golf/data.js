@@ -20,7 +20,11 @@
  * 図（fig）
  * - app.js の FIGS にある名前を書きます（lowpoint / slice / grip / release / late /
  *   finish / meet / obfan / aim / stance / puttlong / putt1m / practice / wedge /
- *   range / unplay / bunker / cartpath / penalty / loft / shaft / cavity / ut / tsukamari）。
+ *   range / unplay / bunker / cartpath / penalty / loft / shaft / cavity / ut / tsukamari /
+ *   short100 / sandline / sandout / hosel）。
+ *
+ * test: 「10球テスト」で数えること（なければ出ない）。 ask: コーチに見てほしいこと（なければ型の flow の1つ目から作る）。
+ * words: むずかしい言葉の説明。質問・結果の文に出てきた言葉だけ、自動で下に出ます。
  */
 window.GOLF_DATA = {
 
@@ -31,18 +35,24 @@ window.GOLF_DATA = {
     profileUrl: 'https://www.instagram.com/ai_golfcoach/'
   },
 
-  /* 解説リール（URL はあとで入れる。空ならプロフィールへ） */
+  /* 解説リール（url が空ならプロフィールへ飛ぶ。2026-12-13 に投稿ずみの物のURLを入れた。G-05 は投稿に無いので外した） */
   reels: {
-    'G-01': { title: '100切りできない人ほど知らない罰のルール', url: '' },
-    'G-02': { title: '100切りの人が一番使うクラブ', url: '' },
-    'G-03': { title: 'パターの次はウェッジ', url: '' },
-    'G-04': { title: 'ダフリとトップは同じミス', url: '' },
-    'G-05': { title: '100切りに飛距離はいらない', url: '' },
-    'G-06': { title: 'スライスの原因は軌道じゃない', url: '' }
+    'G-01': { title: '100切りできない人ほど知らない罰のルール4つ', url: 'https://www.instagram.com/reel/DgXJB40hrNB/' },
+    'G-02': { title: '100切りできない人が一番使うクラブ', url: 'https://www.instagram.com/reel/DgZuSmSCU8E/' },
+    'G-03': { title: '約16ホールでグリーンを外す', url: 'https://www.instagram.com/reel/DgcTAuZBdQM/' },
+    'G-04': { title: 'ダフリもトップも、直すのは1か所だけ', url: 'https://www.instagram.com/reel/DgUcMw6xwVo/' },
+    'G-06': { title: 'スライスの原因は軌道じゃなくフェース', url: 'https://www.instagram.com/reel/DgPYfD3B6uR/' },
+    'G-07': { title: '球を上げようとする人ほど、球が上がらない', url: 'https://www.instagram.com/reel/Dge3oeLOYuP/' },
+    'G-08': { title: 'チョロの原因はボールの頭', url: 'https://www.instagram.com/reel/DghcMzGSWlj/' },
+    'G-10': { title: '100切りにパーは1個もいらない', url: 'https://www.instagram.com/reel/Dgj1TDjv4uU/' },
+    'G-27': { title: '残り100ヤードで手前に落ちる人', url: 'https://www.instagram.com/reel/DgroulKNYGj/' },
+    'G-28': { title: '球が急に右へ飛び出す人', url: 'https://www.instagram.com/reel/DguNXxsiCiy/' },
+    'G-30': { title: 'バンカーから1回で出ない人', url: 'https://www.instagram.com/reel/DgzmFPLox8u/' }
   },
 
   /* 入口の分け方（悩みの id を並べる） */
   groups: [
+    { label: 'コースで困る場面', ids: ['todokanai', 'bunker', 'shank'] },
     { label: 'ショットの悩み', ids: ['tobanai', 'slice', 'ob', 'duff', 'putt'] },
     { label: 'スコアの悩み', ids: ['rule', 'practice'] },
     { label: '道具の悩み', ids: ['driver', 'iron'] }
@@ -51,8 +61,335 @@ window.GOLF_DATA = {
   worries: {
 
     /* ================================================================ */
+    todokanai: {
+      label: '残り100ヤードで届かない',
+      grid: '残り100ヤードで|届かない',
+      short: '残り100ヤード',
+      test: '100ヤードの看板へ10球打って、届いた数',
+      coach: '当たりは悪くないのに手前に落ちる。その時は、クラブの選び方から見直しましょう。',
+      fallback: 'bestshot',
+      questions: [
+        { q: '残り100ヤードのクラブは、どうやって選びますか？', choices: [
+          { t: '一番よく飛んだ時の距離で', s: { bestshot: 3 } },
+          { t: 'ふつうに当たった時の距離で', s: {} },
+          { t: 'いつも同じクラブ', s: { bestshot: 1, kankyo: 1 } },
+          { t: 'なんとなく', s: { bestshot: 2 } }
+        ] },
+        { q: '届かない時の当たりは？', choices: [
+          { t: '悪くないのに届かない', s: { bestshot: 3 } },
+          { t: '当たりがバラバラ', s: { atari: 3 } },
+          { t: '寒い日や風の日だけ届かない', s: { kankyo: 3 } },
+          { t: '分からない', s: { bestshot: 1 } }
+        ] },
+        { q: '球は、どこに落ちることが多いですか？', choices: [
+          { t: 'グリーンのすぐ手前', s: { bestshot: 2 } },
+          { t: '手前の地面を打って、少ししか進まない', s: { atari: 3 } },
+          { t: '左右にずれる', s: { atari: 1 } },
+          { t: '日によってちがう', s: { atari: 1, kankyo: 1 } }
+        ] },
+        { q: '打つ前に、風・寒さ・上り坂を考えますか？', choices: [
+          { t: 'いつも考えて、クラブを替える', s: {} },
+          { t: '考えるが、クラブは替えない', s: { kankyo: 3 } },
+          { t: '風だけは考える', s: { kankyo: 1 } },
+          { t: '考えない', s: { kankyo: 2 } }
+        ] },
+        { q: '届かなかった時、次はどうしますか？', choices: [
+          { t: '同じクラブで、もっと強く振る', s: { atari: 2, bestshot: 1 } },
+          { t: '1つ長いクラブに替える', s: {} },
+          { t: '何も変えない', s: { bestshot: 2 } },
+          { t: '分からない', s: { bestshot: 1 } }
+        ] }
+      ],
+      types: {
+        bestshot: {
+          name: '一番飛んだ距離で|選ぶ型',
+          lines: [
+            '「一番よく飛んだ時」でクラブを選ぶと、ふつうの当たりでは届きにくくなります。',
+            'スコア100前後の人の100ヤードは、乗るのが28%、手前が46%というデータがあります。',
+            '1つ長いクラブに替えるだけで、届きやすくなります。'
+          ],
+          fig: 'short100',
+          flow: ['一番飛んだ時の距離で選ぶ', 'ふつうの当たりだと足りない', 'グリーンの手前に落ちる', '寄せの1打が増える'],
+          qa: [
+            { q: '短いクラブで打てる方が、上手い？', a: 'スコアには関係ありません。届くクラブで、楽に振る方がグリーンに乗りやすくなります。' },
+            { q: 'いつでも長めのクラブでいい？', a: '奥がOBや急な下り坂のホールでは、手前の方が安全なこともあります。打つ前に奥を見ましょう。' }
+          ],
+          drills: [
+            'よく使うクラブ3本を10球ずつ打ち、球が落ちた所を見る',
+            '一番飛んだ球は数えず、真ん中あたりの距離をスマホにメモする',
+            '次のラウンドは、メモの距離でクラブを選ぶ'
+          ],
+          key: '「ふつうの当たり」の距離で選ぶ',
+          reel: 'G-27',
+          pr: { gear: ['launch_monitor', 'rangefinder', 'impact_mat'] }
+        },
+        atari: {
+          name: '当たりが|バラバラ型',
+          lines: [
+            '芯を外すと、同じクラブでも飛ぶ距離が短くなります。',
+            '強く振り直すと、もっと芯を外しやすいと言われます。',
+            'まずは小さい振りで、当たりをそろえましょう。'
+          ],
+          fig: 'lowpoint',
+          flow: ['届かせようと強く振る', '芯を外す・手前の地面を打つ', '飛ぶ距離が毎回ちがう', 'グリーンに届かない'],
+          qa: [
+            { q: '届かないのは、力が足りないから？', a: '力より当たりのことが多い、と一般に言われます。小さい振りで芯に当てる練習からがおすすめです。' }
+          ],
+          drills: [
+            '腰から腰の小さい振りで10球。当たりの音をそろえる',
+            '球の先の芝（マット）をこする素振りを10回',
+            '8割の力で10球打ち、飛んだ距離の差を見る'
+          ],
+          key: '小さく振って、当たりをそろえる',
+          reel: 'G-04',
+          pr: { gear: ['impact_mat', 'swing_stick', 'launch_monitor'] }
+        },
+        kankyo: {
+          name: '風・寒さを|見落とす型',
+          lines: [
+            '向かい風や寒い日は、いつもより球が飛びにくくなります。',
+            '上り坂のグリーンも、書いてある距離より長く打つ必要があります。',
+            '強く振らずに、1つ長いクラブに替えるのが一般的な考え方です。'
+          ],
+          fig: 'short100',
+          flow: ['風・寒さ・上り坂を考えない', 'いつもと同じクラブで打つ', '飛ぶ距離が足りない', '手前に落ちる'],
+          qa: [
+            { q: '向かい風は、強く打てば届く？', a: '強く打つほど球が高く上がり、風に押し戻されやすいと言われます。長いクラブで、楽に振りましょう。' }
+          ],
+          drills: [
+            '打つ前に「風・寒さ・上り坂」の3つを見ると決める',
+            '1つ長いクラブを短く持ち、8割の力で10球',
+            '夏と冬の飛ぶ距離を、スマホにメモしておく'
+          ],
+          key: '向かい風は、強く振らず長いクラブ',
+          reel: 'G-27',
+          pr: { gear: ['rangefinder', 'launch_monitor'] }
+        }
+      }
+    },
+
+    /* ================================================================ */
+    bunker: {
+      label: 'バンカーから出ない',
+      grid: 'バンカーから|出ない',
+      short: 'バンカー',
+      test: '練習用のバンカーで10球打って、1回で出た数',
+      coach: 'ねらうのは「1回で出す」だけ。寄せるのは、そのあとで大丈夫です。',
+      note: '※砂に線を引いたり素振りで砂に触れたりするのは、練習用のバンカーだけにしてください。コースでは罰になります（規則12.2b）。ルールはゴルフ規則（R&A・JGA）の一般的な内容で、ローカルルールがあればそちらが優先です。',
+      fallback: 'temae',
+      questions: [
+        { q: '1回で出ない時、どうなりますか？', choices: [
+          { t: '砂だけ飛んで、球が動かない', s: { temae: 3 } },
+          { t: '球の頭を打って、前の土手に当たる', s: { temae: 2 } },
+          { t: '少し進むが、まだ砂の中', s: { yurumi: 2 } },
+          { t: '何回も打って、あわててしまう', s: { nigemichi: 2 } }
+        ] },
+        { q: '砂のどこをねらって打ちますか？', choices: [
+          { t: '球の少し手前の砂', s: {} },
+          { t: '球のだいぶ手前の砂', s: { temae: 3 } },
+          { t: '砂ではなく、球', s: { temae: 1 } },
+          { t: '決めていない', s: { temae: 2 } }
+        ] },
+        { q: '振り方は、どれに近いですか？', choices: [
+          { t: '最後まで振り切る', s: {} },
+          { t: '砂に当たった所で止まる', s: { yurumi: 3 } },
+          { t: '飛びすぎが怖くて、ゆるめる', s: { yurumi: 3 } },
+          { t: '分からない', s: { yurumi: 1 } }
+        ] },
+        { q: '前の土手が高い時は、どうしますか？', choices: [
+          { t: 'それでも、ピンの方へ打つ', s: { nigemichi: 3 } },
+          { t: '横や後ろの、低い方へ出す', s: {} },
+          { t: 'もっと強く打つ', s: { temae: 1, nigemichi: 1 } },
+          { t: '考えたことがない', s: { nigemichi: 2 } }
+        ] },
+        { q: 'どうしても出ない時の決まりを知っていますか？', choices: [
+          { t: '2打足せば、外に出して打てる', s: {} },
+          { t: '出るまで打つしかない', s: { nigemichi: 3 } },
+          { t: '手で出してよい', s: { nigemichi: 2 } },
+          { t: '知らない', s: { nigemichi: 2 } }
+        ] }
+      ],
+      types: {
+        temae: {
+          name: '手前の砂を|打ちすぎ型',
+          lines: [
+            'クラブが球の手前すぎる砂に入ると、砂だけ飛んで球が動きにくくなります。',
+            '球の5〜10cm手前に入れるのが目安、と教えるコーチがいます。',
+            '球を打つより、砂を前へ飛ばすつもりで振りましょう。'
+          ],
+          fig: 'sandline',
+          flow: ['球の手前すぎる所に入る', '砂をたくさん取る', '球に力が伝わらない', 'バンカーから出ない'],
+          qa: [
+            { q: '球だけを、きれいに打つ方がいい？', a: 'グリーンの近くのバンカーでは、球の少し手前の砂ごと飛ばす打ち方が一般的です。' }
+          ],
+          drills: [
+            '練習用のバンカーに線を1本引き、線の5〜10cm手前にクラブを入れる（10回）',
+            '砂のあとを見て、手前すぎないか確かめる',
+            'そのあと球を置いて5球。1回で出た数を数える'
+          ],
+          key: '球の5〜10cm手前の砂',
+          reel: 'G-30',
+          pr: { gear: ['swing_stick', 'approach_mat'] }
+        },
+        yurumi: {
+          name: '途中で|止まる型',
+          lines: [
+            '砂は重いので、振りがゆるむと球が出にくくなります。',
+            '飛びすぎが怖くて止めてしまう人が多い、と言われます。',
+            '砂に入ったあとも、最後まで振り切りましょう。'
+          ],
+          fig: 'sandline',
+          flow: ['飛びすぎが怖い', '砂に入った所で止まる', '砂の重さに負ける', '少ししか進まない'],
+          qa: [
+            { q: '振り切ると、飛びすぎませんか？', a: '砂がクッションになるので、芝の上より飛びにくくなります。ただし球に直接当たると飛びすぎます。手前の砂に入れるのが先です。' }
+          ],
+          drills: [
+            '球を置かず、砂を前へ飛ばして最後まで振り切る（10回）',
+            '振り終わりで3秒止まる',
+            '球を置いて5球。振り切れた数を数える'
+          ],
+          key: '砂に入っても、最後まで振る',
+          reel: 'G-30',
+          pr: { gear: ['swing_stick', 'approach_mat'] }
+        },
+        nigemichi: {
+          name: '逃げ道を|知らない型',
+          lines: [
+            '前の土手が高い時は、横や後ろの低い方へ出すのも立派な1打です。',
+            '2打足せば、バンカーの外に出して打つこともできます（規則19.3b）。',
+            '何回も打つ前に「次で出なければ使う」と決めておきましょう。'
+          ],
+          fig: 'sandout',
+          flow: ['土手が高いのにピンをねらう', '土手に当たって戻る', 'あわてて、また打つ', '3打、4打と増える'],
+          qa: [
+            { q: '外に出す時は、どこに置く？', a: '穴と球を結んだ線を、バンカーの後ろまでのばした所です。前や横の外には出せません（規則19.3b）。' },
+            { q: '1打足すだけの方法もある？', a: 'あります。前に打った所から打ち直すか、バンカーの中で決められた所に動かします（規則19.3a）。' }
+          ],
+          drills: [
+            '打つ前に「一番低い土手はどこか」を見る',
+            '「2回で出なければ、2打足して外へ」と決めておく',
+            '練習用のバンカーで、横へ出す練習を5球'
+          ],
+          key: '低い方へ出す・2打足して外へ',
+          reel: 'G-30',
+          pr: { gear: ['rule_book', 'approach_mat'] }
+        }
+      }
+    },
+
+    /* ================================================================ */
+    shank: {
+      label: '球が急に右へ飛び出す',
+      grid: '球が急に|右へ飛び出す',
+      short: '右へ飛び出す',
+      test: '10球打って、右へ飛び出さなかった数',
+      coach: 'さっきまで普通だったのに、急に右ななめ前へ。よくあるミスで、直す練習もあります。',
+      note: '※右打ちの場合の説明です。',
+      fallback: 'nemoto',
+      questions: [
+        { q: '飛び出した時の手ごたえは？', choices: [
+          { t: 'クラブの根元に当たった感じ', s: { nemoto: 3 } },
+          { t: 'ちゃんと当たったのに右へ行く', s: { muki: 3 } },
+          { t: '当たる所が毎回ちがう', s: { tsumasaki: 2 } },
+          { t: '分からない', s: { nemoto: 1 } }
+        ] },
+        { q: 'どのクラブで出ますか？', choices: [
+          { t: '近くから打つ短いクラブ', s: { nemoto: 2 } },
+          { t: 'アイアン全部', s: { nemoto: 1, tsumasaki: 1 } },
+          { t: 'ドライバーなど長いクラブ', s: { muki: 2 } },
+          { t: '決まっていない', s: { muki: 1 } }
+        ] },
+        { q: '構えた時、体重はどこにありますか？', choices: [
+          { t: 'つま先の方', s: { tsumasaki: 3 } },
+          { t: '足の裏の真ん中', s: {} },
+          { t: 'かかとの方', s: {} },
+          { t: '分からない', s: { tsumasaki: 1 } }
+        ] },
+        { q: '打つ時、手と体の間はどうなりますか？', choices: [
+          { t: '手が体から離れていく', s: { tsumasaki: 2, nemoto: 1 } },
+          { t: '構えた時と変わらない', s: {} },
+          { t: 'ぶつかりそうで、きゅうくつ', s: { nemoto: 1 } },
+          { t: '気にしたことがない', s: { nemoto: 1 } }
+        ] },
+        { q: '1回出たあとは、どうなりますか？', choices: [
+          { t: '何回も続けて出る', s: { nemoto: 2 } },
+          { t: '怖くて、手だけで合わせる', s: { nemoto: 1, tsumasaki: 1 } },
+          { t: '1回だけで終わる', s: { muki: 1 } },
+          { t: '構えの向きを直すと止まる', s: { muki: 3 } }
+        ] }
+      ],
+      types: {
+        nemoto: {
+          name: 'クラブの|根元に当たる型',
+          lines: [
+            'クラブの根元に当たると、球は右ななめ前へ飛び出します（シャンク）。',
+            'クラブが、構えた所より球の向こう側を通っています。',
+            '球の向こうに物を置く練習を、たくさんのコーチがすすめています。'
+          ],
+          fig: 'hosel',
+          flow: ['クラブが球の向こう側を通る', '根元に当たる', '右ななめ前へ飛び出す', '怖くなって、また出る'],
+          qa: [
+            { q: 'シャンクは、下手な人だけのミス？', a: 'そうではありません。面の真ん中から少し根元へずれただけで出るので、上手な人にも出ます。' }
+          ],
+          drills: [
+            '球の向こう側、約1cm外にヘッドカバーを置く',
+            'カバーに当てないように、短いクラブで小さく10球',
+            'カバーに触れずに打てた数を数える'
+          ],
+          key: '球の向こうに、カバーを1つ',
+          reel: 'G-28',
+          pr: { gear: ['impact_mat', 'approach_mat', 'align_stick'] }
+        },
+        tsumasaki: {
+          name: 'つま先に|のめる型',
+          lines: [
+            '打つ時につま先へのめると、体とクラブが球に近づきます。',
+            'すると根元に当たりやすくなる、と言われます。',
+            '足の裏の真ん中に立って、手を体の近くに通しましょう。'
+          ],
+          fig: 'hosel',
+          flow: ['つま先に体重がかかる', '手が体から離れる', 'クラブが球の向こう側を通る', '根元に当たって右へ'],
+          qa: [
+            { q: '球から遠くに立てば直る？', a: '遠すぎると、かえって前にのめりやすいと言われます。まずは足の裏の真ん中に立つことから試しましょう。' }
+          ],
+          drills: [
+            '足の裏の真ん中に体重を乗せて、素振り10回',
+            '打ち終わりまで、かかとを浮かせずに小さく10球',
+            '球の向こう側にヘッドカバーを置いて、当てずに打つ'
+          ],
+          key: '足の裏の真ん中で立つ',
+          reel: 'G-28',
+          pr: { gear: ['impact_mat', 'align_stick', 'swing_stick'] }
+        },
+        muki: {
+          name: '構えの向きが|右を向く型',
+          lines: [
+            'ちゃんと当たって右へ行くなら、構えや面の向きのことがあります。',
+            '自分ではまっすぐのつもりでも、右を向いていることはよくあります。',
+            '足元にクラブを1本置くと、向きがすぐ分かります。'
+          ],
+          fig: 'aim',
+          flow: ['自分ではまっすぐのつもり', '体や面が右を向いている', 'ちゃんと当たって右へ', '根元のミスだと思いこむ'],
+          qa: [
+            { q: '右へ行くのは、全部シャンク？', a: 'ちがいます。手ごたえが良くて右へ行く時は、構えの向きや、面の向きを先に見ましょう。' }
+          ],
+          drills: [
+            '足元にクラブを1本置き、目標と平行か確かめる',
+            '後ろからスマホで撮り、構えの向きを見る',
+            'クラブを置いたまま10球。まっすぐ飛んだ数を数える'
+          ],
+          key: '足元にクラブを1本',
+          reel: 'G-06',
+          pr: { gear: ['align_stick', 'impact_mat'] }
+        }
+      }
+    },
+
+
+    /* ================================================================ */
     tobanai: {
       label: '強く振っても飛ばない',
+      test: '10球打って、芯に当たった数',
       grid: '強く振っても|飛ばない',
       short: '飛ばない',
       coach: '強く振るほど飛ばない時は、原因の型があります。5問で見てみましょう。',
@@ -109,8 +446,8 @@ window.GOLF_DATA = {
             'フェースの当たった場所を確かめる（ショットマーカーなど）'
           ],
           key: '8割の力で、芯に当てる',
-          reel: 'G-05',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['swing_stick', 'launch_monitor'] }
+          reel: '',
+          pr: { gear: ['swing_stick', 'launch_monitor', 'impact_mat'] }
         },
         kosuri: {
           name: 'こすり球型',
@@ -131,7 +468,7 @@ window.GOLF_DATA = {
           ],
           key: 'まず曲がりを止める',
           reel: 'G-06',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['swing_stick', 'driver'] }
+          pr: { gear: ['swing_stick', 'align_stick', 'launch_monitor'] }
         },
         hikui: {
           name: '球が|上がらない型',
@@ -151,8 +488,8 @@ window.GOLF_DATA = {
             'ヘッドに書いてあるロフトの数字を確かめる'
           ],
           key: '球はロフトで上げる',
-          reel: 'G-04',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['driver', 'launch_monitor'] }
+          reel: 'G-07',
+          pr: { gear: ['launch_monitor', 'swing_stick', 'impact_mat'] }
         }
       }
     },
@@ -160,6 +497,7 @@ window.GOLF_DATA = {
     /* ================================================================ */
     slice: {
       label: 'スライスする',
+      test: '10球打って、右へ大きく曲がらなかった数',
       short: 'スライス',
       coach: 'スライスは、軌道より先にフェースの向きから。5問で見てみましょう。',
       note: '※右打ちの場合の説明です。',
@@ -217,7 +555,7 @@ window.GOLF_DATA = {
           ],
           key: '左手のこぶしは2つ',
           reel: 'G-06',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['swing_stick'] }
+          pr: { gear: ['swing_stick', 'align_stick'] }
         },
         release: {
           name: '腕が返らない型',
@@ -238,7 +576,7 @@ window.GOLF_DATA = {
           ],
           key: '右手が左手の上を通る',
           reel: 'G-06',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['swing_stick'] }
+          pr: { gear: ['swing_stick', 'align_stick'] }
         },
         okure: {
           name: '振り遅れ型',
@@ -259,7 +597,7 @@ window.GOLF_DATA = {
           ],
           key: '8割で振って3秒止まる',
           reel: 'G-06',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['swing_stick', 'driver'] }
+          pr: { gear: ['swing_stick', 'align_stick', 'launch_monitor'] }
         }
       }
     },
@@ -267,6 +605,7 @@ window.GOLF_DATA = {
     /* ================================================================ */
     ob: {
       label: 'OBが多い',
+      test: '10球打って、決めた幅の中に入った数',
       short: 'OB',
       coach: 'OBは1回で＋2打。いちばん大きな損から減らしましょう。',
       note: '※ルールはゴルフ規則（R&A・JGA）の一般的な内容です。ローカルルールがあれば、そちらが優先です。',
@@ -322,8 +661,8 @@ window.GOLF_DATA = {
             '「1番ホールの1球目は8割」と決めておく'
           ],
           key: '8割で振る',
-          reel: 'G-05',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['swing_stick', 'launch_monitor'] }
+          reel: 'G-10',
+          pr: { gear: ['swing_stick', 'launch_monitor', 'rangefinder'] }
         },
         driver: {
           name: 'どこでも|ドライバー型',
@@ -343,8 +682,8 @@ window.GOLF_DATA = {
             'そのホールで持つクラブを決めておく'
           ],
           key: '狭いホールは持たない',
-          reel: 'G-05',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['utility', 'rangefinder'] }
+          reel: 'G-10',
+          pr: { gear: ['rangefinder', 'align_stick'] }
         },
         nerai: {
           name: 'ねらい所ズレ型',
@@ -365,8 +704,8 @@ window.GOLF_DATA = {
             'OBのある側にティーアップして、広い方へ打つ'
           ],
           key: '広い方をねらう',
-          reel: 'G-05',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['rangefinder'] }
+          reel: 'G-10',
+          pr: { gear: ['align_stick', 'rangefinder'] }
         }
       }
     },
@@ -374,6 +713,7 @@ window.GOLF_DATA = {
     /* ================================================================ */
     duff: {
       label: 'ダフる・トップする',
+      test: '10球打って、球に先に当たった数',
       short: 'ダフリ・トップ',
       coach: 'ダフリとトップは、同じミスと言われます。直す所を1つに絞りましょう。',
       note: '※右打ちの場合の説明です。',
@@ -430,7 +770,7 @@ window.GOLF_DATA = {
           ],
           key: '最下点はボールの先',
           reel: 'G-04',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['swing_stick', 'approach_mat'] }
+          pr: { gear: ['impact_mat', 'swing_stick', 'approach_mat'] }
         },
         sukui: {
           name: 'すくい上げ型',
@@ -450,8 +790,8 @@ window.GOLF_DATA = {
             '腰から腰の振り幅で、低い球を10球'
           ],
           key: '球はロフトで上がる',
-          reel: 'G-04',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['approach_mat', 'swing_stick'] }
+          reel: 'G-07',
+          pr: { gear: ['impact_mat', 'approach_mat'] }
         },
         ichi: {
           name: 'ボール位置|ズレ型',
@@ -472,7 +812,7 @@ window.GOLF_DATA = {
           ],
           key: 'アイアンは真ん中',
           reel: 'G-04',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['approach_mat'] }
+          pr: { gear: ['align_stick', 'impact_mat', 'approach_mat'] }
         }
       }
     },
@@ -480,6 +820,7 @@ window.GOLF_DATA = {
     /* ================================================================ */
     putt: {
       label: 'パットが入らない',
+      test: '1mを10球打って、入った数',
       short: 'パット',
       coach: '3パットを2パットにすれば、それだけで−1打です。',
       fallback: 'kyori',
@@ -535,7 +876,7 @@ window.GOLF_DATA = {
           ],
           key: '長いパットは1mに止める',
           reel: 'G-02',
-          pr: { lesson: ['online_lesson', 'rizap_golf_trial'], gear: ['putter_mat'] }
+          pr: { gear: ['putter_mat'] }
         },
         short: {
           name: '短いパット|外し型',
@@ -556,7 +897,7 @@ window.GOLF_DATA = {
           ],
           key: '1mを10球続けて入れる',
           reel: 'G-02',
-          pr: { lesson: ['online_lesson', 'rizap_golf_trial'], gear: ['putter_mat'] }
+          pr: { gear: ['putter_mat'] }
         },
         junbi: {
           name: 'ぶっつけ本番型',
@@ -577,7 +918,7 @@ window.GOLF_DATA = {
           ],
           key: 'ラウンド前に10分転がす',
           reel: 'G-02',
-          pr: { lesson: ['online_lesson', 'rizap_golf_trial'], gear: ['putter_mat'] }
+          pr: { gear: ['putter_mat'] }
         }
       }
     },
@@ -654,7 +995,7 @@ window.GOLF_DATA = {
           ],
           key: '出せない時はアンプレ',
           reel: 'G-01',
-          pr: { lesson: ['online_lesson'], gear: ['rule_book'] }
+          pr: { gear: ['rule_book', 'rangefinder'] }
         },
         batsu: {
           name: '知らずに罰型',
@@ -675,7 +1016,7 @@ window.GOLF_DATA = {
           ],
           key: 'バンカーの素振りは外で',
           reel: 'G-01',
-          pr: { lesson: ['online_lesson'], gear: ['rule_book'] }
+          pr: { gear: ['rule_book'] }
         },
         shiranai: {
           name: '救済を|使わない型',
@@ -697,7 +1038,7 @@ window.GOLF_DATA = {
           ],
           key: '救済は使ってよい',
           reel: 'G-01',
-          pr: { lesson: ['online_lesson'], gear: ['rule_book'] }
+          pr: { gear: ['rule_book'] }
         },
         master: {
           name: 'ルールで|損しない型',
@@ -718,7 +1059,7 @@ window.GOLF_DATA = {
           ],
           key: 'ローカルルールも確認',
           reel: 'G-01',
-          pr: { lesson: ['online_lesson'], gear: ['rule_book', 'course_booking'] }
+          pr: { gear: ['rule_book', 'course_booking'] }
         }
       }
     },
@@ -726,6 +1067,7 @@ window.GOLF_DATA = {
     /* ================================================================ */
     practice: {
       label: '練習の配分が分からない',
+      ask: '今の練習の配分が合っているか、見てほしいです。',
       grid: '練習の配分が|分からない',
       short: '練習の配分',
       coach: '練習は、使う回数が多いクラブから。配分を見直しましょう。',
@@ -782,7 +1124,7 @@ window.GOLF_DATA = {
           ],
           key: '使う回数に合わせて練習',
           reel: 'G-02',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['putter_mat', 'approach_mat'] }
+          pr: { gear: ['approach_mat', 'putter_mat'] }
         },
         short: {
           name: 'ショートゲーム|後回し型',
@@ -803,7 +1145,7 @@ window.GOLF_DATA = {
           ],
           key: '振り幅3つで距離を覚える',
           reel: 'G-03',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['approach_mat', 'putter_mat'] }
+          pr: { gear: ['approach_mat', 'putter_mat'] }
         },
         noplan: {
           name: '打ちっぱなし型',
@@ -824,7 +1166,7 @@ window.GOLF_DATA = {
           ],
           key: '1球ずつ目標を決める',
           reel: '',
-          pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['launch_monitor'] }
+          pr: { gear: ['launch_monitor', 'align_stick'] }
         }
       }
     },
@@ -832,6 +1174,7 @@ window.GOLF_DATA = {
     /* ================================================================ */
     driver: {
       label: '合うドライバーが知りたい',
+      ask: '今のドライバーが自分に合っているか、見てほしいです。',
       grid: '合うドライバーが|知りたい',
       short: 'ドライバー選び',
       coach: '道具選びは、今の球筋から。買う前の目安にしてください。',
@@ -889,7 +1232,7 @@ window.GOLF_DATA = {
           ],
           key: 'つかまるヘッドを打ちくらべ',
           reel: 'G-06',
-          pr: { lesson: ['online_lesson', 'rizap_golf_trial'], gear: ['driver', 'driver_compare'] }
+          pr: { gear: ['launch_monitor', 'swing_stick'] }
         },
         takadan: {
           name: '高さ重視型',
@@ -909,8 +1252,8 @@ window.GOLF_DATA = {
             '弾道測定器で、打ち出しの高さを見る'
           ],
           key: 'ロフトの数字を確かめる',
-          reel: '',
-          pr: { lesson: ['online_lesson', 'rizap_golf_trial'], gear: ['driver', 'launch_monitor'] }
+          reel: 'G-07',
+          pr: { gear: ['launch_monitor', 'swing_stick'] }
         },
         karui: {
           name: '振りやすさ|重視型',
@@ -931,7 +1274,7 @@ window.GOLF_DATA = {
           ],
           key: '最後まで振り切れる重さ',
           reel: '',
-          pr: { lesson: ['online_lesson', 'rizap_golf_trial'], gear: ['driver', 'driver_compare'] }
+          pr: { gear: ['launch_monitor', 'swing_stick'] }
         }
       }
     },
@@ -939,6 +1282,7 @@ window.GOLF_DATA = {
     /* ================================================================ */
     iron: {
       label: '合うアイアンが知りたい',
+      ask: '今のアイアンが自分に合っているか、見てほしいです。',
       grid: '合うアイアンが|知りたい',
       short: 'アイアン選び',
       coach: '100切りまでは、やさしさ優先で選ぶのが一般的です。',
@@ -996,7 +1340,7 @@ window.GOLF_DATA = {
           ],
           key: '芯の広いヘッドを試す',
           reel: '',
-          pr: { lesson: ['online_lesson', 'rizap_golf_trial'], gear: ['iron', 'launch_monitor'] }
+          pr: { gear: ['impact_mat', 'launch_monitor'] }
         },
         ut: {
           name: '長い番手|入れかえ型',
@@ -1017,7 +1361,7 @@ window.GOLF_DATA = {
           ],
           key: '長い番手はUTに',
           reel: '',
-          pr: { lesson: ['online_lesson', 'rizap_golf_trial'], gear: ['utility', 'iron'] }
+          pr: { gear: ['impact_mat', 'launch_monitor'] }
         },
         omosa: {
           name: '重さ見直し型',
@@ -1038,7 +1382,7 @@ window.GOLF_DATA = {
           ],
           key: '最後まで振れる重さに',
           reel: '',
-          pr: { lesson: ['online_lesson', 'rizap_golf_trial'], gear: ['iron'] }
+          pr: { gear: ['swing_stick', 'launch_monitor'] }
         }
       }
     }
@@ -1070,7 +1414,7 @@ window.GOLF_DATA = {
         ask: 'グリーンのすぐ近くから、乗せるのに2打以上かかったホール',
         how: '1打で乗せれば、少なくとも −1打',
         tip: '上げずに転がす・ボールの先の芝を擦る' },
-      { id: 'bunker', label: 'バンカー', unit: 'ホール', per: 1, atLeast: true, max: 18, worry: 'practice',
+      { id: 'bunker', label: 'バンカー', unit: 'ホール', per: 1, atLeast: true, max: 18, worry: 'bunker',
         ask: 'バンカーから出すのに2打以上かかったホール',
         how: '1打で出せば、少なくとも −1打',
         tip: 'まずは1打で出すことだけを考える' },
@@ -1084,7 +1428,61 @@ window.GOLF_DATA = {
         tip: '池を越えるか手前に刻むか、打つ前に決める' }
     ],
     target: 99,
-    pr: { lesson: ['rizap_golf_trial', 'online_lesson'], gear: ['rangefinder', 'course_booking'] }
+    pr: { gear: ['putter_mat', 'approach_mat', 'rangefinder', 'course_booking'] }
+  },
+
+  /* むずかしい言葉の説明（文の中に出てきた物だけ画面に出る。やさしい言葉で1行） */
+  words: {
+    '芯': 'クラブの面の真ん中あたり。ここに当たると一番よく飛ぶ',
+    'フェース': 'クラブの、球に当たる面',
+    'ロフト': '面の傾き。大きいほど球が高く上がる',
+    'インパクト': 'クラブが球に当たる瞬間',
+    'フォロー': '球を打ったあとの振り',
+    'フィニッシュ': '振り終わった時の形',
+    'グリップ': 'クラブの持つ所。または握り方',
+    'シャフト': 'クラブの棒の部分',
+    'ヘッドスピード': '振った時の、クラブの先の速さ',
+    'ヘッド': 'クラブの先の、球を打つ部分',
+    '最下点': '振ったクラブが、一番低くなる所',
+    'ハーフスイング': 'ふつうの半分くらいの大きさの振り',
+    'スタンス': '構えた時の、足の開き方',
+    '軌道': '振った時に、クラブが通る道',
+    'アウトサイドイン': 'クラブが体の外側から内側へ通る振り方',
+    'スライス': '右へ大きく曲がる球（右打ちの場合）',
+    'シャンク': 'クラブの根元に当たって、右へ飛び出すミス',
+    'ダフリ': '球の手前の地面を打つミス',
+    'トップ': '球の頭を打って、低く転がるミス',
+    'ドライバー': '一番遠くへ飛ばすクラブ。1打目によく使う',
+    'アイアン': '金属の薄いヘッドのクラブ。グリーンをねらう時に使う',
+    'ウェッジ': '近い所から打つ、球が高く上がるクラブ',
+    'サンドウェッジ': '砂から出す時に使う、面が大きく傾いたクラブ',
+    'フェアウェイウッド': '地面の球を遠くへ打つための、ヘッドが丸いクラブ',
+    'UT': 'ユーティリティ。長い距離を、やさしく打つためのクラブ',
+    '番手': 'クラブの番号。数字が大きいほど、飛ぶ距離は短い',
+    'キャリー': '球が地面に落ちるまでに飛んだ距離',
+    'キャビティ': 'ヘッドの後ろがくぼんだ形。芯を外しても飛びやすい',
+    'マッスル': 'ヘッドの後ろが平らな形。上手い人向けと言われる',
+    '重心角': 'ヘッドの重さのかたより。大きいほど面が閉じやすい',
+    'つかまり': '面が閉じて当たり、右へ曲がりにくいこと',
+    '試打': '買う前に、ためしに打つこと',
+    'ティーショット': 'そのホールの1打目',
+    'フェアウェイ': '芝を短く刈った、打ちやすい道',
+    'ラフ': '芝が長くて、打ちにくい所',
+    'グリーン': '穴のまわりの、芝がとても短い所',
+    'アプローチ': 'グリーンの近くから、穴に寄せる1打',
+    'ピン': '穴に立っている旗',
+    'カップ': 'グリーンにある穴',
+    '3パット': 'グリーンに乗ってから、3打かかること',
+    'ライ': '球が止まっている所の、芝や地面の様子',
+    'OB': 'コースの外。1打足して、打ち直しになる',
+    '暫定球': 'なくしたかもしれない時に、先に打っておく予備の球',
+    'アンプレヤブル': '打てない時に、1打足して球を動かせる決まり',
+    'アンプレ': 'アンプレヤブル。打てない時に、1打足して球を動かせる決まり',
+    'ペナルティーエリア': '池や川など。赤か黄色の杭で囲まれた所',
+    '救済': '決まった場所に球を動かして打てること',
+    'クラブレングス': 'パター以外で一番長いクラブ、1本ぶんの長さ',
+    'ローカルルール': 'そのコースだけの決まり',
+    'ハンデ': '腕前を表す数。大きいほど初心者に近い'
   },
 
   /* ページの下に出す出典（README の出典と同じ物） */
@@ -1092,6 +1490,9 @@ window.GOLF_DATA = {
     { t: 'ゴルフ規則（R&A 日本語）規則16・17・18・19', u: 'https://www.randa.org/ja-JP/rog/the-rules-of-golf/rule-18' },
     { t: 'JGA ゴルフ規則オフィシャルガイド', u: 'https://www.jga.or.jp/jga/html/rules/image/OfficialGuide_forWeb_20230309.pdf' },
     { t: '100切りのきっかけ（みんなのゴルフダイジェスト・2018年10月・約2500人）', u: 'https://www.golfdigest-minna.jp/_ct/17354737' },
-    { t: 'ハンデ別のパット数・パーオン率（Golf Monthly・Shot Scope）', u: 'https://golfmonthly.com/features/how-many-putts-does-the-average-golfer-take-per-18-holes' }
+    { t: 'ハンデ別のパット数・パーオン率（Golf Monthly・Shot Scope）', u: 'https://golfmonthly.com/features/how-many-putts-does-the-average-golfer-take-per-18-holes' },
+    { t: '100ヤードから乗る割合・手前に落ちる割合（MyGolfSpy・Shot Scope・2026年1月）', u: 'https://mygolfspy.com/news-opinion/instruction/100-yards-feels-like-a-scoring-shot-but-the-data-says-otherwise/' },
+    { t: 'バンカーの線の練習（GOLF・Mark Durland・2025年3月）', u: 'https://golf.com/instruction/bunker-shots/common-mistake-kills-bunker-game-shaving-strokes/' },
+    { t: 'シャンクの練習（Golf Monthly・Dan Grieve・2023年1月）', u: 'https://www.golfmonthly.com/tips/golf-shank-drills-166823' }
   ]
 };
