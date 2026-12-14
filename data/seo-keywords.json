@@ -2054,7 +2054,9 @@
         "2026-07-12-ai-gyomu-kaizen-app-kaihatsu",
         "2026-11-10-ai-gyomu-jidoka-irai-hiyo"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-15-ai-kumikomi-gyomu-app",
+      "doneAt": "2026-12-14"
     },
     {
       "id": "k032",

@@ -2162,6 +2162,25 @@
       "slug": "hankyo-kanri-system-erabikata",
       "doneAt": "2026-12-13",
       "coverTitle": "賃貸仲介の反響管理システムの選び方｜取り込み・担当・追客の確認点"
+    },
+    {
+      "id": "m226",
+      "category": "売上管理",
+      "keyword": "申込管理システム 選び方",
+      "sub": [
+        "賃貸仲介 申込管理 システム",
+        "不動産 申込管理 ツール 比較"
+      ],
+      "title": "賃貸仲介の申込管理システムの選び方｜入金・後ADまで1件で追えるか",
+      "intent": "申込から入金・後ADまでを追う表が限界に近く、申込管理システムを探し始めた店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "moushikomi-system-ikou-timing",
+        "moushikomi-kanrihyo-tsukurikata"
+      ],
+      "status": "done",
+      "slug": "moushikomi-kanri-system-erabikata",
+      "doneAt": "2026-12-14"
     }
   ]
 }
