@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">中小企業のホームページSEOの基本｜まず直すべき10項目チェックリスト — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="中小企業のホームページSEOで、何から手をつけるべきかを10項目に絞りました。検索に登録されているかの確かめ方から、タイトル・サービスページ・内部リンク・会社情報の直し方、直す順番、よくある失敗までを点検表の形でまとめています。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="中小企業のホームページSEOの基本｜まず直すべき10項目チェックリスト" />
+<meta property="og:description" data-meta="og:description" content="中小企業のホームページSEOで、何から手をつけるべきかを10項目に絞りました。検索に登録されているかの確かめ方から、タイトル・サービスページ・内部リンク・会社情報の直し方、直す順番、よくある失敗までを点検表の形でまとめています。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-16-chusho-homepage-seo-kihon.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-16-chusho-homepage-seo-kihon.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-16-chusho-homepage-seo-kihon.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="中小企業のホームページSEOの基本｜まず直すべき10項目チェックリスト" />
+<meta name="twitter:description" data-meta="twitter:description" content="中小企業のホームページSEOで、何から手をつけるべきかを10項目に絞りました。検索に登録されているかの確かめ方から、タイトル・サービスページ・内部リンク・会社情報の直し方、直す順番、よくある失敗までを点検表の形でまとめています。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-16-chusho-homepage-seo-kihon.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-16-chusho-homepage-seo-kihon";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"中小企業のホームページSEOの基本｜まず直すべき10項目チェックリスト","description":"中小企業のホームページSEOで、何から手をつけるべきかを10項目に絞りました。検索に登録されているかの確かめ方から、タイトル・サービスページ・内部リンク・会社情報の直し方、直す順番、よくある失敗までを点検表の形でまとめています。","datePublished":"2026-12-16","dateModified":"2026-12-16","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-16-chusho-homepage-seo-kihon.html","image":"https://teneramente.jp/assets/img/covers/2026-12-16-chusho-homepage-seo-kihon.png","articleSection":"HP / LP","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"SEO, ホームページ, 中小企業, チェックリスト, 検索上位"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"中小企業のホームページSEOの基本｜まず直すべき10項目チェックリスト","item":"https://teneramente.jp/2026-12-16-chusho-homepage-seo-kihon.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"10項目を全部直さないと、検索で上がりませんか？","acceptedAnswer":{"@type":"Answer","text":"全部がそろわないと評価されない、というものではありません。ただし、検索に登録されていない場合だけは別で、ほかを直しても検索結果に出ません。まず登録を確かめ、そのあとは売りたいサービスのページから順に直してください。"}},{"@type":"Question","name":"ブログは書かなくてもよいのでしょうか？","acceptedAnswer":{"@type":"Answer","text":"サービスのページが整うまでは、急がなくて構いません。受け皿ができたあとに、お客様からよく聞かれる質問へ1本ずつ答える形で始めると、サービスのページへ自然につなげられます。"}},{"@type":"Question","name":"キーワードを入れる専用の欄は、埋めたほうがよいですか？","acceptedAnswer":{"@type":"Answer","text":"管理画面にある「メタキーワード」の欄は、Google の検索順位には使われていません。空欄のままで問題ありません。その時間は、題名と本文の見直しに使うことをおすすめします。"}},{"@type":"Question","name":"古いサイトは、直すより作り直したほうが早いですか？","acceptedAnswer":{"@type":"Answer","text":"文章を自社で直せて、スマートフォンでも読めるなら、直しながら使うほうが無理はありません。表示の崩れが全体に及ぶ、ページを足せないといった場合は、作り直しも選択肢です。判断の目安はホームページのリニューアルのタイミングで整理しています。"}},{"@type":"Question","name":"点検は、どれくらいの間隔で行えばよいですか？","acceptedAnswer":{"@type":"Answer","text":"文章や数字の確認は月に一度、10項目の通しの点検は半年に一度を目安にすると続けやすくなります。ページを増やしたときや、サイトの作りを変えたときは、その都度、登録と表示を確かめてください。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">HP / LP</span></div>
+  <span class="post-cat" data-post="category">HP / LP</span>
+  <h1 class="post-title" data-post="title">中小企業のホームページSEOの基本｜まず直すべき10項目チェックリスト</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 16, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-16-chusho-homepage-seo-kihon.webp" alt="中小企業のホームページSEOの基本｜まず直すべき10項目チェックリスト" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>中小企業のホームページSEOは、10項目の点検から始める</a><a href="#h2"><span class="n">02</span>土台の3項目：登録されているか、安全か、スマホで読めるか</a><a href="#h3"><span class="n">03</span>ページの中身の4項目：題名・見出し・サービスページ・本文</a><a href="#h4"><span class="n">04</span>つながりと信頼の3項目：リンク・会社情報・画像</a><a href="#h5"><span class="n">05</span>直す順番は「売りたいサービスのページ」から決める</a><a href="#h6"><span class="n">06</span>そのまま使える点検チェックリスト</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：記事を増やす前に、売りたいサービスの1ページを仕上げる</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">中小企業のホームページSEOの基本は、新しい記事を増やすことではなく、<strong>今あるページを検索エンジンとお客様の両方に伝わる形へ直すこと</strong>です。検索に登録されていない、題名が全ページ同じ、サービスの説明が数行しかない。こうした状態のまま記事を足しても、成果にはつながりにくくなります。この記事では、まず直すべき10項目を、確かめ方と直す順番まで含めて点検表の形で整理します。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>最初に見るのは、検索に登録されているか、スマートフォンで読めるかという土台です。次に、<strong>売りたいサービスごとに1ページあり、題名と本文で内容が伝わるか</strong>を直します。記事を増やすのは、この10項目を一巡してからで遅くありません。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>中小企業のホームページSEOは、10項目の点検から始める</h2>
+<p>SEO（<em>Search Engine Optimization</em>）は、検索した人に自社のページを見つけてもらいやすくする取り組みです。やれることは数多くありますが、ページ数の少ない中小企業のサイトで先に見るべき所は限られています。次の10項目です。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>番号</th>
+<th>点検する項目</th>
+<th>確かめる方法</th>
+<th>直す人の目安</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>検索に登録されている</td>
+<td>Search Console のURL検査</td>
+<td>自社で確認、直すのは制作会社</td>
+</tr>
+<tr>
+<td>2</td>
+<td>通信が暗号化されている</td>
+<td>アドレスが https で始まるか</td>
+<td>制作会社・サーバー会社</td>
+</tr>
+<tr>
+<td>3</td>
+<td>スマートフォンで読める</td>
+<td>自分の端末で全ページを触る</td>
+<td>制作会社</td>
+</tr>
+<tr>
+<td>4</td>
+<td>題名がページごとに違う</td>
+<td>ブラウザのタブの文字を見る</td>
+<td>自社</td>
+</tr>
+<tr>
+<td>5</td>
+<td>見出しだけで内容が分かる</td>
+<td>見出しだけを拾い読みする</td>
+<td>自社</td>
+</tr>
+<tr>
+<td>6</td>
+<td>サービスごとにページがある</td>
+<td>メニューとページの一覧を見る</td>
+<td>自社と制作会社</td>
+</tr>
+<tr>
+<td>7</td>
+<td>お客様の疑問に本文が答えている</td>
+<td>電話でよく聞かれる質問と見比べる</td>
+<td>自社</td>
+</tr>
+<tr>
+<td>8</td>
+<td>関連ページへのリンクがある</td>
+<td>各ページの終わりを見る</td>
+<td>自社</td>
+</tr>
+<tr>
+<td>9</td>
+<td>会社の情報がそろっている</td>
+<td>会社概要と地図の情報を見比べる</td>
+<td>自社</td>
+</tr>
+<tr>
+<td>10</td>
+<td>画像が重すぎない</td>
+<td>PageSpeed Insights で測る</td>
+<td>自社と制作会社</td>
+</tr>
+</tbody></table></div>
+<p>10項目のうち、半分ほどは文章の直しです。<strong>専門の知識がなくても、自社の仕事を分かっている人なら手をつけられる項目が多い</strong>と考えてください。次の章から、土台、ページの中身、つながりと信頼の3つに分けて見ていきます。</p>
+<h2 id="h2"><span class="h-num">02</span>土台の3項目：登録されているか、安全か、スマホで読めるか</h2>
+<p>最初の3項目は、ほかの努力が無駄にならないための土台です。ここに問題があると、どれだけ良い文章を書いても検索した人に届きません。</p>
+<h3>1. 検索に登録されている</h3>
+<p>検索結果に出るには、ページが検索エンジンに登録（<em>インデックス</em>）されている必要があります。Google の無料ツールである Search Console の「URL検査」にページのアドレスを入れると、登録されているかどうかが分かります。</p>
+<p>見落としやすいのは、制作中に入れた「検索に出さない」という設定が、公開後も残っている場合です。社名で検索しても自社サイトが出てこないときは、真っ先にここを疑ってください。画面の見方は<a href="2026-09-30-search-console-tsukaikata.html">Search Consoleの使い方</a>で紹介しています。</p>
+<h3>2. 通信が暗号化されている</h3>
+<p>アドレスが <code>https</code> で始まっていれば、通信は暗号化されています。<code>http</code> のままだと、ブラウザに安全でない旨の表示が出て、問い合わせフォームに入力する人の手が止まります。<code>http</code> で開いたときに <code>https</code> へ自動で移るかも、あわせて確かめます。</p>
+<h3>3. スマートフォンで読める</h3>
+<p>Google は、主にスマートフォン向けの表示をもとにページを評価しています。パソコンで整って見えても、スマートフォンで文字が小さい、横にはみ出す、ボタンが押しにくい状態なら直す対象です。<strong>社員の端末で、トップから問い合わせの送信画面まで通して触る</strong>のが、いちばん確実な点検になります。</p>
+<h2 id="h3"><span class="h-num">03</span>ページの中身の4項目：題名・見出し・サービスページ・本文</h2>
+<p>土台が整っていたら、次はページの中身です。問い合わせへの影響が大きいのは、この4項目です。</p>
+<h3>4. 題名がページごとに違う</h3>
+<p>題名（<em>タイトルタグ</em>）は、検索結果で最初に読まれる一行です。全ページが社名だけ、あるいは「ホーム」「サービス」だけになっていないかを見ます。「外壁塗装｜株式会社〇〇（〇〇市）」のように、何のページかを先に、社名を後ろに置くと伝わりやすくなります。詳しい型は<a href="2026-09-24-title-tag-kakikata.html">タイトルタグの書き方</a>にまとめています。</p>
+<h3>5. 見出しだけで内容が分かる</h3>
+<p>「私たちの想い」「こだわり」といった見出しは、それだけでは何の話か分かりません。「小さな修理も、現地を見てから見積もります」のように、中身を言い切る見出しに変えます。見出しだけを上から読んで話が通じれば合格です。</p>
+<h3>6. サービスごとにページがある</h3>
+<p>一つのページに全サービスを数行ずつ並べている会社は少なくありません。検索する人は「水漏れ 修理」のように具体的な言葉で探すため、<strong>売りたいサービスは1つにつき1ページ</strong>を用意します。すべてを分ける必要はなく、利益の柱になっているものから作れば十分です。</p>
+<h3>7. お客様の疑問に本文が答えている</h3>
+<p>料金の考え方、対応できる地域、依頼から完了までの流れ、頼めないこと。電話や商談で毎回聞かれる内容が、本文に書かれているかを見ます。金額を出しにくい仕事でも、「何によって金額が変わるか」は書けます。検索した人が知りたいのは、宣伝文句よりもこの部分です。</p>
+<h2 id="h4"><span class="h-num">04</span>つながりと信頼の3項目：リンク・会社情報・画像</h2>
+<p>残りの3項目は、ページ同士のつながりと、会社としての確かさに関わるものです。</p>
+<h3>8. 関連ページへのリンクがある</h3>
+<p>サービスのページを読み終えた人が、次に見たいのは事例や料金、問い合わせ先です。各ページの終わりに、次に読むページへのリンクを置きます。リンクの文字は「こちら」ではなく「外壁塗装の施工例」のように、行き先が分かる言葉にします。検索エンジンも、このリンクをたどってページを見つけます。</p>
+<h3>9. 会社の情報がそろっている</h3>
+<p>会社名、所在地、電話番号、営業時間が、ホームページとGoogleビジネスプロフィールで食い違っていないかを見比べます。移転や営業時間の変更のあと、片方だけ古いままになりやすい所です。あわせて、代表者や担当者、資格や許可、実際の仕事の写真が載っているかも確かめます。</p>
+<p>これらの情報を検索エンジンに正確に伝える書き方もあります。文章を整えたあとの一歩として、<a href="2026-06-25-kozoka-data-json-ld-guide.html">構造化データの入門</a>を参考にしてください。</p>
+<h3>10. 画像が重すぎない</h3>
+<p>表示が遅い原因として多いのが、撮影したままの大きな写真です。PageSpeed Insights にアドレスを入れると、時間がかかっている箇所が表示されます。点数を満点に近づける必要はありません。<strong>スマートフォンの回線で開いて、待たされる感じがないか</strong>を基準にし、重い写真から縮めて差し替えます。</p>
+<h2 id="h5"><span class="h-num">05</span>直す順番は「売りたいサービスのページ」から決める</h2>
+<p>点検すると、直す所がいくつも見つかるはずです。上から順に全ページを直そうとすると途中で止まるので、次の順番で進めます。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-16-chusho-homepage-seo-kihon.png" alt="検索への登録と表示の問題を先に片づける、いちばん売りたいサービスを1つ選ぶ、そのページの題名・見出し・本文を直す、トップと関連ページからリンクをつなぐ、検索された言葉を見て次のページへ移るという、ホームページSEOで直す順番の5つの手順を横に並べた図" width="1600" height="507" loading="lazy" decoding="async"><figcaption>1ページを仕上げてから次へ移ると、直した効果が見えやすくなります。</figcaption></figure>
+
+<ol>
+<li><strong>登録と表示の問題を先に片づける</strong>。1〜3に問題があれば、制作会社に連絡して直してもらいます</li>
+<li><strong>いちばん売りたいサービスを1つ選ぶ</strong>。利益の柱で、今後も続ける仕事を選びます</li>
+<li><strong>そのページだけ、4〜7を直す</strong>。題名、見出し、本文の順に見直します</li>
+<li><strong>トップと関連ページからリンクをつなぐ</strong>。直したページへ、迷わずたどり着けるようにします</li>
+<li><strong>検索された言葉を見て、次のページへ移る</strong>。Search Console で表示回数や言葉の変化を確かめます</li>
+</ol>
+<p>1ページを仕上げてから次へ移ると、直した効果が見えやすく、ほかのページの手本にもなります。直した日と内容を表に残しておくと、あとで数字が動いたときに理由を振り返れます。</p>
+<p>検索結果に変化が出るまでには時間がかかり、その長さはサイトの状態や競合によって変わります。数日で動かないからといって、題名を何度も書き換えるのは避けてください。</p>
+<h2 id="h6"><span class="h-num">06</span>そのまま使える点検チェックリスト</h2>
+<p>印刷するか表に貼り付けて、担当者と一緒に確かめてください。「はい」と言い切れないものが、直す候補です。</p>
+<ul>
+<li>社名で検索すると、自社のサイトが出てくる</li>
+<li>売りたいサービスのページが、Search Console で登録済みになっている</li>
+<li>アドレスが <code>https</code> で始まり、警告が出ない</li>
+<li>スマートフォンで、横にずらさずに全文が読める</li>
+<li>問い合わせフォームを自分で送り、社内に届くことを確かめた</li>
+<li>すべてのページの題名が違い、何のページか分かる</li>
+<li>見出しだけを読んで、話の流れが分かる</li>
+<li>売りたいサービスに、それぞれ専用のページがある</li>
+<li>料金の考え方、対応地域、依頼の流れが書いてある</li>
+<li>各ページの終わりに、次に見るページへのリンクがある</li>
+<li>会社名・所在地・電話番号・営業時間が、地図の情報と同じである</li>
+<li>写真が多いページも、スマートフォンで待たずに開く</li>
+</ul>
+<p>フォームの送信は、SEOの項目に見えないかもしれません。ただ、<strong>検索から人が来ても、問い合わせが届いていなければ意味がない</strong>ため、必ず一緒に確かめます。</p>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<h3>点検の前に記事を増やす</h3>
+<p>ブログを始めたものの、読んだ人を案内するサービスのページが数行しかない。これでは、記事が読まれても問い合わせにつながりません。受け皿になるページを先に整えます。</p>
+<h3>同じ言葉を何度も詰め込む</h3>
+<p>題名や本文に地名とサービス名を並べ続けると、読みにくくなるうえ、検索エンジンからも不自然な書き方と見なされるおそれがあります。声に出して読み、引っかかる所は削ってください。</p>
+<h3>地域名だけを変えたページを並べる</h3>
+<p>中身が同じで地名だけが違うページを大量に作るのは、避けたい方法です。地域ごとに作るなら、その地域での事例や対応の違いなど、そこにしかない内容があるものに絞ります。</p>
+<h3>古いページを確かめずに消す</h3>
+<p>見た目が古いという理由で消したページが、実は検索からの入り口だったということがあります。消す前に Search Console でクリックの有無を見て、使われているページは消さずに直します。アドレスを変えるなら、新しいページへ自動で移す設定が必要です。</p>
+<h3>順位だけを毎日追う</h3>
+<p>順位は見る人や場所によっても変わります。月に一度、表示回数、クリック、問い合わせの件数を並べて見るほうが、次に直す所を決めやすくなります。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>10項目のうち、どこまでを社内で進めるかは、作業の種類で分けると判断しやすくなります。</p>
+<p>自分で進めやすいのは、文章に関わる部分です。題名や見出しの書き直し、お客様の疑問への答え、会社情報の更新は、仕事の中身を知っている社内の人のほうが正確に書けます。管理画面から文章を直せて、月に一度でも時間を取れるなら、まず1ページを自分たちで直してみてください。</p>
+<p>一方、次のような場合は、専門家に相談したほうが安全です。</p>
+<ul>
+<li>検索に登録されない理由が、画面を見ても分からない</li>
+<li>スマートフォンの表示崩れが、サイト全体に及んでいる</li>
+<li>題名や本文を直すだけでも、外部への依頼が必要な作りになっている</li>
+<li>サービスのページを増やしたいが、構成をどう組めばよいか決められない</li>
+<li>アドレスの変更や、サイト全体の作り直しを伴う</li>
+</ul>
+<p>相談するときは、点検表の結果と、いちばん売りたいサービスを伝えると話が早く進みます。依頼先には、<strong>何を直し、どの数字で確かめるのか</strong>を説明してもらってください。「必ず1位になる」と約束する説明には注意が必要です。検索順位は、外部の誰かが確約できるものではありません。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>10項目を全部直さないと、検索で上がりませんか？</summary><div class="faq-a">全部がそろわないと評価されない、というものではありません。ただし、検索に登録されていない場合だけは別で、ほかを直しても検索結果に出ません。まず登録を確かめ、そのあとは売りたいサービスのページから順に直してください。</div></details>
+
+<details class="faq"><summary>ブログは書かなくてもよいのでしょうか？</summary><div class="faq-a">サービスのページが整うまでは、急がなくて構いません。受け皿ができたあとに、お客様からよく聞かれる質問へ1本ずつ答える形で始めると、サービスのページへ自然につなげられます。</div></details>
+
+<details class="faq"><summary>キーワードを入れる専用の欄は、埋めたほうがよいですか？</summary><div class="faq-a">管理画面にある「メタキーワード」の欄は、Google の検索順位には使われていません。空欄のままで問題ありません。その時間は、題名と本文の見直しに使うことをおすすめします。</div></details>
+
+<details class="faq"><summary>古いサイトは、直すより作り直したほうが早いですか？</summary><div class="faq-a">文章を自社で直せて、スマートフォンでも読めるなら、直しながら使うほうが無理はありません。表示の崩れが全体に及ぶ、ページを足せないといった場合は、作り直しも選択肢です。判断の目安は<a href="2026-09-09-homepage-renewal-timing.html">ホームページのリニューアルのタイミング</a>で整理しています。</div></details>
+
+<details class="faq"><summary>点検は、どれくらいの間隔で行えばよいですか？</summary><div class="faq-a">文章や数字の確認は月に一度、10項目の通しの点検は半年に一度を目安にすると続けやすくなります。ページを増やしたときや、サイトの作りを変えたときは、その都度、登録と表示を確かめてください。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：記事を増やす前に、売りたいサービスの1ページを仕上げる</h2>
+<p>中小企業のホームページSEOは、検索への登録とスマートフォンの表示を確かめ、売りたいサービスのページの題名・見出し・本文を直し、関連ページとつなぐところまでが基本です。10項目を一度に終わらせる必要はありません。今日はまず、いちばん売りたいサービスの名前と地域名で検索し、自社のどのページが出てくるかを見てみてください。</p>
+<p>TENERAMENTEなら、この記事で挙げた「サービスの説明が数行しかない」「スマートフォンで読みにくい」「直した結果が分からない」という状態を、ページの構成から見直せます。お客様が決めるまでに知りたいことを業種ごとに洗い出し、写真・料金・実績・連絡先へ迷わず進めるホームページを設計します。公開後は管理画面『ミルページ』で、見られている数や検索された言葉を一緒に確かめながら毎月直していくので、何から手をつけるかを社内だけで悩む時間を減らせます。制作と運用の内容は<a href="lp-hplp.html">HP/LP作成</a>にまとめています。点検表で「はい」と言い切れない項目が残ったら、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#SEO</span><span>#ホームページ</span><span>#中小企業</span><span>#チェックリスト</span><span>#検索上位</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — HP / LP 作成</span>
+    <p class="svc-card-title">作って終わりにしない、育てられるサイトを</p>
+    <p class="svc-card-text">自社CMS「ミルページ」で、AIブログの自動投稿・SEO・Google連携まで備えた、公開後も自分で育てられるHP/LPを制作します。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=hp" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-hplp.html" class="btn btn--ghost btn--lg">HP/LP作成を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-12-tenpo-blog-shukyaku-neta.html">
+        <span class="cat">HP / LP</span>
+        <h4>店舗ブログの集客ネタの見つけ方｜書き方と無理なく続く更新頻度</h4>
+      </a>
+      <a class="related-card" href="2026-12-06-homepage-koushin-tomaru.html">
+        <span class="cat">HP / LP</span>
+        <h4>ホームページが更新されない原因と、続けられる更新の仕組みの作り方</h4>
+      </a>
+      <a class="related-card" href="2026-11-26-lp-seika-wakeru-yoso.html">
+        <span class="cat">HP / LP</span>
+        <h4>LP制作で成果を分ける要素｜費用より先に決めるべき5つのこと</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

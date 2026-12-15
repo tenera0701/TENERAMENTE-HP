@@ -2182,6 +2182,25 @@
       "slug": "moushikomi-kanri-system-erabikata",
       "doneAt": "2026-12-14",
       "coverTitle": "賃貸仲介の申込管理システムの選び方｜入金・後ADまで1件で追えるか"
+    },
+    {
+      "id": "m227",
+      "category": "集客・広告",
+      "keyword": "追客システム 選び方",
+      "sub": [
+        "賃貸仲介 追客 システム",
+        "不動産 追客ツール 比較"
+      ],
+      "title": "賃貸仲介の追客システムの選び方｜送る・止める・引き継ぐの3つで比べる",
+      "intent": "二通目以降の連絡が続かず、追客を自動化できるシステムを探し始めた店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "chintai-tsuikyaku-line-jidoka",
+        "hankyo-kanri-system-erabikata"
+      ],
+      "status": "done",
+      "slug": "tsuikyaku-system-erabikata",
+      "doneAt": "2026-12-15"
     }
   ]
 }
