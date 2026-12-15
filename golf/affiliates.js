@@ -6,7 +6,7 @@
  *   free: true = 無料で体験できる物だけ。「無料」の印と、見出しの「無料の体験レッスンで…」はこれで決まる。
  *   有料の物は free を付けず、price に体験の値段を書く（広告主のページで確かめてから）。
  * - 道具: どの結果にどれを出すかは data.js の pr.gear（4つまで）。
- *   price は 2026-12-13 に楽天の商品ページで見た値段（送料込み。送料別の物はそう書く）。変わったら checked の日付と一緒に直す。
+ *   price は 2026-12-15 に楽天の商品ページで見た値段（送料込み。送料別の物はそう書く）。変わったら checked の日付と一緒に直す。
  *   url と img は、楽天アフィリエイトの「商品リンク作成」が出した物をそのまま使う（写真を自分で保存して使わない）。
  * - 1つでも url が入ると、ページ上部と PR 欄の両方に「PR」の表記が出ます（ステマ規制）。
  * - リンクには rel="sponsored nofollow noopener" target="_blank" が自動で付きます。
@@ -30,10 +30,15 @@ window.GOLF_AFFILIATES = {
 
   lessonOrder: ['rizap_golf_trial', 'smart_golf', 'golf_next24', 'sanctuary_golf', 'coconala_swing'],
 
-  /* SNS に貼る一覧ページ（golf/goods/ と golf/lesson/）に出す物と順番 */
-  checked: '2026年12月13日',
+  /* SNS に貼る一覧ページ（golf/goods/ と golf/lesson/）に出す物と順番。{ heading, note } は区切りの見出し */
+  checked: '2026年12月15日',
   lists: {
-    goods: ['impact_mat', 'putter_mat', 'approach_mat', 'align_stick', 'swing_stick'],
+    goods: [
+      { heading: 'まずは安く始めたい人に', note: '1,980円〜7,980円' },
+      'impact_mat', 'putter_mat', 'approach_mat', 'align_stick', 'swing_stick',
+      { heading: 'しっかり上手くなりたい人に', note: '15,400円〜59,800円' },
+      'putt_set', 'launch_monitor', 'golf_net', 'fure_loop', 'launch_pro'
+    ],
     lesson: ['rizap_golf_trial', 'step_golf', 'golf_next24', 'smart_golf', 'coconala_swing']
   },
 
@@ -188,14 +193,65 @@ window.GOLF_AFFILIATES = {
       fit: '短いパットをよく外す人',
       fromParam: ''
     },
+    /* ---------- 練習グッズの高い方（1万円以上。楽天の商品リンク。2026-12-15 作成） ---------- */
+    putt_set: {
+      kind: 'gear', price: '20,805円',
+      name: 'パター練習セット（パットアウト）',
+      note: 'ちょうどよい強さで打てたかが分かる。ボールは返ってくる',
+      button: '楽天で見る',
+      asp: '楽天アフィリエイト',
+      url: 'https://hb.afl.rakuten.co.jp/ichiba/5aefff2c.5e83eda6.5aefff2d.6449563e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fput-out%2Fstarter-studio%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D',
+      img: 'https://hbb.afl.rakuten.co.jp/hgb/5aefff2c.5e83eda6.5aefff2d.6449563e/?me_id=1423063&item_id=10000012&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fput-out%2Fcabinet%2F10352791%2Fimgrc0117477484.jpg%3F_ex%3D240x240&s=240x240&t=picttext',
+      intro: 'パターマットと、ボールが返ってくる的のセットです。ちょうどよい強さで打てた時だけ、まんなかの小さなくぼみに止まります。外れた分だけ返ってくるので、ボールを取りに行かずに続けられます。',
+      fit: '短いパットを、家で本気で直したい人',
+      fromParam: ''
+    },
     launch_monitor: {
-      kind: 'gear',
+      kind: 'gear', price: '24,200円',
       name: '飛距離の測定器（ボイスキャディ SC200 PLUS）',
       note: '1球ごとに、飛んだ距離と振る速さが数字で出る',
       button: '楽天で見る',
       asp: '楽天アフィリエイト',
-      url: 'https://hb.afl.rakuten.co.jp/ichiba/5ad81ad2.defad376.5ad81ad3.a4f32eff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjopro%2F110330019000001%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D',
-      img: 'https://hbb.afl.rakuten.co.jp/hgb/5ad81ad2.defad376.5ad81ad3.a4f32eff/?me_id=1311467&item_id=10057472&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fjopro%2Fcabinet%2Fgazou00021%2F110330019000001.jpg%3F_ex%3D240x240&s=240x240&t=picttext',
+      url: 'https://hb.afl.rakuten.co.jp/ichiba/5af00319.aa8cfbab.5af0031a.7e1a571f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvoice-caddie-japan%2Fsc200plus%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D',
+      img: 'https://hbb.afl.rakuten.co.jp/hgb/5af00319.aa8cfbab.5af0031a.7e1a571f/?me_id=1411056&item_id=10000071&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fvoice-caddie-japan%2Fcabinet%2Fproduct%2Fsc200plus%2Fimgrc0112514776.jpg%3F_ex%3D240x240&s=240x240&t=picttext',
+      intro: '練習場でうしろに置いて打つと、飛んだ距離と振る速さが、画面と音声で分かります。スマホはいりません。距離は目安の数字なので、前の自分とくらべるのに使います。',
+      fit: '自分のクラブが何ヤード飛ぶか、知らない人',
+      fromParam: ''
+    },
+    golf_net: {
+      kind: 'gear', price: '33,580円',
+      name: '家で打てる大きなネット（3m×3m×3m）',
+      note: '庭や駐車場で、ボールを打つ練習ができる',
+      button: '楽天で見る',
+      asp: '楽天アフィリエイト',
+      url: 'https://hb.afl.rakuten.co.jp/ichiba/5af003d9.a44a4b93.5af003da.a3981f34/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzero-house%2Fgn-zero%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D',
+      img: 'https://hbb.afl.rakuten.co.jp/hgb/5af003d9.a44a4b93.5af003da.a3981f34/?me_id=1378043&item_id=10000034&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fzero-house%2Fcabinet%2Fcompass1744866200.jpg%3F_ex%3D240x240&s=240x240&t=picttext',
+      intro: '庭や駐車場に置いて、ボールを打つ練習ができる大きなネットです。前のネットは二重で、パイプにはクッションが付いています。高さも幅も奥行きも3mあるので、置ける広さを先に測ってください。組み立ては2人以上がおすすめです。',
+      fit: '練習場に行く時間がなくて、家で打ちたい人',
+      fromParam: ''
+    },
+    fure_loop: {
+      kind: 'gear', price: '15,400円',
+      name: 'しなる棒の練習器（フレループ ネオ）',
+      note: '振って、上から下ろすタイミングを体で覚える',
+      button: '楽天で見る',
+      asp: '楽天アフィリエイト',
+      url: 'https://hb.afl.rakuten.co.jp/ichiba/5aeffe76.4eaca78c.5aeffe77.81dbd7d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcielblusports%2F85240032%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D',
+      img: 'https://hbb.afl.rakuten.co.jp/hgb/5aeffe76.4eaca78c.5aeffe77.81dbd7d1/?me_id=1412636&item_id=10004290&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcielblusports%2Fcabinet%2Fnew%2Ftraining%2F85240032-0.gif%3F_ex%3D240x240&s=240x240&t=picttext',
+      intro: 'やわらかくしなる棒を振る練習器です。しなりを感じながら振ることで、クラブを上げてから下ろすタイミングを体で覚えます。長さは約104cm。まわりに人や物がない所で使ってください。',
+      fit: '力まかせに振って、右へ曲がってしまう人',
+      fromParam: ''
+    },
+    launch_pro: {
+      kind: 'gear', price: '59,800円',
+      name: 'くわしく測れる測定器（ガーミン R10）',
+      note: '球とクラブの動きを、14種類以上の数字で見られる',
+      button: '楽天で見る',
+      asp: '楽天アフィリエイト',
+      url: 'https://hb.afl.rakuten.co.jp/ichiba/5aeffc80.4e35f894.5aeffc89.2adbc79f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F0753759291822%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D',
+      img: 'https://hbb.afl.rakuten.co.jp/hgb/5aeffc80.4e35f894.5aeffc89.2adbc79f/?me_id=1269553&item_id=13784583&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbiccamera%2Fcabinet%2Fproduct%2F6646%2F00000009456284_a01.jpg%3F_ex%3D240x240&s=240x240&t=picttext',
+      intro: '手のひらくらいの大きさの測定器です。飛んだ距離や球の速さ、クラブの動きなど、14種類以上の数字が分かります。スマホのアプリとつないで使います。アプリの一部は、別に料金がかかることがあります。',
+      fit: '数字を見ながら、長く練習を続けたい人',
       fromParam: ''
     },
     rangefinder: {

@@ -13,8 +13,11 @@
   }
   var TAB = '<span class="sr-only">（新しいタブで開きます）</span>';
   function px(u) { return u ? '<img class="pr-px" src="' + esc(u) + '" width="1" height="1" alt="">' : ''; }
-  var keys = AFF.lists[kind].filter(function (k) { var it = AFF.items[k]; return it && (it.url || it.official); });
-  box.innerHTML = keys.map(function (k, i) {
+  var keys = AFF.lists[kind].filter(function (k) { if (k.heading) return true; var it = AFF.items[k]; return it && (it.url || it.official); });
+  var i = -1;
+  box.innerHTML = keys.map(function (k) {
+    if (k.heading) return '<div class="item-group"><h2>' + esc(k.heading) + '</h2><p>' + esc(k.note) + '</p></div>';
+    i++;
     var it = AFF.items[k], ad = !!it.url, b = ad && it.banner;
     var rel = ad ? 'sponsored nofollow noopener' : 'noopener';
     var open = '<a href="' + esc(it.url || it.official) + '" target="_blank" rel="' + rel + '" ';

@@ -121,7 +121,7 @@ window.GOLF_DATA = {
           ],
           key: '「ふつうの当たり」の距離で選ぶ',
           reel: 'G-27',
-          pr: { gear: ['launch_monitor', 'rangefinder', 'impact_mat'] }
+          pr: { gear: ['launch_monitor', 'golf_net', 'impact_mat', 'rangefinder'] }
         },
         atari: {
           name: '当たりが|バラバラ型',
@@ -142,7 +142,7 @@ window.GOLF_DATA = {
           ],
           key: '小さく振って、当たりをそろえる',
           reel: 'G-04',
-          pr: { gear: ['impact_mat', 'swing_stick', 'launch_monitor'] }
+          pr: { gear: ['golf_net', 'launch_monitor', 'impact_mat', 'swing_stick'] }
         },
         kankyo: {
           name: '風・寒さを|見落とす型',
@@ -338,7 +338,7 @@ window.GOLF_DATA = {
           ],
           key: '球の向こうに、カバーを1つ',
           reel: 'G-28',
-          pr: { gear: ['impact_mat', 'approach_mat', 'align_stick'] }
+          pr: { gear: ['golf_net', 'impact_mat', 'approach_mat', 'align_stick'] }
         },
         tsumasaki: {
           name: 'つま先に|のめる型',
@@ -359,7 +359,7 @@ window.GOLF_DATA = {
           ],
           key: '足の裏の真ん中で立つ',
           reel: 'G-28',
-          pr: { gear: ['impact_mat', 'align_stick', 'swing_stick'] }
+          pr: { gear: ['golf_net', 'impact_mat', 'align_stick', 'swing_stick'] }
         },
         muki: {
           name: '構えの向きが|右を向く型',
@@ -380,7 +380,7 @@ window.GOLF_DATA = {
           ],
           key: '足元にクラブを1本',
           reel: 'G-06',
-          pr: { gear: ['align_stick', 'impact_mat'] }
+          pr: { gear: ['align_stick', 'golf_net', 'impact_mat'] }
         }
       }
     },
@@ -447,7 +447,7 @@ window.GOLF_DATA = {
           ],
           key: '8割の力で、芯に当てる',
           reel: '',
-          pr: { gear: ['swing_stick', 'launch_monitor', 'impact_mat'] }
+          pr: { gear: ['launch_monitor', 'fure_loop', 'impact_mat', 'swing_stick'] }
         },
         kosuri: {
           name: 'こすり球型',
@@ -468,7 +468,7 @@ window.GOLF_DATA = {
           ],
           key: 'まず曲がりを止める',
           reel: 'G-06',
-          pr: { gear: ['swing_stick', 'align_stick', 'launch_monitor'] }
+          pr: { gear: ['fure_loop', 'launch_monitor', 'swing_stick', 'align_stick'] }
         },
         hikui: {
           name: '球が|上がらない型',
@@ -489,7 +489,7 @@ window.GOLF_DATA = {
           ],
           key: '球はロフトで上げる',
           reel: 'G-07',
-          pr: { gear: ['launch_monitor', 'swing_stick', 'impact_mat'] }
+          pr: { gear: ['launch_monitor', 'golf_net', 'swing_stick', 'impact_mat'] }
         }
       }
     },
@@ -555,7 +555,7 @@ window.GOLF_DATA = {
           ],
           key: '左手のこぶしは2つ',
           reel: 'G-06',
-          pr: { gear: ['swing_stick', 'align_stick'] }
+          pr: { gear: ['fure_loop', 'golf_net', 'swing_stick', 'align_stick'] }
         },
         release: {
           name: '腕が返らない型',
@@ -576,7 +576,7 @@ window.GOLF_DATA = {
           ],
           key: '右手が左手の上を通る',
           reel: 'G-06',
-          pr: { gear: ['swing_stick', 'align_stick'] }
+          pr: { gear: ['fure_loop', 'golf_net', 'swing_stick', 'align_stick'] }
         },
         okure: {
           name: '振り遅れ型',
@@ -597,7 +597,7 @@ window.GOLF_DATA = {
           ],
           key: '8割で振って3秒止まる',
           reel: 'G-06',
-          pr: { gear: ['swing_stick', 'align_stick', 'launch_monitor'] }
+          pr: { gear: ['fure_loop', 'launch_monitor', 'swing_stick', 'align_stick'] }
         }
       }
     },
@@ -662,7 +662,7 @@ window.GOLF_DATA = {
           ],
           key: '8割で振る',
           reel: 'G-10',
-          pr: { gear: ['swing_stick', 'launch_monitor', 'rangefinder'] }
+          pr: { gear: ['fure_loop', 'launch_monitor', 'swing_stick', 'rangefinder'] }
         },
         driver: {
           name: 'どこでも|ドライバー型',
@@ -770,7 +770,7 @@ window.GOLF_DATA = {
           ],
           key: '最下点はボールの先',
           reel: 'G-04',
-          pr: { gear: ['impact_mat', 'swing_stick', 'approach_mat'] }
+          pr: { gear: ['golf_net', 'impact_mat', 'swing_stick', 'approach_mat'] }
         },
         sukui: {
           name: 'すくい上げ型',
@@ -791,7 +791,7 @@ window.GOLF_DATA = {
           ],
           key: '球はロフトで上がる',
           reel: 'G-07',
-          pr: { gear: ['impact_mat', 'approach_mat'] }
+          pr: { gear: ['golf_net', 'impact_mat', 'approach_mat'] }
         },
         ichi: {
           name: 'ボール位置|ズレ型',
@@ -812,7 +812,7 @@ window.GOLF_DATA = {
           ],
           key: 'アイアンは真ん中',
           reel: 'G-04',
-          pr: { gear: ['align_stick', 'impact_mat', 'approach_mat'] }
+          pr: { gear: ['align_stick', 'golf_net', 'impact_mat', 'approach_mat'] }
         }
       }
     },
@@ -876,7 +876,7 @@ window.GOLF_DATA = {
           ],
           key: '長いパットは1mに止める',
           reel: 'G-02',
-          pr: { gear: ['putter_mat'] }
+          pr: { gear: ['putt_set', 'putter_mat'] }
         },
         short: {
           name: '短いパット|外し型',
@@ -897,7 +897,7 @@ window.GOLF_DATA = {
           ],
           key: '1mを10球続けて入れる',
           reel: 'G-02',
-          pr: { gear: ['putter_mat'] }
+          pr: { gear: ['putt_set', 'putter_mat'] }
         },
         junbi: {
           name: 'ぶっつけ本番型',
@@ -918,7 +918,7 @@ window.GOLF_DATA = {
           ],
           key: 'ラウンド前に10分転がす',
           reel: 'G-02',
-          pr: { gear: ['putter_mat'] }
+          pr: { gear: ['putt_set', 'putter_mat'] }
         }
       }
     },
@@ -1124,7 +1124,7 @@ window.GOLF_DATA = {
           ],
           key: '使う回数に合わせて練習',
           reel: 'G-02',
-          pr: { gear: ['approach_mat', 'putter_mat'] }
+          pr: { gear: ['putt_set', 'approach_mat', 'putter_mat'] }
         },
         short: {
           name: 'ショートゲーム|後回し型',
@@ -1145,7 +1145,7 @@ window.GOLF_DATA = {
           ],
           key: '振り幅3つで距離を覚える',
           reel: 'G-03',
-          pr: { gear: ['approach_mat', 'putter_mat'] }
+          pr: { gear: ['putt_set', 'approach_mat', 'putter_mat'] }
         },
         noplan: {
           name: '打ちっぱなし型',
@@ -1166,7 +1166,7 @@ window.GOLF_DATA = {
           ],
           key: '1球ずつ目標を決める',
           reel: '',
-          pr: { gear: ['launch_monitor', 'align_stick'] }
+          pr: { gear: ['launch_monitor', 'launch_pro', 'align_stick'] }
         }
       }
     },
@@ -1232,7 +1232,7 @@ window.GOLF_DATA = {
           ],
           key: 'つかまるヘッドを打ちくらべ',
           reel: 'G-06',
-          pr: { gear: ['launch_monitor', 'swing_stick'] }
+          pr: { gear: ['launch_monitor', 'launch_pro', 'swing_stick'] }
         },
         takadan: {
           name: '高さ重視型',
@@ -1253,7 +1253,7 @@ window.GOLF_DATA = {
           ],
           key: 'ロフトの数字を確かめる',
           reel: 'G-07',
-          pr: { gear: ['launch_monitor', 'swing_stick'] }
+          pr: { gear: ['launch_monitor', 'launch_pro', 'swing_stick'] }
         },
         karui: {
           name: '振りやすさ|重視型',
@@ -1274,7 +1274,7 @@ window.GOLF_DATA = {
           ],
           key: '最後まで振り切れる重さ',
           reel: '',
-          pr: { gear: ['launch_monitor', 'swing_stick'] }
+          pr: { gear: ['launch_monitor', 'launch_pro', 'swing_stick'] }
         }
       }
     },
@@ -1340,7 +1340,7 @@ window.GOLF_DATA = {
           ],
           key: '芯の広いヘッドを試す',
           reel: '',
-          pr: { gear: ['impact_mat', 'launch_monitor'] }
+          pr: { gear: ['launch_monitor', 'launch_pro', 'impact_mat'] }
         },
         ut: {
           name: '長い番手|入れかえ型',
@@ -1361,7 +1361,7 @@ window.GOLF_DATA = {
           ],
           key: '長い番手はUTに',
           reel: '',
-          pr: { gear: ['impact_mat', 'launch_monitor'] }
+          pr: { gear: ['launch_monitor', 'launch_pro', 'impact_mat'] }
         },
         omosa: {
           name: '重さ見直し型',
@@ -1382,7 +1382,7 @@ window.GOLF_DATA = {
           ],
           key: '最後まで振れる重さに',
           reel: '',
-          pr: { gear: ['swing_stick', 'launch_monitor'] }
+          pr: { gear: ['swing_stick', 'launch_monitor', 'launch_pro'] }
         }
       }
     }
@@ -1428,7 +1428,7 @@ window.GOLF_DATA = {
         tip: '池を越えるか手前に刻むか、打つ前に決める' }
     ],
     target: 99,
-    pr: { gear: ['putter_mat', 'approach_mat', 'rangefinder', 'course_booking'] }
+    pr: { gear: ['putt_set', 'launch_monitor', 'approach_mat', 'course_booking'] }
   },
 
   /* むずかしい言葉の説明（文の中に出てきた物だけ画面に出る。やさしい言葉で1行） */
