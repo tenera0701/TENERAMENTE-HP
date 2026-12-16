@@ -2202,6 +2202,25 @@
       "slug": "tsuikyaku-system-erabikata",
       "doneAt": "2026-12-15",
       "coverTitle": "賃貸仲介の追客システムの選び方｜送る・止める・引き継ぐの3つで比べる"
+    },
+    {
+      "id": "m228",
+      "category": "業務効率化",
+      "keyword": "間取り図作成ソフト 選び方",
+      "sub": [
+        "間取り図 作成 ソフト 賃貸",
+        "不動産 間取り作成 ツール 比較"
+      ],
+      "title": "間取り図作成ソフトの選び方｜賃貸仲介の店舗が比べる3つの作り方",
+      "intent": "図面の作り直しや外注の手間に困り、間取り図作成ソフトを探し始めた店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "madorizu-tsukurikata",
+        "boshu-zumen-obigae"
+      ],
+      "status": "done",
+      "slug": "madorizu-sakusei-soft-erabikata",
+      "doneAt": "2026-12-16"
     }
   ]
 }
