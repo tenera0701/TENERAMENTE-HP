@@ -2222,6 +2222,25 @@
       "slug": "madorizu-sakusei-soft-erabikata",
       "doneAt": "2026-12-16",
       "coverTitle": "間取り図作成ソフトの選び方｜賃貸仲介の店舗が比べる3つの作り方"
+    },
+    {
+      "id": "m229",
+      "category": "DX",
+      "keyword": "賃貸仲介 一元管理 システム",
+      "sub": [
+        "不動産仲介 一元管理",
+        "賃貸仲介 業務システム まとめる"
+      ],
+      "title": "賃貸仲介の一元管理システムの選び方｜1つにまとめるか、業務ごとに分けるか",
+      "intent": "反響・接客・申込・売上の管理が別々の表やツールに分かれ、まとめられるシステムを探し始めた店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "chintai-niju-nyuryoku-nakusu",
+        "tenpo-muke-tool-hitsuyo-kino"
+      ],
+      "status": "done",
+      "slug": "chintai-ichigen-kanri-system",
+      "doneAt": "2026-12-17"
     }
   ]
 }

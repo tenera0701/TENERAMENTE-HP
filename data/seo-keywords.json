@@ -2112,7 +2112,9 @@
         "2026-09-04-hojin-ai-kenshu-erabikata",
         "2026-11-25-rag-kochiku-hiyo-small-start"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-18-ai-kenshu-hiyo-kurabekata",
+      "doneAt": "2026-12-17"
     },
     {
       "id": "k037",
