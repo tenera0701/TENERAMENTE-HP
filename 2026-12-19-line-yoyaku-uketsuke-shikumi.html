@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">LINEで予約を受ける仕組みの作り方｜公式アカウントと予約の連携 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="LINE公式アカウントで予約を受け付けたい店舗・事業者に向けて、予約の受け方の3つの形と向き不向き、作る前に決める受付ルール、確認やリマインドの組み立て、よくある失敗を、チェックリストつきで整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="LINEで予約を受ける仕組みの作り方｜公式アカウントと予約の連携" />
+<meta property="og:description" data-meta="og:description" content="LINE公式アカウントで予約を受け付けたい店舗・事業者に向けて、予約の受け方の3つの形と向き不向き、作る前に決める受付ルール、確認やリマインドの組み立て、よくある失敗を、チェックリストつきで整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-19-line-yoyaku-uketsuke-shikumi.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-19-line-yoyaku-uketsuke-shikumi.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-19-line-yoyaku-uketsuke-shikumi.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="LINEで予約を受ける仕組みの作り方｜公式アカウントと予約の連携" />
+<meta name="twitter:description" data-meta="twitter:description" content="LINE公式アカウントで予約を受け付けたい店舗・事業者に向けて、予約の受け方の3つの形と向き不向き、作る前に決める受付ルール、確認やリマインドの組み立て、よくある失敗を、チェックリストつきで整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-19-line-yoyaku-uketsuke-shikumi.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-19-line-yoyaku-uketsuke-shikumi";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"LINEで予約を受ける仕組みの作り方｜公式アカウントと予約の連携","description":"LINE公式アカウントで予約を受け付けたい店舗・事業者に向けて、予約の受け方の3つの形と向き不向き、作る前に決める受付ルール、確認やリマインドの組み立て、よくある失敗を、チェックリストつきで整理しました。","datePublished":"2026-12-19","dateModified":"2026-12-19","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-19-line-yoyaku-uketsuke-shikumi.html","image":"https://teneramente.jp/assets/img/covers/2026-12-19-line-yoyaku-uketsuke-shikumi.png","articleSection":"Web App","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"LINE予約, LINE公式アカウント, 予約システム, 業務Webアプリ, 顧客管理"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"LINEで予約を受ける仕組みの作り方｜公式アカウントと予約の連携","item":"https://teneramente.jp/2026-12-19-line-yoyaku-uketsuke-shikumi.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"LINE公式アカウントだけで予約を受け付けることはできますか？","acceptedAnswer":{"@type":"Answer","text":"トークでのやりとりで予約を受けることはできます。ただし、空き枠の管理や二重予約の防止はスタッフの運用に頼ることになるため、件数が増えてきたら、予約ページへつなぐ形や、LINEの中で予約を完結させる形を検討するとよいでしょう。"}},{"@type":"Question","name":"今使っている予約サービスをLINEとつなげますか？","acceptedAnswer":{"@type":"Answer","text":"リッチメニューのボタンから予約ページを開いてもらう形なら、多くの場合つなげられます。予約したお客様とLINEの友だちを結びつけ、確定やリマインドをLINEで送れるかどうかは、予約サービスがLINEとの連携に対応しているかによるので、事前に確かめてください。"}},{"@type":"Question","name":"電話の予約とLINEの予約は、どう管理すればよいですか？","acceptedAnswer":{"@type":"Answer","text":"空き枠を持つ台帳を1つにして、電話で受けた予約もスタッフがその台帳に入力する形にします。経路ごとに台帳を分けると、二重予約の原因になります。"}},{"@type":"Question","name":"リマインドはいつ送るのがよいですか？","acceptedAnswer":{"@type":"Answer","text":"業種やお客様の予定の立て方によって変わります。前日に送る形が一般的ですが、準備が必要な予約では数日前にも送ると親切です。どの時期に送る場合も、変更やキャンセルの方法と期限を添えてください。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">WEB APP</span></div>
+  <span class="post-cat" data-post="category">Web App</span>
+  <h1 class="post-title" data-post="title">LINEで予約を受ける仕組みの作り方｜公式アカウントと予約の連携</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 19, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-19-line-yoyaku-uketsuke-shikumi.webp" alt="LINEで予約を受ける仕組みの作り方｜公式アカウントと予約の連携" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>LINEで予約を受ける仕組みは、大きく3つの形に分かれる</a><a href="#h2"><span class="n">02</span>トークで受け付ける形は、始めやすいが件数が増えると崩れる</a><a href="#h3"><span class="n">03</span>リッチメニューから予約ページへつなぐ形</a><a href="#h4"><span class="n">04</span>LINEの中で予約を完結させ、顧客情報とつなぐ形</a><a href="#h5"><span class="n">05</span>作り始める前に決めておく受付ルール</a><a href="#h6"><span class="n">06</span>予約後の連絡（確定・リマインド・変更）の組み立て方</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：受付ルールを書き出してから、予約の形を選ぶ</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">お客様とのやりとりがLINEに集まってきたので、予約もLINEで受け付けたい。そう考えたときに迷うのが、どこまでをLINEの中で済ませるかです。先に結論をお伝えすると、<strong>LINEで予約を受ける仕組みは、トークで受ける・予約ページへつなぐ・LINEの中で完結させる、の3つの形から選ぶもので、決め手は予約の件数と、予約のあとにお客様の情報をどう使いたいか</strong>です。この記事では、それぞれの形の向き不向き、作り始める前に決める受付ルール、予約後の連絡の組み立て方を順に整理します。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>LINE予約の仕組みは、ツールを先に選ぶと失敗しやすくなります。<strong>受け付ける枠・締め切り・変更とキャンセルの扱いを先に紙に書き出し、それを無理なく表せる形を選ぶ</strong>と、予約の取りこぼしや二重予約を防げます。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>LINEで予約を受ける仕組みは、大きく3つの形に分かれる</h2>
+<p>LINE公式アカウント（店舗や会社がお客様とつながるためのLINEのアカウント）で予約を受ける方法は、細かく見ると色々ありますが、お客様から見た流れで分けると次の3つになります。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-19-line-yoyaku-uketsuke-shikumi.png" alt="トークで受ける形はメッセージで希望日時を受けてスタッフが返信し台帳に書くので予約が少ない店舗向け、予約ページへつなぐ形はリッチメニューから予約ページを開いてもらい既存のWeb予約の入口を増やす形、LINEの中で完結させる形は予約とLINEの友だち情報が自動でつながり予約後の連絡までLINEで続けられる、という3つの形を対比した図" width="1600" height="555" loading="lazy" decoding="async"><figcaption>困っているのが「受付の手間」か「予約のあとの連絡」かで、選ぶ形が変わります。</figcaption></figure>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>形</th>
+<th>お客様の操作</th>
+<th>店舗側の作業</th>
+<th>向いている場面</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>トークで受ける</td>
+<td>メッセージで希望日時を送る</td>
+<td>スタッフが空きを確かめて返信し、台帳に書く</td>
+<td>予約が少なく、相談しながら日時を決めたい</td>
+</tr>
+<tr>
+<td>予約ページへつなぐ</td>
+<td>リッチメニューのボタンから予約ページを開いて選ぶ</td>
+<td>予約ページ側の管理画面で確認する</td>
+<td>既にWeb予約を使っていて、入口を増やしたい</td>
+</tr>
+<tr>
+<td>LINEの中で完結させる</td>
+<td>LINEの画面の中で日時を選び、確定までする</td>
+<td>予約とLINEの友だち情報が自動でつながる</td>
+<td>予約後の連絡や再来店の案内までLINEで続けたい</td>
+</tr>
+</tbody></table></div>
+<p>どれが正解ということはなく、店舗の規模や業務の流れで向きが変わります。大切なのは、今の形で困っていることが「受付の手間」なのか「予約のあとの連絡」なのかを分けて考えることです。受付の手間だけが問題なら、予約ページへつなぐだけで十分なこともあります。予約のあとにお客様一人ひとりへ連絡を続けたいなら、予約とLINEの友だち情報がつながっている形のほうが、あとで手作業が増えません。</p>
+<h2 id="h2"><span class="h-num">02</span>トークで受け付ける形は、始めやすいが件数が増えると崩れる</h2>
+<p>いちばん手軽なのは、お客様がトークで「◯日の午後は空いていますか」と送り、スタッフが返信して決める形です。追加の仕組みがいらず、今日からでも始められます。お客様の事情を聞きながら日時を決められるので、初めての来店で相談したいことが多い業種には、むしろ合っていることもあります。</p>
+<p>一方で、この形は件数が増えると崩れやすいという弱点があります。よく起きるのは次のようなことです。</p>
+<ul>
+<li>返信が遅れ、そのあいだにお客様が別の店に予約してしまう</li>
+<li>複数のスタッフが同時に返信し、同じ枠に二人を入れてしまう</li>
+<li>トークで決まった予約を台帳に書き写し忘れる</li>
+<li>営業時間外のメッセージが翌日に埋もれ、返信が漏れる</li>
+</ul>
+<p>トークで受ける形を続けるなら、最低限、自動応答で「受付時間」と「返信までの目安」を伝え、決まった予約は必ず1つの台帳に書く、という決まりを作っておきます。返信の担当を時間帯で決めておくと、同時返信による二重予約も防げます。トークでの受付は、仕組みというより運用で支える形だと考えてください。予約が増えてきて、この決まりを守るだけで手いっぱいになってきたら、次の形を検討する時期です。</p>
+<h2 id="h3"><span class="h-num">03</span>リッチメニューから予約ページへつなぐ形</h2>
+<p>2つ目は、トーク画面の下に出るリッチメニュー（画像のボタンを並べたメニュー）に「予約する」ボタンを置き、そこからWebの予約ページを開いてもらう形です。既にWeb予約の仕組みを使っている店舗なら、入口をLINEにも増やすだけなので、比較的早く始められます。</p>
+<p>この形の利点は、空き枠の表示と確定を予約ページ側が受け持つため、スタッフが一件ずつ返信しなくてよいことです。営業時間外でも予約が入り、二重予約も予約ページ側の仕組みで防げます。</p>
+<p>ただし、注意しておきたい点があります。予約ページはLINEとは別の仕組みなので、<strong>誰がLINEのどの友だちなのかと、予約のデータが自動ではつながらない</strong>ことが多いのです。そのため、次のようなことが起きます。</p>
+<ul>
+<li>予約の確認やリマインドが、LINEではなくメールで届く</li>
+<li>予約したお客様だけにLINEで案内を送る、ということができない</li>
+<li>お客様は予約ページで名前や電話番号をもう一度入力する必要がある</li>
+</ul>
+<p>受付の手間を減らすことが目的なら、この形で十分です。予約のあとのやりとりまでLINEでまとめたい場合は、予約ページの仕組みがLINEとの連携に対応しているか、どこまでの情報が渡るかを、始める前に確かめておきましょう。既製の予約サービスで足りるか、自社の受付ルールに合わせて作るべきかの判断は、<a href="2026-09-11-yoyaku-kanri-system-jisha-senyo.html">予約管理システムを自社専用で作る判断基準</a>でも詳しく整理しています。</p>
+<h2 id="h4"><span class="h-num">04</span>LINEの中で予約を完結させ、顧客情報とつなぐ形</h2>
+<p>3つ目は、LINEの画面の中で予約ページを開き、日時を選んで確定まで済ませてもらう形です。LINEには、LIFF（LINE Front-end Framework。LINEの中でWebの画面を開く仕組み）や、Messaging API（LINE公式アカウントと自社のシステムをつなぐための窓口）といった仕組みが用意されており、これらを使うと、予約したのがどの友だちかを自動で結びつけられます。</p>
+<p>この形のいちばんの価値は、予約が入った時点で、お客様の情報とLINEの友だちが1つにつながることです。たとえば次のようなことができるようになります。</p>
+<ul>
+<li>予約の確定、前日のリマインド、変更の受付を、すべてLINEで送れる</li>
+<li>予約したメニューや来店回数に応じて、友だちにタグ（目印）を付けられる</li>
+<li>来店のあとに、お礼や次回の案内をその人に合わせて送れる</li>
+<li>お客様は名前や連絡先を毎回入力しなくてよい</li>
+</ul>
+<p>一方で、仕組みとしてはいちばん作り込みが要る形です。予約の枠をどう持つか、変更やキャンセルをどう反映するか、スタッフはどの画面で予約を確認するかを決めて、組み立てる必要があります。LINEの公式アカウントは、送るメッセージの通数によって料金のプランが変わるため、リマインドや案内をどれだけ送るかも、運用の費用として考えておきましょう。</p>
+<p>既にLINEの配信や顧客管理を行う仕組みを使っているなら、その仕組みに予約の機能があるかを先に確かめると、別の予約サービスを足すより全体がすっきりします。</p>
+<h2 id="h5"><span class="h-num">05</span>作り始める前に決めておく受付ルール</h2>
+<p>どの形を選ぶにしても、仕組みを作る前に、店舗の受付ルールを書き出しておくことが欠かせません。ルールがあいまいなまま作り始めると、作ったあとで「この場合はどうするのか」が次々に出てきて、結局は人の手で例外を埋めることになります。</p>
+<p>次のチェックリストを、紙かスプレッドシートに書き出してみてください。</p>
+<ul>
+<li>予約の単位は何か（時間の枠・メニュー・担当者・部屋や席）</li>
+<li>1つの枠に何人まで入れるか</li>
+<li>何日先まで予約を受け付けるか</li>
+<li>当日の予約は何時まで受け付けるか</li>
+<li>担当者を指名できるか、店舗が割り振るか</li>
+<li>変更やキャンセルは、いつまでならお客様自身でできるか</li>
+<li>締め切りを過ぎた変更は、どこで受け付けるか（電話・トークなど）</li>
+<li>電話や店頭で受けた予約も、同じ台帳に入れるか</li>
+<li>予約時に聞いておきたい項目は何か（人数・ご要望・初めてかどうか）</li>
+<li>スタッフは、どの画面で当日の予約を確認するか</li>
+</ul>
+<p>特に見落としやすいのが、電話や店頭で受けた予約の扱いです。LINEの予約だけを仕組みにして、電話の予約は紙の台帳に書く、という状態にすると、二つの台帳のあいだで二重予約が起きます。<strong>予約が入る経路がいくつあっても、空き枠を管理する台帳は1つにする</strong>ことを、最初に決めておきましょう。</p>
+<h2 id="h6"><span class="h-num">06</span>予約後の連絡（確定・リマインド・変更）の組み立て方</h2>
+<p>予約の仕組みは、受け付けたところで終わりではありません。むしろ、LINEで予約を受ける価値が出るのは、予約のあとの連絡です。お客様が予約を忘れたり、変更の連絡をしづらかったりすると、当日の無断キャンセルにつながります。</p>
+<p>予約後の連絡は、次の4つの場面に分けて組み立てると整理しやすくなります。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>場面</th>
+<th>送る内容</th>
+<th>決めておくこと</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>予約の確定</td>
+<td>日時・メニュー・場所・持ち物</td>
+<td>確定と同時に自動で送るか、スタッフが確認してから送るか</td>
+</tr>
+<tr>
+<td>前日のリマインド</td>
+<td>日時の再確認と、変更の方法</td>
+<td>何日前・何時に送るか</td>
+</tr>
+<tr>
+<td>変更・キャンセル</td>
+<td>受け付けた内容の確認</td>
+<td>お客様自身で操作できる期限と、期限後の連絡先</td>
+</tr>
+<tr>
+<td>来店のあと</td>
+<td>お礼と、次回の案内</td>
+<td>どのくらい間を空けて送るか、誰に送るか</td>
+</tr>
+</tbody></table></div>
+<p>リマインドには、変更やキャンセルの方法を必ず添えます。来られなくなったお客様が連絡しやすいほど、無断キャンセルは減り、空いた枠をほかのお客様に回せます。また、来店のあとの案内は、全員に同じ内容を一斉に送るより、来店したメニューや回数に合わせて内容を変えたほうが、読まれやすく、配信をやめられる（ブロックされる）ことも減ります。</p>
+<p>この4つの場面すべてをLINEで送りたいなら、予約とLINEの友だち情報がつながっている形を選ぶ必要があります。どの場面をLINEで、どの場面をメールや電話で行うかを、この表を使って先に決めておきましょう。</p>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<p>LINE予約の仕組みづくりで、つまずきやすい点と避け方をまとめます。</p>
+<p><strong>ツールを先に決めてしまう</strong>。機能の多さや評判で予約の仕組みを選び、あとから自店の受付ルールが設定で表せないと気づくことがあります。先に受付ルールを書き出し、それを無理なく表せるかでツールを比べてください。</p>
+<p><strong>台帳が二つになる</strong>。LINEの予約は仕組みで、電話の予約は紙で、という状態は、二重予約の一番の原因です。経路がいくつあっても、空き枠を持つ台帳は1つにします。</p>
+<p><strong>リッチメニューに予約ボタンを置いただけで終わる</strong>。予約の入口を作っても、友だちが増えなければ予約は増えません。店頭やレシート、ホームページなど、お客様が友だち追加する場面も合わせて用意しましょう。</p>
+<p><strong>リマインドに変更の方法を書かない</strong>。「明日のご予約をお待ちしています」だけでは、来られなくなったお客様が連絡する手段が分かりません。変更の方法と期限を必ず添えます。</p>
+<p><strong>配信を送りすぎる</strong>。予約に関係のない案内まで頻繁に送ると、ブロックされ、肝心の予約の連絡まで届かなくなります。予約に関わる連絡と、宣伝の配信は分けて考えましょう。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>LINE予約の仕組みは、自分たちで設定して始められる部分も多くあります。どこまでを自分で進め、どこから専門家に任せるかは、次の基準で考えると判断しやすくなります。</p>
+<p>自分で進めやすいのは、次のような場合です。</p>
+<ul>
+<li>予約の件数がまだ少なく、トークでの受付と決まりで回せている</li>
+<li>既に使っている予約サービスがあり、LINEのリッチメニューから入口をつなぐだけでよい</li>
+<li>受付ルールが単純で、既製の予約サービスの設定でそのまま表せる</li>
+</ul>
+<p>専門家に相談したほうがよいのは、次のような場合です。</p>
+<ul>
+<li>担当者の指名、部屋や設備の割り当てなど、受付ルールが複雑で既製の設定に収まらない</li>
+<li>予約の情報と、LINEの友だち情報や既存の顧客管理を一つにつなぎたい</li>
+<li>予約後のリマインドや再来店の案内を、お客様ごとに自動で送り分けたい</li>
+<li>複数の店舗やスタッフで、同じ予約と顧客の情報を見る必要がある</li>
+<li>今の仕組みでは、例外を人の手で埋める作業が毎日発生している</li>
+</ul>
+<p>判断に迷ったら、前の章で書き出した受付ルールを持って相談するのが近道です。ルールが紙にまとまっていれば、既製の仕組みで足りるのか、作る必要があるのかを短い時間で切り分けられます。業務に合わせた仕組みづくりの全体像は、<a href="2026-06-30-gyomu-app-kanzen-guide.html">業務アプリ開発の完全ガイド</a>も参考にしてください。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>LINE公式アカウントだけで予約を受け付けることはできますか？</summary><div class="faq-a">トークでのやりとりで予約を受けることはできます。ただし、空き枠の管理や二重予約の防止はスタッフの運用に頼ることになるため、件数が増えてきたら、予約ページへつなぐ形や、LINEの中で予約を完結させる形を検討するとよいでしょう。</div></details>
+
+<details class="faq"><summary>今使っている予約サービスをLINEとつなげますか？</summary><div class="faq-a">リッチメニューのボタンから予約ページを開いてもらう形なら、多くの場合つなげられます。予約したお客様とLINEの友だちを結びつけ、確定やリマインドをLINEで送れるかどうかは、予約サービスがLINEとの連携に対応しているかによるので、事前に確かめてください。</div></details>
+
+<details class="faq"><summary>電話の予約とLINEの予約は、どう管理すればよいですか？</summary><div class="faq-a">空き枠を持つ台帳を1つにして、電話で受けた予約もスタッフがその台帳に入力する形にします。経路ごとに台帳を分けると、二重予約の原因になります。</div></details>
+
+<details class="faq"><summary>リマインドはいつ送るのがよいですか？</summary><div class="faq-a">業種やお客様の予定の立て方によって変わります。前日に送る形が一般的ですが、準備が必要な予約では数日前にも送ると親切です。どの時期に送る場合も、変更やキャンセルの方法と期限を添えてください。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：受付ルールを書き出してから、予約の形を選ぶ</h2>
+<p>LINEで予約を受ける仕組みは、トークで受ける、予約ページへつなぐ、LINEの中で完結させる、の3つの形から選びます。受付の手間を減らしたいだけなら予約ページへつなぐ形で十分なことも多く、予約後の連絡や再来店の案内までLINEで続けたいなら、予約と友だち情報がつながる形が向いています。どの形を選ぶにしても、先に受付ルールを書き出し、空き枠を持つ台帳を1つにすることが、取りこぼしと二重予約を防ぐ近道です。まずは今日、予約の単位と変更の締め切りを紙に書き出してみてください。</p>
+<p>TENERAMENTEなら、LINE公式アカウントのCRM「LDash」で、LINEの中で開くフォームとカレンダー予約、リマインダーの配信、友だちへのタグ付け、状態に応じたリッチメニューの出し分けまでを1つの仕組みで扱えます。予約とLINEの友だち情報が最初からつながっているので、予約の確定から前日の連絡、来店後の案内までを手作業で送り分ける必要がなくなり、スタッフは目の前のお客様への対応に時間を使えます。機能の一覧は<a href="lp-ldash.html">LDashのページ</a>にまとめています。受付ルールがまだ固まっていない段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#LINE予約</span><span>#LINE公式アカウント</span><span>#予約システム</span><span>#業務Webアプリ</span><span>#顧客管理</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI×WEBアプリ開発</span>
+    <p class="svc-card-title">Excelと属人化を、御社専用のアプリに</p>
+    <p class="svc-card-text">Excel・属人化・既製SaaSのすき間を埋める、御社専用の業務アプリを短い工期で開発します。初期費用は30万円から。まずは今の業務の流れをお聞きするところから始めます。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=app" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-app.html" class="btn btn--ghost btn--lg">AI×WEBアプリ開発を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-17-spreadsheet-unyo-genkai-app.html">
+        <span class="cat">Web App</span>
+        <h4>スプレッドシート運用の限界とは？アプリ化に踏み切るタイミングと進め方</h4>
+      </a>
+      <a class="related-card" href="2026-12-15-ai-kumikomi-gyomu-app.html">
+        <span class="cat">Web App</span>
+        <h4>業務アプリにAIを組み込む使い道｜要約・分類・下書きの3つから考える</h4>
+      </a>
+      <a class="related-card" href="2026-12-09-shanai-system-gaichu-nagare.html">
+        <span class="cat">Web App</span>
+        <h4>社内システムの開発を外注する流れ｜相談から公開・保守までの7つの段階</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

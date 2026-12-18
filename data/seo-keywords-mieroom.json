@@ -2242,6 +2242,25 @@
       "slug": "chintai-ichigen-kanri-system",
       "doneAt": "2026-12-17",
       "coverTitle": "賃貸仲介の一元管理システムの選び方｜1つにまとめるか、業務ごとに分けるか"
+    },
+    {
+      "id": "m230",
+      "category": "業務効率化",
+      "keyword": "来店予約 管理 方法",
+      "sub": [
+        "内見予約 管理 賃貸",
+        "来店予約 ダブルブッキング 防ぐ"
+      ],
+      "title": "来店予約の管理方法｜賃貸仲介の店舗で取りこぼしと二重予約を防ぐ台帳の作り方",
+      "intent": "電話・メール・LINE・ポータルから入る来店や内見の予約が担当ごとにばらばらに管理され、取りこぼしや二重予約に困っている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "raiten-cancel-herasu",
+        "naiken-junbi-annai"
+      ],
+      "status": "done",
+      "slug": "raiten-yoyaku-kanri-hoho",
+      "doneAt": "2026-12-18"
     }
   ]
 }
