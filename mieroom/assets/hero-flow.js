@@ -384,7 +384,7 @@
     }
     V = { w: w, h: h, asp: asp, mobile: mobile, D: D, VW: VW, VH: VH, ax: ax, ay: ay, T: T, B: B, fit: fit, textTop: mobile ? Bk.map(function (b) { return b + 20; }) : null };
     if (!mobile && veil) veil.style.removeProperty('--veil-h');
-    renderer.setPixelRatio(lowRes ? lowResRatio() : Math.min(window.devicePixelRatio || 1, 1.75));
+    renderer.setPixelRatio(lowRes ? lowResRatio() : fullRatio());
     renderer.setSize(w, h, false);
     cam.aspect = asp; cam.updateProjectionMatrix();
     scene.fog.density = 0.32 / D;
@@ -591,7 +591,14 @@
   /* ---------- 毎フレーム ---------- */
   var P = FORCE_P != null ? FORCE_P : 0, introT = -1, last = 0, running = false, raf = 0, dead = false;
   var perfN = 0, perfT0 = 0, perfDone = false, lowRes = false, eco = false, lastDraw = -10;
-  function lowResRatio() { return (window.devicePixelRatio || 1) > 1 ? 1 : 0.8; }
+  // 画面の細かさ（スマホは2〜3倍）。描く点の数が約340万点に収まる範囲で、画面の細かさどおりに描く（スマホは描く面積が小さいので3倍まで、PCは2倍まで）。
+  // 以前は1.75倍止まりで、スマホでは実画面の文字がにじんだ（2026-12-18 社長「トップの画質がモバイルだと悪い」）
+  function fullRatio() {
+    var d = window.devicePixelRatio || 1, px = V && V.w ? V.w * V.h : innerWidth * innerHeight;
+    return Math.min(d, Math.max(2, Math.sqrt(3.4e6 / Math.max(1, px))));
+  }
+  // 重い端末で下げるときも、細かい画面では3分の2は残す（以前は1倍まで落とし、スマホでは文字が読めないほどぼやけた）
+  function lowResRatio() { var f = fullRatio(); return f > 1 ? Math.max(1, f * 0.67) : 0.8; }
   function frame() {
     if (!running) { raf = 0; return; }
     raf = requestAnimationFrame(frame);
@@ -606,7 +613,7 @@
     if (introT < 0 && FORCE_P == null && (texEntry(DEF[0].img).failed || t > 9) && nearTop()) { giveUp(); return; }
     // 描画が重い端末は、1秒ずつ見て2段階で軽くする:
     //   毎秒35コマ未満 → 解像度を下げる／下げても毎秒20コマ未満 → 省エネ（スクロール・カーソル・切り替えのときだけ描き直す。止まっている間は描かない）
-    if (!perfDone && introT >= 0) {
+    if (!perfDone && introT >= 0 && t - introT > 2.4) {   // 登場の動き（2秒）と画像の読み込みが重なる間は測らない（一瞬の重さで解像度を下げないため）
       perfN++;
       if (perfN === 8) perfT0 = t;
       else if (perfN > 8 && t - perfT0 > 1.0) {
