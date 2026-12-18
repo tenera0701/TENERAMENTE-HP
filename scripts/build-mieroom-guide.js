@@ -323,7 +323,8 @@ function main() {
     if (slugs.has(p.slug)) throw new Error('slug が重複しています: ' + p.slug);
     slugs.add(p.slug);
     for (const r of p.related) if (!FEATURES.some(f => f.slug === r)) throw new Error(`${p.slug} の関連機能が見つかりません: ${r}`);
-    fs.writeFileSync(path.join(OUT_DIR, p.slug + '.html'), pageHtml(p));
+    // フッターの「おすすめの記事」も入れる（build-mieroom.js と同じ部品）
+    fs.writeFileSync(path.join(OUT_DIR, p.slug + '.html'), require('./mieroom-popular').inject(pageHtml(p), '../', path.join(OUT_DIR, '..')));
   }
   makeOgAll(FEATURES);
   // もう使っていないページ（データから消した機能）を片づける

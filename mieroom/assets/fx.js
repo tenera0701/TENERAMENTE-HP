@@ -135,6 +135,24 @@
     d.body.appendChild(prog);
     frame();
 
+    /* ---------- 記事: スマホの「資料請求」ボタンは、本文を半分ほど読んでから下に出す（2026-12-18〜）。
+       記事の締めの案内（.inline-cta）が画面に見えている間は、同じ案内が二重にならないよう引っ込める ---------- */
+    var late = d.querySelector('.mobile-cta--late'), lateBody = d.querySelector('.post-body');
+    if (late && lateBody) {
+      var lateEnd = d.querySelector('.inline-cta'), lateBusy = false;
+      var lateCheck = function () {
+        lateBusy = false;
+        var b = lateBody.getBoundingClientRect(), vh = window.innerHeight;
+        var read = vh - b.top > b.height * 0.45;
+        var e = lateEnd ? lateEnd.getBoundingClientRect() : null;
+        var endVisible = e ? e.top < vh && e.bottom > 0 : false;
+        late.classList.toggle('on', read && !endVisible);
+      };
+      window.addEventListener('scroll', function () { if (!lateBusy) { lateBusy = true; requestAnimationFrame(lateCheck); } }, { passive: true });
+      window.addEventListener('resize', lateCheck);
+      lateCheck();
+    }
+
     /* ---------- 4. 数字の数え上げ ---------- */
     var counts = arr('[data-count]');
     if (counts.length && !still && 'IntersectionObserver' in window) {

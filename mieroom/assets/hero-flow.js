@@ -591,11 +591,11 @@
   /* ---------- 毎フレーム ---------- */
   var P = FORCE_P != null ? FORCE_P : 0, introT = -1, last = 0, running = false, raf = 0, dead = false;
   var perfN = 0, perfT0 = 0, perfDone = false, lowRes = false, eco = false, lastDraw = -10;
-  // 画面の細かさ（スマホは2〜3倍）。描く点の数が約340万点に収まる範囲で、画面の細かさどおりに描く（スマホは描く面積が小さいので3倍まで、PCは2倍まで）。
-  // 以前は1.75倍止まりで、スマホでは実画面の文字がにじんだ（2026-12-18 社長「トップの画質がモバイルだと悪い」）
+  // 画面の細かさ（スマホは2〜3倍）。描く面積が小さいスマホ・タブレット（約120万点まで）は画面の細かさどおり最大3倍、PCは従来どおり1.75倍まで。
+  // 以前はスマホも1.75倍止まりで、実画面の文字がにじんだ（2026-12-18 社長「トップの画質がモバイルだと悪い」）
   function fullRatio() {
     var d = window.devicePixelRatio || 1, px = V && V.w ? V.w * V.h : innerWidth * innerHeight;
-    return Math.min(d, Math.max(2, Math.sqrt(3.4e6 / Math.max(1, px))));
+    return Math.min(d, px <= 1.2e6 ? 3 : 1.75);
   }
   // 重い端末で下げるときも、細かい画面では3分の2は残す（以前は1倍まで落とし、スマホでは文字が読めないほどぼやけた）
   function lowResRatio() { var f = fullRatio(); return f > 1 ? Math.max(1, f * 0.67) : 0.8; }

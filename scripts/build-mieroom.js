@@ -324,6 +324,7 @@ ${tags ? `\n  <div class="post-tags">${tags}</div>` : ''}
     <div class="cta-pair"><a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求（無料）</a><a class="btn btn-ghost" href="https://app.mieroom.cloud/apply" target="_blank" rel="noopener">無料デモアカウント発行</a></div>
   </div>
 </div>
+${relatedHtml(p)}
 </article>
 <footer class="site">
   <div class="wrap">
@@ -353,12 +354,52 @@ ${tags ? `\n  <div class="post-tags">${tags}</div>` : ''}
     <div class="foot-bottom">© 2026 ミエルーム. All rights reserved.</div>
   </div>
 </footer>
+<div class="mobile-cta mobile-cta--late">
+  <a class="btn btn-line" href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">LINEで相談</a>
+  <a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求</a>
+</div>
 <script src="../assets/site.js"></script>
 <script src="../../assets/milpage.js" async></script>
 <script src="/assets/analytics.js" defer data-analytics></script>
 </body>
 </html>
 `;
+}
+
+// 記事の下の「関連記事」6本（2026-12-18〜。Google が記事をたどる道と、読む人の次の1本を増やすため）
+// 選び方: 同じカテゴリ +3、同じタグ1つにつき +2、公開日が近いほど少し上（最大 +1）。同点は新しい順
+const RELATED_N = 6;
+function pickRelated(posts) {
+  const day = d => Date.parse(d) / 864e5;
+  posts.forEach(p => {
+    const tags = new Set(p.tags || []);
+    p.related = posts.filter(q => q !== p).map(q => {
+      const shared = (q.tags || []).filter(t => tags.has(t)).length;
+      const near = Math.max(0, 1 - Math.abs(day(q.date) - day(p.date)) / 120);
+      return { q, score: (q.category === p.category ? 3 : 0) + shared * 2 + near };
+    }).sort((a, b) => b.score - a.score || b.q.date.localeCompare(a.q.date) || (a.q.slug < b.q.slug ? -1 : 1))
+      .slice(0, RELATED_N).map(x => x.q);
+  });
+}
+function relatedHtml(p) {
+  if (!p.related || !p.related.length) return '';
+  const cards = p.related.map(q => {
+    const st = STYLES[q.category] || DEFAULT_STYLE;
+    const img = q.coverCard || q.cover;
+    const cov = img
+      ? `<span class="rel-cov"><img src="../${img}" alt="" width="640" height="360" loading="lazy" decoding="async"></span>`
+      : `<span class="rel-cov rel-cov--text" style="background:linear-gradient(${st.grad})"><svg viewBox="0 0 24 24" aria-hidden="true">${st.icon}</svg></span>`;
+    return `    <a class="rel-card" href="./${encodeURIComponent(q.slug)}.html">${cov}<span class="rel-txt"><span class="rel-cat">${esc(q.category)}</span><b>${esc(q.title)}</b></span></a>`;
+  }).join('\n');
+  return `<section class="post-related" aria-labelledby="rel-h">
+  <div class="related-in">
+    <h2 id="rel-h">関連記事</h2>
+    <div class="rel-grid">
+${cards}
+    </div>
+    <a class="rel-more" href="../blog.html">ブログの記事をすべて見る</a>
+  </div>
+</section>`;
 }
 
 // 記事テーマに合わせたカバー画像（mieroom/assets/cover-bg/*.webp）
@@ -447,6 +488,8 @@ function main() {
     p.coverCard = ok ? `assets/covers/${p.slug}-card.webp` : '';
   });
 
+  pickRelated(posts);
+
   // 記事ページ（ミルページ由来のものだけを作り直す。手書きの既存記事には触らない）
   fs.mkdirSync(ARTICLES_DIR, { recursive: true });
   const wantFiles = new Set(posts.map(p => `${p.slug}.html`));
@@ -472,7 +515,10 @@ function main() {
   posts.forEach(p => console.log(`    ・${p.date} [${p.category}] ${p.title.slice(0, 34)}`));
   const stale = fs.readdirSync(ARTICLES_DIR)
     .filter(f => f.endsWith('.html') && !wantFiles.has(f));
-  console.log(`  （手書きの既存記事 ${stale.length}本には触れていません）`);
+  console.log(`  （手書きの既存記事 ${stale.length}本は作り直していません）`);
+  // 全ページのフッターに「おすすめの記事」（手書きの記事・トップ・使い方ページも含む）
+  const nPop = require('./mieroom-popular').applyAll(path.join(ROOT, 'mieroom'));
+  console.log(`  フッターの「おすすめの記事」: ${nPop}ページ`);
 }
 
 // 検索結果の題名（<title>）。全角1字・半角0.5字で数えて40字に収まるときだけ「｜ミエルーム」を付ける

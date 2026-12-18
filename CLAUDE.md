@@ -336,6 +336,7 @@ python3 -m http.server 8000
   - 実画面を大きく見せる所（トップのカバーフローなど）には、管理会社・元付会社・住所をぼかした画像（`mieroom/assets/guide/`・`assets/hero/` の物）を使う。`assets/app-moushikomi-hd.webp` は管理会社名が読めるので使わない
   - 色を変える依頼が来たら、本番のトップに色だけ当てた見本を2〜3案撮って選んでもらってから作る（11月末〜12月に、言葉だけで進めて3回やり直した）
 
+- **記事どうしのつながり（2026-12-18〜。Google に登録されているのが146ページ中15ページだけだったため）**: 記事の下の「関連記事」6本と、全ページのフッターの「おすすめの記事」8本（編集部の選定。閲覧数の裏付けが無いので「よく読まれている」とは書かない）は `build-mieroom.js` が自動で入れる（人気記事の並びは `scripts/mieroom-popular.js` の LIST だけで直す）。生成記事のスマホでは、本文を半分ほど読むと資料請求のボタンが下に出る（fx.js）。どれも本文には書き足さない
 - **置き場所**: `mieroom/posts/<slug>.md`（slug は日付なしの半角英数字＋ハイフン。既存の `mieroom/articles/*.html` と重複させない）
 - **下書き置き場**: `mieroom/drafts/<slug>.md`。**ビルド対象外**（公開されない）。公開するときは `mieroom/posts/` へ移してビルドする。自動投稿ではここを読まない・書かない
 - **生成**: `node scripts/build-mieroom.js` が `mieroom/articles/<slug>.html`・`mieroom/blog.html` の一覧・`mieroom/assets/covers/<slug>.png`（カバー画像）を更新する。そのあと `node scripts/build-index.js` を実行すると sitemap に載る
