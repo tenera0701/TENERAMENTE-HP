@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">業務用はWebアプリかスマホアプリか｜社内で使うツールの選び方 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="社内で使う業務ツールをWebアプリで作るか、スマホアプリで作るかで迷っている方に向けて、両者の違い、それぞれが向く業務、判断の質問とチェックリスト、よくある失敗を整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="業務用はWebアプリかスマホアプリか｜社内で使うツールの選び方" />
+<meta property="og:description" data-meta="og:description" content="社内で使う業務ツールをWebアプリで作るか、スマホアプリで作るかで迷っている方に向けて、両者の違い、それぞれが向く業務、判断の質問とチェックリスト、よくある失敗を整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-20-gyomu-webapp-sumaho-app-chigai.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-20-gyomu-webapp-sumaho-app-chigai.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-20-gyomu-webapp-sumaho-app-chigai.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="業務用はWebアプリかスマホアプリか｜社内で使うツールの選び方" />
+<meta name="twitter:description" data-meta="twitter:description" content="社内で使う業務ツールをWebアプリで作るか、スマホアプリで作るかで迷っている方に向けて、両者の違い、それぞれが向く業務、判断の質問とチェックリスト、よくある失敗を整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-20-gyomu-webapp-sumaho-app-chigai.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-20-gyomu-webapp-sumaho-app-chigai";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"業務用はWebアプリかスマホアプリか｜社内で使うツールの選び方","description":"社内で使う業務ツールをWebアプリで作るか、スマホアプリで作るかで迷っている方に向けて、両者の違い、それぞれが向く業務、判断の質問とチェックリスト、よくある失敗を整理しました。","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-20-gyomu-webapp-sumaho-app-chigai.html","image":"https://teneramente.jp/assets/img/covers/2026-12-20-gyomu-webapp-sumaho-app-chigai.png","articleSection":"Web App","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"業務Webアプリ, スマホアプリ, 社内ツール, アプリ開発, PWA"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"業務用はWebアプリかスマホアプリか｜社内で使うツールの選び方","item":"https://teneramente.jp/2026-12-20-gyomu-webapp-sumaho-app-chigai.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Webアプリでもスマホのカメラは使えますか？","acceptedAnswer":{"@type":"Answer","text":"使えます。写真を撮って添付する、といった使い方はWebアプリでも問題なくできます。バーコードを連続して読み取る、作業中ずっと位置情報を記録する、といった使い方は、スマホアプリのほうが安定しやすくなります。"}},{"@type":"Question","name":"社内だけで使うアプリでも、ストアに出す必要がありますか？","acceptedAnswer":{"@type":"Answer","text":"スマホアプリの場合は、社内だけで使うときも、決められた配布の方法を使う必要があります。方法によって手続きや管理の手間が変わるため、作る前に配布の方法まで決めておくと安心です。Webアプリなら、URLとログイン情報を渡すだけで使い始められます。"}},{"@type":"Question","name":"まずWebアプリで作って、あとからスマホアプリにできますか？","acceptedAnswer":{"@type":"Answer","text":"できます。データを置くサーバー側をしっかり作っておけば、画面だけをスマホアプリとして作り足す形が取れます。最初はWebアプリで運用し、オフラインや通知が本当に必要になった段階でスマホアプリを足すのは、無駄の少ない進め方です。"}},{"@type":"Question","name":"PWAなら、スマホアプリを作らなくて済みますか？","acceptedAnswer":{"@type":"Answer","text":"ホーム画面から開けて、アプリのように使えるため、多くの社内ツールではPWAで足ります。ただし、通知やオフラインの動きは端末やOSの版によって差があります。業務の要になる機能は、使う予定の端末で試してから決めてください。"}},{"@type":"Question","name":"スタッフ個人のスマホで業務ツールを使っても大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"使えますが、端末をなくしたときや退職したときに情報をどう守るかを先に決めておく必要があります。データを端末に残さないWebアプリにし、ログインの管理と退職時のアカウント停止を確実に行う形が、始めやすい方法です。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">WEB APP</span></div>
+  <span class="post-cat" data-post="category">Web App</span>
+  <h1 class="post-title" data-post="title">業務用はWebアプリかスマホアプリか｜社内で使うツールの選び方</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 20, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-20-gyomu-webapp-sumaho-app-chigai.webp" alt="業務用はWebアプリかスマホアプリか｜社内で使うツールの選び方" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>業務用のWebアプリとスマホアプリは何が違うのか</a><a href="#h2"><span class="n">02</span>社内ツールの多くはWebアプリで足りる理由</a><a href="#h3"><span class="n">03</span>スマホアプリ（ネイティブアプリ）が向いている業務</a><a href="#h4"><span class="n">04</span>中間の選択肢：スマホで使いやすいWebアプリとPWA</a><a href="#h5"><span class="n">05</span>判断の基準を5つの質問で整理する</a><a href="#h6"><span class="n">06</span>費用・期間・保守の考え方の違い</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：使う場所と操作を書き出してから、作り方を選ぶ</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">社内で使うツールを作ろうとしたとき、「スマホで使うならアプリにしたほうがいいのでは」と迷う方は少なくありません。Webアプリとスマホアプリの違いを業務の目線で整理すると、先に結論が出ます。<strong>社内で使う業務ツールの多くは、スマホでもパソコンでも開けるWebアプリで足り、スマホアプリが必要になるのは、電波の届かない場所での作業や端末の機能を深く使う業務に限られます</strong>。この記事では、その判断の基準と、選び方でよくある失敗を順に解説します。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>業務用ツールは「スマホで使うかどうか」ではなく、<strong>どこで・誰が・どんな操作をするか</strong>で選びます。まずWebアプリで考え、オフラインでの作業や端末の機能が欠かせない業務だけをスマホアプリの候補にすると、費用と手間のかけ過ぎを防げます。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>業務用のWebアプリとスマホアプリは何が違うのか</h2>
+<p>Webアプリとスマホアプリの違いは、業務用ツールを選ぶときには「どう届けて、どこで動くか」の違いと考えると分かりやすくなります。Webアプリは、ChromeやSafariなどのブラウザでURLを開いて使うアプリです。スマホアプリ（<em>ネイティブアプリ</em>）は、App StoreやGoogle Playなどからスマホに入れて使うアプリです。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-20-gyomu-webapp-sumaho-app-chigai.png" alt="WebアプリはURLを開いてログインするだけで使い始められ、パソコンでもスマホでも使え、サーバー側を直せば全員にすぐ反映される。スマホアプリは端末ごとにインストールが必要で、作りによってはオフラインで使え、カメラや位置情報や通知を深く使える、という違いを対比した図" width="1600" height="555" loading="lazy" decoding="async"><figcaption>社内ツールは「配りやすさ」と「直しやすさ」が日々の使いやすさを左右します。</figcaption></figure>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>比べる点</th>
+<th>Webアプリ</th>
+<th>スマホアプリ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>使い始め方</td>
+<td>URLを開いてログインするだけ</td>
+<td>端末ごとにインストールが必要</td>
+</tr>
+<tr>
+<td>使える端末</td>
+<td>パソコン・スマホ・タブレットのどれでも</td>
+<td>基本はスマホ・タブレット</td>
+</tr>
+<tr>
+<td>更新の届け方</td>
+<td>サーバー側を直せば全員にすぐ反映</td>
+<td>配布の手続きを経て、各端末で更新</td>
+</tr>
+<tr>
+<td>電波のない場所</td>
+<td>基本は使えない</td>
+<td>作りによってはオフラインで使える</td>
+</tr>
+<tr>
+<td>端末の機能</td>
+<td>カメラや位置情報など一部は使える</td>
+<td>カメラ・位置情報・通知などを深く使える</td>
+</tr>
+<tr>
+<td>作る対象</td>
+<td>1つの仕組みで済むことが多い</td>
+<td>iPhoneとAndroidの両方を考える必要がある</td>
+</tr>
+</tbody></table></div>
+<p>業務の目線で大きいのは「更新の届け方」と「使える端末」です。業務ツールは、使い始めてから「この項目を足したい」「この画面の順番を変えたい」という直しが続きます。直しを全員にすぐ届けられるかどうかは、日々の使いやすさに直結します。</p>
+<h2 id="h2"><span class="h-num">02</span>社内ツールの多くはWebアプリで足りる理由</h2>
+<p>日報・顧客管理・案件管理・在庫・申請と承認など、社内でよく作られるツールの中身は、情報を入れて、一覧で見て、検索して、集計することです。これらはブラウザで十分に動き、スマホでもパソコンでも同じデータを見られるWebアプリと相性が良い業務です。</p>
+<p>Webアプリが社内ツールに向く理由は、主に次の3つです。</p>
+<ul>
+<li><strong>配りやすい</strong>。URLとログイン情報を渡すだけで使い始められ、スタッフが増えても端末ごとの設定がほとんど要りません</li>
+<li><strong>直しやすい</strong>。項目の追加や画面の手直しを、サーバー側の更新だけで全員に届けられます。各自に「アプリを更新してください」と頼む必要がありません</li>
+<li><strong>事務所でも現場でも同じ画面を使える</strong>。入力は現場のスマホで、集計や確認は事務所のパソコンで、という使い分けが1つの仕組みで済みます</li>
+</ul>
+<p>特に3つ目は見落とされがちです。スマホで入力する業務でも、集計・印刷・CSVの書き出しはパソコンで行うことがほとんどです。スマホアプリだけで作ると、パソコン用の管理画面を別に用意することになり、作るものが2つに増えます。なお、ノーコードツールで作るか、作り込むかの判断は<a href="2026-09-26-nocode-gyomu-app.html">ノーコードで業務アプリは作れるか</a>でも整理しています。</p>
+<h2 id="h3"><span class="h-num">03</span>スマホアプリ（ネイティブアプリ）が向いている業務</h2>
+<p>一方で、スマホアプリでないと業務が回らない場面もあります。判断の目安は「電波」と「端末の機能」の2つです。</p>
+<h3>電波が届かない場所で作業する</h3>
+<p>地下・山間部・大きな倉庫の奥・建物の内部など、通信が不安定な場所で記録を取る業務では、Webアプリだと保存のたびに止まってしまいます。端末の中にいったん記録を保存し、電波が戻ったら送る仕組みが欠かせない場合は、スマホアプリが向いています。</p>
+<h3>端末の機能を深く使う</h3>
+<p>カメラで写真を撮るだけならWebアプリでもできますが、次のような使い方はスマホアプリのほうが安定します。</p>
+<ul>
+<li>バーコードやQRコードを連続して読み取る</li>
+<li>位置情報を作業中ずっと記録する</li>
+<li>専用の機器（スキャナやプリンタなど）とスマホを無線でつなぐ</li>
+<li>確実に届く通知で、作業の指示や呼び出しを送る</li>
+</ul>
+<h3>毎日何度も、短い時間で使う</h3>
+<p>一日に何十回も開いて数秒で入力するような業務では、ホーム画面から一度で開き、ログインを毎回求めない作りが使いやすさを左右します。ただし、これは次の章のPWAで足りる場合もあります。</p>
+<h2 id="h4"><span class="h-num">04</span>中間の選択肢：スマホで使いやすいWebアプリとPWA</h2>
+<p>「Webアプリかスマホアプリか」は、二択ではありません。間にいくつかの選択肢があります。</p>
+<p>まず、スマホの画面幅に合わせて表示を組み替える<em>レスポンシブ</em>のWebアプリにするだけでも、スマホでの使い勝手は大きく変わります。ボタンを指で押しやすい大きさにし、入力する項目を絞り、よく使う操作を画面の下に置くといった工夫で、多くの現場入力はスマホのブラウザで十分に回ります。</p>
+<p>次に、<em>PWA</em>（<em>Progressive Web App</em>、ホーム画面に追加して使えるWebアプリ）という形があります。Webアプリをホーム画面にアイコンとして置け、開くとアドレスバーのない、アプリのような画面で表示されます。作りによっては一部の画面をオフラインで表示したり、通知を送ったりもできます。ただし、使える機能や動きは端末の種類やOSの版によって差があるため、通知やオフラインを業務の要にする場合は、使う予定の端末で実際に試してから決めることが大切です。</p>
+<p>まずはスマホに最適化したWebアプリで始め、足りない部分だけをPWAやスマホアプリで補う。この順番で考えると、最初から作り込み過ぎることを避けられます。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
+<h2 id="h5"><span class="h-num">05</span>判断の基準を5つの質問で整理する</h2>
+<p>迷ったときは、次の5つの質問に順に答えていくと、どちらが向いているかが見えてきます。</p>
+<ol>
+<li><strong>使う場所に電波はあるか</strong>。電波のない場所で記録を取るなら、スマホアプリの候補になります</li>
+<li><strong>パソコンでも使うか</strong>。集計や管理をパソコンで行うなら、Webアプリが基本になります</li>
+<li><strong>端末の機能をどこまで使うか</strong>。写真を添付する程度ならWebアプリで足ります。連続読み取りや機器との接続が要ならスマホアプリを考えます</li>
+<li><strong>誰の端末で使うか</strong>。会社支給の端末か、スタッフ個人のスマホかで、インストールの手間や情報の守り方が変わります</li>
+<li><strong>どのくらいの頻度で直すか</strong>。使い始めてからも項目や画面をよく直すなら、更新がすぐ届くWebアプリが向いています</li>
+</ol>
+<h3>作る前のチェックリスト</h3>
+<ul>
+<li>使う人の人数と、使う場所（事務所・店舗・外出先・現場）を書き出した</li>
+<li>使う端末（会社支給か個人のスマホか、iPhoneかAndroidか）を確かめた</li>
+<li>電波の届かない場所で作業する場面があるかを確かめた</li>
+<li>スマホで行う操作と、パソコンで行う操作を分けて書き出した</li>
+<li>カメラ・位置情報・通知・機器との接続のうち、欠かせないものを決めた</li>
+<li>端末をなくしたときに、どうやって情報を守るかを考えた</li>
+</ul>
+<h2 id="h6"><span class="h-num">06</span>費用・期間・保守の考え方の違い</h2>
+<p>Webアプリとスマホアプリでは、作るときだけでなく、使い続ける間にかかる手間の形も変わります。</p>
+<p>スマホアプリは、iPhoneとAndroidの両方で使うなら、2つの環境で動くように作り、それぞれで動作を確かめる必要があります。1つのコードから両方を作る方法もありますが、確かめる手間は端末の種類の分だけかかります。さらに、OSの更新に合わせた対応や、ストアでの配布の手続きも続きます。社内だけで使うアプリでも、配布の方法を決めて管理する手間は残ります。</p>
+<p>Webアプリは、サーバーを用意して保守する必要がありますが、直したものはサーバー側の更新だけで全員に届きます。パソコン用とスマホ用を1つの仕組みでまかなえるため、作るものと確かめるものが少なく済むことが多いです。</p>
+<p>保守費の内訳や、作ったあとに何にお金がかかるかは<a href="2026-11-24-gyomu-app-hoshu-hiyo-uchiwake.html">業務アプリの保守費用の内訳</a>で詳しく整理しています。見積もりを比べるときは、作る費用だけでなく、OSの更新への対応や配布の管理まで含めて比べると、あとから想定外の手間が出にくくなります。</p>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<h3>「スマホで使うから」とスマホアプリを選んでしまう</h3>
+<p>スマホで使うこと自体は、スマホアプリを選ぶ理由になりません。スマホに合わせたWebアプリで十分な業務がほとんどです。避けるには、前の章の5つの質問に答え、スマホアプリでないとできない操作が本当にあるかを確かめます。</p>
+<h3>パソコン側の画面を考えていない</h3>
+<p>現場の入力画面だけを作り、集計や確認の画面を後回しにすると、結局データを別の表に写す作業が残ります。最初から「誰が、どの端末で、何を見るか」を書き出しておくことが大切です。</p>
+<h3>個人のスマホにインストールを頼んで止まる</h3>
+<p>スタッフ個人のスマホに業務用アプリを入れてもらうのは、思った以上に抵抗が出ます。容量や私的な情報との混在を気にする人もいます。個人の端末で使う前提なら、インストールの要らないWebアプリのほうが始めやすくなります。</p>
+<h3>オフラインや通知を後から足そうとする</h3>
+<p>オフラインでの作業や確実な通知は、後から足すと作りを大きく変えることになりがちです。欠かせない機能は、最初の段階で決めて伝えておきます。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>Webアプリかスマホアプリかの判断は、使う場所と操作を書き出せば、自社でもかなりのところまで進められます。使う人が少なく、入力と一覧が中心で、電波の心配もない業務なら、既製のサービスやノーコードツールをスマホのブラウザで使うところから始めるのも現実的です。</p>
+<p>一方で、次のような場合は、作る前の段階から専門家に相談したほうが、遠回りを避けやすくなります。</p>
+<ul>
+<li>電波の届かない場所での作業や、機器との接続など、作りを大きく左右する要件がある</li>
+<li>現場のスマホと事務所のパソコンで、見る人と操作が大きく違う</li>
+<li>顧客情報など、守るべき情報を個人の端末で扱う</li>
+<li>既存の表や別の仕組みとデータをつなぐ必要がある</li>
+<li>作ったあとも、項目や画面を自社の運用に合わせて直し続けたい</li>
+</ul>
+<p>相談するときは、5つの質問への答えと、今使っている表や紙の様式を用意しておくと、どちらで作るべきかの話が具体的に進みます。既製のサービスと自社開発のどちらにするかで迷っている場合は、<a href="2026-10-02-saas-jisha-kaihatsu-erabikata.html">SaaSと自社開発の選び方</a>も参考にしてください。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>Webアプリでもスマホのカメラは使えますか？</summary><div class="faq-a">使えます。写真を撮って添付する、といった使い方はWebアプリでも問題なくできます。バーコードを連続して読み取る、作業中ずっと位置情報を記録する、といった使い方は、スマホアプリのほうが安定しやすくなります。</div></details>
+
+<details class="faq"><summary>社内だけで使うアプリでも、ストアに出す必要がありますか？</summary><div class="faq-a">スマホアプリの場合は、社内だけで使うときも、決められた配布の方法を使う必要があります。方法によって手続きや管理の手間が変わるため、作る前に配布の方法まで決めておくと安心です。Webアプリなら、URLとログイン情報を渡すだけで使い始められます。</div></details>
+
+<details class="faq"><summary>まずWebアプリで作って、あとからスマホアプリにできますか？</summary><div class="faq-a">できます。データを置くサーバー側をしっかり作っておけば、画面だけをスマホアプリとして作り足す形が取れます。最初はWebアプリで運用し、オフラインや通知が本当に必要になった段階でスマホアプリを足すのは、無駄の少ない進め方です。</div></details>
+
+<details class="faq"><summary>PWAなら、スマホアプリを作らなくて済みますか？</summary><div class="faq-a">ホーム画面から開けて、アプリのように使えるため、多くの社内ツールではPWAで足ります。ただし、通知やオフラインの動きは端末やOSの版によって差があります。業務の要になる機能は、使う予定の端末で試してから決めてください。</div></details>
+
+<details class="faq"><summary>スタッフ個人のスマホで業務ツールを使っても大丈夫ですか？</summary><div class="faq-a">使えますが、端末をなくしたときや退職したときに情報をどう守るかを先に決めておく必要があります。データを端末に残さないWebアプリにし、ログインの管理と退職時のアカウント停止を確実に行う形が、始めやすい方法です。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：使う場所と操作を書き出してから、作り方を選ぶ</h2>
+<p>業務用のツールをWebアプリとスマホアプリのどちらで作るかは、「スマホで使うかどうか」では決まりません。使う場所に電波はあるか、パソコンでも使うか、端末の機能をどこまで使うか、誰の端末で使うか、どのくらい直すか。この5つに答えれば、多くの場合はスマホに合わせたWebアプリで始めるのが近道で、スマホアプリが必要な業務は限られることが見えてきます。まずは今日、ツールを使う人と場所、スマホとパソコンで行う操作を紙に書き出してみてください。</p>
+<p>TENERAMENTEなら、業務の流れと使う場面を伺ったうえで、Webアプリ・PWA・スマホアプリのどれで作るかを一緒に決め、要件定義から運用まで同じチームで進めます。最短2週間でPoC（試作）を作り、実際の端末で触ってから判断できるので、作ってから「現場で使いにくい」と気づく手戻りを減らせます。進め方と費用の目安は<a href="lp-ai-app.html">業務改善AIアプリ開発のページ</a>にまとめています。どちらで作るか決めきれていない段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#業務Webアプリ</span><span>#スマホアプリ</span><span>#社内ツール</span><span>#アプリ開発</span><span>#PWA</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI×WEBアプリ開発</span>
+    <p class="svc-card-title">Excelと属人化を、御社専用のアプリに</p>
+    <p class="svc-card-text">Excel・属人化・既製SaaSのすき間を埋める、御社専用の業務アプリを短い工期で開発します。初期費用は30万円から。まずは今の業務の流れをお聞きするところから始めます。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=app" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-app.html" class="btn btn--ghost btn--lg">AI×WEBアプリ開発を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-19-line-yoyaku-uketsuke-shikumi.html">
+        <span class="cat">Web App</span>
+        <h4>LINEで予約を受ける仕組みの作り方｜公式アカウントと予約の連携</h4>
+      </a>
+      <a class="related-card" href="2026-12-17-spreadsheet-unyo-genkai-app.html">
+        <span class="cat">Web App</span>
+        <h4>スプレッドシート運用の限界とは？アプリ化に踏み切るタイミングと進め方</h4>
+      </a>
+      <a class="related-card" href="2026-12-15-ai-kumikomi-gyomu-app.html">
+        <span class="cat">Web App</span>
+        <h4>業務アプリにAIを組み込む使い道｜要約・分類・下書きの3つから考える</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

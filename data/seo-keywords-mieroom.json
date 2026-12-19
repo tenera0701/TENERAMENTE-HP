@@ -2262,6 +2262,25 @@
       "slug": "raiten-yoyaku-kanri-hoho",
       "doneAt": "2026-12-18",
       "coverTitle": "来店予約の管理方法｜賃貸仲介の店舗で取りこぼしと二重予約を防ぐ台帳の作り方"
+    },
+    {
+      "id": "m231",
+      "category": "組織・育成",
+      "keyword": "賃貸仲介 属人化 解消",
+      "sub": [
+        "不動産 業務 属人化",
+        "賃貸 店舗 情報共有"
+      ],
+      "title": "業務の属人化を解消する方法｜賃貸仲介の店舗で「あの人しか分からない」をなくす",
+      "intent": "お客様や案件の状況が担当者の頭や手帳にしかなく、休み・退職・繁忙期に店が回らなくなることに困っている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "tantou-hikitsugi-kiroku",
+        "gyomu-manual-tsukurikata"
+      ],
+      "status": "done",
+      "slug": "zokujinka-kaisho-chintai",
+      "doneAt": "2026-12-19"
     }
   ]
 }
