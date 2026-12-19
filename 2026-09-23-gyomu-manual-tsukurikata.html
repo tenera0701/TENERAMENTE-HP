@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -238,6 +243,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 
 <p>作業を洗い出したら、まず<strong>実際にやりながら記録します</strong>。頭の中で思い出して書くと、無意識にやっている操作が抜けます。画面のスクリーンショットを撮りながら一度通して作業するのが、最も早く正確です。</p>
 <p>下書きができたら、<strong>その業務をやったことがない人に、それだけを見て作業してもらいます</strong>。詰まった箇所が、説明の足りない箇所です。書いた本人には見つけられません。この一手間が、読まれるマニュアルとそうでないものを分けます。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>1本のマニュアルに入れる項目をそろえる</h2>
 <p>書式がばらばらだと、読む側は毎回どこを見ればいいか探すことになります。項目を固定してください。</p>
 <ul>
@@ -253,7 +263,7 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <h2 id="h5"><span class="h-num">05</span>属人化を外すのは、手順ではなく「判断」の記述</h2>
 <p>ここが最も重要です。引き継ぎがうまくいかない原因は、手順が書かれていないことではありません。<strong>手順は書けても、判断の基準が書かれていない</strong>ことです。</p>
 <p>ベテランは「この案件は先に確認を取る」「この金額なら上長承認が要る」といった判断を無意識に行っています。本人にとっては当たり前なので、マニュアルに書く発想が出てきません。結果、手順どおりにやったのに間違えるという状況が生まれます。</p>
-<p>判断を引き出すには、聞き方を変えます。「どうやるか」ではなく、**「どういうときに、いつもと違うことをしますか」**と尋ねます。例外の話から入ると、判断の基準が言葉になって出てきます。</p>
+<p>判断を引き出すには、聞き方を変えます。「どうやるか」ではなく、<strong>「どういうときに、いつもと違うことをしますか」</strong>と尋ねます。例外の話から入ると、判断の基準が言葉になって出てきます。</p>
 <div class="callout">
   <span class="ico">!</span>
   <div>

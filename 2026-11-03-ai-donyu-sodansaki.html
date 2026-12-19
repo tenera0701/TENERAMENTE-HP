@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -257,6 +262,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>ただし聞き方を変えてください。「AIで何ができますか」と尋ねると、一般的な事例の紹介で終わります。代わりに、自社の業務の流れを説明して「この中でAIが向いている部分はどこですか」と聞いてください。相手は答えるために業務を理解する必要があり、理解しようとするかどうかで相性が見えます。</p>
 <p>このとき、業務の説明に使う資料は社内にあるもので構いません。業務の手順書、使っている帳票、月次の作業の一覧。きれいにまとめ直す必要はなく、実際に使っているものを見せるほうが正確に伝わります。</p>
 <p>相談の場で「まずこの業務から試しましょう」と範囲を小さく切ってくれる相手は、進め方を知っています。逆に最初から全社の仕組みを提案してくる場合は、なぜその順番なのかを聞いてください。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI導入支援</span>
+  <p class="svc-mid-text">最初に試す1業務の選び方から、利用ルール・試行・社内への展開まで伴走しています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-donyu.html">AI導入支援を見る</a><a href="contact.html?svc=ai">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>提案を受けたときに確認する項目</h2>
 <p>提案書や見積もりが出てきたら、次の項目を確認してください。そのまま相談の場で聞ける形にしています。</p>
 <ul>

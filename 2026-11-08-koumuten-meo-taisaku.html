@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -250,6 +255,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>並べ方には順番があります。最初の数枚で「何の工事をする会社か」が分かるようにし、そのあとに工事の種類ごとのまとまりを作ります。同じ現場の写真を連続で何枚も入れると、種類の幅が伝わらなくなるので、現場ごとに代表の1〜2枚に絞るのが実務的です。</p>
 <p>撮り方で押さえたいのは、施工前の写真も残しておくことです。リフォームは、完成写真だけでは何をどう直したのかが伝わりません。施工前と施工後を並べられる状態にしておくと、同じ悩みを持つ人が自分の家に重ねて見られます。写真の選び方は<a href="2026-10-18-gbp-shashin-erabikata.html">Googleビジネスプロフィールの写真の選び方</a>にも整理しています。</p>
 <p>商品・サービスの登録機能を使えば、「外壁塗装」「浴室の入れ替え」のように工事の単位で項目を立てられます。写真だけでは伝わらない対応範囲を、言葉で補う場所として使ってください。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — MEO / AIO 運用代行</span>
+  <p class="svc-mid-text">Googleマップ・AI検索の運用を、順位の計測から投稿・口コミの返信まで代行しています。</p>
+  <div class="svc-mid-links"><a href="lp-meo.html">MEO/AIO運用代行を見る</a><a href="contact.html?svc=meo">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>口コミが集まりにくい業種での、集め方</h2>
 <p>来店がない業種は、口コミを頼むタイミングが限られます。だからこそ、どの場面で頼むかを先に決めておく必要があります。</p>
 <p>工務店で現実的な接点は3つです。引き渡しのあいさつをするとき、工事後の点検や保証の連絡をするとき、そして追加工事の相談を受けて完了したときです。いずれも担当者が直接お客様と話す場面なので、口頭で一言添えられます。</p>

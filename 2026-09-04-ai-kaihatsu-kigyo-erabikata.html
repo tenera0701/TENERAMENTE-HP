@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -230,6 +235,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p><em>PoC</em>（Proof of Concept：試作）や小さな範囲から始める提案があるか。最初から全機能をまとめて作る提案しか出てこない場合、うまくいかなかったときの損失が大きくなります。</p>
 <h3>3. 相談から運用まで一貫しているか</h3>
 <p>営業・設計・開発・保守を同じチームが担っているか。分業が多いほど「言ったことが伝わっていない」が起きやすく、修正のたびに時間と費用がかかります。<strong>相談した人と作る人が同じか</strong>は、最初に聞いてよい質問です。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h3"><span class="h-num">03</span>比較ポイント4〜7：改善・AI支援開発・自社プロダクト・連絡</h2>
 <h3>4. 公開後の改善に付き合うか</h3>
 <p>月額の保守に何が含まれるか（サーバー・監視・修正対応の回数）、使い始めてからの改善提案があるか。業務アプリは公開してからが本番で、機能を減らしたり足したりする作業が続きます。</p>

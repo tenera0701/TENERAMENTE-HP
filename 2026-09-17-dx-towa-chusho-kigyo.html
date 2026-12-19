@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -235,6 +240,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>狭くというのは、業務をひとつに絞るという意味です。受注処理全体ではなく「受注メールから注文一覧への転記」まで落とします。始まりと終わりがはっきりしている単位なら、変わったかどうかを自分たちで判定できます。</p>
 <p>毎日というのは、頻度の条件です。年に数回の作業を改善しても、効果を実感する前に手順を忘れます。<strong>毎日触る業務ほど、小さな改善が大きく返ってくる</strong>のは、回数がそのまま効いてくるからです。</p>
 <p>一人で決められる、は意思決定の条件です。複数部署の合意が要る範囲を最初に選ぶと、承認待ちの間に熱量が下がります。最初の一件は、決裁の線が1本で済む場所から選んでください。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>DXを進める順番</h2>
 <p>順番を飛ばしたときに起きることは、だいたい決まっています。ツールを先に入れると、業務の手順が曖昧なまま設定だけが増え、使われない機能が残ります。</p>
 <figure class="fig"><img src="assets/img/figures/2026-09-17-dx-towa-chusho-kigyo.png" alt="対象業務を選ぶ・手順を書き出す・重複と待ち時間を取り除く・道具を選ぶの4段階を並べた図" width="1600" height="588" loading="lazy" decoding="async"><figcaption>最初の3つに、デジタルの話は一度も出てきません。道具選びは設計の結果であって、出発点ではありません。</figcaption></figure>

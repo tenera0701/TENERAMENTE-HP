@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -260,6 +265,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 </ul>
 <p>たとえば議事録の整理なら「決まったこと／未決のこと／次の担当と期限、の3つの見出しで、それぞれ箇条書きで出してください」と書くと、受け取ってすぐ共有できる形で返ってきます。表で欲しいときは「列は『項目・現状・課題・対応案』の4つにしてください」のように列名まで指定すると、そのまま表計算ソフトや資料に貼りやすくなります。</p>
 <p><strong>最初に受け取りたい形を思い浮かべてから書く</strong>のが、出力形式を決めるコツです。完成形のひな形（見出しだけ並べたもの、空の表など）をプロンプトに貼って「この形で埋めてください」と頼むと、形のぶれはさらに小さくなります。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI研修</span>
+  <p class="svc-mid-text">ChatGPT・Claude・Geminiを、御社の実際の業務資料で動かす社員研修を行っています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-kenshu.html">AI研修を見る</a><a href="contact.html?svc=ai">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>業務別のプロンプトテンプレート</h2>
 <p>3点セットを業務別に当てはめると、次のようになります。そのまま使える形にしてあるので、［　］の中を自社の内容に置き換えてください。</p>
 <div class="table-wrap"><table>

@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -196,7 +201,7 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 
 <h2 id="h1"><span class="h-num">01</span>生成AIの社内ルールは「禁止」ではなく「線引き」から書く</h2>
 <p>生成AIの社内ルールを作るとき、最初に書きたくなるのは禁止事項です。しかし禁止だけを並べたルールは、現場から見ると「結局どこまでなら使えるのか」が分からない文書になります。判断できない業務は、安全側に倒れて使われません。</p>
-<p>実務で起きるのは「使いすぎ」より**「怖くて使わない」**のほうです。顧客名の入ったメールを要約したい、見積の説明文を整えたい。そのたびに上司へ確認していては、AIを入れた意味がなくなります。</p>
+<p>実務で起きるのは「使いすぎ」より<strong>「怖くて使わない」</strong>のほうです。顧客名の入ったメールを要約したい、見積の説明文を整えたい。そのたびに上司へ確認していては、AIを入れた意味がなくなります。</p>
 <p>ルールの役割は、危ない使い方を止めることと同時に、<strong>安全な使い方を許可すること</strong>にあります。「この範囲なら確認なしで使ってよい」と書いてあるルールだけが、現場の手を動かします。つまずきの典型は<a href="2026-06-14-ai-donyu-shippai-kaihi.html">中小企業のAI導入が失敗する7つのパターン</a>にまとめています。</p>
 <h2 id="h2"><span class="h-num">02</span>社内ルールに載せる10項目</h2>
 <p>1枚に収める前提で、最低限これだけは決めます。多くても2ページに収めてください。</p>
@@ -225,7 +230,12 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 </ul>
 <h3>ツールと契約形態もここで決める</h3>
 <p>契約形態によって扱いは変わります。法人向けプランやAPI利用では入力内容を学習に使わない設定が一般的ですが、条件は提供元と契約ごとに異なります。<strong>「自社が契約しているプランではどうか」を必ず確認</strong>し、その前提をルールに書いてください。無償版と法人プランを同じ文で扱うと、後で必ず食い違います。</p>
-<p>使ってよいツールは一覧で明示し、一覧にないものは窓口に相談する形にすれば、ルールを作り直さずに増やせます。見落としやすいのは、文章校正や要約など「生成AI」と名乗らないサービスです。見出しを**「外部サービスに社内の文章を入力するとき」**にしておくと、この漏れを防げます。</p>
+<p>使ってよいツールは一覧で明示し、一覧にないものは窓口に相談する形にすれば、ルールを作り直さずに増やせます。見落としやすいのは、文章校正や要約など「生成AI」と名乗らないサービスです。見出しを<strong>「外部サービスに社内の文章を入力するとき」</strong>にしておくと、この漏れを防げます。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI活用支援</span>
+  <p class="svc-mid-text">社内のAI導入を、「どこから始める？」の段階から研修・仕組みづくりまでお手伝いしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai.html">AI活用支援を見る</a><a href="contact.html?svc=ai">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>出力物の確認責任を明記する</h2>
 <p>生成AIの出力は、事実と異なる内容がそれらしい形で出ることがあります。書くべきは「気をつける」ではなく、<strong>誰が確認して、誰の責任で外に出るか</strong>です。</p>
 <ul>

@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -236,13 +241,18 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>スマートフォンでの「近くの○○」という検索は、多くの場合そのまま<strong>来店・電話・経路検索という行動</strong>につながります。ユーザーはWebサイトを開く前に、マップ上の写真・口コミ・営業時間だけで行くかどうかを決めることも珍しくありません。</p>
 <p>さらに、通常の検索結果でも「地域名＋業種」ではローカルパック（地図つきの店舗一覧）が上部に表示されるのが一般的です。<strong>Webサイトの順位争いより先に、マップの枠で選ばれるかどうか</strong>が勝負になっている──これが、店舗ビジネスでMEOが最優先と言われる理由です。</p>
 <h2 id="h3"><span class="h-num">03</span>マップの順位が決まる3つの要素</h2>
-<p>Googleは、ローカル検索の順位を決める要素として**「関連性」「距離」「知名度」**の3つを公式に示しています。</p>
+<p>Googleは、ローカル検索の順位を決める要素として<strong>「関連性」「距離」「知名度」</strong>の3つを公式に示しています。</p>
 <h3>関連性（Relevance）</h3>
 <p>検索語とビジネス情報がどれだけ合致しているか。カテゴリ設定、ビジネス説明文、サービス・メニュー情報の充実度が効きます。<strong>「何のお店か」をGoogleに正確に伝える</strong>ことが出発点です。</p>
 <h3>距離（Distance）</h3>
 <p>検索した人（または指定地域）と店舗の物理的な距離。これは施策でコントロールできない要素なので、<strong>距離以外の2要素で差をつける</strong>のが基本方針になります。</p>
 <h3>知名度（Prominence）</h3>
 <p>オンライン・オフラインでの知られ度合い。口コミの数と質、Web上での言及、サイトのSEO評価などが総合的に見られます。<strong>継続的な口コミ獲得と情報発信</strong>が、時間はかかっても最も確実に効く部分です。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — MEO / AIO 運用代行</span>
+  <p class="svc-mid-text">Googleマップ・AI検索の運用を、順位の計測から投稿・口コミの返信まで代行しています。</p>
+  <div class="svc-mid-links"><a href="lp-meo.html">MEO/AIO運用代行を見る</a><a href="contact.html?svc=meo">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>自分でできるMEO対策：GBP最適化チェックリスト</h2>
 <p>MEOの基本施策は、実は<strong>費用ゼロで自分で始められる</strong>ものがほとんどです。まずは以下を確認してください。</p>
 <ul>
@@ -253,7 +263,7 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <li><strong>写真</strong>を外観・内観・商品・スタッフなど複数枚登録し、定期的に追加</li>
 <li><strong>ビジネス説明文</strong>にサービス内容と強みを自然な文章で記載</li>
 <li><strong>商品・サービス・メニュー</strong>機能を埋める</li>
-<li>**最新情報（投稿）**を週1回程度更新</li>
+<li><strong>最新情報（投稿）</strong>を週1回程度更新</li>
 <li><strong>口コミへの返信</strong>を全件行う</li>
 </ul>
 <div class="callout">
@@ -316,7 +326,7 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>近年は、ChatGPTやGoogleのAI Overviewsなど、<strong>AIが店選びの回答をまとめる</strong>場面が増えています。<em>AIO</em>（AI Optimization、AI最適化）の観点では、AIが参照しやすいように情報を構造的に置くことが重要になります。</p>
 <p>具体的には、GBPの情報を正確に保つことに加えて、自社サイトに <strong>LocalBusinessの構造化データ</strong>（JSON-LD）を入れる、営業時間・所在地・サービス内容をテキストで明記する、FAQを整備する、といった施策が挙げられます。マップ・検索・AIのどこから探されても同じ正しい情報にたどり着ける状態が、これからのローカル集客の土台です。</p>
 <h2 id="h8"><span class="h-num">08</span>まとめ：基礎の徹底が、いちばんの近道</h2>
-<p>MEO対策は、特別な裏技ではなく**「正確な情報整備 × 口コミと投稿の継続運用」**という地道な積み重ねです。まずは本記事のチェックリストでGBPを整え、口コミ返信を習慣化する。そのうえで、継続運用に手が回らない部分や、構造化データなどの技術的な施策は外部の力を借りる──この順番なら、費用の無駄がありません。</p>
+<p>MEO対策は、特別な裏技ではなく<strong>「正確な情報整備 × 口コミと投稿の継続運用」</strong>という地道な積み重ねです。まずは本記事のチェックリストでGBPを整え、口コミ返信を習慣化する。そのうえで、継続運用に手が回らない部分や、構造化データなどの技術的な施策は外部の力を借りる──この順番なら、費用の無駄がありません。</p>
 <details class="faq">
   <summary>MEO対策の効果はどれくらいで出ますか？</summary>
   <div class="faq-a">商圏の競合状況やプロフィールの整備状態によって差があります。基礎情報の整備は比較的早く反映されますが、口コミや知名度の蓄積には数か月単位の継続が必要と考えておくのが健全です。</div>

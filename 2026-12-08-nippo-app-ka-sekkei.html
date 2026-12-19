@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -270,6 +275,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 </ol>
 <p>文章の欄は、ひとつの大きな枠にせず、「困っていること」「共有したいこと」のように目的ごとに分けるのがおすすめです。枠が分かれていれば、読む側は困りごとの欄だけを先に確かめられますし、書く側も何を書けばよいか迷いません。困りごとがない日は空欄でよい、と決めておくことも大切です。</p>
 <p>項目を決めるときの基準は、その項目を見て誰かが動くかどうかです。集めても誰も見ない項目は、書く人の時間を使うだけになります。迷った項目は最初は入れず、必要だと分かってから足すほうが、定着しやすくなります。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>集めて終わりにしない仕組み：集計・通知・コメント</h2>
 <p>日報をアプリにしても活用されない場合、その多くは入力画面だけを作って終わっています。集めた日報が動き出すのは、集計・通知・コメントの3つがそろったときです。入力された日報は、次のような流れで使われる形にします。</p>
 <figure class="fig"><img src="assets/img/figures/2026-12-08-nippo-app-ka-sekkei.png" alt="担当者が日報を入力する、数値と選択肢の項目が担当・部門・期間ごとに自動で集計される、困りごとの記入や予定とのずれなど決めた条件に当てはまる日報が上司に通知される、上司がコメントを返して対応する人を決める、週や月の振り返りで数字と対応の状況を見てやり方を直すという、日報が使われる流れを並べた図" width="1600" height="439" loading="lazy" decoding="async"><figcaption>入力のあとに集計・通知・コメント・振り返りが続いていると、日報は出して終わりの書類ではなくなります。</figcaption></figure>

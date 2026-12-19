@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -307,6 +312,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 </ol>
 <p>気を付けたいのは、<strong>名前を消しても、組み合わせで誰のことか分かる場合がある</strong>ことです。「〇〇駅前の唯一の歯科医院」「先月の事故の件」のような書き方は、名前がなくても特定できてしまいます。狭い地域や業界の話ほど注意が必要です。</p>
 <p>また、ファイルをそのまま読み込ませる使い方では、目に見えない情報にも気を配ります。表計算ファイルの隠れたシート、文書の変更履歴やコメント、写真の撮影場所などです。使う部分だけを文字で写すほうが確実です。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI導入支援</span>
+  <p class="svc-mid-text">最初に試す1業務の選び方から、利用ルール・試行・社内への展開まで伴走しています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-donyu.html">AI導入支援を見る</a><a href="contact.html?svc=ai">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>ツールの契約と設定で確かめること</h2>
 <p>同じサービスでも、個人向けの契約と法人向けの契約では、入力した内容の扱いや管理の機能が違うことがあります。「有料だから安全」「有名だから安心」と考えず、契約しているプランの利用規約と公式の説明で、次の点を確かめてください。</p>
 <ul>

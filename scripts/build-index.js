@@ -27,43 +27,50 @@ const VISUALS = ['default', 'v-violet', 'v-cyan'];
 const META_RE = /<!--META\s+([\s\S]*?)\s+META-->/;
 
 // 記事の最後に出す「この記事に関係するサービス」の案内（2026-10-28〜）。
-// 訴求は記事の最後だけ（本文の途中には出さない）。文言は各サービスページに書いてある事実だけで書く。
+// 2026-12-20〜 は記事の途中にも、1行だけの小さな案内（mid）を自動で1つ入れる（社長の指示。途中で離れる人にも見えるように）。
+// 書き手が本文に自社の訴求を書くのは、今までどおり最後の段落だけ。文言は各サービスページに書いてある事実だけで書く。
 // どれを出すかは、キーワードの待ち行列の pillar（無ければカテゴリ）で決める。
 const SERVICE_CARDS = {
   meo: {
     svc: 'meo', page: 'lp-meo.html', label: 'MEO / AIO 運用代行', more: 'MEO/AIO運用代行を見る',
+    mid: 'Googleマップ・AI検索の運用を、順位の計測から投稿・口コミの返信まで代行しています。',
     title: 'Googleマップ・AI検索の運用を、まるごと任せる',
     text: 'Googleマップ・AI検索の順位を独自ツールで見える化し、運用まで代行します。順位のジオグリッド計測・口コミのAI返信・レポートの自動配信で、毎月「何を直すか」を迷わない状態にします。',
   },
   ai: {
     svc: 'ai', page: 'lp-ai.html', label: 'AI活用支援', more: 'AI活用支援を見る',
+    mid: '社内のAI導入を、「どこから始める？」の段階から研修・仕組みづくりまでお手伝いしています。',
     title: '社内のAI導入を、「どこから始める？」から',
     text: 'ChatGPT・Claudeの社内導入の設計、社員研修、社内データ検索（RAG）の構築、業務の自動化まで伴走します。自社の開発と運用で毎日AIを使っている会社として、現場で続く形に落とし込みます。初回相談は無料です。',
   },
   kenshu: {
     svc: 'ai', page: 'lp-ai-kenshu.html', label: 'AI研修', more: 'AI研修を見る',
+    mid: 'ChatGPT・Claude・Geminiを、御社の実際の業務資料で動かす社員研修を行っています。',
     title: '研修の翌日から、AIを使える会社へ',
     text: 'ChatGPT・Claude・Geminiを、御社の実際の業務資料を使って動かす社員研修です。部門別の活用例・プロンプトの型・利用ルールのたたき台を持ち帰れる形にし、研修のあとの定着まで伴走します。初回相談は無料です。',
   },
   donyu: {
     svc: 'ai', page: 'lp-ai-donyu.html', label: 'AI導入支援', more: 'AI導入支援を見る',
+    mid: '最初に試す1業務の選び方から、利用ルール・試行・社内への展開まで伴走しています。',
     title: 'AIの社内導入を、最初の1業務から',
     text: '最初に試す1業務の選定、ツール選び、利用ルールづくり、1部署での試行、社内への展開まで伴走します。使い方が固まった作業は、RAG構築や業務アプリ化まで同じチームで進められます。初回相談は無料です。',
   },
   app: {
     svc: 'app', page: 'lp-ai-app.html', label: 'AI×WEBアプリ開発', more: 'AI×WEBアプリ開発を見る',
+    mid: 'Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。',
     title: 'Excelと属人化を、御社専用のアプリに',
     text: 'Excel・属人化・既製SaaSのすき間を埋める、御社専用の業務アプリを短い工期で開発します。初期費用は30万円から。まずは今の業務の流れをお聞きするところから始めます。',
   },
   hp: {
     svc: 'hp', page: 'lp-hplp.html', label: 'ホームページ制作', more: '料金と制作実績を見る',
+    mid: '完全オリジナルのホームページを、月額1万円（税別）から作っています。',
     title: '完全オリジナルのHPを、月額1万円（税別）から',
     text: 'テンプレートを使わず、問い合わせまでの流れから設計します。月額にサーバー・保守・毎月1回までの差し替え代行を含み、見られている数は自社CMS「ミルページ」で確かめられます。最低ご契約は6か月です。',
   },
 };
 const PILLAR_TO_CARD = {
   'lp-meo.html': 'meo', 'lp-ai.html': 'ai', 'lp-ai-kenshu.html': 'kenshu', 'lp-ai-donyu.html': 'donyu', 'ai-donyu-nagoya.html': 'donyu', 'system-kaihatsu-nagoya.html': 'app', 'works.html': 'app', 'lp-ai-app.html': 'app', 'lp-ldash.html': 'app', 'lp-igdash.html': 'app',
-  'lp-hplp.html': 'hp', 'lp-milpage.html': 'hp',
+  'lp-hplp.html': 'hp', 'homepage-seisaku-nagoya.html': 'hp', 'lp-milpage.html': 'hp',
 };
 const CATEGORY_TO_CARD = { meo: 'meo', aio: 'meo', ai: 'ai', app: 'app', hp: 'hp' };
 
@@ -242,6 +249,8 @@ function main() {
   marked.setOptions({ gfm: true, breaks: false });
   function renderBody(md) {
     let html = marked.parse(md);
+    // 「**「強調」**を」のように記号と太字が隣り合うと Markdown が太字と認めず ** がそのまま出る。残った ** をここで太字に直す（コードの中は触らない）
+    html = html.split(/(<pre[\s\S]*?<\/pre>|<code[\s\S]*?<\/code>)/).map((s, i) => i % 2 ? s : s.replace(/\*\*([^*\n]+?)\*\*/g, '<strong>$1</strong>')).join('');
     // 表は横スクロールのラッパで包む
     if (!/table-wrap/.test(html)) {
       html = html.replace(/<table>/g, '<div class="table-wrap"><table>').replace(/<\/table>/g, '</table></div>');
@@ -293,6 +302,21 @@ function main() {
 </section>`;
   }
 
+  // 記事の途中の小さな案内。全体の4割弱まで読んだ所の H2 の直前に1つだけ入れる（読了率は4〜5割で止まる人が多いため）。
+  // 検索結果の説明文に拾われないよう data-nosnippet を付ける（効くのは span・div・section だけ）
+  function insertMidCard(bodyHtml, p, h2Count) {
+    const c = SERVICE_CARDS[PILLAR_TO_CARD[pillarBySlug[p.slug]] || CATEGORY_TO_CARD[p.category]];
+    if (!c || !c.mid || h2Count < 4) return bodyHtml;
+    const at = `<h2 id="h${Math.max(2, Math.round(h2Count * 0.35)) + 1}">`;
+    const card = `<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — ${escHtml(c.label)}</span>
+  <p class="svc-mid-text">${escHtml(c.mid)}</p>
+  <div class="svc-mid-links"><a href="${c.page}">${escHtml(c.more)}</a><a href="contact.html?svc=${c.svc}">無料で相談する</a></div>
+</section>
+`;
+    return bodyHtml.replace(at, () => card + at);
+  }
+
   // テンプレートの差し込み口。テンプレートを書き換えて見つからなくなったら、黙って空のページを作らずに止める
   function put(html, re, value, name, file = 'blog-post.html') {
     if (!re.test(html)) throw new Error(`${file} に差し込み口「${name}」が見つかりません`);
@@ -342,7 +366,7 @@ function main() {
     html = put(html, /<nav class="toc" data-toc><\/nav>/,
       `<nav class="toc" data-toc>${r.toc.map((t, i) => `<a href="#${t.id}"${i === 0 ? ' class="active"' : ''}><span class="n">${t.n}</span>${t.label}</a>`).join('')}</nav>`, 'toc');
     html = put(html, /<article class="post-body" data-post="body">[\s\S]*?<\/article>/,
-      `<article class="post-body" data-post="body" data-prerendered="1">\n${r.html}\n${foot}\n</article>`, 'body');
+      `<article class="post-body" data-post="body" data-prerendered="1">\n${insertMidCard(r.html, p, r.toc.length)}\n${foot}\n</article>`, 'body');
     html = put(html, /<!--SVC-CARD-->/, serviceCardHTML(p), 'SVC-CARD');
     html = put(html, /<div class="related-grid" data-related><\/div>/,
       `<div class="related-grid" data-related>${relatedOf(p).map(x => `
@@ -415,7 +439,7 @@ function main() {
   // 「毎日全ページを更新している」と誤って伝わるので、日付が分かる記事にだけ付ける。
   const staticUrls = [
     '', 'services.html', 'company.html', 'contact.html', 'blog.html', 'shindan.html',
-    'lp-ai-app.html', 'lp-ai.html', 'lp-ai-donyu.html', 'lp-ai-kenshu.html', 'ai-donyu-nagoya.html', 'system-kaihatsu-nagoya.html', 'works.html', 'lp-hplp.html', 'lp-meo.html',
+    'lp-ai-app.html', 'lp-ai.html', 'lp-ai-donyu.html', 'lp-ai-kenshu.html', 'ai-donyu-nagoya.html', 'system-kaihatsu-nagoya.html', 'homepage-seisaku-nagoya.html', 'works.html', 'lp-hplp.html', 'lp-meo.html',
     'lp-milpage.html', 'lp-ldash.html', 'lp-igdash.html', 'mieroom/',
     'mieroom/features.html', 'mieroom/compare.html', 'mieroom/blog.html',
     'mieroom/request.html', 'privacy.html',

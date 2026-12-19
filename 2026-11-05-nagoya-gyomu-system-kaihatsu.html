@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -260,6 +265,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 
 <p>用意するのは、現状の作業の流れ、いま使っているファイルや帳票、使う人の数と立場、そして予算の上限と希望の時期です。予算は「いくらまでなら出せるか」の上限だけで構いません。上限が分かると、相手は範囲を調整した案を出せます。上限を伝えないまま進めると、提案が予算と合わず、やり直しになります。</p>
 <p>希望の時期も同じです。「来期から使いたい」のように区切りを伝えると、どこまでを最初に作るかの判断ができます。時期の希望がないと、提案は全部を作る前提になりがちです。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>相談から稼働までの進み方と、各段階で決めること</h2>
 <p>初回の相談から実際に使い始めるまでは、おおむね次の順で進みます。段階ごとに「誰が何を決めるか」を先に把握しておくと、途中で止まりません。</p>
 <p>初回の相談では、対象の業務と現状の手順を共有し、作る範囲のおおよその線を引きます。ここで概算の金額感が出ます。次に要件の整理に入り、画面と項目を決めます。この段階が発注側の時間をいちばん使う場所です。現場の人に確認しないと決められない項目が必ず出るため、窓口の人が社内で回答を集める形になります。</p>

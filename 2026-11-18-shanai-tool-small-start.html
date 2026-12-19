@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -254,6 +259,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>まず困りごとを1つ選び、文字で書きます。次に、今の手順をそのまま書き出します。使っているファイル名、見ている項目、転記している先まで含めて書きます。この時点で、作るものの8割は決まっています。</p>
 <p>そこから作るのは、入力と一覧の2画面に絞ります。設計の相談と作成を含めて数週間の範囲に収まる規模です。出来上がったら、現場で2〜3週間そのまま使います。この期間は機能を足さず、使い方を変えないでください。足しながら試すと、何が効いたのか分からなくなります。</p>
 <p>最後に、記録を見ながら続けるかを決めます。見るのは、使われた回数、入力にかかった時間、使われなかった項目の3つです。<strong>使われなかった項目は、次に作るときに外す材料になる</strong>ので、必ず記録しておいてください。進め方の全体像は<a href="2026-10-28-yoken-teigi-uchiawase.html">打ち合わせで決めること</a>もあわせてご覧ください。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>依頼するときに渡すもの</h2>
 <p>小さく頼むときほど、渡す材料が効きます。資料を作る必要はなく、今あるものをそのまま出すのが最短です。</p>
 <ul>

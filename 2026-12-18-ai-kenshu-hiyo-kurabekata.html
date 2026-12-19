@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -237,6 +242,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <h3>研修会社に払うものではないが、必要になるもの</h3>
 <p>生成AIのサービスの利用料は、研修とは別にかかるのが一般的です。研修の期間だけ使うのか、その後も続けるのかで契約の仕方が変わります。すでに使っているものがあれば、それを題材に進められるかを聞いてみてください。</p>
 <p>もう1つ、<strong>社員が研修に出ている時間も費用です</strong>。受ける人の仕事を誰が代わるのか、資料を用意する担当者がどれくらい時間を取られるのかも、予算とあわせて考えます。準備を外部に任せると見積もりは上がりますが、社内の手間は減ります。どちらが自社にとって軽いかで決めてください。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI研修</span>
+  <p class="svc-mid-text">ChatGPT・Claude・Geminiを、御社の実際の業務資料で動かす社員研修を行っています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-kenshu.html">AI研修を見る</a><a href="contact.html?svc=ai">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>AI研修の見積もりを、同じ条件で比べる手順</h2>
 <p>金額を比べられるのは、条件がそろっているときだけです。次の順番で進めると、差の理由がはっきりします。</p>
 <figure class="fig"><img src="assets/img/figures/2026-12-18-ai-kenshu-hiyo-kurabekata.png" alt="部署と人数・題材・研修後の姿を書いた条件表を1枚作る、同じ紙を2〜3社に渡す、準備・当日・教材・研修後に内訳を分けて出してもらう、差が出た項目の理由を聞くという、AI研修の見積もりを同じ条件で比べる4つの手順を横に並べた図" width="1600" height="507" loading="lazy" decoding="async"><figcaption>条件がそろってはじめて、金額の違いの理由が見えてきます。</figcaption></figure>

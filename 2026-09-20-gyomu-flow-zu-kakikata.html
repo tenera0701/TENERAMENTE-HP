@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -235,6 +240,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>終点を置いたら、「これができる直前に、誰が何をしましたか」と一段ずつさかのぼります。答える人が詰まったら、そこに受け渡しの境目があります。この問いは自分に向けても使えますし、担当者への聞き取りでもそのまま使えます。</p>
 <p>さかのぼりながら、各工程に<strong>担当者名と、受け取るもの・渡すもの</strong>を書き添えます。「営業が受注メールを受け取り、受注一覧に入力して手配部門へ渡す」という形です。渡すものが書けない工程は、たいてい粒度が細かすぎるか、実は独立した工程ではありません。</p>
 <p>始点まで戻ったら、向きを反転させて一列に並べます。この時点では、分岐も例外も書きません。<strong>まず本流を一本通すこと</strong>が目的です。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>使う記号は4つで足りる</h2>
 <p>作図の記法はいくつもありますが、社内の整理とシステム化の相談に使うだけなら、覚える記号は4つで足ります。</p>
 <ul>

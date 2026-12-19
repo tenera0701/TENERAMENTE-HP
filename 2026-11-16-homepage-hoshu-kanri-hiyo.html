@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -272,6 +277,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>残るのは4種類の作業です。期限の管理（ドメイン、証明書、サーバーの契約更新日を自分で把握する）。土台の更新（サイトを動かす仕組みの更新を自分で当てる）。異常の検知（表示できなくなったことに自分で気づく）。復旧（止まったときに誰に頼むかを、止まってから探す）。</p>
 <p>このうち現実に困るのは、期限の管理と異常の検知です。証明書が切れると、閲覧者のブラウザに警告が出ます。ドメインの更新を忘れると、サイトもメールも同時に止まります。どちらも日付が決まっているので、カレンダーに入れておけば防げますが、入れていないと気づく手段がありません。</p>
 <p>保守を付けないと決めるなら、<strong>契約の更新日を一覧にして、担当者を人の名前まで決める</strong>ことが条件になります。これができないなら、置いておく費用と守る費用の部分だけでも契約に残す判断が現実的です。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — ホームページ制作</span>
+  <p class="svc-mid-text">完全オリジナルのホームページを、月額1万円（税別）から作っています。</p>
+  <div class="svc-mid-links"><a href="lp-hplp.html">料金と制作実績を見る</a><a href="contact.html?svc=hp">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>更新の仕組みの有無で、月額の意味が変わる</h2>
 <p>同じ月額でも、サイトに更新の仕組み（管理画面）が付いているかどうかで、払っている内容がまったく変わります。</p>
 <p>管理画面があり、自社で文章・写真・ページを変えられる場合、月額に求めるのは置いておく費用と守る費用です。育てる部分は社内で動かせるので、更新代行の件数は少なくて構いません。この形では、月額が低めでも運用は止まりません。</p>

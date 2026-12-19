@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -281,6 +286,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>このときに聞くのは値引きではなく、内訳です。前の章の表の項目を挙げて、含まれているかどうかを一つずつ確認してください。「原稿はどちらが書きますか」「スマートフォン用のデザインは含まれますか」「公開後の文章の差し替えは何回まで含まれますか」。この3つだけでも、見積もりの性格が分かります。</p>
 <p>確認した答えは、見積もりか議事録に書き足してもらいます。口頭の了解は担当者が変わると残りません。<strong>書かれていない作業は、含まれていないものとして扱う</strong>のが安全です。</p>
 <p>逆に、内訳を聞いたときに作業の名前と回数がすぐ出てくる相手は、工程が整理されている相手でもあります。見積もりの細かさは、進め方の細かさとおおむね一致します。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — ホームページ制作</span>
+  <p class="svc-mid-text">完全オリジナルのホームページを、月額1万円（税別）から作っています。</p>
+  <div class="svc-mid-links"><a href="lp-hplp.html">料金と制作実績を見る</a><a href="contact.html?svc=hp">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>依頼前に自社で決めておくこと</h2>
 <p>見積もりの精度と、公開までの速さを決めるのは、依頼前に自社で決めた項目です。ここが空のまま依頼すると、打ち合わせの回数が増え、原稿の往復で時間が流れます。</p>
 <figure class="fig"><img src="assets/img/figures/2026-11-20-lp-seisaku-hiyo-uchiwake.png" alt="問い合わせか資料請求か来店予約か電話かを1つに絞る受け取りたい行動、業種と規模と立場と困っている場面まで具体化する向ける相手、対応できる範囲とできない範囲と進め方という自社でしか書けない約束、入れたいセクションの一覧と手元にある原稿と写真という渡せる素材、最終確認をする人を1人決めて公開希望日を置く決める人と締め切りという、LP制作を依頼する前に自社で決めておく5つの項目を縦に並べた図" width="1600" height="717" loading="lazy" decoding="async"><figcaption>この5つが埋まっていると、見積もりの前提がそろい、原稿の往復が短くなります。</figcaption></figure>

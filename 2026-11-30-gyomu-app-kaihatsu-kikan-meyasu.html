@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -292,6 +297,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 </tbody></table></div>
 <p>見積もりに書かれた期間は、たいてい何らかの前提の上に成り立っています。その前提を自社が満たせるかどうかを確認しておくと、後から「こんなはずではなかった」と感じることが減ります。</p>
 <p>また、複数の会社から見積もりを取った場合、期間の長さだけで比べないことも大切です。短い期間を示す会社は、作る範囲を絞っていたり、テストや移行を含めていなかったりすることがあります。期間を比べるときは、<strong>同じ範囲の作業を比べているかどうか</strong>をそろえてから見ます。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>発注側が期間を短くするためにできること</h2>
 <p>開発期間を短くするために、発注側ができることは意外に多くあります。どれも特別な知識は要らず、依頼の前に社内で進められることです。</p>
 <figure class="fig"><img src="assets/img/figures/2026-11-30-gyomu-app-kaihatsu-kikan-meyasu.png" alt="今の業務の流れを書き出す、最初に作る範囲を絞る、判断する人と窓口を決める、例外を先に洗い出す、既存データを整理しておくという、業務アプリの開発期間を短くするために発注側ができる5つの準備を横に並べた図" width="1600" height="552" loading="lazy" decoding="async"><figcaption>どれも依頼の前に社内で進められます。既存データの整理は開発と並行して進めても間に合います。</figcaption></figure>

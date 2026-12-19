@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -207,6 +212,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <h2 id="h4"><span class="h-num">04</span>サイン3：転記ミス・入力ミスが構造的に減らない</h2>
 <p>3つ目は、<strong>チェックしてもミスがなくならない</strong>状態です。</p>
 <p>Excelには「この列は数値のみ」「この項目は必須」といった入力制約を強制する仕組みが弱く、コピー＆ペーストで書式や数式が崩れることも日常茶飯事です。さらに、別のExcelや紙からの<strong>手作業の転記</strong>が挟まる業務では、人がどれだけ注意してもミスの発生源そのものは残り続けます。ダブルチェックの工数が増えているなら、それは「人の注意力」で「仕組みの欠陥」を補っているサインです。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>サイン4：「あのデータどこ？」検索に時間がかかる</h2>
 <p>4つ目のサインは検索性です。<strong>過去のデータを探すのに数分以上かかる</strong>なら要注意です。</p>
 <p>案件ごと・月ごとにファイルが分かれていると、「去年の同じ時期の数字は？」「この顧客の過去の対応履歴は？」といった横断的な問いに答えるのが極端に難しくなります。フォルダを掘り、ファイルを開き、シートを切り替える──この積み重ねは一回一回は小さくても、組織全体では大きな時間の損失になります。データが「蓄積」ではなく「散在」している状態です。</p>
@@ -214,7 +224,7 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>最後のサインは物理的な限界です。行数が数万を超えたあたりから、<strong>開くだけで数十秒、保存でフリーズ</strong>といった症状が出はじめます。ファイル破損で過去データが失われるケースもあります。</p>
 <p>Excelの仕様上の行数上限（約104万行）に達していなくても、関数や書式が多いファイルは実用上ずっと手前で限界を迎えます。「重いから古いデータは別ファイルに逃がす」運用を始めたら、それはデータベースが必要になった合図と考えてよいでしょう。</p>
 <h2 id="h7"><span class="h-num">07</span>放置するとどうなるか</h2>
-<p>これらのサインを放置した場合に起こりがちなのは、劇的な事故よりも**「じわじわ効いてくるコスト」**です。</p>
+<p>これらのサインを放置した場合に起こりがちなのは、劇的な事故よりも<strong>「じわじわ効いてくるコスト」</strong>です。</p>
 <ul>
 <li>確認・転記・探し物に費やす時間が、毎日少しずつ積み上がる</li>
 <li>属人化した業務が引き継げず、退職・異動のたびに混乱する</li>
@@ -261,7 +271,7 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <td>業務フローが独自で、既製品では合わない場合</td>
 </tr>
 </tbody></table></div>
-<p>ポイントは、**「業務をツールに合わせられるか」**です。合わせられるなら既製SaaSやノーコードが早くて安い。合わせると現場が破綻する独自業務なら、オーダーメイド開発が結局は近道になります。</p>
+<p>ポイントは、<strong>「業務をツールに合わせられるか」</strong>です。合わせられるなら既製SaaSやノーコードが早くて安い。合わせると現場が破綻する独自業務なら、オーダーメイド開発が結局は近道になります。</p>
 <div class="callout">
   <span class="ico">!</span>
   <div>

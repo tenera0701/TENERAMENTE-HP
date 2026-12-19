@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -214,6 +219,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <li><strong>現場の社員が使っている呼び方</strong>：業界用語と一般的な呼び方がずれている箇所は、狙い目になります</li>
 </ul>
 <p>集める段階では選別しません。重複していても、明らかに数が少なそうでも、一覧に並べます。<strong>判断は次の段階でまとめて行う</strong>ほうが、基準がぶれません。50語から100語ほど並んだら、いったん手を止めて構いません。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — ホームページ制作</span>
+  <p class="svc-mid-text">完全オリジナルのホームページを、月額1万円（税別）から作っています。</p>
+  <div class="svc-mid-links"><a href="lp-hplp.html">料金と制作実績を見る</a><a href="contact.html?svc=hp">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>検索ボリュームの見方と、数字との付き合い方</h2>
 <p>検索ボリュームは、その語がどれくらい検索されているかの推定値です。無料で使えるツールもありますが、見方には注意が必要です。</p>
 <p>まず、<strong>表示される数字は幅のある推定値</strong>であり、実測値ではありません。ツールによって値が違うのは珍しくなく、少数の検索しかない語は範囲表示になることもあります。順位が取れたときに実際に何件来るかは、掲載順位とページの内容でも変わります。数字は順序を比べる材料として使い、そのまま予測に使わないでください。</p>

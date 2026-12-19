@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -200,7 +205,7 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <li><strong>制作費（初期費用）</strong>：設計・デザイン・実装など、公開までにかかる一度きりの費用</li>
 <li><strong>維持費（ランニング費用）</strong>：ドメイン・サーバー・保守・更新など、公開後に毎月〜毎年かかる費用</li>
 </ul>
-<p>見積もりでは制作費ばかりに目が行きがちですが、サイトは何年も使うものです。**「初期がいくらか」だけでなく「5年間でいくらか」**という視点で比べると、判断を誤りにくくなります。初期費用が安くても月額費用が高い契約は、長期では割高になることがあるためです。</p>
+<p>見積もりでは制作費ばかりに目が行きがちですが、サイトは何年も使うものです。<strong>「初期がいくらか」だけでなく「5年間でいくらか」</strong>という視点で比べると、判断を誤りにくくなります。初期費用が安くても月額費用が高い契約は、長期では割高になることがあるためです。</p>
 <h2 id="h2"><span class="h-num">02</span>依頼先別の費用相場と向き不向き</h2>
 <p>制作の依頼先は大きく4つに分かれます。金額はあくまで一般的な目安の幅であり、要件やページ数によって大きく変わる点にご注意ください。</p>
 <div class="table-wrap"><table>
@@ -281,8 +286,13 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <li>デザインがテンプレートか、自社のために作るものか</li>
 </ul>
 <p>公開後の月額費用の中身は、<a href="2026-11-16-homepage-hoshu-kanri-hiyo.html">ホームページの月額費用・保守管理費の内訳</a>で詳しく整理しています。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — ホームページ制作</span>
+  <p class="svc-mid-text">完全オリジナルのホームページを、月額1万円（税別）から作っています。</p>
+  <div class="svc-mid-links"><a href="lp-hplp.html">料金と制作実績を見る</a><a href="contact.html?svc=hp">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>見積もりで必ず確認すべき項目</h2>
-<p>金額の比較の前に、**「その金額に何が含まれているか」**を揃える必要があります。最低限、次の点は確認しましょう。</p>
+<p>金額の比較の前に、<strong>「その金額に何が含まれているか」</strong>を揃える必要があります。最低限、次の点は確認しましょう。</p>
 <ul>
 <li><strong>ドメインの名義</strong>：自社名義か、制作会社名義か（自社名義でないと、解約時にドメインを持ち出せないことがあります）</li>
 <li><strong>サーバーの契約主体と月額費用</strong>：誰が契約し、いくらかかるのか</li>

@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -263,6 +268,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <li>参考にしたいサイトを2〜3件と、どこがよいと思ったか</li>
 </ul>
 <p>このうち<strong>最も効くのは、公開後に誰が更新するかを人の名前まで決めておくこと</strong>です。担当者が決まっていないサイトは、どんな仕組みで作っても止まります。誰も手が空かないなら、更新の代行まで含めて相談する前提になります。リニューアルの判断時期については<a href="2026-09-09-homepage-renewal-timing.html">ホームページのリニューアル時期</a>も参考になります。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — ホームページ制作</span>
+  <p class="svc-mid-text">完全オリジナルのホームページを、月額1万円（税別）から作っています。</p>
+  <div class="svc-mid-links"><a href="lp-hplp.html">料金と制作実績を見る</a><a href="contact.html?svc=hp">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>公開後の運用まで任せられるかを確かめる質問</h2>
 <p>制作会社の違いが最も表れるのは、公開したあとの話をしたときです。次の質問は、どの会社にも同じ言葉で聞けます。</p>
 <p>一つ目は「公開後、自分たちで変えられるのはどこまでですか」。文章と写真だけか、ページの追加までできるのか、構成は触れないのか。範囲が具体的に返ってくる相手は、引き渡しの形を考えて作っています。</p>
@@ -303,7 +313,7 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <h2 id="h10"><span class="h-num">10</span>まとめ：公開後の形を先に決めれば、選び方は難しくない</h2>
 <p>名古屋でホームページ制作会社を選ぶときの順番は決まっています。目的を1文にする。制作会社のタイプを見分ける。同じ条件で見積もりを出してもらい、項目ごとに比べる。公開後に自分たちで変えられる範囲と、ドメインの名義、契約後に残るものを確かめる。ここまでやれば、金額だけで迷うことはなくなります。</p>
 <p>逆に、目的を決めずに声をかけ、総額だけを並べ、公開後の更新担当を決めないまま進めると、きれいなサイトが半年で止まります。サイトの価値は、公開したあとに情報が増え続けるかどうかで決まります。</p>
-<p>TENERAMENTEなら、この記事で挙げた「公開後に自分たちで更新できる形で引き渡す」という前提で制作します。自社CMS「ミルページ」で動くので、オーナー自身が管理画面から文章・写真・ページを更新でき、ブログの下書きづくりも、見られている数の確認も同じ画面でできます。更新のたびに制作会社へ依頼して反映を待つ必要がなくなり、店の情報や実績をその日のうちに出せるようになります。制作は、テンプレートを使わない完全オリジナルで<strong>月額1万円（税別）から</strong>、最低ご契約は6か月です。今お持ちのドメインはお客様の名義のまま使えます。新しく取る場合は、費用は実費で当社名義での管理になり、解約時にお客様へ移すときは移管の作業費10万円（税別）がかかります。月額に含まれる作業と解約時の条件は<a href="lp-hplp.html">ホームページ制作のページ</a>にまとめており、初回のご相談は無料です。目的がまだ固まっていない段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+<p>TENERAMENTEなら、この記事で挙げた「公開後に自分たちで更新できる形で引き渡す」という前提で制作します。自社CMS「ミルページ」で動くので、オーナー自身が管理画面から文章・写真・ページを更新でき、ブログの下書きづくりも、見られている数の確認も同じ画面でできます。更新のたびに制作会社へ依頼して反映を待つ必要がなくなり、店の情報や実績をその日のうちに出せるようになります。制作は、テンプレートを使わない完全オリジナルで<strong>月額1万円（税別）から</strong>、最低ご契約は6か月です。今お持ちのドメインはお客様の名義のまま使えます。新しく取る場合は、費用は実費で当社名義での管理になり、解約時にお客様へ移すときは移管の作業費10万円（税別）がかかります。業種ごとの見せ方は<a href="homepage-seisaku-nagoya.html">名古屋のホームページ制作</a>に、月額に含まれる作業と解約時の条件は<a href="lp-hplp.html">ホームページ制作のページ</a>にまとめており、初回のご相談は無料です。目的がまだ固まっていない段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
 
 <div class="post-foot">
     <div class="post-tags" data-post="tags"><span>#ホームページ制作</span><span>#名古屋</span><span>#制作会社の選び方</span><span>#見積もり</span><span>#サイト運用</span></div>

@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -223,6 +228,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>カテゴリは表示される検索語に関わる項目です。賃貸仲介の店舗なら、メインカテゴリは実際の主業務に合わせます。</p>
 <p>迷いやすいのは、管理業務や売買も扱っている場合です。原則は、<strong>来店する人がいちばん多い業務をメインにし、実際に行っている他の業務をサブに足す</strong>ことです。やっていない業務のカテゴリを入れると、問い合わせの内容と店舗の実態がずれ、断る電話が増えます。評価にもつながりません。</p>
 <p>サブカテゴリは増やしすぎないでください。店舗の実態から離れた語が並ぶと、何の店か分かりにくくなります。選び方の基準は<a href="2026-10-01-gbp-category-erabikata.html">Googleビジネスプロフィールのカテゴリの選び方</a>で詳しく整理しています。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — MEO / AIO 運用代行</span>
+  <p class="svc-mid-text">Googleマップ・AI検索の運用を、順位の計測から投稿・口コミの返信まで代行しています。</p>
+  <div class="svc-mid-links"><a href="lp-meo.html">MEO/AIO運用代行を見る</a><a href="contact.html?svc=meo">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>写真は物件ではなく、店舗と人を見せる</h2>
 <p>不動産会社のプロフィールでよくあるのが、物件の写真を並べてしまう形です。物件を見せる場所は自社サイトやポータルサイトで、地図の写真が答えるのは別の問いです。</p>
 <p>来店前の人が写真で確かめたいのは、<strong>どこにあるか、入りやすいか、誰が対応するか</strong>の3つです。そろえる写真は次のとおりです。</p>

@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -255,6 +260,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <h3>「やりたいことは決まっているが形にできない」なら仕組みづくり型</h3>
 <p>「問い合わせの一次対応を楽にしたい」「社内の規程やマニュアルを探す時間を減らしたい」のように、変えたい業務がはっきりしているなら、仕組みづくりまで引き受ける会社が合っています。ツールを渡されるだけでは業務の流れに乗らないことが多いので、運用の手順まで一緒に作ってくれるかを確かめます。</p>
 <p>困りごとが複数あるときは、いちばん業務を止めているものから選びます。全部を一度に頼もうとすると、依頼の範囲がぼやけ、どれも中途半端に終わりやすくなります。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI導入支援</span>
+  <p class="svc-mid-text">最初に試す1業務の選び方から、利用ルール・試行・社内への展開まで伴走しています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-donyu.html">AI導入支援を見る</a><a href="contact.html?svc=ai">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>初回の相談で確かめたい質問</h2>
 <p>型の見当がついたら、候補の会社と話してみます。初回の相談は、相手の説明を聞く場であると同時に、こちらが相手を見極める場です。次の質問を用意しておくと、会社ごとの違いがはっきりします。</p>
 <figure class="fig"><img src="assets/img/figures/2026-12-11-ai-donyu-consul-erabikata.png" alt="支援の始まりと終わり、最初の聞き取りと提案の形、社内で割く人と時間、作ったものを社内で直せるか、データや顧客情報の扱い、途中で範囲を変えられるか、終わったあとの引き継ぎという、初回相談で確かめたい7つの質問を縦に並べた図" width="1600" height="911" loading="lazy" decoding="async"><figcaption>具体的な手順や進め方で答えてくれるかどうかが、自社の業務に合わせて考えてくれる会社かを見分ける手がかりになります。</figcaption></figure>

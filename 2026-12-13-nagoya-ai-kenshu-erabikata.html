@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -287,6 +292,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>とくに差が出るのは、題材を決める打ち合わせです。紙の伝票、ホワイトボードの予定表、現場で書き込まれた図面などは、言葉で説明するより見てもらうほうが早く伝わります。製造業や建設業のように、事務所の外に作業がある会社ほど、この場面だけでも訪問を頼む価値があります。</p>
 <p>反対に、研修後の質問対応は、近さよりも返事の早さのほうが役に立ちます。<strong>打ち合わせと初回は訪問、その後はオンライン</strong>という組み合わせなら、距離の良さを生かしながら日程も組みやすくなります。</p>
 <p>見落としやすいのが、会場の環境です。会議室の電源と通信の状態、画面を映す機材、受ける人の端末で使うAIツールが開けるかどうかは、自社で事前に確かめておいてください。会社の設定でツールの利用が止められていて、当日になって開けないことがあります。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI研修</span>
+  <p class="svc-mid-text">ChatGPT・Claude・Geminiを、御社の実際の業務資料で動かす社員研修を行っています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-kenshu.html">AI研修を見る</a><a href="contact.html?svc=ai">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>見積もりを同じ条件で比べるための依頼文</h2>
 <p>何社かに相談しても、伝える内容が毎回違うと、出てきた見積もりを比べられません。次の項目を1枚にまとめ、同じ文面で送ってください。</p>
 <ul>

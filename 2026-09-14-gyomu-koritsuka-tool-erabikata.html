@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -202,9 +207,14 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>候補を探す前に、次の3つを言葉にします。紙1枚で構いません。ここが選定の基準そのものになります。</p>
 <figure class="fig"><img src="assets/img/figures/2026-09-14-gyomu-koritsuka-tool-erabikata.png" alt="誰が使うか・どの作業を変えるか・どこまで変えるかの3つを並べた図" width="1600" height="507" loading="lazy" decoding="async"><figcaption>この3つが選定の基準そのものになります。決まっていないと、どれを選んでも定着しません。</figcaption></figure>
 
-<p>**1つ目は「誰が使うか」**です。管理職だけが見るのか、現場の全員が毎日触るのか。人数と、パソコンに慣れている度合いによって、選ぶべきものは変わります。全員が使う前提なら、機能の豊富さより画面の分かりやすさが優先されます。</p>
-<p>**2つ目は「どの作業を変えるか」**です。一日の業務すべてではなく、ひとつの作業に絞ります。「月末の集計」「問い合わせの割り振り」のように、始まりと終わりがはっきりしている単位が扱いやすくなります。</p>
-<p>**3つ目は「どこまで変えるか」**です。手作業をゼロにするのか、半分の手間にできれば十分なのか。ここを決めておかないと、検討の途中で要望がふくらみ、どのツールも「足りない」ように見えてきます。</p>
+<p><strong>1つ目は「誰が使うか」</strong>です。管理職だけが見るのか、現場の全員が毎日触るのか。人数と、パソコンに慣れている度合いによって、選ぶべきものは変わります。全員が使う前提なら、機能の豊富さより画面の分かりやすさが優先されます。</p>
+<p><strong>2つ目は「どの作業を変えるか」</strong>です。一日の業務すべてではなく、ひとつの作業に絞ります。「月末の集計」「問い合わせの割り振り」のように、始まりと終わりがはっきりしている単位が扱いやすくなります。</p>
+<p><strong>3つ目は「どこまで変えるか」</strong>です。手作業をゼロにするのか、半分の手間にできれば十分なのか。ここを決めておかないと、検討の途中で要望がふくらみ、どのツールも「足りない」ように見えてきます。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h3"><span class="h-num">03</span>今やっている作業を書き出す</h2>
 <p>3つを決めるには、現状を書き出す作業が要ります。対象の業務について、手順を1行ずつ、実際にやっている順番で並べてください。理想の流れではなく、例外処理や手戻りも含めた実際の流れです。</p>
 <p>書き出すと、たいてい2つのことが分かります。ひとつは、時間がかかっているのは作業そのものではなく<strong>探す・待つ・確認する時間</strong>だということ。もうひとつは、同じ情報を複数の場所に書き写している箇所があることです。</p>

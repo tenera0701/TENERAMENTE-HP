@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -258,6 +263,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <p>商品・サービスの機能には、相談メニューを1つずつ独立して並べます。「法人の決算申告」「個人の確定申告」「相続税の申告」「会社設立の手続き」「記帳代行」のように、探している人が打ち込む言葉に近い名前で登録します。</p>
 <h3>料金を書けない場合の書き方</h3>
 <p>士業の報酬は、事業規模や資料の状態で変わるため、金額を1つに決められないことが多くあります。その場合は空欄にせず、<strong>決まり方</strong>を書いてください。「売上規模と訪問回数で決まります」「記帳を自社で行うか当事務所で行うかで変わります」という一文があるだけで、問い合わせの心理的な負担が下がります。何も書かれていないと、高いのではないかという想像だけが残ります。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — MEO / AIO 運用代行</span>
+  <p class="svc-mid-text">Googleマップ・AI検索の運用を、順位の計測から投稿・口コミの返信まで代行しています。</p>
+  <div class="svc-mid-links"><a href="lp-meo.html">MEO/AIO運用代行を見る</a><a href="contact.html?svc=meo">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>口コミは、守秘義務を踏まえた頼み方を決める</h2>
 <p>士業の口コミは、飲食店と同じやり方では増えません。顧問契約をしているお客様は、どの税理士に頼んでいるかを公開の場に書きたがらないことがあります。そこを無理に頼むと、関係のほうを損ねます。</p>
 <p>頼める相手と場面を、先に決めておくのが現実的です。<strong>スポットの依頼が完了した人</strong>（確定申告の提出が終わった、会社設立の登記が済んだ、相続の手続きが完了した）、<strong>セミナーや相談会に参加した人</strong>、<strong>顧問契約の更新時に満足を伝えてくれた人</strong>。この3つに限って声をかけます。依頼のときは「差し支えなければ」を必ず添え、断られたらそれで終わりにします。</p>

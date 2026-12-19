@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -257,6 +262,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 </tr>
 </tbody></table></div>
 <p><strong>判断の分かれ目は、顧客管理を単体で使うのか、他の業務と地続きにしたいのか</strong>にあります。顧客の一覧から見積もりを作り、請求の状態まで同じ画面で追いたい場合、既製のサービスをつなぐ手間が自社開発の手間を上回ることがあります。逆に、顧客と商談の記録だけなら、既製のサービスを素直に使うほうが早く始まります。内製と外注の線引きは<a href="2026-09-07-gyomu-app-naisei-gaichu-handan.html">業務アプリは内製か外注か</a>にまとめています。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
 <h2 id="h5"><span class="h-num">05</span>移行の順番：棚卸し→項目の整理→入力の一本化→データの移行</h2>
 <p>Excel台帳からの移行は、順番を守るだけで失敗がかなり減ります。4つの段で進めます。</p>
 <figure class="fig"><img src="assets/img/figures/2026-11-22-kokyaku-kanri-app-jisha-kaihatsu.png" alt="顧客の情報が今どこにあるかをExcelのファイルやメールや名刺や手帳や会計ソフトまで全部書き出す台帳の棚卸し、出てきた項目を顧客と案件と対応履歴の3つに割り振り過去2年で誰も見ていない項目を外す項目の整理、新しい情報を入れる場所を1か所に決めてその日から全員がそこに入れる入力の一本化、直近で取引のある顧客から移し残りは参照用に別に残す既存データの移行という、Excel顧客台帳から顧客管理アプリへ移行する4つの段を順番に並べた図" width="1600" height="582" loading="lazy" decoding="async"><figcaption>3段目の入力の一本化を、古いデータの移行より先に行います。そこで情報が散らばるのが止まります。</figcaption></figure>

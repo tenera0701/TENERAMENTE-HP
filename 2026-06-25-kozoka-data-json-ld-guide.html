@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -196,7 +201,7 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 
 <h2 id="h1"><span class="h-num">01</span>構造化データとは？機械に渡す「名刺」</h2>
 <p><strong>構造化データ</strong>（Structured Data）とは、ページの内容を検索エンジンやAIが理解できる形式で記述したデータのことです。共通の語彙として <em>schema.org</em>（スキーマ・ドット・オルグ）という規格が使われます。</p>
-<p>たとえるなら、構造化データは**機械に渡す「名刺」**です。人間は「株式会社○○　名古屋市△△区…」という文字の並びから会社名と住所を読み分けられますが、機械には「どれが社名で、どれが住所か」の確証がありません。名刺のように「社名：○○」「住所：△△」とラベルつきで渡してあげる──それが構造化データの役割です。</p>
+<p>たとえるなら、構造化データは<strong>機械に渡す「名刺」</strong>です。人間は「株式会社○○　名古屋市△△区…」という文字の並びから会社名と住所を読み分けられますが、機械には「どれが社名で、どれが住所か」の確証がありません。名刺のように「社名：○○」「住所：△△」とラベルつきで渡してあげる──それが構造化データの役割です。</p>
 <h2 id="h2"><span class="h-num">02</span>なぜAIO時代に重要なのか</h2>
 <p>これまで構造化データは、検索結果に星評価やFAQを表示させる<strong>リッチリザルト</strong>のための施策として語られてきました。しかし今は、もう一つの意味が加わっています。ChatGPTやPerplexity、GoogleのAI Overviewsといった<strong>AI検索に、正確に理解・引用してもらうための土台</strong>という役割です。</p>
 <p><em>AIO</em>（AI Optimization、AI最適化）の観点では、AIが「この会社は何者で、どこにあり、何を提供しているか」を誤解なく把握できることが重要です。構造化データは、その情報を<strong>曖昧さのない機械可読な形</strong>で提供します。文章の解釈に頼らせず、事実をそのまま渡せる──これが、AIO時代に構造化データが「基本装備」と言われる理由です。</p>
@@ -227,10 +232,15 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 </tr>
 </tbody></table></div>
 <p><em>JSON-LD</em>（JavaScript Object Notation for Linked Data）の最大の利点は、<strong>既存のHTMLを書き換えずに、独立したブロックとして追加できる</strong>こと。導入も保守も圧倒的に楽なため、これから始めるならJSON-LD一択と考えて差し支えありません。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — MEO / AIO 運用代行</span>
+  <p class="svc-mid-text">Googleマップ・AI検索の運用を、順位の計測から投稿・口コミの返信まで代行しています。</p>
+  <div class="svc-mid-links"><a href="lp-meo.html">MEO/AIO運用代行を見る</a><a href="contact.html?svc=meo">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>中小企業サイトがまず入れるべき4種類</h2>
 <p>schema.orgには数百のタイプがありますが、全部を知る必要はありません。中小企業のサイトなら、まず次の4つで十分です。</p>
 <h3>Organization（組織）</h3>
-<p>会社名・ロゴ・URL・SNSアカウントなど、**「この会社は何者か」**を伝える基本情報。トップページに入れます。</p>
+<p>会社名・ロゴ・URL・SNSアカウントなど、<strong>「この会社は何者か」</strong>を伝える基本情報。トップページに入れます。</p>
 <h3>LocalBusiness（店舗・地域ビジネス）</h3>
 <p>住所・電話番号・営業時間・地図座標など、<strong>実店舗の情報</strong>。店舗・クリニック・士業など来店型ビジネスでは、MEOとの相乗効果も期待できる最重要タイプです。</p>
 <h3>Article（記事）</h3>

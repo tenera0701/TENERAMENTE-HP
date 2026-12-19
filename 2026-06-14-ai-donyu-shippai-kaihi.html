@@ -111,6 +111,11 @@
 .author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
 
 /* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
 .svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
 .svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
 .svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
@@ -210,11 +215,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <h3>5. 担当者ひとりに任せきりにする</h3>
 <p>「詳しい人」に丸投げすると、その人の異動や退職で取り組みごと止まります。担当者を置くのは良いのですが、<strong>経営層がスポンサーとして関わり続けること</strong>、そして手順を文書化して属人化を防ぐことが必要です。</p>
 <h3>6. 効果測定をしない</h3>
-<p>「なんとなく便利になった気がする」だけでは、続ける判断も広げる判断もできません。導入前に**「何を・どう測るか」を決めておく**こと。詳しくは後述しますが、まずは作業時間の変化を記録するだけでも十分です。</p>
+<p>「なんとなく便利になった気がする」だけでは、続ける判断も広げる判断もできません。導入前に<strong>「何を・どう測るか」を決めておく</strong>こと。詳しくは後述しますが、まずは作業時間の変化を記録するだけでも十分です。</p>
 <h3>7. セキュリティを後回しにする</h3>
 <p>顧客情報や機密情報をそのまま外部のAIサービスに入力してしまう、というのは典型的な事故パターンです。難しく考える必要はありませんが、<strong>「入力してよい情報・いけない情報」の線引きを先に決めて共有する</strong>こと。利用するサービスの入力データの扱い（学習に使われるかどうか等）も、契約前に確認しておきましょう。</p>
 <h2 id="h3"><span class="h-num">03</span>成功する会社が最初にやっていること</h2>
-<p>うまく定着させている会社に共通するのは、ツール選定より先に**「困りごとの言語化」**をしている点です。現場に「毎週、地味に時間を取られている作業は何か」を聞いて回り、候補を書き出す。この一覧があるだけで、ツール選びは「機能比較」から「課題解決」に変わります。</p>
+<p>うまく定着させている会社に共通するのは、ツール選定より先に<strong>「困りごとの言語化」</strong>をしている点です。現場に「毎週、地味に時間を取られている作業は何か」を聞いて回り、候補を書き出す。この一覧があるだけで、ツール選びは「機能比較」から「課題解決」に変わります。</p>
 <p>失敗する進め方と成功する進め方を対比すると、次のようになります。</p>
 <div class="table-wrap"><table>
 <thead>
@@ -250,6 +255,11 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 <td>経営層が関与し続ける</td>
 </tr>
 </tbody></table></div>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI活用支援</span>
+  <p class="svc-mid-text">社内のAI導入を、「どこから始める？」の段階から研修・仕組みづくりまでお手伝いしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai.html">AI活用支援を見る</a><a href="contact.html?svc=ai">無料で相談する</a></div>
+</section>
 <h2 id="h4"><span class="h-num">04</span>スモールスタートの設計方法──「1業務×1ヶ月」</h2>
 <p>当社がおすすめしているのは、<strong>「1業務×1ヶ月」の試行</strong>という設計です。進め方は次の通りです。</p>
 <ol>
@@ -289,14 +299,14 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
 </div>
 
 <h2 id="h7"><span class="h-num">07</span>外部パートナーの使いどころ</h2>
-<p>すべてを外注する必要はありませんが、**「最初の設計」と「つまずいたときの相談先」**として外部の知見を借りるのは有効です。具体的には次のような場面です。</p>
+<p>すべてを外注する必要はありませんが、<strong>「最初の設計」と「つまずいたときの相談先」</strong>として外部の知見を借りるのは有効です。具体的には次のような場面です。</p>
 <ul>
 <li>どの業務から始めるべきか、対象選定の壁打ちをしたい</li>
 <li>自社の業務に合わせた仕組み（社内文書を参照するAIなど）を作りたい</li>
 <li>セキュリティやツール選定の判断基準を整えたい</li>
 <li>試行はできたが、横展開・定着のフェーズで停滞している</li>
 </ul>
-<p>逆に、日々の運用や現場の使いこなしは社内に残すのが健全です。**「設計は借りて、運用は育てる」**という分担が、コストと自走力のバランスとして現実的だと当社は考えています。</p>
+<p>逆に、日々の運用や現場の使いこなしは社内に残すのが健全です。<strong>「設計は借りて、運用は育てる」</strong>という分担が、コストと自走力のバランスとして現実的だと当社は考えています。</p>
 <h2 id="h8"><span class="h-num">08</span>まとめ：小さく始めて、確かめながら広げる</h2>
 <p>AI導入の失敗は、ほとんどが「進め方」で防げます。目的を一文で言えるようにし、現場を最初から巻き込み、1業務×1ヶ月で小さく試す。効果は時間で測り、うまくいった型だけを広げる──この地道な繰り返しが、結局いちばん速い道です。</p>
 <details class="faq">
