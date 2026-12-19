@@ -10,7 +10,7 @@
 
 - [AI×WEBアプリ開発](https://teneramente.jp/lp-ai-app.html): 業務改善AIアプリ・AIツールの受託開発。Excel・属人化業務のアプリ化（Claude Code活用）
 - [AI×WEBアプリ開発 無料診断](https://teneramente.jp/shindan.html): 業務のAIアプリ化適性を8問・約1分でチェックできる無料診断
-- [HP/LP制作](https://teneramente.jp/lp-hplp.html): 自社CMS「ミルページ」によるHP/LP制作と運用支援
+- [HP/LP制作](https://teneramente.jp/lp-hplp.html): テンプレートを使わない完全オリジナルのホームページ制作。月額1万円（税別）から、最低契約6か月。自社CMS「ミルページ」による運用支援つき
 - [MEO/AIO運用代行](https://teneramente.jp/lp-meo.html): Googleマップ・AI検索の順位可視化と運用代行
 - [AI導入支援](https://teneramente.jp/lp-ai-donyu.html): 業務の棚卸し・生成AIツールの選定・利用ルールの策定・1部署での試行・定着までの伴走支援
 - [AI研修（生成AI研修）](https://teneramente.jp/lp-ai-kenshu.html): ChatGPT・Claude・Geminiを自社の業務資料で動かす社員向け研修。活用例・プロンプトの型・利用ルールまで

@@ -56,9 +56,9 @@ const SERVICE_CARDS = {
     text: 'Excel・属人化・既製SaaSのすき間を埋める、御社専用の業務アプリを短い工期で開発します。初期費用は30万円から。まずは今の業務の流れをお聞きするところから始めます。',
   },
   hp: {
-    svc: 'hp', page: 'lp-hplp.html', label: 'HP / LP 作成', more: 'HP/LP作成を見る',
-    title: '作って終わりにしない、育てられるサイトを',
-    text: '自社CMS「ミルページ」で、AIブログの自動投稿・SEO・Google連携まで備えた、公開後も自分で育てられるHP/LPを制作します。',
+    svc: 'hp', page: 'lp-hplp.html', label: 'ホームページ制作', more: '料金と制作実績を見る',
+    title: '完全オリジナルのHPを、月額1万円（税別）から',
+    text: 'テンプレートを使わず、問い合わせまでの流れから設計します。月額にサーバー・保守・毎月1回までの差し替え代行を含み、見られている数は自社CMS「ミルページ」で確かめられます。最低ご契約は6か月です。',
   },
 };
 const PILLAR_TO_CARD = {
@@ -137,10 +137,13 @@ function main() {
     if (!cat) throw new Error(`${file}: unknown category "${meta.category}"`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(meta.date)) throw new Error(`${file}: date must be YYYY-MM-DD`);
 
+    if (meta.updated && !/^\d{4}-\d{2}-\d{2}$/.test(meta.updated)) throw new Error(`${file}: updated must be YYYY-MM-DD`);
+
     return {
       slug,
       title: meta.title,
       date: meta.date,
+      ...(meta.updated ? { updated: meta.updated } : {}),   // 中身を直した日（任意）。検索向けの更新日に使う
       dateLabel: formatDate(meta.date),
       category: meta.category,
       categoryLabel: cat.label,
@@ -355,7 +358,7 @@ function main() {
         {
           '@type': 'BlogPosting',
           headline: p.title, description: p.excerpt,
-          datePublished: p.date, dateModified: p.date, inLanguage: 'ja',
+          datePublished: p.date, dateModified: p.updated || p.date, inLanguage: 'ja',
           mainEntityOfPage: url,
           image: p.image ? `${SITE_URL}/${p.image}` : `${SITE_URL}/assets/img/ogp.png`,
           articleSection: p.categoryLabel,
@@ -430,9 +433,9 @@ function main() {
   const postUrls = posts.map(p => `${p.slug}.html`);
   const all = [...staticUrls, ...mieroomGuides, ...mieroomArticles, ...postUrls];
 
-  // URL → 更新日。記事は記事の公開日を使う（ミエルームは元の .md から拾う）
+  // URL → 更新日。記事は直した日（無ければ公開日）を使う（ミエルームは元の .md から拾う）
   const lastmod = {};
-  posts.forEach(p => { lastmod[`${p.slug}.html`] = p.date; });
+  posts.forEach(p => { lastmod[`${p.slug}.html`] = p.updated || p.date; });
   const MR_POSTS = path.join(ROOT, 'mieroom', 'posts');
   if (fs.existsSync(MR_POSTS)) {
     mieroomArticles.forEach(u => {

@@ -1244,7 +1244,7 @@
       ],
       "title": "中小企業のAI導入はどこに相談する？相談先の種類と、選ぶときの確認点",
       "intent": "AIを業務に入れたいが、誰に相談すればよいか分からない",
-      "pillar": "lp-ai.html",
+      "pillar": "lp-ai-donyu.html",
       "related": [
         "2026-06-26-ai-first-step",
         "2026-06-14-ai-donyu-shippai-kaihi"
@@ -2170,6 +2170,23 @@
       "status": "todo"
     },
     {
+      "id": "k144",
+      "category": "ai",
+      "keyword": "AI導入支援 費用",
+      "sub": [
+        "AI導入 費用 中小企業",
+        "AI導入 見積もり"
+      ],
+      "title": "AI導入支援の費用はどこで決まるか｜頼む範囲ごとの見積もりの読み方",
+      "intent": "AI導入支援を頼みたいが、費用の決まり方が分からない（自社の料金の数字は書かない。決まり方と比べ方だけ書く）",
+      "pillar": "lp-ai-donyu.html",
+      "related": [
+        "2026-12-05-ai-donyu-shien-nagare",
+        "2026-11-10-ai-gyomu-jidoka-irai-hiyo"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "k134",
       "category": "ai",
       "keyword": "法人 ChatGPT Claude Gemini 選び方",
@@ -2183,6 +2200,23 @@
       "related": [
         "2026-10-27-chatgpt-claude-gemini-chigai",
         "2026-09-06-seisei-ai-shanai-rule-template"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k145",
+      "category": "hp",
+      "keyword": "個人事業主 ホームページ制作 費用",
+      "sub": [
+        "小規模 ホームページ 料金",
+        "個人 ホームページ 作成 依頼"
+      ],
+      "title": "個人事業主のホームページ制作｜費用を抑えて頼むときに残すもの・削るもの",
+      "intent": "予算が小さいので、何にお金をかけるべきか知りたい（自社の案内は「月額1万円（税別）から・最低6か月」だけ。キャンペーンの「制作費0円」は書かない）",
+      "pillar": "lp-hplp.html",
+      "related": [
+        "2026-06-05-homepage-seisaku-hiyo-guide",
+        "2026-11-01-tenpo-homepage-hitsuyo-ka"
       ],
       "status": "todo"
     },
@@ -2204,6 +2238,23 @@
       "status": "todo"
     },
     {
+      "id": "k146",
+      "category": "ai",
+      "keyword": "AI導入 社内 説得 稟議",
+      "sub": [
+        "AI導入 稟議書 書き方",
+        "AI導入 反対 社員"
+      ],
+      "title": "AI導入の社内の合意の取り方｜反対が出る理由と、稟議に書くこと",
+      "intent": "AIを入れたいが、上司や現場の合意が取れない（始めたあとの失敗や定着の話は既存記事に任せる）",
+      "pillar": "lp-ai-donyu.html",
+      "related": [
+        "2026-06-14-ai-donyu-shippai-kaihi",
+        "2026-11-03-ai-donyu-sodansaki"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "k135",
       "category": "ai",
       "keyword": "管理職 向け AI研修",
@@ -2217,6 +2268,23 @@
       "related": [
         "2026-09-04-hojin-ai-kenshu-erabikata",
         "2026-06-14-ai-donyu-shippai-kaihi"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k147",
+      "category": "hp",
+      "keyword": "ホームページ制作 依頼 準備するもの",
+      "sub": [
+        "ホームページ 作成 必要なもの",
+        "ホームページ 原稿 写真"
+      ],
+      "title": "ホームページ制作を頼む前に準備するもの｜原稿・写真・決めごとのチェックリスト",
+      "intent": "初めて頼むので、何を用意すればよいか知りたい（キャンペーンの「制作費0円」は書かない）",
+      "pillar": "lp-hplp.html",
+      "related": [
+        "2026-11-21-homepage-renewal-irai-nagare",
+        "2026-10-29-tenpo-homepage-contents"
       ],
       "status": "todo"
     },
@@ -2254,6 +2322,23 @@
       "status": "todo"
     },
     {
+      "id": "k149",
+      "category": "hp",
+      "keyword": "ホームページ 自作 外注 違い",
+      "sub": [
+        "ホームページ 自分で作る 業者",
+        "ホームページ 自作 デメリット"
+      ],
+      "title": "ホームページは自作と外注のどちらがよいか｜手間・費用・集客での決め方",
+      "intent": "自分で作るか、頼むかで迷っている（キャンペーンの「制作費0円」は書かない）",
+      "pillar": "lp-hplp.html",
+      "related": [
+        "2026-06-05-homepage-seisaku-hiyo-guide",
+        "2026-11-07-homepage-toiawase-fuenai"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "k049",
       "category": "ai",
       "keyword": "生成AI 業務効率化 部門別 アイデア",
@@ -2267,6 +2352,23 @@
       "pillar": "lp-ai-kenshu.html",
       "related": [
         "2026-06-20-chatgpt-gyomu-katsuyo"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k150",
+      "category": "hp",
+      "keyword": "ホームページ 制作会社 変更 乗り換え",
+      "sub": [
+        "ホームページ 管理会社 変更",
+        "ホームページ ドメイン 移管"
+      ],
+      "title": "ホームページの制作会社を変えるときの手順｜ドメインとデータの引き継ぎ",
+      "intent": "今の制作会社から変えたいが、URLやデータがどうなるか不安（キャンペーンの「制作費0円」は書かない。自社は新規ドメインが当社名義で、お客様へ移すときは移管の作業費10万円・税別。助言と食い違わせない）",
+      "pillar": "lp-hplp.html",
+      "related": [
+        "2026-11-21-homepage-renewal-irai-nagare",
+        "2026-12-06-homepage-koushin-tomaru"
       ],
       "status": "todo"
     },

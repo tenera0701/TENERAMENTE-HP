@@ -617,7 +617,7 @@
   },
   {
     "slug": "2026-12-11-ai-donyu-consul-erabikata",
-    "title": "AI導入コンサルの選び方｜研修型と仕組みづくり型の違いと確認点",
+    "title": "AI導入支援・コンサルの選び方｜研修型と仕組みづくり型の違いと確認点",
     "date": "2026-12-11",
     "dateLabel": "Dec 11, 2026",
     "category": "ai",
@@ -2072,6 +2072,7 @@
     "slug": "2026-11-21-homepage-renewal-irai-nagare",
     "title": "ホームページリニューアルの依頼の流れ｜見積もりで確認することと進め方",
     "date": "2026-11-21",
+    "updated": "2026-12-19",
     "dateLabel": "Nov 21, 2026",
     "category": "hp",
     "categoryLabel": "HP / LP",
@@ -2455,8 +2456,9 @@
   },
   {
     "slug": "2026-11-16-homepage-hoshu-kanri-hiyo",
-    "title": "ホームページの保守・管理費の内訳｜月額費用で何をしてもらえるのか",
+    "title": "ホームページの月額費用・保守管理費の内訳｜何をしてもらえるのか",
     "date": "2026-11-16",
+    "updated": "2026-12-19",
     "dateLabel": "Nov 16, 2026",
     "category": "hp",
     "categoryLabel": "HP / LP",
@@ -2765,6 +2767,7 @@
     "slug": "2026-11-12-nagoya-homepage-seisaku-erabikata",
     "title": "名古屋のホームページ制作会社の選び方｜見積もりの比べ方と公開後の運用",
     "date": "2026-11-12",
+    "updated": "2026-12-19",
     "dateLabel": "Nov 12, 2026",
     "category": "hp",
     "categoryLabel": "HP / LP",
@@ -3455,8 +3458,9 @@
   },
   {
     "slug": "2026-11-03-ai-donyu-sodansaki",
-    "title": "中小企業のAI導入はどこに相談する？相談先の種類と、選ぶときの確認点",
+    "title": "中小企業のAI導入支援はどこに頼む？相談先の種類と、選ぶときの確認点",
     "date": "2026-11-03",
+    "updated": "2026-12-19",
     "dateLabel": "Nov 3, 2026",
     "category": "ai",
     "categoryLabel": "AI",
@@ -3469,7 +3473,7 @@
       "生成AI",
       "業務自動化"
     ],
-    "readMin": 9,
+    "readMin": 10,
     "glyph": "A",
     "featured": false,
     "toc": [
@@ -8278,6 +8282,7 @@
     "slug": "2026-06-26-ai-first-step",
     "title": "社内へのAI導入、最初の一歩の決め方",
     "date": "2026-06-26",
+    "updated": "2026-12-19",
     "dateLabel": "Jun 26, 2026",
     "category": "ai",
     "categoryLabel": "AI",
@@ -8608,6 +8613,7 @@
     "slug": "2026-06-14-ai-donyu-shippai-kaihi",
     "title": "中小企業のAI導入が失敗する7つのパターンと回避策｜「入れて終わり」にしないために",
     "date": "2026-06-14",
+    "updated": "2026-12-19",
     "dateLabel": "Jun 14, 2026",
     "category": "ai",
     "categoryLabel": "AI",
@@ -8620,7 +8626,7 @@
       "AI活用",
       "失敗事例"
     ],
-    "readMin": 6,
+    "readMin": 7,
     "glyph": "A",
     "featured": false,
     "toc": [
@@ -8822,21 +8828,22 @@
   },
   {
     "slug": "2026-06-05-homepage-seisaku-hiyo-guide",
-    "title": "ホームページ制作の費用相場と失敗しない依頼方法｜安さで選ぶ前に知っておきたいこと",
+    "title": "ホームページ制作の費用・料金相場｜依頼先別の目安と月額制の見方",
     "date": "2026-06-05",
+    "updated": "2026-12-19",
     "dateLabel": "Jun 5, 2026",
     "category": "hp",
     "categoryLabel": "HP / LP",
     "categoryGroup": "hp",
-    "excerpt": "ホームページ制作の費用は「制作費＋維持費」の2階建てで考えるのが基本です。依頼先別の相場感、見積もりで確認すべき項目、安さで選んで後悔しないためのポイントをまとめました。",
+    "excerpt": "ホームページ制作の費用相場を、自作・フリーランス・制作会社の依頼先別に表で整理しました。初期費用と月額費用の分け方、月額制で頼むときに総額を比べる計算、契約前に確かめる条件、見積もりの確認項目まで分かります。",
     "tags": [
       "ホームページ制作",
       "費用相場",
-      "HP制作",
-      "Web制作",
-      "LP"
+      "料金",
+      "月額制",
+      "HP制作"
     ],
-    "readMin": 6,
+    "readMin": 7,
     "glyph": "H",
     "featured": false,
     "toc": [
@@ -8853,31 +8860,36 @@
       {
         "id": "h3",
         "n": "03",
-        "label": "見積もりで必ず確認すべき項目"
+        "label": "初期費用型と月額制の違い──何年使うかで総額を比べる"
       },
       {
         "id": "h4",
         "n": "04",
-        "label": "「作って終わり」のホームページが成果を出せない理由"
+        "label": "見積もりで必ず確認すべき項目"
       },
       {
         "id": "h5",
         "n": "05",
-        "label": "公開後の運用こそ本体──ブログ・SEO・更新"
+        "label": "「作って終わり」のホームページが成果を出せない理由"
       },
       {
         "id": "h6",
         "n": "06",
-        "label": "安さで選んで後悔する典型パターン"
+        "label": "公開後の運用こそ本体──ブログ・SEO・更新"
       },
       {
         "id": "h7",
         "n": "07",
-        "label": "制作会社への上手な伝え方"
+        "label": "安さで選んで後悔する典型パターン"
       },
       {
         "id": "h8",
         "n": "08",
+        "label": "制作会社への上手な伝え方"
+      },
+      {
+        "id": "h9",
+        "n": "09",
         "label": "まとめ：金額ではなく「公開後」で選ぶ"
       }
     ],
