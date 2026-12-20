@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">ホームページの表示速度を改善する方法｜画像・フォント・外部タグの見直し — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="「サイトが重い」と言われたときに、ホームページの表示速度をどう測り、どこから直せばよいかを整理しました。画像・フォント・外部タグの見直し方、直す順番のチェックリスト、よくある失敗までまとめています。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="ホームページの表示速度を改善する方法｜画像・フォント・外部タグの見直し" />
+<meta property="og:description" data-meta="og:description" content="「サイトが重い」と言われたときに、ホームページの表示速度をどう測り、どこから直せばよいかを整理しました。画像・フォント・外部タグの見直し方、直す順番のチェックリスト、よくある失敗までまとめています。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-21-homepage-hyoji-sokudo-kaizen.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-21-homepage-hyoji-sokudo-kaizen.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-21-homepage-hyoji-sokudo-kaizen.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="ホームページの表示速度を改善する方法｜画像・フォント・外部タグの見直し" />
+<meta name="twitter:description" data-meta="twitter:description" content="「サイトが重い」と言われたときに、ホームページの表示速度をどう測り、どこから直せばよいかを整理しました。画像・フォント・外部タグの見直し方、直す順番のチェックリスト、よくある失敗までまとめています。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-21-homepage-hyoji-sokudo-kaizen.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-21-homepage-hyoji-sokudo-kaizen";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"ホームページの表示速度を改善する方法｜画像・フォント・外部タグの見直し","description":"「サイトが重い」と言われたときに、ホームページの表示速度をどう測り、どこから直せばよいかを整理しました。画像・フォント・外部タグの見直し方、直す順番のチェックリスト、よくある失敗までまとめています。","datePublished":"2026-12-21","dateModified":"2026-12-21","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-21-homepage-hyoji-sokudo-kaizen.html","image":"https://teneramente.jp/assets/img/covers/2026-12-21-homepage-hyoji-sokudo-kaizen.png","articleSection":"HP / LP","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"表示速度, ホームページ改善, PageSpeed Insights, SEO, 画像最適化"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"ホームページの表示速度を改善する方法｜画像・フォント・外部タグの見直し","item":"https://teneramente.jp/2026-12-21-homepage-hyoji-sokudo-kaizen.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"PageSpeed Insights の点数は、いくつを目指せばよいですか？","acceptedAnswer":{"@type":"Answer","text":"点数そのものより、スマホで最初の画面が早く出るか、操作したときに引っかからないかを重視してください。点数は、解析や広告のタグなど必要な機能でも下がることがあります。結果の画面の「直す候補」を上から順に確認し、直せるものから直していくのがおすすめです。"}},{"@type":"Question","name":"表示速度を上げると、検索順位は上がりますか？","acceptedAnswer":{"@type":"Answer","text":"表示の速さは、Googleが検索順位を決める要素の一つですが、内容の良さを上回るものではありません。順位を上げるには、読者の疑問に答える内容が先に必要です。そのうえで、遅いページを速くすると、読まれずに閉じられることが減り、問い合わせにつながりやすくなります。"}},{"@type":"Question","name":"WordPressのサイトでも改善できますか？","acceptedAnswer":{"@type":"Answer","text":"できます。画像の圧縮や遅延読み込みはプラグインや標準の機能で対応できることが多く、使っていないプラグインを止めるだけで軽くなる場合もあります。更新の前には必ずバックアップを取ってください。"}},{"@type":"Question","name":"サーバーを変えれば速くなりますか？","acceptedAnswer":{"@type":"Answer","text":"サーバーの応答が遅いことが原因なら効果がありますが、多くのサイトでは画像・フォント・外部タグのほうが大きな原因です。まずページの中身を見直し、それでも最初の応答が遅い場合に検討してください。"}},{"@type":"Question","name":"どのくらいの頻度で測ればよいですか？","acceptedAnswer":{"@type":"Answer","text":"大きな更新をしたときや、新しいタグや埋め込みを入れたときに測るのが基本です。加えて月に一度、トップと問い合わせにつながるページを測って記録しておくと、重くなり始めたことに早く気づけます。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">HP / LP</span></div>
+  <span class="post-cat" data-post="category">HP / LP</span>
+  <h1 class="post-title" data-post="title">ホームページの表示速度を改善する方法｜画像・フォント・外部タグの見直し</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 21, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-21-homepage-hyoji-sokudo-kaizen.webp" alt="ホームページの表示速度を改善する方法｜画像・フォント・外部タグの見直し" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>ホームページの表示速度が遅いと何が起きるのか</a><a href="#h2"><span class="n">02</span>表示速度の測り方と、重い原因の見分け方</a><a href="#h3"><span class="n">03</span>画像の見直し：いちばん効きやすく、いちばん多い原因</a><a href="#h4"><span class="n">04</span>フォントの見直し：おしゃれな文字ほど重くなりやすい</a><a href="#h5"><span class="n">05</span>外部タグと埋め込みの見直し：気づかないうちに積み重なる</a><a href="#h6"><span class="n">06</span>改善を進める順番とチェックリスト</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：測ってから、画像・フォント・外部タグの順に軽くする</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">「うちのホームページ、スマホで開くと重いですね」と言われても、どこから手を付ければよいか分からない方は多いはずです。ホームページの表示速度の改善は、闇雲にプラグインを足すより、順番を決めて進めるほうが確実です。<strong>まず測って原因を見分け、画像・フォント・外部タグの3つを順に見直し、最後にもう一度測る</strong>。この流れで進めると、デザインや機能を大きく変えずに、多くのサイトが軽くなります。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>表示速度の改善は「測る→原因を見分ける→直す→測り直す」の繰り返しです。中小企業や店舗のサイトでは、<strong>大きすぎる画像・読み込みの多いフォント・積み重なった外部タグ</strong>が重さの原因になっていることが多く、この3つを見直すだけで体感が大きく変わります。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>ホームページの表示速度が遅いと何が起きるのか</h2>
+<p>表示速度が遅いホームページで一番困るのは、<strong>読まれる前に閉じられてしまう</strong>ことです。検索結果や広告、Googleマップからサイトを開いた人は、多くの場合スマホで、移動中や仕事の合間に見ています。画面が白いまま待たされたり、読み始めた文章が後から入ってきた画像で下にずれたりすると、内容を読む前に戻るボタンを押されてしまいます。</p>
+<p>影響は問い合わせだけではありません。Googleは、ページの表示の速さや操作したときの反応の良さを、検索順位を決める要素の一つとして使っています。ただし、表示速度は「内容の良さ」を上回るものではなく、同じくらい役に立つページが並んだときに差がつく要素と考えるのが現実的です。速くしただけで順位が大きく上がるわけではありませんが、遅いままにしておく理由もありません。</p>
+<p>もう一つ見落とされがちなのが、社内や自分自身の体験です。パソコンの速い回線で見ていると、重さに気づきにくくなります。お客様が実際に見ている環境は、スマホと、混み合った時間帯のモバイル回線です。「自分の画面では速い」は、改善が要らない理由になりません。</p>
+<p>表示速度の改善は、作り直しではなく<strong>今あるページの中身を軽くする整備</strong>なので、順番を決めて少しずつ進められます。</p>
+<h2 id="h2"><span class="h-num">02</span>表示速度の測り方と、重い原因の見分け方</h2>
+<p>改善の第一歩は、感覚ではなく道具で測ることです。無料で使える代表的な道具は、Googleの <em>PageSpeed Insights</em>（ページスピードインサイト）と <em>Search Console</em>（サーチコンソール）の「ウェブに関する主な指標」のレポートです。PageSpeed Insights はURLを入れるだけで、スマホとパソコンそれぞれの結果と、直す候補の一覧が出ます。Search Console の使い方は<a href="2026-09-30-search-console-tsukaikata.html">Search Consoleの使い方の記事</a>にまとめています。</p>
+<p>結果の画面には英語の略語が並びますが、まず押さえるのは次の3つです。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指標</th>
+<th>何を表すか</th>
+<th>悪いときによくある原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LCP（最大の要素が表示されるまで）</td>
+<td>最初の画面のいちばん大きな画像や見出しが出るまでの速さ</td>
+<td>トップの大きな画像、遅いサーバー、読み込みを止めるフォントやCSS</td>
+</tr>
+<tr>
+<td>INP（操作への反応）</td>
+<td>ボタンを押したりメニューを開いたりしたときの反応の速さ</td>
+<td>重いJavaScript、たくさんの外部タグ</td>
+</tr>
+<tr>
+<td>CLS（表示のずれ）</td>
+<td>読み込み中に文字やボタンが動いてしまう度合い</td>
+<td>大きさを指定していない画像、後から差し込まれる広告や埋め込み</td>
+</tr>
+</tbody></table></div>
+<p>測るときは、トップページだけでなく、<strong>問い合わせにつながるページ</strong>（サービス紹介、料金、アクセス、問い合わせフォーム）も測ってください。結果は測るたびに多少ぶれるので、同じ条件で数回測って傾向を見るのがコツです。</p>
+<h2 id="h3"><span class="h-num">03</span>画像の見直し：いちばん効きやすく、いちばん多い原因</h2>
+<p>中小企業や店舗のホームページで、重さの原因として最も多いのが画像です。スマホやデジカメで撮った写真を、そのままの大きさでアップロードしているケースがよくあります。画面に表示される大きさに対して、何倍も大きな画像を毎回読み込んでいる状態です。</p>
+<p>画像の見直しは、次の4つを順に行います。</p>
+<ol>
+<li><strong>表示する大きさに合わせて縮める</strong>：横幅いっぱいに出す画像でも、画面の幅の2倍程度あれば十分です。サムネイルやカードの画像は、もっと小さくて構いません</li>
+<li><strong>軽い形式で保存する</strong>：写真は <em>WebP</em>（ウェブピー）などの新しい形式にすると、見た目をほとんど変えずに軽くできます。ロゴや図はSVGやPNGが向いています</li>
+<li><strong>画面の下のほうの画像は後から読み込む</strong>：最初の画面に入らない画像は、スクロールして近づいたときに読み込む「遅延読み込み」にします。逆に、最初の画面のメイン画像は遅延読み込みにしません</li>
+<li><strong>幅と高さを指定する</strong>：画像に縦横の大きさを指定しておくと、読み込み中に文章がずれる問題（CLS）を防げます</li>
+</ol>
+<p>WordPressなどのCMS（ホームページの管理画面）を使っている場合は、画像を圧縮するプラグインや、アップロード時に自動で縮める設定が用意されていることが多いので、まずそこを確認してください。<strong>新しく載せる画像から縮める習慣を作る</strong>ことが、再び重くならないための一番の対策です。</p>
+<h2 id="h4"><span class="h-num">04</span>フォントの見直し：おしゃれな文字ほど重くなりやすい</h2>
+<p>デザインにこだわったサイトほど、ウェブフォント（サイト用に読み込む書体）が重さの原因になっています。特に日本語のフォントは、漢字やかなの文字数が多いため、英語のフォントに比べてファイルがずっと大きくなります。太さを何種類も読み込んだり、見出しと本文で別の書体を使ったりすると、その分だけ読み込みが増えます。</p>
+<p>見直しのポイントは次のとおりです。</p>
+<ul>
+<li><strong>使う書体と太さを絞る</strong>：本文はスマホやパソコンに最初から入っている文字（システムフォント）で十分なことが多く、ウェブフォントは見出しだけに使う、という分け方ができます</li>
+<li><strong>文字を先に出す設定にする</strong>：フォントが届くまで文字が表示されない設定になっていると、画面が白いまま待たされます。まず手元の文字で表示し、フォントが届いたら差し替える設定にします</li>
+<li><strong>読み込みの仕方を見直す</strong>：ページの最初の部分（head）でフォントのCSSを読み込むと、表示そのものが止まることがあります。表示を止めない読み込み方に変えると、最初の画面が早く出ます</li>
+</ul>
+<p>フォントは見た目の印象に直結するため、デザインを作った人と相談しながら進めるのが安全です。書体を変えずに「読み込み方だけ」を変える方法もあるので、<strong>ブランドの見た目を守りながら軽くする</strong>ことは十分にできます。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — ホームページ制作</span>
+  <p class="svc-mid-text">完全オリジナルのホームページを、月額1万円（税別）から作っています。</p>
+  <div class="svc-mid-links"><a href="lp-hplp.html">料金と制作実績を見る</a><a href="contact.html?svc=hp">無料で相談する</a></div>
+</section>
+<h2 id="h5"><span class="h-num">05</span>外部タグと埋め込みの見直し：気づかないうちに積み重なる</h2>
+<p>外部タグとは、アクセス解析、広告の効果測定、チャット、ヒートマップなど、外部のサービスを動かすためにページへ入れる小さなプログラムのことです。一つひとつは小さくても、何年も運用しているうちに「誰が何のために入れたか分からないタグ」が積み重なり、ページを重くしていることがよくあります。</p>
+<p>外部タグの見直しは、まず棚卸しから始めます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>確認すること</th>
+<th>見るポイント</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>今も使っているか</td>
+<td>解約したサービスや、終わった広告のタグが残っていないか</td>
+<td>使っていなければ外す</td>
+</tr>
+<tr>
+<td>誰が見ているか</td>
+<td>数字を確認している担当者がいるか</td>
+<td>見ていなければ外すか止める</td>
+</tr>
+<tr>
+<td>重複していないか</td>
+<td>同じ解析タグが二重に入っていないか</td>
+<td>1つにまとめる</td>
+</tr>
+<tr>
+<td>読み込むタイミング</td>
+<td>ページの表示より先に読み込んでいないか</td>
+<td>表示のあとに読み込む</td>
+</tr>
+</tbody></table></div>
+<p>地図、動画、SNSの投稿の埋め込みも重くなりやすい部品です。Googleマップや動画をそのまま埋め込むと、見られていなくても裏で大量の読み込みが走ります。<strong>画像を置いておき、押したときに地図や動画を読み込む</strong>形にすると、見た目を保ったまま軽くできます。</p>
+<p>なお、検索エンジンにお店の情報を正しく伝えるための構造化データは、外部タグとは違い、ページの重さにはほとんど影響しません。こちらは<a href="2026-06-25-kozoka-data-json-ld-guide.html">構造化データ（JSON-LD）入門</a>で書き方を解説しています。</p>
+<h2 id="h6"><span class="h-num">06</span>改善を進める順番とチェックリスト</h2>
+<p>表示速度の改善は、一度に全部をやろうとすると、どれが効いたのか分からなくなります。<strong>効果が大きく、見た目を壊しにくいものから順に</strong>、1つずつ進めて、その都度測り直すのが基本です。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-21-homepage-hyoji-sokudo-kaizen.png" alt="今の速さを測る、画像を縮めて軽い形式にする、フォントの種類と読み込み方を見直す、使っていない外部タグを外す、もう一度測って比べる、という表示速度を改善する5つの段を順に横に並べた図" width="1600" height="507" loading="lazy" decoding="async"><figcaption>1つ直すごとに測り直すと、何が効いたのかが分かります。</figcaption></figure>
+
+<p>進める順番は、①今の速さを測って記録する、②画像を縮めて軽い形式にする、③フォントの種類と読み込み方を見直す、④使っていない外部タグを外す、⑤もう一度測って比べる、の5段です。サーバーやテーマ（デザインのひな形）の入れ替えは、この5段をやっても改善しないときに検討します。</p>
+<p>今日から使えるチェックリストです。</p>
+<ul>
+<li>トップと問い合わせにつながるページを、スマホの結果で測って記録した</li>
+<li>最初の画面のメイン画像が、表示する大きさに合わせて縮めてある</li>
+<li>写真は軽い形式で保存し、画面の下の画像は遅延読み込みにしてある</li>
+<li>画像に幅と高さを指定し、読み込み中に文章がずれない</li>
+<li>ウェブフォントの書体と太さを、必要な分だけに絞った</li>
+<li>フォントが届く前に文字が表示される設定になっている</li>
+<li>外部タグを一覧にし、使っていないものと重複を外した</li>
+<li>地図や動画の埋め込みは、押したときに読み込む形にした</li>
+<li>直したあとにもう一度測り、前の記録と比べた</li>
+</ul>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<p>表示速度の改善でよく見かける失敗と、その避け方をまとめます。</p>
+<p><strong>失敗1：点数だけを追いかける</strong>。 PageSpeed Insights の点数を上げることが目的になり、必要な機能や画像まで削ってしまうケースです。目的は「お客様が待たされずに読めること」です。点数より、最初の画面が早く出るか、スマホで操作したときに引っかからないかを確かめてください。</p>
+<p><strong>失敗2：高速化のプラグインを重ねる</strong>。 速くするためのプラグインを複数入れると、機能が重なってかえって重くなったり、表示が崩れたりすることがあります。入れるなら1つに絞り、入れる前後で必ず測ります。</p>
+<p><strong>失敗3：外部タグを確認せずに外す</strong>。 使っていないと思って外したタグが、実は広告の成果を数えるためのものだった、ということがあります。外す前に、そのタグを入れた担当者や広告の運用者に確認しましょう。</p>
+<p><strong>失敗4：一度直して終わりにする</strong>。 画像を縮めても、その後に大きな写真を載せ続ければ、すぐに元の重さに戻ります。<strong>更新する人のための簡単なルール</strong>（写真は縮めてから載せる、タグを入れるときは一覧に書く）を決めておくことが大切です。</p>
+<p><strong>失敗5：パソコンだけで確認する</strong>。 速い回線のパソコンでは、重さが見えません。確認は必ずスマホで、できればモバイル回線に切り替えて行ってください。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>表示速度の改善は、範囲によっては自分たちで十分に進められます。分かれ目は、<strong>管理画面の中で済むか、ページの作りそのものに手を入れる必要があるか</strong>です。</p>
+<p>自分で進めやすいのは、次のようなケースです。</p>
+<ul>
+<li>CMSの管理画面から、画像の差し替えや圧縮ができる</li>
+<li>外部タグを、タグを一括で管理する画面からまとめて止められる</li>
+<li>測った結果の「直す候補」が、画像の大きさや形式に関するものが中心</li>
+</ul>
+<p>一方で、専門家に相談したほうがよいのは次のようなケースです。</p>
+<ul>
+<li>フォントの読み込み方や、JavaScriptの読み込み順など、ページのコードを直す必要がある</li>
+<li>テーマやプラグインが古く、更新すると表示が崩れるおそれがある</li>
+<li>作った会社と連絡が取れず、サイトの中身を誰も把握していない</li>
+<li>サーバーの応答そのものが遅く、置き場所の見直しが必要になっている</li>
+<li>表示速度だけでなく、問い合わせまでの導線や見せ方も合わせて見直したい</li>
+</ul>
+<p>自分で進める場合も、直す前に元の状態を保存しておく（バックアップを取る）ことは欠かせません。万一表示が崩れても、すぐに戻せる状態で作業してください。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>PageSpeed Insights の点数は、いくつを目指せばよいですか？</summary><div class="faq-a">点数そのものより、スマホで最初の画面が早く出るか、操作したときに引っかからないかを重視してください。点数は、解析や広告のタグなど必要な機能でも下がることがあります。結果の画面の「直す候補」を上から順に確認し、直せるものから直していくのがおすすめです。</div></details>
+
+<details class="faq"><summary>表示速度を上げると、検索順位は上がりますか？</summary><div class="faq-a">表示の速さは、Googleが検索順位を決める要素の一つですが、内容の良さを上回るものではありません。順位を上げるには、読者の疑問に答える内容が先に必要です。そのうえで、遅いページを速くすると、読まれずに閉じられることが減り、問い合わせにつながりやすくなります。</div></details>
+
+<details class="faq"><summary>WordPressのサイトでも改善できますか？</summary><div class="faq-a">できます。画像の圧縮や遅延読み込みはプラグインや標準の機能で対応できることが多く、使っていないプラグインを止めるだけで軽くなる場合もあります。更新の前には必ずバックアップを取ってください。</div></details>
+
+<details class="faq"><summary>サーバーを変えれば速くなりますか？</summary><div class="faq-a">サーバーの応答が遅いことが原因なら効果がありますが、多くのサイトでは画像・フォント・外部タグのほうが大きな原因です。まずページの中身を見直し、それでも最初の応答が遅い場合に検討してください。</div></details>
+
+<details class="faq"><summary>どのくらいの頻度で測ればよいですか？</summary><div class="faq-a">大きな更新をしたときや、新しいタグや埋め込みを入れたときに測るのが基本です。加えて月に一度、トップと問い合わせにつながるページを測って記録しておくと、重くなり始めたことに早く気づけます。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：測ってから、画像・フォント・外部タグの順に軽くする</h2>
+<p>ホームページの表示速度の改善は、特別な技術より、順番を守ることが大切です。まず今の速さを測り、画像を縮めて軽い形式にし、フォントの種類と読み込み方を見直し、使っていない外部タグを外し、最後にもう一度測って比べる。この5段を、1つずつ確かめながら進めてください。まずは今日、トップページと問い合わせにつながるページを、スマホの結果で測って記録するところから始めてみましょう。</p>
+<p>TENERAMENTEなら、テンプレートを使わない完全オリジナルのホームページを、画像・フォント・外部タグの読み込みまで最初から軽く設計して作り、サーバー・SSL・保守もまとめてお引き受けします。公開後は当社の管理画面『ミルページ』をGoogleとつなぎ、見られている数や検索された言葉を確かめながら、直す所をご提案するので、「いつの間にか重くなっていた」を防ぎながら運用できます。制作と運用の進め方は<a href="lp-hplp.html">ホームページ・LP制作のページ</a>にまとめています。今のサイトが重いと感じている段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#表示速度</span><span>#ホームページ改善</span><span>#PageSpeed Insights</span><span>#SEO</span><span>#画像最適化</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — ホームページ制作</span>
+    <p class="svc-card-title">完全オリジナルのHPを、月額1万円（税別）から</p>
+    <p class="svc-card-text">テンプレートを使わず、問い合わせまでの流れから設計します。月額にサーバー・保守・毎月1回までの差し替え代行を含み、見られている数は自社CMS「ミルページ」で確かめられます。最低ご契約は6か月です。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=hp" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-hplp.html" class="btn btn--ghost btn--lg">料金と制作実績を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-16-chusho-homepage-seo-kihon.html">
+        <span class="cat">HP / LP</span>
+        <h4>中小企業のホームページSEOの基本｜まず直すべき10項目チェックリスト</h4>
+      </a>
+      <a class="related-card" href="2026-12-12-tenpo-blog-shukyaku-neta.html">
+        <span class="cat">HP / LP</span>
+        <h4>店舗ブログの集客ネタの見つけ方｜書き方と無理なく続く更新頻度</h4>
+      </a>
+      <a class="related-card" href="2026-12-06-homepage-koushin-tomaru.html">
+        <span class="cat">HP / LP</span>
+        <h4>ホームページが更新されない原因と、続けられる更新の仕組みの作り方</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

@@ -2282,6 +2282,25 @@
       "slug": "zokujinka-kaisho-chintai",
       "doneAt": "2026-12-19",
       "coverTitle": "業務の属人化を解消する方法｜賃貸仲介の店舗で「あの人しか分からない」をなくす"
+    },
+    {
+      "id": "m232",
+      "category": "業務効率化",
+      "keyword": "顧客データ 入力ルール 賃貸仲介",
+      "sub": [
+        "顧客管理 表記ゆれ",
+        "不動産 顧客情報 入力漏れ"
+      ],
+      "title": "顧客データの入力ルールの決め方｜賃貸仲介の店舗で表記ゆれと入力漏れをなくす",
+      "intent": "スタッフごとに顧客や案件の書き方がばらばらで、検索しても見つからない・集計が合わない・引き継げないことに困っている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "chintai-kokyaku-kanrihyo-koumoku",
+        "zokujinka-kaisho-chintai"
+      ],
+      "status": "done",
+      "slug": "kokyaku-data-nyuryoku-rule",
+      "doneAt": "2026-12-20"
     }
   ]
 }
