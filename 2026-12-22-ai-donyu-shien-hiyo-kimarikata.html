@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">AI導入支援の費用はどこで決まるか｜頼む範囲ごとの見積もりの読み方 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="AI導入支援を頼みたいが費用の決まり方が分からない会社に向けて、費用を左右する4つの要素、頼む範囲ごとに見積もりに含まれやすいもの、見積書で確かめる項目、同じ条件で比べる手順を、チェックリストつきで整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="AI導入支援の費用はどこで決まるか｜頼む範囲ごとの見積もりの読み方" />
+<meta property="og:description" data-meta="og:description" content="AI導入支援を頼みたいが費用の決まり方が分からない会社に向けて、費用を左右する4つの要素、頼む範囲ごとに見積もりに含まれやすいもの、見積書で確かめる項目、同じ条件で比べる手順を、チェックリストつきで整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-22-ai-donyu-shien-hiyo-kimarikata.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-22-ai-donyu-shien-hiyo-kimarikata.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-22-ai-donyu-shien-hiyo-kimarikata.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="AI導入支援の費用はどこで決まるか｜頼む範囲ごとの見積もりの読み方" />
+<meta name="twitter:description" data-meta="twitter:description" content="AI導入支援を頼みたいが費用の決まり方が分からない会社に向けて、費用を左右する4つの要素、頼む範囲ごとに見積もりに含まれやすいもの、見積書で確かめる項目、同じ条件で比べる手順を、チェックリストつきで整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-22-ai-donyu-shien-hiyo-kimarikata.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-22-ai-donyu-shien-hiyo-kimarikata";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"AI導入支援の費用はどこで決まるか｜頼む範囲ごとの見積もりの読み方","description":"AI導入支援を頼みたいが費用の決まり方が分からない会社に向けて、費用を左右する4つの要素、頼む範囲ごとに見積もりに含まれやすいもの、見積書で確かめる項目、同じ条件で比べる手順を、チェックリストつきで整理しました。","datePublished":"2026-12-22","dateModified":"2026-12-22","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-22-ai-donyu-shien-hiyo-kimarikata.html","image":"https://teneramente.jp/assets/img/covers/2026-12-22-ai-donyu-shien-hiyo-kimarikata.png","articleSection":"AI","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"AI導入支援, 生成AI, 見積もり, 費用, 中小企業"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"AI導入支援の費用はどこで決まるか｜頼む範囲ごとの見積もりの読み方","item":"https://teneramente.jp/2026-12-22-ai-donyu-shien-hiyo-kimarikata.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AI導入支援の費用に相場はありますか？","acceptedAnswer":{"@type":"Answer","text":"頼む範囲と期間で大きく変わるため、決まった相場の数字で考えるのは難しいのが実情です。相場を探すより、頼みたい段階と終わったときの状態を書いて、同じ条件で見積もりを取るほうが、自社に合う金額かどうかを判断できます。"}},{"@type":"Question","name":"一部の段階だけを頼むことはできますか？","acceptedAnswer":{"@type":"Answer","text":"多くの場合できます。利用ルールづくりだけ、最初の業務の選定だけ、といった頼み方もあります。区切って頼めるかどうかと、その場合の内訳を、見積もりの前に聞いておきましょう。"}},{"@type":"Question","name":"見積もりの前に、社内で何を準備すればよいですか？","acceptedAnswer":{"@type":"Answer","text":"困っている業務、関わる部署と人数、今使っているツール、何ができたら成功かの1文の4つがあれば十分です。完璧でなくてもかまいません。書けない部分は「ここを相談したい」と書いておけば、打ち合わせで一緒に決められます。"}},{"@type":"Question","name":"生成AIツールの利用料は、支援の費用に含まれますか？","acceptedAnswer":{"@type":"Answer","text":"別に毎月かかるのが一般的です。誰の名前で契約するか、使う人数で毎月いくらになるかを、支援の見積もりとは別に確かめておくと、試行のあとに使い続けられなくなる事態を避けられます。"}},{"@type":"Question","name":"試してみて合わなかったら、費用は無駄になりますか？","acceptedAnswer":{"@type":"Answer","text":"振り返りまで行えば、無駄にはなりにくいです。その業務には合わなかったという結果と理由が分かれば、次に試す業務の選び方に活かせます。試行の計画に、振り返りの日を最初から入れておくことが大切です。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">AI</span></div>
+  <span class="post-cat" data-post="category">AI</span>
+  <h1 class="post-title" data-post="title">AI導入支援の費用はどこで決まるか｜頼む範囲ごとの見積もりの読み方</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 22, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-22-ai-donyu-shien-hiyo-kimarikata.webp" alt="AI導入支援の費用はどこで決まるか｜頼む範囲ごとの見積もりの読み方" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>AI導入支援の費用が、会社ごとに違って見える理由</a><a href="#h2"><span class="n">02</span>費用を左右する4つの要素</a><a href="#h3"><span class="n">03</span>頼む範囲ごとに、見積もりに含まれやすいもの</a><a href="#h4"><span class="n">04</span>見積書を受け取ったら確かめる項目</a><a href="#h5"><span class="n">05</span>見積もりを同じ条件で比べる手順</a><a href="#h6"><span class="n">06</span>予算を抑えたいときに、削ってよいものと残したいもの</a><a href="#h7"><span class="n">07</span>費用でよくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：金額の前に、頼む段階と終わりの状態を決める</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">AI導入支援を頼もうと費用を調べても、「要相談」「お見積もり」と書かれていることが多く、自社の場合にどれくらいかかるのかは見えにくいものです。先に結論をお伝えすると、<strong>AI導入支援の費用は、ツールの種類よりも「どの段階まで頼むか」と「社内の準備をどこまで肩代わりしてもらうか」で決まります</strong>。この記事では、費用を左右する要素、頼む範囲ごとの見積もりの中身、見積書の読み方と比べ方を順に整理します。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>AI導入支援の見積もりは、合計金額だけを並べても比べられません。<strong>頼みたい段階・対象の業務・終わったときの状態を1枚に書いて同じ紙を渡し、作業ごとに分けて出してもらう</strong>と、金額の違いの理由が読めるようになります。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>AI導入支援の費用が、会社ごとに違って見える理由</h2>
+<p>AI導入支援の費用が比べにくい一番の理由は、同じ「AI導入支援」という名前で、頼める中身の幅がとても広いことです。ある会社にとっては「どのツールを契約すればよいか相談に乗ってもらうこと」であり、別の会社にとっては「業務の洗い出しから利用ルールづくり、1部署での試行、全社への展開まで、半年かけて一緒に進めてもらうこと」です。この2つの金額を並べて高い・安いと言っても、判断の材料にはなりません。</p>
+<p>もう1つの理由は、費用の決め方そのものが依頼先によって違うことです。決まったメニューの料金を出すところ、関わる月数で月ごとの費用を出すところ、作業ごとに積み上げて出すところがあります。決め方が違えば、見積書の見た目も違います。</p>
+<p>さらに、<strong>社内でどこまで準備できているか</strong>によっても費用は動きます。困っている業務がすでに書き出せている会社と、「AIで何ができるのか」から話を始める会社とでは、支援する側が手を動かす量が変わるからです。</p>
+<p>つまり、AI導入支援の相場の数字を探すより、自社がどの段階を頼みたいのかをはっきりさせるほうが、費用の見通しは早く立ちます。導入の段階そのものは<a href="2026-12-05-ai-donyu-shien-nagare.html">AI導入支援の流れの記事</a>で詳しく整理しているので、ここでは費用の決まり方に絞って見ていきます。</p>
+<h2 id="h2"><span class="h-num">02</span>費用を左右する4つの要素</h2>
+<p>AI導入支援の見積もりは、おおむね次の4つの要素の組み合わせで決まります。見積書を読むときも、この4つのどれにいくら乗っているのかを探すと、中身が分かりやすくなります。</p>
+<p>1つ目は<strong>頼む範囲</strong>です。業務の書き出し、最初に試す業務の選定、ツールの選定、利用ルールづくり、試行、研修、仕組み化と、どの段階を頼むかで作業の量が変わります。範囲が広いほど費用は上がりますが、途中の段階だけを頼めることも多くあります。</p>
+<p>2つ目は<strong>期間と関わり方</strong>です。打ち合わせの回数、訪問かオンラインか、試行の間にどれくらいの頻度で様子を見てもらうか。同じ範囲でも、関わる期間が長く、やり取りの回数が多いほど費用は増えます。</p>
+<p>3つ目は<strong>社内に合わせて準備する量</strong>です。社内の資料を読み込んで業務に合わせた例を作る、今の規程に合わせて利用ルールを書く、といった作業は、決まった型をそのまま渡すより手間がかかります。その分、終わったあとに社内で手直しする量は減ります。</p>
+<p>4つ目は<strong>終わったあとの対応</strong>です。試行が終わったあとの振り返り、質問への回答、使い方が固まった作業を自動化やアプリにする開発まで頼むかどうか。ここは見積書の最初の金額に入っていないことが多いので、別に確かめる必要があります。</p>
+<h2 id="h3"><span class="h-num">03</span>頼む範囲ごとに、見積もりに含まれやすいもの</h2>
+<p>頼む範囲を段階ごとに分けると、見積もりに入る作業と、社内に残る作業の見当がつきます。下の表は、よくある頼み方ごとに、見積もりに含まれやすいものと、別に確かめておきたいものを並べたものです。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>頼む範囲</th>
+<th>見積もりに含まれやすいもの</th>
+<th>別に確かめておきたいもの</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>相談・助言だけ</td>
+<td>打ち合わせ、進め方の提案、ツールの比較の説明</td>
+<td>資料の作成まで入るか、打ち合わせの回数の上限</td>
+</tr>
+<tr>
+<td>最初の業務とツールの選定</td>
+<td>業務の書き出し、試す業務の決定、ツールの比較と提案</td>
+<td>契約手続きの手伝い、アカウント設定の作業</td>
+</tr>
+<tr>
+<td>利用ルールづくり</td>
+<td>ルールの文案、社内の規程との突き合わせ、説明用の資料</td>
+<td>社内説明会の実施、改訂の対応</td>
+</tr>
+<tr>
+<td>1部署での試行</td>
+<td>試す手順の設計、途中の様子見、振り返り</td>
+<td>試行が延びたときの扱い、追加の部署</td>
+</tr>
+<tr>
+<td>研修による展開</td>
+<td>研修の実施、自社の業務を題材にした演習</td>
+<td>研修後の質問対応、録画や資料の配布</td>
+</tr>
+<tr>
+<td>仕組み化・開発</td>
+<td>自動化やアプリの設計と開発</td>
+<td>保守と運用、ツールの利用料</td>
+</tr>
+</tbody></table></div>
+<p>表の右側の列は、<strong>合計金額に入っているかどうかが会社によって分かれやすい部分</strong>です。ここが入っている見積もりと入っていない見積もりを並べると、金額だけ見て判断を誤ります。また、ChatGPT などの生成AIツールの利用料は、支援の費用とは別に毎月かかるのが一般的です。誰の名前で契約し、誰が払うのかも、見積もりの段階で確かめておきましょう。</p>
+<h2 id="h4"><span class="h-num">04</span>見積書を受け取ったら確かめる項目</h2>
+<p>見積書が届いたら、合計金額を見る前に、次の項目を1つずつ確かめてください。ここが空欄のまま契約すると、あとから「それは別料金です」が起きやすくなります。</p>
+<ul>
+<li>作業が段階ごとに分けて書かれているか（一式の1行だけになっていないか）</li>
+<li>打ち合わせの回数と、訪問かオンラインかが書かれているか</li>
+<li>対象の部署・業務・人数が、こちらが伝えたものと同じか</li>
+<li>利用ルールや研修資料など、受け取れる成果物の一覧があるか</li>
+<li>成果物を社内で自由に直して使ってよいか</li>
+<li>試行の期間と、延びたときの扱いが書かれているか</li>
+<li>生成AIツールの利用料が含まれるのか、別なのか</li>
+<li>終わったあとの質問対応の範囲と期間が書かれているか</li>
+<li>途中で範囲を広げる・狭めるときの決め方が書かれているか</li>
+<li>支払いの時期（最初にまとめてか、段階ごとか）が書かれているか</li>
+</ul>
+<p>すべてが書かれている必要はありませんが、書かれていない項目は、質問して答えをもらっておきます。<strong>答えをメールなど形に残る方法でもらう</strong>と、担当者が変わっても話がずれません。返事の中身よりも、質問に対してすぐ具体的に答えてくれるかどうかが、依頼先の進め方を知る材料にもなります。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI導入支援</span>
+  <p class="svc-mid-text">最初に試す1業務の選び方から、利用ルール・試行・社内への展開まで伴走しています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-donyu.html">AI導入支援を見る</a><a href="contact.html?svc=ai">無料で相談する</a></div>
+</section>
+<h2 id="h5"><span class="h-num">05</span>見積もりを同じ条件で比べる手順</h2>
+<p>複数の会社から見積もりを取るときは、条件をそろえてから頼むことで、初めて比べられる見積もりになります。手順は次のとおりです。</p>
+<ol>
+<li><strong>頼みたい段階を決める</strong>。前の表のどの行からどの行までを頼むのかを書きます。迷う段階は「ここは相談したい」と書いておけば十分です。</li>
+<li><strong>対象を書く</strong>。最初に試したい業務、関わる部署と人数、今使っているツールを1枚にまとめます。</li>
+<li><strong>終わったときの状態を1文で書く</strong>。「営業部のお客様向けの定型文の作成にAIを使い、ルールに沿って全員が使っている」のように、何ができていれば成功かを書きます。</li>
+<li><strong>同じ紙を全社に渡す</strong>。口頭で少しずつ違う説明をすると、見積もりの前提がずれます。</li>
+<li><strong>作業ごとに分けて出してもらう</strong>。一式の金額だけでなく、段階ごとの内訳をお願いします。</li>
+<li><strong>前の章のチェックリストで並べる</strong>。含まれるもの・別料金のものを横に並べ、差がある項目を質問します。</li>
+</ol>
+<p>3の「終わったときの状態」は特に大事です。ここがないと、依頼先はそれぞれ自分の考える「導入」を想定して見積もるため、範囲がばらばらになります。自動化まで見据えた頼み方は<a href="2026-11-10-ai-gyomu-jidoka-irai-hiyo.html">AIで業務を自動化するときの頼み方の記事</a>も参考になります。</p>
+<h2 id="h6"><span class="h-num">06</span>予算を抑えたいときに、削ってよいものと残したいもの</h2>
+<p>予算に限りがあるときは、全部を薄く頼むより、範囲を絞って頼むほうが成果につながります。削ってよいものと、削ると後で困るものは次のように分かれます。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-22-ai-donyu-shien-hiyo-kimarikata.png" alt="削ってよいものは関わる部署の数、訪問の回数、作り込んだ研修資料。残したいものは最初に試す業務の選定、利用ルール、試行のあとの振り返り、という対比の図" width="1600" height="555" loading="lazy" decoding="async"><figcaption>範囲を絞っても、業務の選定・利用ルール・振り返りの3つは残すと、試行の結果を次に活かせます。</figcaption></figure>
+
+<p><strong>削ってよいもの</strong>は、関わる部署の数、訪問の回数、作り込んだ研修資料などです。最初は1部署・1業務に絞り、打ち合わせをオンライン中心にすれば、作業の量を減らせます。資料も、きれいな冊子より、現場が読める短い文書で十分なことが多くあります。</p>
+<p><strong>残したいもの</strong>は、最初に試す業務の選定、利用ルール、試行のあとの振り返りの3つです。業務の選び方を誤ると、試行がうまくいかず「AIは使えない」という結論だけが残ります。利用ルールがないと、入力してよい情報の線引きがあいまいなまま使い始めることになります。振り返りを省くと、うまくいった理由も、うまくいかなかった理由も分からないまま次に進むことになります。</p>
+<p>もう1つの考え方は、<strong>段階ごとに区切って頼む</strong>ことです。まず業務の選定とルールづくりだけを頼み、試行は社内で進め、振り返りだけまた頼む、という形にすれば、一度にかかる費用を抑えながら、要所で外の目を入れられます。区切って頼めるかどうかは、見積もりの前に聞いておきましょう。</p>
+<h2 id="h7"><span class="h-num">07</span>費用でよくある失敗とその避け方</h2>
+<p>AI導入支援の費用まわりで起きやすい失敗と、その避け方をまとめます。</p>
+<p><strong>一式の金額だけで決めてしまう</strong>。内訳がないと、何に払っているのか分からず、途中で「これは含まれていない」と言われても反論できません。段階ごとの内訳をもらってから決めましょう。</p>
+<p><strong>ツールの利用料を数えていない</strong>。支援の費用だけを予算にして、毎月のツールの利用料を忘れていると、試行が終わったあとに使い続けられなくなります。使う人数で毎月いくらかかるかを、先に確かめておきます。</p>
+<p><strong>終わったときの状態を決めずに頼む</strong>。何ができたら終わりかが決まっていないと、打ち合わせが延び、追加の費用が出やすくなります。依頼の前に1文で書いておきましょう。</p>
+<p><strong>一番安い見積もりを、条件をそろえずに選ぶ</strong>。安い見積もりは、範囲が狭いか、社内に残る作業が多いことがあります。表の右側の列を確かめ、社内で誰がその作業をするのかまで考えてから比べます。</p>
+<p><strong>社内の担当者を決めずに頼む</strong>。支援する側がどれだけ手を動かしても、社内で受け止める人がいないと、試行もルールも定着しません。担当者の時間が取れるかどうかも、費用と同じくらい大事な条件です。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>AI導入は、すべてを外に頼まなければ進まないものではありません。自分たちで進めるか、専門家に任せるかは、次のような基準で考えると判断しやすくなります。</p>
+<p>自分で進めやすいのは、<strong>扱う情報が社外に出ても問題の小さいもので、使う人が少なく、社内にAIに詳しい人がいる</strong>場合です。たとえば、少人数で公開済みの情報をもとに文章の下書きを作る、といった使い方なら、ツールの公式の案内と社内の簡単な決まりで始められます。</p>
+<p>専門家に任せたほうがよいのは、<strong>お客様の情報や社内の機密を扱う、部署をまたいで使う、社内の規程との突き合わせが要る</strong>場合です。入力してよい情報の線引きや、ツールの契約の形の選び方は、あとから直すと手間がかかります。また、社内に詳しい人がいても、その人の時間が通常業務で埋まっているなら、進める役を外に頼むほうが早く進みます。</p>
+<p>迷ったときは、<strong>段階ごとに分けて考える</strong>のがおすすめです。業務の選定とルールづくりだけを頼み、試行は社内で進める、という分け方もできます。自分たちで決めきれない段階だけを頼むと、費用を抑えながら、要所の判断を誤りにくくなります。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>AI導入支援の費用に相場はありますか？</summary><div class="faq-a">頼む範囲と期間で大きく変わるため、決まった相場の数字で考えるのは難しいのが実情です。相場を探すより、頼みたい段階と終わったときの状態を書いて、同じ条件で見積もりを取るほうが、自社に合う金額かどうかを判断できます。</div></details>
+
+<details class="faq"><summary>一部の段階だけを頼むことはできますか？</summary><div class="faq-a">多くの場合できます。利用ルールづくりだけ、最初の業務の選定だけ、といった頼み方もあります。区切って頼めるかどうかと、その場合の内訳を、見積もりの前に聞いておきましょう。</div></details>
+
+<details class="faq"><summary>見積もりの前に、社内で何を準備すればよいですか？</summary><div class="faq-a">困っている業務、関わる部署と人数、今使っているツール、何ができたら成功かの1文の4つがあれば十分です。完璧でなくてもかまいません。書けない部分は「ここを相談したい」と書いておけば、打ち合わせで一緒に決められます。</div></details>
+
+<details class="faq"><summary>生成AIツールの利用料は、支援の費用に含まれますか？</summary><div class="faq-a">別に毎月かかるのが一般的です。誰の名前で契約するか、使う人数で毎月いくらになるかを、支援の見積もりとは別に確かめておくと、試行のあとに使い続けられなくなる事態を避けられます。</div></details>
+
+<details class="faq"><summary>試してみて合わなかったら、費用は無駄になりますか？</summary><div class="faq-a">振り返りまで行えば、無駄にはなりにくいです。その業務には合わなかったという結果と理由が分かれば、次に試す業務の選び方に活かせます。試行の計画に、振り返りの日を最初から入れておくことが大切です。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：金額の前に、頼む段階と終わりの状態を決める</h2>
+<p>AI導入支援の費用は、頼む範囲、期間と関わり方、社内に合わせて準備する量、終わったあとの対応の4つで決まります。相場の数字を探すより、頼みたい段階・対象の業務・終わったときの状態を1枚に書き、同じ紙で段階ごとの内訳を出してもらうほうが、金額の違いの理由が読めます。予算が限られるときは、範囲を絞り、業務の選定・利用ルール・振り返りは残してください。まずは今日、AIで楽にしたい業務を1つ書き出してみましょう。</p>
+<p>TENERAMENTEなら、業務の書き出しと最初に試す業務の選定から、ツールの選定、利用ルールづくり、1部署での試行と振り返り、研修による展開までを、御社に必要な段階だけ組み合わせてお見積もりします。ルールづくりだけ、といった一部分のご依頼もお受けしているので、社内で進められる段階は社内に任せ、決めきれない段階だけを外に頼む形にでき、担当の方は社内の調整に時間を使えます。使い方が固まった作業は、同じチームでRAG構築や業務の自動化、業務アプリ化まで進められます。進め方の全体は<a href="lp-ai-donyu.html">AI導入支援のページ</a>にまとめています。初回のご相談（60分）は無料ですので、頼む範囲がまだ決まっていない段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#AI導入支援</span><span>#生成AI</span><span>#見積もり</span><span>#費用</span><span>#中小企業</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI導入支援</span>
+    <p class="svc-card-title">AIの社内導入を、最初の1業務から</p>
+    <p class="svc-card-text">最初に試す1業務の選定、ツール選び、利用ルールづくり、1部署での試行、社内への展開まで伴走します。使い方が固まった作業は、RAG構築や業務アプリ化まで同じチームで進められます。初回相談は無料です。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=ai" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-donyu.html" class="btn btn--ghost btn--lg">AI導入支援を見る</a>
+    </div>
+    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-18-ai-kenshu-hiyo-kurabekata.html">
+        <span class="cat">AI</span>
+        <h4>AI研修の費用はどう決まるか｜人数・回数・内容で変わる部分と、比べ方</h4>
+      </a>
+      <a class="related-card" href="2026-12-14-seisei-ai-joho-roei-taisaku.html">
+        <span class="cat">AI</span>
+        <h4>生成AIの情報漏えい対策｜入力してよい情報の線引きと、会社で決めること</h4>
+      </a>
+      <a class="related-card" href="2026-12-13-nagoya-ai-kenshu-erabikata.html">
+        <span class="cat">AI</span>
+        <h4>名古屋でAI研修を頼むときの選び方｜研修会社と開発会社の向き不向き</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

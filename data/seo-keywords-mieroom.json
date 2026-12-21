@@ -2302,6 +2302,25 @@
       "slug": "kokyaku-data-nyuryoku-rule",
       "doneAt": "2026-12-20",
       "coverTitle": "顧客データの入力ルールの決め方｜賃貸仲介の店舗で表記ゆれと入力漏れをなくす"
+    },
+    {
+      "id": "m233",
+      "category": "業務効率化",
+      "keyword": "賃貸仲介 案件管理 ステータス",
+      "sub": [
+        "反響 進捗管理 不動産",
+        "賃貸 案件 止まり 見える化"
+      ],
+      "title": "案件ステータスの決め方｜賃貸仲介の店舗で反響から入金までの止まりを見つける",
+      "intent": "反響・来店・申込・契約・入金のどこで案件が止まっているかが分からず、追客漏れや入金の確認漏れが起きている店舗オーナー・店長（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "kokyaku-data-nyuryoku-rule",
+        "hankyo-kanri-hoho"
+      ],
+      "status": "done",
+      "slug": "anken-status-kimekata",
+      "doneAt": "2026-12-21"
     }
   ]
 }
