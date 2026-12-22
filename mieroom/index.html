@@ -30,7 +30,7 @@
 <link rel="icon" type="image/png" href="assets/logo-mark-sm.png">
 <link rel="apple-touch-icon" href="assets/logo-mark-sm.png">
 <script>document.documentElement.classList.add('js');(function(){try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||/[?&]mfStatic/.test(location.search))return;var i=new Image();i.fetchPriority='high';i.src='assets/app-bunseki.webp';window.__mfPre=i;}catch(e){}})();</script>
-<link rel="stylesheet" href="assets/hero-flow.css">
+<link rel="stylesheet" href="assets/hero-flow.css?v=20261222">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Oswald:wght@500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
@@ -259,33 +259,6 @@ header{
 @media(prefers-reduced-motion:reduce){
   .float-tl,.float-br,.hero-visual .device,.blob{animation:none!important}
 }
-/* ===== iMac実画面＋機能ポップ（画面へ吸い込むアニメ） ===== */
-.imac{position:relative;width:100%}
-.imac-shot{display:block;width:100%;height:auto;filter:drop-shadow(0 22px 46px rgba(14,80,68,.20));animation:drift 8s ease-in-out infinite}
-.mpop{position:absolute;z-index:4;display:flex;align-items:center;gap:8px;
-  background:linear-gradient(135deg,#14a085,#2bbfa3);
-  border-radius:12px;padding:8px 14px;box-shadow:0 12px 28px rgba(14,80,68,.34);white-space:nowrap}
-.mpop i{width:9px;height:9px;border-radius:50%;flex:none;background:#eafff8;box-shadow:0 0 0 4px rgba(255,255,255,.25)}
-.mpop b{font-family:"Zen Kaku Gothic New";font-weight:700;font-size:13px;color:#fff;letter-spacing:.02em}
-.mp1{top:15%;left:1%;--tx:150px;--ty:92px}
-.mp2{top:42%;left:-2%;--tx:172px;--ty:14px}
-.mp3{top:69%;left:2%;--tx:150px;--ty:-60px}
-.mp4{top:13%;right:1%;--tx:-150px;--ty:96px}
-.mp5{top:40%;right:-2%;--tx:-172px;--ty:14px}
-.mp6{top:67%;right:2%;--tx:-150px;--ty:-62px}
-/* 画像の外から出現→PC画面へ吸い込まれる */
-@keyframes mpopFly{
-  0%{opacity:0;transform:translate(calc(var(--tx)*-0.85),calc(var(--ty)*-0.85)) scale(.78)}
-  16%{opacity:1;transform:translate(0,0) scale(1)}
-  56%{opacity:1;transform:translate(0,0) scale(1)}
-  82%{opacity:.5;transform:translate(calc(var(--tx)*.62),calc(var(--ty)*.62)) scale(.8)}
-  100%{opacity:0;transform:translate(var(--tx),var(--ty)) scale(.4)}
-}
-@media(prefers-reduced-motion:no-preference){ .mpop{animation:mpopFly 7s ease-in-out infinite;animation-delay:calc(var(--i)*.55s)} }
-@media(prefers-reduced-motion:reduce){ .mpop{opacity:1} }
-@media(max-width:560px){ .mpop{padding:6px 11px} .mpop b{font-size:11.5px}
-  .mp1,.mp2,.mp3{left:0} .mp4,.mp5,.mp6{right:0} }
-
 /* app mock (申込管理表) reusable */
 .appwin{font-size:12px}
 
@@ -1146,7 +1119,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
   </div>
 </header>
 
-<!-- ===== HERO: 3D「独自機能」（assets/hero-flow.js）。ミエルームの実画面を3Dの額で見せる。3Dが使えないときは今までどおり文章＋iMacの実画面 ===== -->
+<!-- ===== HERO: 3D「独自機能」（assets/hero-flow.js）。ミエルームの実画面を3Dの額で見せる。3Dが使えないときは、同じ画面の静止画（.mf-still）で見せる。前のトップの絵には戻さない ===== -->
 <section class="mf" id="top" data-mf-assets="assets/">
   <div class="mf-stage">
     <span class="blob" style="width:330px;height:330px;top:-70px;right:-60px;background:radial-gradient(circle,#74d3bd,#bdeede);animation:sway 9s ease-in-out infinite"></span>
@@ -1199,6 +1172,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
         <span><i class="tick">✓</i> スマホ・PC対応</span>
       </div>
       </div>
+      <picture class="mf-still"><source media="(max-width: 760px)" srcset="assets/hero/still-0m.webp"><img src="assets/hero/still-0.webp" alt="ミエルームの反響分析の画面" width="1200" height="810" loading="lazy" decoding="async"></picture>
     </div>
 
     <div class="mf-flow">
@@ -1208,6 +1182,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
           <h2 class="mf-h"><span class="ph">申込から</span><span class="ph">入金まで、</span><span class="ph"><span class="u-peach">1本の流れ</span>で。</span></h2>
           <p class="mf-p"><span class="ph">後ADも</span><span class="ph">一部入金も、</span><span class="ph">1件ずつ記録。</span><span class="ph">未入金だけを</span><span class="ph">自動で抽出するので、</span><span class="ph">入金の取りこぼしを</span><span class="ph">防げます。</span></p>
         </div>
+        <picture class="mf-still"><source media="(max-width: 760px)" srcset="assets/hero/still-1m.webp"><img src="assets/hero/still-1.webp" alt="ミエルームの未入金一覧と、申込から入金までの流れ" width="1200" height="799" loading="lazy" decoding="async"></picture>
       </div>
       <div class="mf-panel" data-mf-step="2">
         <div class="mf-copy">
@@ -1215,6 +1190,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
           <h2 class="mf-h"><span class="ph">契約書も重説も、</span><span class="ph"><span class="u-peach">自動で作成</span>。</span></h2>
           <p class="mf-p"><span class="ph">契約書・重説・</span><span class="ph">取引台帳などの</span><span class="ph">自社のExcelの書式に、</span><span class="ph">お客様・物件・会社の情報を</span><span class="ph">自動で差し込みます。</span></p>
         </div>
+        <picture class="mf-still"><source media="(max-width: 760px)" srcset="assets/hero/still-2m.webp"><img src="assets/hero/still-2.webp" alt="ミエルームの契約フォーマット設定の画面と、作成される取引台帳・重要事項説明書・賃貸借契約書" width="1200" height="722" loading="lazy" decoding="async"></picture>
       </div>
       <div class="mf-panel" data-mf-step="3">
         <div class="mf-copy">
@@ -1222,6 +1198,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
           <h2 class="mf-h"><span class="ph">お客様のLINEが、</span><span class="ph"><span class="u-peach">マイページ</span>に。</span></h2>
           <p class="mf-p"><span class="ph">申込物件の確認から</span><span class="ph">契約書類の確認まで、</span><span class="ph">お客様がLINEから</span><span class="ph">いつでも見られます。</span><span class="ph">進み具合も</span><span class="ph">ひと目で分かります。</span></p>
         </div>
+        <picture class="mf-still"><source media="(max-width: 760px)" srcset="assets/hero/still-3m.webp"><img src="assets/hero/still-3.webp" alt="ミエルームのお客様マイページの管理画面と、お客様のスマホの画面" width="1200" height="796" loading="lazy" decoding="async"></picture>
       </div>
       <div class="mf-panel" data-mf-step="4">
         <div class="mf-copy">
@@ -1229,6 +1206,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
           <h2 class="mf-h"><span class="ph">入力も物確も、</span><span class="ph"><span class="u-peach">ボタンひとつ</span>。</span></h2>
           <p class="mf-p"><span class="ph">Chromeの拡張機能で、</span><span class="ph">物件の自動入力・</span><span class="ph">物確・</span><span class="ph">初期費用の自動計算・</span><span class="ph">物件資料の作成まで。</span><span class="ph">毎日の手作業を</span><span class="ph">減らします。</span></p>
         </div>
+        <picture class="mf-still"><source media="(max-width: 760px)" srcset="assets/hero/still-4m.webp"><img src="assets/hero/still-4.webp" alt="ミエルームの物件確認の画面と、初期費用のお見積り" width="1200" height="753" loading="lazy" decoding="async"></picture>
       </div>
       <div class="mf-panel" data-mf-step="5">
         <div class="mf-copy">
@@ -1248,20 +1226,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
         </a>
       </div>
         </div>
-      </div>
-    </div>
-
-    <div class="mf-poster">
-      <div class="imac">
-        <div class="imac-frame">
-          <img class="imac-shot" src="assets/app-imac.webp" alt="ミエルーム 売上分析の実画面（iMac表示）" loading="lazy" decoding="async" width="1360" height="1360">
-        </div>
-        <span class="mpop mp1" style="--i:0"><i></i><b>営業成績</b></span>
-        <span class="mpop mp2" style="--i:1"><i></i><b>データ分析</b></span>
-        <span class="mpop mp3" style="--i:2"><i></i><b>各フォーム作成</b></span>
-        <span class="mpop mp4" style="--i:3"><i></i><b>申込管理</b></span>
-        <span class="mpop mp5" style="--i:4"><i></i><b>契約書自動作成</b></span>
-        <span class="mpop mp6" style="--i:5"><i></i><b>領収証読取り</b></span>
+        <picture class="mf-still"><source media="(max-width: 760px)" srcset="assets/hero/still-5m.webp"><img src="assets/hero/still-5.webp" alt="ミエルームの口コミ管理の画面と、Googleマップの順位のグラフ" width="1161" height="773" loading="lazy" decoding="async"></picture>
       </div>
     </div>
 
@@ -1279,8 +1244,8 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
   </div>
 </section>
 <script>
-/* three.js がまだ届いていないのに読み進められたら、今までの見た目（静止版）にする。10秒たっても届かないときも同じ。
-   一番上にいるうちに届いたら、hero-flow.js が3Dに戻す */
+/* three.js が12秒たっても届かないときだけ、静止画の見た目（.mf--static）にする。先に読み進められても切り替えない
+   （再読み込みや「戻る」で途中の位置から開いたときに、静止画に変わってしまうため）。一番上にいるうちに届いたら、hero-flow.js が3Dに戻す */
 (function () {
   var s = document.querySelector('.mf');
   if (!s) return;
@@ -1297,9 +1262,7 @@ section.inv .sec-head .eyebrow{-webkit-text-stroke-color:rgba(255,255,255,.28)}
   lock();
   var rt = 0; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(lock, 150); });
   function late() { if (!s.classList.contains('mf--live')) { s.classList.add('mf--static'); s.dataset.mfLate = '1'; } }
-  setTimeout(late, Math.max(0, 10000 - performance.now()));
-  function onScroll() { if (window.scrollY > window.innerHeight * 0.25) { late(); window.removeEventListener('scroll', onScroll); } }
-  window.addEventListener('scroll', onScroll, { passive: true });
+  setTimeout(late, Math.max(0, 12000 - performance.now()));
 })();
 </script>
 
@@ -1976,7 +1939,7 @@ window.addEventListener('scroll',()=>{
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer fetchpriority="high"></script>
 <script src="assets/bp-bg.js" defer></script>
 <script src="assets/fx.js" defer></script>
-<script src="assets/hero-flow.js?v=20261218" defer></script>
+<script src="assets/hero-flow.js?v=20261222" defer></script>
 <script src="../assets/milpage.js" async></script>
 <script src="/assets/analytics.js" defer data-analytics></script>
 </body>

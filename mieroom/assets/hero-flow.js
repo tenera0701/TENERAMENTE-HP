@@ -10,16 +10,15 @@
    画像は data-mf-assets（assets/ の場所）から読む。1枚目は index.html の head の小さなスクリプトで先に取りに行っておく。画像が届くまで額は出さない。
    実画面の切り抜き位置は元画像のピクセルで決め打ち（画像を差し替えたら測り直す）。スマホ縦では、文字が読めるように画面の要所だけを切り抜いて大きく見せる。
    書類（契約書・重説・取引台帳）は実物の写しではなく、題名と罫線だけを描いた絵（実在の書類を載せないため）。
-   WebGL が使えない・動きを減らす設定・three.js の読み込み失敗・一番上にいるうちに1枚目の画像が来ないときは .mf--static（今までのトップの見た目）にする。
+   WebGL が使えない・動きを減らす設定・three.js の読み込み失敗・一番上にいるうちに1枚目の画像が来ないときは .mf--static にする。
+   .mf--static は、この3Dの各場面を写した静止画（assets/hero/still-0〜5.webp、スマホは still-0m〜5m.webp）と文章を縦に並べた見た目（2026-12-22。
+   それまでは前のトップのデザインに戻っていて、社長「たまに前のデザインが表示される」）。3Dの画面を変えたら静止画も撮り直す。
+   すぐ静止画にしないよう、three.js は予備のサーバーからも取り、描画の準備は軽い設定で2回やり直し、描画が途中で切れたら3秒待って戻す。
    確認用: ?mfP=0〜5 でその場面に固定、?mfStatic で静止版、?mfDebug で window.__mf に中身を出す。 */
 (function () {
   'use strict';
   var sec = document.querySelector('.mf');
   if (!sec) return;
-  if (sec.classList.contains('mf--static')) {
-    if (sec.dataset.mfLate === '1' && window.scrollY < 40) sec.classList.remove('mf--static');
-    else return;
-  }
   var stage = sec.querySelector('.mf-stage');
   var canvas = sec.querySelector('.mf-canvas');
   var QS = new URLSearchParams(location.search);
@@ -29,7 +28,22 @@
 
   // ここでは WebGL があるかだけを見る（試しに WebGL を作ると重い）。実際に作れなかったときは、下の init の中で静止版にする
   function webglOK() { return !!window.WebGLRenderingContext; }
-  if (REDUCED || typeof THREE === 'undefined' || !webglOK() || QS.has('mfStatic')) { sec.classList.add('mf--static'); return; }
+  if (REDUCED || !webglOK() || QS.has('mfStatic')) { sec.classList.add('mf--static'); return; }
+  if (typeof THREE !== 'undefined') boot();
+  else {
+    // いつもの配信サーバーから three.js が取れなかったとき: 予備のサーバーから取る
+    var alt = document.createElement('script');
+    alt.src = 'https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js';
+    alt.onload = function () { if (typeof THREE !== 'undefined') boot(); else sec.classList.add('mf--static'); };
+    alt.onerror = function () { sec.classList.add('mf--static'); };
+    document.head.appendChild(alt);
+  }
+
+  function boot() {
+  if (sec.classList.contains('mf--static')) {   // 遅れて届いた: 一番上にいるときだけ3Dに戻す（読んでいる途中で高さを変えない）
+    if (sec.dataset.mfLate === '1' && window.scrollY < 40) sec.classList.remove('mf--static');
+    else return;
+  }
   sec.classList.add('mf--live');
 
   // 重い組み立て（WebGL の準備・部品づくり）は、文字とボタンを先に表示してから始める（開いた直後の表示を速くするため）
@@ -37,7 +51,19 @@
     var ric = window.requestIdleCallback || function (f) { return setTimeout(f, 1); };
     requestAnimationFrame(function () { requestAnimationFrame(function () { ric(fn, { timeout: 700 }); }); });
   }
-  afterPaint(function init() {
+  // 描画の準備（WebGL）。ほかのタブが使いすぎているときなどに一時的に断られるので、軽い設定でもう一度、少し待ってもう一度試す
+  function makeGL(light) {
+    try { return new THREE.WebGLRenderer({ canvas: canvas, antialias: !light, alpha: true, powerPreference: light ? 'default' : 'high-performance' }); } catch (e) { return null; }
+  }
+  afterPaint(function () {
+    var r = makeGL(false) || makeGL(true);
+    if (r) { init(r); return; }
+    setTimeout(function () {
+      r = makeGL(true);
+      if (r) init(r); else { sec.classList.remove('mf--live'); sec.classList.add('mf--static'); }
+    }, 1200);
+  });
+  function init(renderer) {
 
   /* ---------- 小道具 ---------- */
   function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
@@ -56,9 +82,6 @@
   var PORTRAIT_MQ = window.matchMedia('(max-aspect-ratio: 21/20), (max-width: 760px) and (max-aspect-ratio: 13/10)');
 
   /* ---------- three.js の準備 ---------- */
-  var renderer = null;
-  try { renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); } catch (e) { renderer = null; }
-  if (!renderer) { sec.classList.remove('mf--live'); sec.classList.add('mf--static'); return; }
   renderer.setClearColor(0x000000, 0);
   renderer.outputEncoding = THREE.sRGBEncoding;   // 指定した色がそのまま（蛍光色に寄らずに）出るように
   function lin(hex) { return new THREE.Color(hex).convertSRGBToLinear(); }
@@ -114,11 +137,16 @@
   function request(src, done) {
     var e = texEntry(src);
     if (e.req) return; e.req = true;
-    loader.load(IMG + src, function (t) {
+    (function load(again) {
+    loader.load(IMG + src + (again ? '?r=1' : ''), function (t) {
       t.encoding = THREE.sRGBEncoding; t.anisotropy = MAXANI; e.tex = t;
       e.mats.forEach(function (m) { m.map = t; m.needsUpdate = true; }); e.mats = [];
       if (done) done();
-    }, undefined, function () { fail(src); if (done) done(); });
+    }, undefined, function () {
+      if (!again) { setTimeout(function () { load(true); }, 700); return; }   // 一度だけ取り直す
+      fail(src); if (done) done();
+    });
+    })(false);
   }
   // 1枚目が読めず、まだ一番上にいるときだけ静止版に戻す（途中で戻すと区間の高さが縮んでページが飛ぶ）。それ以外は、その画面を出さないだけ
   function nearTop() { return window.scrollY < sec.getBoundingClientRect().top + window.scrollY + innerHeight * 0.25; }   // 読み込みの失敗のときだけ使う（毎フレームではない）
@@ -693,15 +721,25 @@
     });
     panels.forEach(function (p) { if (!p.g.visible) p.rank = -1; });
   }
-  function start() { if (!running && !dead) { running = true; last = clock.getElapsedTime(); if (!raf) raf = requestAnimationFrame(frame); } }
+  // 描画が途中で切れたとき（PC のスリープ明け・ほかのタブの使いすぎなど）: 戻るのを3秒待ち、戻らなければ静止画にする
+  var lostAt = 0;
+  function seen() { return secTop() + geo.h > 0 && secTop() < innerHeight; }
+  canvas.addEventListener('webglcontextlost', function (e) {
+    e.preventDefault(); lostAt = Date.now(); stop();
+    setTimeout(function () { if (lostAt && seen() && !document.hidden) giveUp(); }, 3000);
+  });
+  canvas.addEventListener('webglcontextrestored', function () { lostAt = 0; if (dead) return; layout(); if (seen() && !document.hidden) start(); });
+  function start() { if (lostAt) { if (Date.now() - lostAt > 3000) giveUp(); return; } if (!running && !dead) { running = true; last = clock.getElapsedTime(); if (!raf) raf = requestAnimationFrame(frame); } }
   function stop() { running = false; }
-  // 画像が読めなかったときは、今までのトップ（静止版）に戻す
+  // 画像が読めなかったとき・描画が切れて戻らないときは、静止画の見た目にする。途中の場面を見ていたら、同じ場面の静止画の所へ合わせる
   function giveUp() {
     if (dead) return;
+    var ph = Math.round(P), mid = ph > 0 && secTop() < 0 && secTop() + geo.h > innerHeight * 0.5;
     dead = true; stop();
     sec.classList.remove('mf--live'); sec.classList.add('mf--static');
     panelsEl.forEach(function (el) { el.style.opacity = ''; el.style.removeProperty('--hy'); el.classList.remove('is-on'); setTabbable(el, true); });
     tags.forEach(function (tg) { tg.el.style.opacity = '0'; });
+    if (mid && panelsEl[ph]) window.scrollTo({ top: Math.max(0, panelsEl[ph].getBoundingClientRect().top + window.scrollY - 90), behavior: 'instant' });
   }
   new IntersectionObserver(function (es) {
     es.forEach(function (en) { if (en.isIntersecting && !document.hidden) start(); else stop(); });
@@ -746,5 +784,6 @@
   panelsEl.forEach(function (el) { var on = +el.dataset.mfStep === 0; el.classList.toggle('is-on', on); setTabbable(el, on); });
   curS.set(V.ax, V.ay, 0);
   start();
-  });
+  }
+  }
 })();

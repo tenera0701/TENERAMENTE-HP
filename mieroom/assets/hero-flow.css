@@ -2,7 +2,7 @@
    ミエルーム トップの3D「独自機能」（hero-flow.js と対）
    今のミエルームの配色（白〜ミント × 緑 #14a085 × テラコッタ #e07a5f）と書体のまま、
    最初の画面の右側を「ミエルームの実画面が3Dで切り替わる」ものにした。左の見出し・説明・ボタンは今までと同じ文言。
-   3D が使えないとき・動きを減らす設定のときは .mf--static（今までのトップの見た目）になる。
+   3D が使えないとき・動きを減らす設定のときは .mf--static（3Dの各場面を写した静止画と文章を縦に並べる）になる。
    縦長の判定は hero-flow.js の PORTRAIT_MQ と同じ条件にしてある。
    ============================================================ */
 
@@ -18,7 +18,7 @@
   position: absolute; inset: 0; z-index: 2; pointer-events: none;
   background: linear-gradient(90deg, rgba(255,255,255,.95) 0%, rgba(255,255,255,.82) 32%, rgba(255,255,255,.35) 50%, rgba(255,255,255,0) 62%);
 }
-.mf-poster { display: none; }
+.mf-still { display: none; }   /* 3Dの各場面を写した静止画。.mf--static のときだけ出す */
 
 /* ---------- 文章（場面ごとにJSが濃さと位置を動かす） ---------- */
 .mf-panel {
@@ -147,42 +147,29 @@
 /* ごく小さい縦長（320x568 など）: 3D と文章の両方は入りきらないので、最初の場面の説明文は省く */
 @media (max-aspect-ratio: 21/20) and (max-height: 600px), (max-width: 760px) and (max-aspect-ratio: 13/10) and (max-height: 600px) { .mf-panel--intro .lead { display: none; } }
 
-.mf.mf--static .mf-copy { min-height: 0 !important; }   /* スマホ縦で文章の高さを固めたのを、静止版では外す */
-/* ---------- 3D が使えないとき: 今までのトップ（.hero）と同じ見た目（文章＋iMacの実画面） ----------
-   値は mieroom/index.html の .hero の指定（PC・920px以下・560px以下・480px以下）と同じにしてある */
-.mf.mf--static, html:not(.js) .mf { height: auto; margin-top: 0; overflow: hidden; }
-.mf.mf--static .mf-stage, html:not(.js) .mf .mf-stage {
-  position: static; height: auto; overflow: visible; background: transparent;
-  display: grid; grid-template-columns: 1.16fr .74fr; gap: 44px; align-items: center;
-  max-width: 1280px; margin-inline: auto; padding: 60px 24px 88px;
+/* ---------- 3D が使えないとき: 3D の各場面を写した静止画と文章を並べる（最初の画面の見た目は3Dのときと同じ） ----------
+   2026-12-22 まではここが前のトップ（文章＋iMac）で、3D が出せなかったときに「前のデザイン」に見えていた。 */
+:is(.mf.mf--static, html:not(.js) .mf) { height: auto; }
+:is(.mf.mf--static, html:not(.js) .mf) .mf-stage { position: relative; height: auto; padding-bottom: 72px; }
+:is(.mf.mf--static, html:not(.js) .mf) :is(.mf-canvas, .mf-veil, .mf-tag, .mf-nav, .mf-buddy) { display: none; }
+:is(.mf.mf--static, html:not(.js) .mf) .mf-panel {
+  position: relative; top: auto; bottom: auto; transform: none; opacity: 1 !important; pointer-events: auto;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 40px; align-items: center; padding-block: 44px;
 }
-.mf.mf--static .mf-canvas, .mf.mf--static .mf-veil, .mf.mf--static .mf-tag, .mf.mf--static .mf-nav, .mf.mf--static .mf-buddy, .mf.mf--static .mf-flow,
-html:not(.js) .mf .mf-canvas, html:not(.js) .mf .mf-veil, html:not(.js) .mf .mf-tag, html:not(.js) .mf .mf-nav, html:not(.js) .mf .mf-buddy, html:not(.js) .mf .mf-flow { display: none; }
-.mf.mf--static .mf-panel, html:not(.js) .mf .mf-panel { position: relative; top: auto; bottom: auto; transform: none; opacity: 1 !important; pointer-events: auto; padding: 0; margin: 0; max-width: none; z-index: 1; }
-.mf.mf--static .mf-copy, html:not(.js) .mf .mf-copy { max-width: none; }
-.mf.mf--static h1, html:not(.js) .mf h1 { font-size: 34px; margin-top: 20px; }
-.mf.mf--static h1 br, html:not(.js) .mf h1 br { display: inline; }
-.mf.mf--static .lead, html:not(.js) .mf .lead { font-size: 15.5px; line-height: inherit; margin-top: 22px; max-width: 640px; }
-.mf.mf--static .lead br, html:not(.js) .mf .lead br { display: inline; }
-.mf.mf--static .cta-row, html:not(.js) .mf .cta-row { display: flex; gap: 14px; margin-top: 32px; flex-wrap: wrap; }
-.mf.mf--static .micro, html:not(.js) .mf .micro { display: flex; gap: 18px; margin-top: 18px; }
-.mf.mf--static .mf-poster, html:not(.js) .mf .mf-poster { display: block; position: relative; z-index: 1; }
-.mf.mf--static .cta-row .btn-lg, html:not(.js) .mf .cta-row .btn-lg { padding: 21px 40px; font-size: 18px; }
-.mf.mf--static .mf-panel--intro .lead, html:not(.js) .mf .mf-panel--intro .lead { display: block; }
+:is(.mf.mf--static, html:not(.js) .mf) .mf-panel--intro { min-height: min(100vh, 900px); padding-top: calc(var(--mf-head) + 24px); }
+:is(.mf.mf--static, html:not(.js) .mf) .mf-copy { min-height: 0 !important; max-width: none !important; }
+:is(.mf.mf--static, html:not(.js) .mf) .mf-still { display: block; }
+:is(.mf.mf--static, html:not(.js) .mf) .mf-still img { display: block; width: 100%; height: auto; }
+@media (min-width: 921px) {
+  /* 文章と画面を1段ごとに左右入れ替える */
+  :is(.mf.mf--static, html:not(.js) .mf) .mf-panel:is([data-mf-step="1"], [data-mf-step="3"], [data-mf-step="5"]) { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); }
+  :is(.mf.mf--static, html:not(.js) .mf) .mf-panel:is([data-mf-step="1"], [data-mf-step="3"], [data-mf-step="5"]) .mf-still { order: -1; }
+}
 @media (max-width: 920px) {
-  .mf.mf--static .mf-stage, html:not(.js) .mf .mf-stage { grid-template-columns: 1fr; gap: 38px; }
-}
-@media (max-width: 560px) {
-  .mf.mf--static .mf-stage, html:not(.js) .mf .mf-stage { padding-inline: 18px; }
-  .mf.mf--static .cta-row, html:not(.js) .mf .cta-row { flex-direction: column; gap: 12px; }
-  .mf.mf--static .cta-row .btn, html:not(.js) .mf .cta-row .btn { width: 100%; }
-  .mf.mf--static .lead br, html:not(.js) .mf .lead br { display: none; }
-  .mf.mf--static .micro, html:not(.js) .mf .micro { gap: 10px 16px; }
-  .mf.mf--static h1, html:not(.js) .mf h1 { font-size: 30px; }
-}
-@media (max-width: 480px) {
-  .mf.mf--static .mf-stage, html:not(.js) .mf .mf-stage { padding-top: 34px; padding-bottom: 56px; }
-  .mf.mf--static h1, html:not(.js) .mf h1 { font-size: 26px; }
+  :is(.mf.mf--static, html:not(.js) .mf) .mf-stage { padding-bottom: 40px; }
+  :is(.mf.mf--static, html:not(.js) .mf) .mf-panel { grid-template-columns: minmax(0, 1fr); gap: 18px; padding-block: 26px; }
+  :is(.mf.mf--static, html:not(.js) .mf) .mf-panel--intro { min-height: 0; padding-top: calc(var(--mf-head) + 24px); }
+  :is(.mf.mf--static, html:not(.js) .mf) .mf-still { order: -1; max-width: 640px; }
 }
 
 /* ---------- 最初の画面のボタンを横一列に（2026-11-05 社長の指示）。資料請求・LINE・デモ発行を小さめにして1行に収める ---------- */
