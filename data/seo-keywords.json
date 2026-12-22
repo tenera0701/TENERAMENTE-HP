@@ -2210,7 +2210,9 @@
         "2026-11-08-koumuten-meo-taisaku",
         "2026-11-07-homepage-toiawase-fuenai"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-23-koumuten-sekou-jirei-kakikata",
+      "doneAt": "2026-12-22"
     },
     {
       "id": "k152",

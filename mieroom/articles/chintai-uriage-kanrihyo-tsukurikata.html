@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<script data-moved>if(location.hostname==='teneramente.jp'){var p=location.pathname;if(p.indexOf('/mieroom')===0)p=p.slice(8)||'/';location.replace('https://mieroom.cloud'+p+location.search+location.hash)}</script>
+<meta http-equiv="refresh" content="0;url=https://mieroom.cloud/articles/chintai-uriage-kanrihyo-tsukurikata.html" data-moved>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>賃貸仲介の売上管理表の作り方｜確定と見込みを分けて集計する列の決め方｜ミエルーム</title>
+<meta name="description" content="月末に売上を集計しても入金済みと見込みが混ざって合わない賃貸仲介の店舗に向けて、売上管理表に入れる列、確定と見込みの分け方、月別・担当者別に集計する式、入力の決まりを、チェックリストつきでまとめました。">
+<link rel="canonical" href="https://mieroom.cloud/articles/chintai-uriage-kanrihyo-tsukurikata.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="賃貸仲介の売上管理表の作り方｜確定と見込みを分けて集計する列の決め方">
+<meta property="og:description" content="月末に売上を集計しても入金済みと見込みが混ざって合わない賃貸仲介の店舗に向けて、売上管理表に入れる列、確定と見込みの分け方、月別・担当者別に集計する式、入力の決まりを、チェックリストつきでまとめました。">
+<meta property="og:url" content="https://mieroom.cloud/articles/chintai-uriage-kanrihyo-tsukurikata.html">
+<meta property="og:site_name" content="ミエルーム">
+<meta property="og:image" content="https://mieroom.cloud/assets/og-mieroom.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/bp-bg.js" defer></script>
+<script src="../assets/fx.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"賃貸仲介の売上管理表の作り方｜確定と見込みを分けて集計する列の決め方","description":"月末に売上を集計しても入金済みと見込みが混ざって合わない賃貸仲介の店舗に向けて、売上管理表に入れる列、確定と見込みの分け方、月別・担当者別に集計する式、入力の決まりを、チェックリストつきでまとめました。","datePublished":"2026-12-23","dateModified":"2026-12-23","inLanguage":"ja","mainEntityOfPage":"https://mieroom.cloud/articles/chintai-uriage-kanrihyo-tsukurikata.html","image":"https://mieroom.cloud/assets/og-mieroom.png","articleSection":"売上管理","author":{"@type":"Organization","name":"株式会社TENERAMENTE ミエルーム編集部","url":"https://mieroom.cloud/about.html"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"売上管理, 売上管理表, 仲介手数料, 賃貸仲介, Excel"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ミエルーム","item":"https://mieroom.cloud/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://mieroom.cloud/blog.html"},{"@type":"ListItem","position":3,"name":"賃貸仲介の売上管理表の作り方｜確定と見込みを分けて集計する列の決め方","item":"https://mieroom.cloud/articles/chintai-uriage-kanrihyo-tsukurikata.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"仲介手数料とADは、同じ行に列を分けて書いてはいけませんか？","acceptedAnswer":{"@type":"Answer","text":"書けますが、入る日が違うため、入金日と状態の列もそれぞれに必要になり、集計の式が複雑になります。1つのお金につき1行にしておけば、式は1つの形で済み、区分が増えても列を足さずに対応できます。"}},{"@type":"Question","name":"入金の予定日が決まっていないときは、どうすればよいですか？","acceptedAnswer":{"@type":"Answer","text":"空欄にせず、支払元の通常の支払い時期などから仮の日付を入れ、備考に「仮」と書いておきます。空欄のままだと、どの月の集計にも入らず、見込みから抜け落ちてしまうためです。予定がはっきりした時点で直してください。"}},{"@type":"Question","name":"キャンセルになった行は、消してもよいですか？","acceptedAnswer":{"@type":"Answer","text":"消すより、集計から外して残すほうがおすすめです。状態を「取消」などに変えれば、確定にも見込みにも足されません。行と理由が残っていると、なぜ見込みが減ったのかをあとから説明できます。入金のあとで返金した場合は、返金した日付で差し引く行を足すと、動きが追えます。"}},{"@type":"Question","name":"2人で担当した案件は、どう書けばよいですか？","acceptedAnswer":{"@type":"Answer","text":"成績の分け方を店で決めたうえで、担当者ごとに行を分け、それぞれの金額を入れます。担当者の列に2人の名前を並べると、担当者別の集計でどちらにも足されなくなります。分けた金額の合計が、元の金額と同じになることを確かめてください。"}},{"@type":"Question","name":"経費や利益も、同じ表に入れたほうがよいですか？","acceptedAnswer":{"@type":"Answer","text":"売上の明細とは分けて持つほうが扱いやすくなります。経費は支払日や科目など、必要な列が違うためです。別のシートに経費の明細を作り、月ごとの合計だけを集計のシートで並べれば、利益の動きも同じ画面で見られます。"}}]}]}</script>
+<style id="mp-nav-fit">
+/* 狭い画面ではヘッダーのボタンを小さくして、右にはみ出さないようにする */
+@media (max-width: 640px) {
+  .nav-cta { gap: 6px; }
+  .nav-cta .btn { padding: 9px 11px; font-size: 13px; }
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html">
+      <img class="logo" src="../assets/logo-mark-sm.webp" alt="ミエルーム">
+      <span class="name"><b>ミエ</b><i>ルーム</i></span>
+    </a>
+    <nav class="nav-links" aria-label="メニュー">
+      <a href="../features.html">機能一覧</a>
+      <a href="../compare.html">比較</a>
+      <a href="../template/">無料ひな形</a>
+      <a href="../kaigyo.html">開業する方へ</a>
+      <a href="../blog.html" class="on" aria-current="page">ブログ</a>
+      <a href="../index.html#faq">よくある質問</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="https://app.mieroom.cloud/app-login" style="border-color:transparent;opacity:.8">ログイン</a>
+      <a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求</a>
+      <a class="btn btn-line btn-line-sub" href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 5.7 2 10.3c0 4.1 3.6 7.5 8.5 8.1.3.1.8.2.9.5.1.3.1.7 0 1l-.1.8c-.1.4-.4 1.5 1.3.8s8.9-5.2 12.1-9c2.2-2.4-1.2-10.3-12.7-10.3Z"/></svg>LINEで相談</a>
+    </div>
+  </div>
+</header>
+<article>
+<section class="post-hero">
+  <span class="blob" style="width:240px;height:240px;top:-70px;right:-40px;background:radial-gradient(circle,#74d3bd,#bdeede);opacity:.5;animation:sway 9s ease-in-out infinite"></span>
+  <div class="wrap">
+    <div class="post-narrow">
+      <div class="crumb" style="margin-bottom:16px;font-size:12.5px;color:var(--ink-3);font-weight:600;display:flex;gap:6px;flex-wrap:wrap">
+        <a href="../index.html" style="color:inherit">ホーム</a><span style="opacity:.5">/</span>
+        <a href="../blog.html" style="color:inherit">ブログ</a><span style="opacity:.5">/</span>
+        <span>売上管理</span>
+      </div>
+      <span class="post-cat" style="background:linear-gradient(135deg,#2bbfa3,#0c7b66)">売上管理</span>
+      <h1>賃貸仲介の売上管理表の作り方｜確定と見込みを分けて集計する列の決め方</h1>
+      <div class="post-meta">
+        <span class="av">ミ</span>
+        <a class="by" href="../about.html">ミエルーム編集部</a>
+        <span class="sep"></span>
+        <span>2026.12.23</span>
+        <span class="sep"></span>
+        <span>9分で読める</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="post-body">
+<p>月末に売上を足し上げたのに、通帳の入金と合わない。調べてみると、まだ入っていない広告料や、審査中の案件まで足していた。賃貸仲介の店舗でよく起きる食い違いです。<strong>賃貸仲介の売上管理表の作り方で一番大事なのは、金額の列の隣に「確定か見込みか」を示す列を置き、お金の種類ごとに行を分けること</strong>です。この記事では、列の決め方、集計の式、入力の決まりまで、自分で表を作れるように順にまとめます。</p>
+<div class="conclusion"><h4>この記事の結論</h4><p>売上管理表は、<strong>「1つのお金につき1行」で入力し、入金日・区分・金額・状態の4つの列で集計する</strong>と、確定と見込みが混ざらなくなります。見た目を整えるのは、この4つの列が決まってからで十分です。</p></div>
+<nav class="post-toc" aria-label="目次">
+    <div class="post-toc-t">目次</div>
+    <div class="post-toc-list">
+      <a href="#h1"><span class="n">01</span><span>売上の数字が合わないのは、入金済みと見込みが混ざるから</span></a>
+      <a href="#h2"><span class="n">02</span><span>列を作る前に、店で決めておく3つのこと</span></a>
+      <a href="#h3"><span class="n">03</span><span>売上管理表に入れる列と、その決め方</span></a>
+      <a href="#h4"><span class="n">04</span><span>確定と見込みは「入金を確かめたか」だけで分ける</span></a>
+      <a href="#h5"><span class="n">05</span><span>月別・担当者別に集計する式の作り方</span></a>
+      <a href="#h6"><span class="n">06</span><span>入力の決まりとチェックリスト、よくある失敗</span></a>
+      <a href="#h7"><span class="n">07</span><span>自分で進める場合と、ツールに任せる場合の分かれ目</span></a>
+      <a href="#h8"><span class="n">08</span><span>よくある質問</span></a>
+      <a href="#h9"><span class="n">09</span><span>まとめ：4つの列が決まれば、確定と見込みは混ざらない</span></a>
+    </div>
+  </nav>
+<h2 id="h1">売上の数字が合わないのは、入金済みと見込みが混ざるから</h2>
+<p>賃貸仲介の売上は、1件の契約から何種類ものお金が、違う時期に入ってきます。お客様からの仲介手数料は契約のころに、管理会社や貸主からの広告料（AD）はそのあとに、付帯商品の取り次ぎの収益はさらに別の時期に入る、という具合です。</p>
+<p>ところが、売上管理表が「1件の契約につき1行、売上の合計を1つの欄」という形になっていると、この違いが消えてしまいます。すると、次のような食い違いが起きます。</p>
+<ul>
+<li>まだ入っていない広告料が、契約した月の売上に入っている</li>
+<li>申込の時点で書いた金額が、キャンセルのあとも残っている</li>
+<li>入金を確かめた案件と、そうでない案件の見分けがつかない</li>
+<li>店長の数字と事務の数字が、別々の基準で足されている</li>
+</ul>
+<p>どれも計算の間違いではなく、<strong>表の列が、入金済みと見込みを区別できる作りになっていない</strong>ことが原因です。式を直しても、列の作りが同じなら翌月また同じことが起きます。先に列を決め、集計はそのあとに考えます。</p>
+<h2 id="h2">列を作る前に、店で決めておく3つのこと</h2>
+<p>表を作り始める前に、次の3つを決めて、表の一番上かメモのシートに書いておきます。ここがあいまいなまま作ると、入力する人によって数字の意味が変わってしまいます。</p>
+<ol>
+<li><strong>1行の単位</strong>：1件の契約ではなく、1つのお金で1行にします。同じ契約でも、仲介手数料と広告料は行を分けます。分割で入るお金も、入る回ごとに行を分けます。</li>
+<li><strong>どの月の売上とするか</strong>：この表では、入金日の月に集計する形をおすすめします。通帳と突き合わせやすく、確定かどうかを誰が見ても同じように判断できるからです。</li>
+<li><strong>金額は税込か税別か</strong>：どちらかにそろえます。混ざると、合計だけを見ても間違いに気づけません。</li>
+</ol>
+<div class="callout warn"><div class="ct"><span class="ci">!</span>経理の売上とは分けて考える</div><p>この表は、店の動きをつかむための管理用の表です。決算や申告での売上をいつの日付で計上するかは、入金日と違うことがあります。経理で使う数字の基準は、顧問の税理士に確かめてください。</p></div>
+<p>決めた内容は、店長と事務の担当者だけでなく、入力する営業スタッフにも伝えます。理由まで一言添えておくと、忙しい時期でも決まりが崩れにくくなります。</p>
+<h2 id="h3">売上管理表に入れる列と、その決め方</h2>
+<p>基本の列は次のとおりです。左から入力する順に並べておくと、抜けが減ります。</p>
+<div class="tw"><table>
+<thead><tr><th>列</th><th>入れるもの</th><th>決め方のポイント</th></tr></thead>
+<tbody><tr><td>A 入金日</td><td>見込みのうちは予定日、入ったら実際の日</td><td>空欄を許さない。未定なら仮の予定日を入れる</td></tr>
+<tr><td>B 店舗</td><td>店舗名</td><td>一覧から選ぶ形にする</td></tr>
+<tr><td>C 担当者</td><td>成績を付ける人</td><td>一覧から選ぶ形にし、名前の書き方をそろえる</td></tr>
+<tr><td>D お客様名</td><td>契約者の名前</td><td>申込の表と同じ書き方にする</td></tr>
+<tr><td>E 物件名</td><td>建物名と部屋番号</td><td>略さずに書く</td></tr>
+<tr><td>F 区分</td><td>仲介手数料・AD・付帯・その他</td><td>種類を増やしすぎない</td></tr>
+<tr><td>G 金額</td><td>1つのお金の金額だけ</td><td>数字だけを入れ、文字を混ぜない</td></tr>
+<tr><td>H 状態</td><td>見込み・確定</td><td>この2つから選ぶ</td></tr></tbody>
+</table></div>
+<p>集計に使うのは、<strong>入金日・区分・金額・状態</strong>の4列に、店舗と担当者を加えたものです。お客様名と物件名は、あとで元の案件を探すための列です。</p>
+<p>列を足すときは「その列で集計するか、探すときに使うか」を考えます。どちらでもなければ、備考の列に一言書けば足ります。足す候補になりやすいのは、申込の表と結び付ける案件番号と、支払元の管理会社名です。広告料の請求や入金の追いかけ方まで管理したい場合は、売上の表に詰め込まず、<a href="./go-ad-nyukin-kanrihyo.html">後ADの入金を案件ごとに管理する表</a>を別に持つほうが見やすくなります。</p>
+<h2 id="h4">確定と見込みは「入金を確かめたか」だけで分ける</h2>
+<p>状態の列には、見込みと確定の2つだけを使います。境目は、<strong>入金を通帳や入金の記録で確かめたかどうか</strong>です。契約書に印をもらった、担当者が「もう入るはず」と言っている、という段階では、まだ見込みのままにします。</p>
+<figure class="fig"><img src="../assets/figures/chintai-uriage-kanrihyo-tsukurikata.png" alt="見込みは入金をまだ確かめていないお金で、入金日には予定日を入れ、契約が済んでいても見込みのままにする。確定は入金を通帳や記録で確かめたお金で、入金日を実際に入った日に直し、一部だけ入ったら入った分だけを確定にする、という対比の図" width="1600" height="555" loading="lazy" decoding="async"><figcaption>境目は、入金を通帳や入金の記録で確かめたかどうかの1つだけです。</figcaption></figure>
+<p>場面ごとの扱いを表にすると、次のようになります。</p>
+<div class="tw"><table>
+<thead><tr><th>起きたこと</th><th>状態</th><th>入金日の扱い</th></tr></thead>
+<tbody><tr><td>契約の日取りが決まった</td><td>見込み</td><td>入金の予定日を入れる</td></tr>
+<tr><td>仲介手数料の入金を確かめた</td><td>確定</td><td>実際に入った日に直す</td></tr>
+<tr><td>広告料の入金がまだ</td><td>見込み</td><td>支払いの予定日を入れる</td></tr>
+<tr><td>予定日を過ぎても入らない</td><td>見込み</td><td>支払元に確かめ、新しい予定日に直す</td></tr>
+<tr><td>一部だけ入った</td><td>行を2つに分ける</td><td>入った分は確定、残りは見込み</td></tr>
+<tr><td>入金の前にキャンセルになった</td><td>集計から外す</td><td>理由を備考に残す</td></tr></tbody>
+</table></div>
+<p>いつの段階から見込みとして書き始めるかも、店で1つに決めます。審査中の案件まで入れると見込みがふくらむので、売上管理表には審査が通ったものから入れ、それより前は申込の表で見る分け方が扱いやすくなります。申込から入金までの段階で着地を読む方法は、<a href="./uriage-mikomi-kanri.html">売上見込みの管理の記事</a>で詳しく整理しています。</p>
+<h2 id="h5">月別・担当者別に集計する式の作り方</h2>
+<p>入力するシートと集計するシートは、必ず分けます。入力のシートの途中に合計の行を入れると、並べ替えたときに合計まで動き、数字が崩れるからです。</p>
+<p>ここでは、入力のシートの名前を「明細」、列の並びを前の表のとおりとします。集計のシートのB1に、集計したい月の初日を日付で入れます。確定の合計は、次の式で出せます。</p>
+<p><code style="word-break:break-all">=SUMIFS(明細!G:G,明細!A:A,"&gt;="&amp;B1,明細!A:A,"&lt;"&amp;EDATE(B1,1),明細!H:H,"確定")</code></p>
+<p>「入金日がその月の中にあり、状態が確定の行だけ、金額を足す」という意味です。最後の「確定」を「見込み」に変えれば、見込みの合計になります。</p>
+<ul>
+<li><strong>担当者別</strong>：条件に「明細!C:C」と担当者名のセルを足す</li>
+<li><strong>店舗別</strong>：条件に「明細!B:B」と店舗名のセルを足す</li>
+<li><strong>区分別</strong>：条件に「明細!F:F」と区分名のセルを足す</li>
+</ul>
+<p>集計の表では、確定・見込み・合計の3つを横に並べます。<strong>合計だけを出さない</strong>のがこつです。もう1つ、入金日が今日より前なのに見込みのままの金額も出しておくと、確かめ忘れにすぐ気づけます。</p>
+<p><code style="word-break:break-all">=SUMIFS(明細!G:G,明細!A:A,"&lt;"&amp;TODAY(),明細!H:H,"見込み")</code></p>
+<p>この数字が残っていたら、入金を確かめていないか、予定日を直していない行があるということです。</p>
+<h2 id="h6">入力の決まりとチェックリスト、よくある失敗</h2>
+<p>列と式ができたら、入力の決まりを短く書いておきます。決めるのは、誰が行を作るか、誰が確定に変えるか、いつまでに直すかの3つです。行を作る人と、入金を確かめて確定に変える人を分けておくと、思い込みによる確定を防げます。</p>
+<p>月末の締めの前に、次の項目を確かめてください。</p>
+<ul>
+<li>入金日が空欄の行がない</li>
+<li>予定日を過ぎた見込みが残っていない。残っていれば理由が分かる</li>
+<li>確定の合計が、通帳の入金と一致している</li>
+<li>同じお客様の同じ区分が、二重に入っていない</li>
+<li>キャンセルになった案件が、見込みに残っていない</li>
+<li>担当者名・店舗名の書き方がそろっている</li>
+<li>締めた月の数字を、別の場所に控えてある</li>
+</ul>
+<p>よくある失敗は、次の3つです。</p>
+<p>1つ目は、<strong>契約した時点で確定にしてしまう</strong>ことです。入金の前のキャンセルや支払いの遅れがあると、締めたはずの数字が動きます。</p>
+<p>2つ目は、<strong>色で状態を表す</strong>ことです。入金済みのセルを塗る方法は見た目には分かりやすいものの、SUMIFS では色を条件にできません。状態は必ず文字で入れ、色は文字に合わせて自動で付くようにします。</p>
+<p>3つ目は、<strong>締めたあとに過去の行を直す</strong>ことです。前の月の数字が知らないうちに変わります。直す必要が出たら、日付と理由を備考に残し、控えた数字も一緒に直します。</p>
+<h2 id="h7">自分で進める場合と、ツールに任せる場合の分かれ目</h2>
+<p>売上管理表は、列と決まりさえ整っていれば、Excelでも十分に役立ちます。自分で進めやすいのは、次のような店舗です。</p>
+<ul>
+<li>店舗が1つで、入力する人が決まっている</li>
+<li>申込の表から売上の表へ書き写す件数が少ない</li>
+<li>締めの確認が、その日のうちに終わる</li>
+<li>式が壊れたときに直せる人がいる</li>
+</ul>
+<p>ツールに任せることを考えたいのは、次のような状態になったときです。</p>
+<ul>
+<li>申込・入金・売上の表に、同じ内容を何度も書き写している</li>
+<li>店舗ごとのファイルを、誰かが集めて足している</li>
+<li>複数の人が同時に開き、どれが最新か分からなくなる</li>
+<li>確定と見込みを出すために、月末にまとめて直している</li>
+</ul>
+<p>見分ける目安は、<strong>表を直す時間が、数字を見て手を打つ時間より長くなっているかどうか</strong>です。月末の作業そのものを軽くしたい場合は、<a href="./getsumatsu-uriage-shukei-jidoka.html">月末売上集計を自動化する方法</a>もあわせてご覧ください。列の考え方はツールに移しても変わらないので、先に表で整理しておいたことは無駄になりません。</p>
+<h2 id="h8">よくある質問</h2>
+<details class="faq"><summary>仲介手数料とADは、同じ行に列を分けて書いてはいけませんか？</summary><div class="faq-a">書けますが、入る日が違うため、入金日と状態の列もそれぞれに必要になり、集計の式が複雑になります。1つのお金につき1行にしておけば、式は1つの形で済み、区分が増えても列を足さずに対応できます。</div></details>
+<details class="faq"><summary>入金の予定日が決まっていないときは、どうすればよいですか？</summary><div class="faq-a">空欄にせず、支払元の通常の支払い時期などから仮の日付を入れ、備考に「仮」と書いておきます。空欄のままだと、どの月の集計にも入らず、見込みから抜け落ちてしまうためです。予定がはっきりした時点で直してください。</div></details>
+<details class="faq"><summary>キャンセルになった行は、消してもよいですか？</summary><div class="faq-a">消すより、集計から外して残すほうがおすすめです。状態を「取消」などに変えれば、確定にも見込みにも足されません。行と理由が残っていると、なぜ見込みが減ったのかをあとから説明できます。入金のあとで返金した場合は、返金した日付で差し引く行を足すと、動きが追えます。</div></details>
+<details class="faq"><summary>2人で担当した案件は、どう書けばよいですか？</summary><div class="faq-a">成績の分け方を店で決めたうえで、担当者ごとに行を分け、それぞれの金額を入れます。担当者の列に2人の名前を並べると、担当者別の集計でどちらにも足されなくなります。分けた金額の合計が、元の金額と同じになることを確かめてください。</div></details>
+<details class="faq"><summary>経費や利益も、同じ表に入れたほうがよいですか？</summary><div class="faq-a">売上の明細とは分けて持つほうが扱いやすくなります。経費は支払日や科目など、必要な列が違うためです。別のシートに経費の明細を作り、月ごとの合計だけを集計のシートで並べれば、利益の動きも同じ画面で見られます。</div></details>
+<h2 id="h9">まとめ：4つの列が決まれば、確定と見込みは混ざらない</h2>
+<p>賃貸仲介の売上管理表は、1つのお金につき1行で入力し、入金日・区分・金額・状態の列をそろえることから始めます。確定にするのは入金を確かめたときだけにし、集計は別のシートで、確定・見込み・合計を並べて出す。予定日を過ぎた見込みを毎週確かめれば、月末に慌てて数字を探すことは減っていきます。まずは今の表を開き、状態の列があるか、1行に何種類ものお金が入っていないかを確かめてみてください。</p>
+<p>この記事で基本とした列を入れ、月別と担当者別のまとめまで作ってあるExcelのひな形を、<a href="../template/uriage-kanrihyo.html">売上管理表のページ</a>で無料で配っています。登録なしで、自分の店に合わせて書き換えられます。件数が増えて書き写しが負担になってきたら、ミエルームなら、申込から入金までを案件ごとに記録でき、後ADや一部入金、分割入金も残したまま、確定売上と見込みが分かれて表示されます。申込の表から売上の表へ金額を書き写す作業がなくなり、月の途中でも今の数字を見て手を打てるようになります。資料のご請求やデモアカウントの発行は、この下のボタンからお気軽にどうぞ。</p>
+  <a class="g-tpl" href="../template/uriage-kanrihyo.html"><img src="../assets/templates/uriage-kanrihyo-card.webp" alt="" width="880" height="549" loading="lazy" decoding="async"><span><small>この記事とあわせて使える</small><b>売上管理表のひな形（無料）</b></span></a>
+
+  <div class="post-tags"><span class="pt">#売上管理</span><span class="pt">#売上管理表</span><span class="pt">#仲介手数料</span><span class="pt">#賃貸仲介</span><span class="pt">#Excel</span></div>
+</div>
+<div class="inline-cta">
+  <div class="box">
+    <div>
+      <h3>記事のノウハウ、ミエルームで実践できます。</h3>
+      <p>後AD・申込管理から媒体別ROIまで。賃貸仲介の数字を、ひとつの画面に。お申し込みから最短即日でスタートできます。</p>
+    </div>
+    <div class="cta-pair"><a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求（無料）</a><a class="btn btn-ghost" href="https://app.mieroom.cloud/apply" target="_blank" rel="noopener">無料デモアカウント発行</a><a class="cta-res" href="../reserve.html">オンライン説明を予約する</a></div>
+  </div>
+</div>
+<section class="post-related" aria-labelledby="rel-h">
+  <div class="related-in">
+    <h2 id="rel-h">関連記事</h2>
+    <div class="rel-grid">
+    <a class="rel-card" href="./moushikomi-kanrihyo-tsukurikata.html"><span class="rel-cov"><img src="../assets/covers/moushikomi-kanrihyo-tsukurikata-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">売上管理</span><b>賃貸仲介の申込管理表の作り方｜Excelで漏れが出る原因と項目設計の正解</b></span></a>
+    <a class="rel-card" href="./uriage-mikomi-kanri.html"><span class="rel-cov"><img src="../assets/covers/uriage-mikomi-kanri-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">売上管理</span><b>賃貸仲介の売上見込みの管理｜申込から入金までの段階で月の着地を読む</b></span></a>
+    <a class="rel-card" href="./raiki-uriage-keikaku.html"><span class="rel-cov"><img src="../assets/covers/raiki-uriage-keikaku-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">売上管理</span><b>賃貸仲介の来期売上計画の立て方｜月別の季節差を踏まえて組む手順</b></span></a>
+    <a class="rel-card" href="./fukusu-tenpo-kanri.html"><span class="rel-cov"><img src="../assets/covers/fukusu-tenpo-kanri-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">売上管理</span><b>賃貸仲介で複数店舗を管理する方法｜店舗ごとの数字をそろえて比べる手順</b></span></a>
+    <a class="rel-card" href="./tencho-maiasa-suji.html"><span class="rel-cov"><img src="../assets/covers/tencho-maiasa-suji-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">売上管理</span><b>賃貸仲介の店長が毎朝見るべき数字｜売上と反響を1画面にまとめる方法</b></span></a>
+    <a class="rel-card" href="./chintai-chukai-kpi.html"><span class="rel-cov"><img src="../assets/covers/chintai-chukai-kpi-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">売上管理</span><b>賃貸仲介のKPIの決め方｜反響・来店・成約・単価のどこを追うか</b></span></a>
+    </div>
+    <a class="rel-more" href="../blog.html">ブログの記事をすべて見る</a>
+  </div>
+</section>
+</article>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="name">ミ<b>エ</b>ルーム</div>
+        <p>賃貸仲介の店舗のための業務管理システム。申込・入金・売上・反響・顧客・広告を、ひとつに。</p>
+      </div>
+      <div class="foot-cols">
+        <div>
+          <h4>機能</h4>
+          <a href="../features.html">機能一覧</a>
+          <a href="../guide/moushikomi-nyukin.html">申込・入金管理</a>
+          <a href="../guide/uriage-kanri.html">売上管理</a>
+          <a href="../guide/hankyo-bunseki.html">反響分析</a>
+          <a href="../guide/sekkyaku-kanri.html">接客管理</a>
+          <a href="../guide/seiseki-kashika.html">成績の可視化</a>
+          <a href="../guide/sms-tsuikyaku.html">SMS・AI追客</a>
+          <a href="../guide/bukkaku.html">物確・掲載ウォッチ</a>
+          <a href="../guide/keiyaku-shorui.html">契約書類の自動作成</a>
+        </div>
+        <div>
+          <h4>無料ひな形・開業</h4>
+          <a href="../template/">ひな形の一覧</a>
+          <a href="../template/moushikomi-kanrihyo.html">申込管理表</a>
+          <a href="../template/ato-ad-nyukinhyo.html">後ADの入金表</a>
+          <a href="../template/uriage-kanrihyo.html">売上管理表</a>
+          <a href="../template/hankyo-kanrihyo.html">反響管理表</a>
+          <a href="../template/raiten-enquete.html">来店アンケート</a>
+          <a href="../kaigyo.html">開業する方へ</a>
+        </div>
+        <div class="foot-pop">
+          <h4>おすすめの記事</h4>
+          <a href="../compare.html">業務管理システム比較8選</a>
+          <a href="../articles/bukken-converter-hikaku.html">物件コンバーター比較15選</a>
+          <a href="../articles/chintai-ichigen-kanri-system.html">一元管理システムの選び方</a>
+          <a href="../articles/moushikomi-kanri-system-erabikata.html">申込管理システムの選び方</a>
+          <a href="../articles/hankyo-kanri-system-erabikata.html">反響管理システムの選び方</a>
+          <a href="../articles/uriage-kanri-soft-erabikata.html">売上管理ソフトの選び方</a>
+          <a href="../articles/tsuikyaku-system-erabikata.html">追客システムの選び方</a>
+          <a href="../articles/go-ad-nyukin-kanrihyo.html">後ADの未入金を防ぐ管理表</a>
+        </div>
+        <div>
+          <h4>ご検討中の方</h4>
+          <a href="../request.html">資料請求・お問い合わせ</a>
+          <a href="../reserve.html">オンライン説明の予約</a>
+          <a href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">LINEで相談</a>
+          <a href="../compare.html">システムの比較</a>
+          <a href="../index.html#faq">よくある質問</a>
+          <a href="../blog.html">ブログ</a>
+        </div>
+        <div>
+          <h4>会社</h4>
+          <a href="../about.html">会社情報と記事の作り方</a>
+          <a href="../../index.html">運営会社 TENERAMENTE</a>
+          <a href="../../privacy.html">プライバシーポリシー</a>
+          <a href="https://app.mieroom.cloud/terms" target="_blank" rel="noopener">利用規約</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 ミエルーム. All rights reserved.</div>
+  </div>
+</footer>
+<div class="mobile-cta mobile-cta--late">
+  <a class="btn btn-line" href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">LINEで相談</a>
+  <a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求</a>
+</div>
+<script src="../assets/site.js"></script>
+<script src="../../assets/milpage.js" async></script>
+<script src="/assets/analytics.js" defer data-analytics></script>
+</body>
+</html>

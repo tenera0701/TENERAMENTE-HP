@@ -2338,7 +2338,9 @@
         "uriage-mikomi-kanri",
         "getsumatsu-uriage-shukei-jidoka"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "chintai-uriage-kanrihyo-tsukurikata",
+      "doneAt": "2026-12-22"
     },
     {
       "id": "m235",

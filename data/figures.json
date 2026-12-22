@@ -7823,6 +7823,70 @@
           "note": "期間を過ぎた案件だけ"
         }
       ]
+    },
+    {
+      "id": "2026-12-23-koumuten-sekou-jirei-kakikata",
+      "site": "teneramente",
+      "article": "posts/2026-12-23-koumuten-sekou-jirei-kakikata.md",
+      "anchor": "施工事例に書く5つの項目",
+      "type": "rows",
+      "label": "FIVE ITEMS",
+      "title": "施工事例1件ごとに書く5つの項目",
+      "alt": "頼まれたこと、した工事、場所、費用の幅、工期という、施工事例1件ごとに書く5つの項目と、それぞれで読む人が確かめたいことを縦に並べた図",
+      "caption": "すべての事例で同じ順番に並べると、読む人が事例どうしを比べやすくなります。",
+      "items": [
+        {
+          "title": "頼まれたこと",
+          "note": "自分と同じ悩みか"
+        },
+        {
+          "title": "した工事",
+          "note": "何をしてもらえるのか"
+        },
+        {
+          "title": "場所",
+          "note": "うちまで来てくれるか"
+        },
+        {
+          "title": "費用の幅",
+          "note": "予算に合うか"
+        },
+        {
+          "title": "工期",
+          "note": "いつ終わるか"
+        }
+      ]
+    },
+    {
+      "id": "chintai-uriage-kanrihyo-tsukurikata",
+      "site": "mieroom",
+      "article": "mieroom/posts/chintai-uriage-kanrihyo-tsukurikata.md",
+      "anchor": "確定と見込みは「入金を確かめたか」だけで分ける",
+      "type": "compare",
+      "label": "STATUS",
+      "title": "売上管理表の「見込み」と「確定」の分け方",
+      "alt": "見込みは入金をまだ確かめていないお金で、入金日には予定日を入れ、契約が済んでいても見込みのままにする。確定は入金を通帳や記録で確かめたお金で、入金日を実際に入った日に直し、一部だけ入ったら入った分だけを確定にする、という対比の図",
+      "caption": "境目は、入金を通帳や入金の記録で確かめたかどうかの1つだけです。",
+      "columns": [
+        {
+          "head": "見込み",
+          "tone": "neutral",
+          "items": [
+            "入金をまだ確かめていない",
+            "入金日には予定日を入れる",
+            "契約が済んでも見込みのまま"
+          ]
+        },
+        {
+          "head": "確定",
+          "tone": "good",
+          "items": [
+            "通帳や記録で入金を確かめた",
+            "入金日を実際の日に直す",
+            "一部入金は入った分だけ"
+          ]
+        }
+      ]
     }
   ]
 }
