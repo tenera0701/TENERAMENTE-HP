@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="../assets/guide.css">
 <link rel="icon" type="image/png" href="../assets/logo-mark-sm.png">
 <link rel="apple-touch-icon" href="../assets/logo-mark-sm.png">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ミエルーム","item":"https://mieroom.cloud/"},{"@type":"ListItem","position":2,"name":"主要機能","item":"https://mieroom.cloud/#features"},{"@type":"ListItem","position":3,"name":"物件コンバータの使い方","item":"https://mieroom.cloud/guide/bukken-converter.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"物件コンバータの使い方｜物件を1回入力して、16媒体向けに一斉出力","description":"ミエルームの物件コンバータの使い方を3ステップで紹介します。物件を一度入力するだけで、SUUMO・HOME'S・at homeなど16媒体の連動項目に合わせたデータを一斉に出力できます。コメントはAIでまとめて作れます。","image":"https://mieroom.cloud/assets/guide/og/bukken-converter.jpg","inLanguage":"ja","mainEntityOfPage":"https://mieroom.cloud/guide/bukken-converter.html","datePublished":"2026-09-24","dateModified":"2026-09-24","author":{"@type":"Organization","name":"ミエルーム編集部"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}}}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ミエルーム","item":"https://mieroom.cloud/"},{"@type":"ListItem","position":2,"name":"機能一覧","item":"https://mieroom.cloud/features.html"},{"@type":"ListItem","position":3,"name":"物件コンバータ","item":"https://mieroom.cloud/guide/bukken-converter.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"物件コンバータの使い方｜物件を1回入力して、16媒体向けに一斉出力","description":"ミエルームの物件コンバータの使い方を3ステップで紹介します。物件を一度入力するだけで、SUUMO・HOME'S・at homeなど16媒体の連動項目に合わせたデータを一斉に出力できます。コメントはAIでまとめて作れます。","image":"https://mieroom.cloud/assets/guide/og/bukken-converter.jpg","inLanguage":"ja","mainEntityOfPage":"https://mieroom.cloud/guide/bukken-converter.html","datePublished":"2026-09-24","dateModified":"2026-12-23","author":{"@type":"Organization","name":"株式会社TENERAMENTE ミエルーム編集部","url":"https://mieroom.cloud/about.html"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"入力のルールを会社でそろえられますか？","acceptedAnswer":{"@type":"Answer","text":"そろえられます。「⚙ 設定」タブで、入力画面に出す項目・空欄では保存できない必須項目・新規物件の初期値・物件番号の自動採番・禁止単語などを、会社全体で決められます。"}},{"@type":"Question","name":"写真のコメントも自動で作れますか？","acceptedAnswer":{"@type":"Answer","text":"作れます。各画像の✨ボタンで、AIが写真を見て画像コメントを作ります。コメントが空の画像をまとめて作ることもできます。"}}]}]</script>
 <style id="mp-nav-fit">
 /* 狭い画面ではヘッダーのボタンを小さくして、右にはみ出さないようにする */
 @media (max-width: 640px) {
@@ -43,12 +43,13 @@
       <img class="logo" src="../assets/logo-mark-sm.webp" alt="ミエルーム">
       <span class="name"><b>ミエ</b><i>ルーム</i></span>
     </a>
-    <nav class="nav-links">
-      <a href="../index.html">ホーム</a>
-      <a href="../features.html" class="on">機能・事例</a>
+    <nav class="nav-links" aria-label="メニュー">
+      <a href="../features.html" class="on" aria-current="page">機能一覧</a>
       <a href="../compare.html">比較</a>
+      <a href="../template/">無料ひな形</a>
+      <a href="../kaigyo.html">開業する方へ</a>
       <a href="../blog.html">ブログ</a>
-      <a href="../index.html#faq">料金</a>
+      <a href="../index.html#faq">よくある質問</a>
     </nav>
     <div class="nav-cta">
       <a class="btn btn-ghost" href="https://app.mieroom.cloud/app-login" style="border-color:transparent;opacity:.8">ログイン</a>
@@ -64,13 +65,13 @@
     <div class="post-narrow">
       <nav class="crumb" aria-label="パンくずリスト">
         <a href="../index.html">ホーム</a><span class="sep">/</span>
-        <a href="../index.html#features">主要機能</a><span class="sep">/</span>
+        <a href="../features.html">機能一覧</a><span class="sep">/</span>
         <span>物件コンバータ</span>
       </nav>
       <div class="g-head">
         <img class="g-icon" src="../assets/icons/f10-converter.webp" alt="" width="720" height="480">
         <div class="g-head-text">
-          <div class="g-label">FEATURE 10<span class="g-opt">オプション</span></div>
+          <div class="g-label">FEATURE 10　物件コンバータ<span class="g-opt">オプション</span></div>
           <h1><span class="ph">物件コンバータ</span><span class="ph">の使い方</span></h1>
         </div>
       </div>
@@ -98,7 +99,7 @@
   </ul>
   <p class="g-where"><span class="g-where-l">メニューの場所</span>左メニュー「物件入力 › <span class="og">物件コンバータ」</span></p>
 
-  <div class="callout"><div class="ct"><span class="ci">!</span><span><span class="ph">オプション</span><span class="ph">機能です</span></span></div><p>物件コンバータは<span class="og">オプションです。</span><br>ご利用の条件は、お気軽に<span class="og">お問い合わせください。</span></p></div>
+  <div class="callout"><div class="ct"><span class="ci">!</span><span><span class="ph">オプション</span><span class="ph">機能です</span></span></div><p>物件コンバータは<span class="og">オプションです。</span><br>ご利用の条件は、お気軽に<span class="og"><span class="nb">お問い合わせ</span>ください。</span></p></div>
 
   <h2><span class="ph">使い方</span><span class="ph">（3ステップ）</span></h2>
   <ol class="g-steps">
@@ -106,7 +107,7 @@
         <span class="g-num">1</span>
         <div class="g-step-body">
           <h3>物件を<span class="og">登録する</span></h3>
-          <p>一覧の上の「＋ 新規物件」を押し、上のタブ（基本／所在地・交通／賃料・契約／設備・条件 など）を順に切り替えながら入力します。郵便番号から住所を探せる「かんたん住所入力」も<span class="og">使えます。</span></p>
+          <p>一覧の上の「＋ 新規物件」を押し、上のタブ（基本／所在地・交通／賃料・契約／設備・条件 など）を順に<span class="nb">切り替え</span>ながら入力します。郵便番号から住所を探せる「かんたん住所入力」も<span class="og">使えます。</span></p>
           
         </div>
       </li>
@@ -128,6 +129,7 @@
       </li>
   </ol>
 
+
   <h2>よくある質問</h2>
   <details class="faq"><summary>入力のルールを会社でそろえられますか？</summary><div class="faq-a">そろえられます。「⚙ 設定」タブで、入力画面に出す項目・空欄では保存できない必須項目・新規物件の初期値・物件番号の自動採番・禁止単語などを、会社全体で<span class="og">決められます。</span></div></details>
   <details class="faq"><summary>写真のコメントも自動で作れますか？</summary><div class="faq-a">作れます。各画像の✨ボタンで、AIが写真を見て画像コメントを作ります。コメントが空の画像をまとめて作る<span class="og">こともできます。</span></div></details>
@@ -147,7 +149,14 @@
       <span class="g-rel-body"><span class="g-rel-no">FEATURE 12</span><span class="g-rel-name">初期費用の見積</span><span class="g-rel-catch">接客中に作って、URLで<span class="og">お客様へ。</span></span></span>
     </a>
   </div>
-  <p class="g-back"><a href="../index.html#features">← 主要機能の一覧にもどる</a></p>
+
+  <h2>あわせて読みたい記事</h2>
+  <ul class="g-arts">
+    <li><a href="../articles/bukken-converter-hikaku.html">物件コンバーターおすすめ15選を比較｜料金・連動ポータル・取り込みを公式サイトの情報で1社ずつ解説</a></li>
+    <li><a href="../articles/bukken-nyuko-tejun.html">物件入稿の作業を短くする手順｜複数ポータルの重複入力と更新漏れをなくす</a></li>
+    <li><a href="../articles/bukken-data-torikomi.html">物件データの取り込みを楽にする手順｜届いたExcelや図面を自店の形にそろえる</a></li>
+  </ul>
+  <p class="g-back"><a href="../features.html">← 機能一覧にもどる</a></p>
 </div>
 <div class="inline-cta">
   <div class="box">
@@ -155,7 +164,7 @@
       <h3>賃貸仲介の業務を、<span class="og">ミエルームひとつに。</span></h3>
       <p>後AD・申込管理から媒体別ROIまで。賃貸仲介の数字を、ひとつの画面に。お申し込みから最短即日で<span class="og">スタートできます。</span></p>
     </div>
-    <div class="cta-pair"><a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求（無料）</a><a class="btn btn-ghost" href="https://app.mieroom.cloud/apply" target="_blank" rel="noopener">無料デモアカウント発行</a></div>
+    <div class="cta-pair"><a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求（無料）</a><a class="btn btn-ghost" href="https://app.mieroom.cloud/apply" target="_blank" rel="noopener">無料デモアカウント発行</a><a class="cta-res" href="../reserve.html">オンライン説明を予約する</a></div>
   </div>
 </div>
 </article>
@@ -167,27 +176,31 @@
           <img src="../assets/logo-mark-sm.webp" alt="ミエルーム" loading="lazy">
           <span class="name">ミ<b>エ</b>ルーム</span>
         </div>
-        <p>反響・接客・売上・申込・契約書類から物件入力・業者間サイト連携・LINE追客・経理まで、40以上の機能をひとつに。1〜複数店舗の賃貸仲介会社に<span class="og">特化した業務管理ツールです。</span></p>
+        <p>反響・接客・売上・申込・契約書類から物件入力・業者間サイト連携・LINE追客・経理まで、40以上の機能をひとつに。1〜複数店舗の賃貸仲介会社に<span class="og">特化した業務管理システムです。</span></p>
       </div>
       <div class="foot-cols">
         <div>
-          <h4>サービス</h4>
-          <a href="../index.html#features">主要機能</a>
-          <a href="../features.html">活用事例</a>
-          <a href="../compare.html">比較</a>
-          <a href="../blog.html">ブログ</a>
-          <a href="../index.html#faq">よくある質問</a>
-          <a href="../request.html">資料請求</a>
+          <h4>機能</h4>
+          <a href="../features.html">機能一覧</a>
+          <a href="../guide/moushikomi-nyukin.html">申込・入金管理</a>
+          <a href="../guide/uriage-kanri.html">売上管理</a>
+          <a href="../guide/hankyo-bunseki.html">反響分析</a>
+          <a href="../guide/sekkyaku-kanri.html">接客管理</a>
+          <a href="../guide/seiseki-kashika.html">成績の可視化</a>
+          <a href="../guide/sms-tsuikyaku.html">SMS・AI追客</a>
+          <a href="../guide/bukkaku.html">物確・掲載ウォッチ</a>
+          <a href="../guide/keiyaku-shorui.html">契約書類の自動作成</a>
         </div>
         <div>
-          <h4>会社</h4>
-          <a href="../../company.html">運営会社（会社概要）</a>
-          <a href="../../index.html">TENERAMENTE公式サイト</a>
-          <a href="../../privacy.html">プライバシーポリシー</a>
-          <a href="https://app.mieroom.cloud/terms" target="_blank" rel="noopener">利用規約</a>
-          <a href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">お問い合わせ</a>
+          <h4>無料ひな形・開業</h4>
+          <a href="../template/">ひな形の一覧</a>
+          <a href="../template/moushikomi-kanrihyo.html">申込管理表</a>
+          <a href="../template/ato-ad-nyukinhyo.html">後ADの入金表</a>
+          <a href="../template/uriage-kanrihyo.html">売上管理表</a>
+          <a href="../template/hankyo-kanrihyo.html">反響管理表</a>
+          <a href="../template/raiten-enquete.html">来店アンケート</a>
+          <a href="../kaigyo.html">開業する方へ</a>
         </div>
-        <!--popular-->
         <div class="foot-pop">
           <h4>おすすめの記事</h4>
           <a href="../compare.html">業務管理システム比較8選</a>
@@ -199,7 +212,22 @@
           <a href="../articles/tsuikyaku-system-erabikata.html">追客システムの選び方</a>
           <a href="../articles/go-ad-nyukin-kanrihyo.html">後ADの未入金を防ぐ管理表</a>
         </div>
-        <!--/popular-->
+        <div>
+          <h4>ご検討中の方</h4>
+          <a href="../request.html">資料請求・お問い合わせ</a>
+          <a href="../reserve.html">オンライン説明の予約</a>
+          <a href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">LINEで相談</a>
+          <a href="../compare.html">システムの比較</a>
+          <a href="../index.html#faq">よくある質問</a>
+          <a href="../blog.html">ブログ</a>
+        </div>
+        <div>
+          <h4>会社</h4>
+          <a href="../about.html">会社情報と記事の作り方</a>
+          <a href="../../index.html">運営会社 TENERAMENTE</a>
+          <a href="../../privacy.html">プライバシーポリシー</a>
+          <a href="https://app.mieroom.cloud/terms" target="_blank" rel="noopener">利用規約</a>
+        </div>
       </div>
     </div>
     <div class="foot-bottom">© 2026 ミエルーム. All rights reserved.</div>

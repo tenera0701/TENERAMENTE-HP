@@ -22,7 +22,7 @@ const OUT = process.argv[2] ? path.resolve(process.argv[2]) : null;
 if (!OUT) { console.error('使い方: node scripts/build-mieroom-site.js <出力先フォルダ>'); process.exit(1); }
 
 // 載せないもの（下書き・記事の元原稿・もう使っていない旧ページ）
-const SKIP = new Set(['drafts', 'posts', 'publish', 'uploads', 'ミエルーム_公開用.html', 'desktop.ini']);
+const SKIP = new Set(['drafts', 'posts', 'publish', 'uploads', 'ミエルーム_公開用.html', 'desktop.ini', 'app-moushikomi-hd.webp']);
 // mieroom/ の外にあるが、新サイトにも同じ位置（/assets/…）で置くファイル
 const SHARED = ['assets/milpage.js', 'assets/analytics.js'];
 

@@ -183,3 +183,8 @@
   .mf .cta-row .btn-lg { padding: 12px 14px; font-size: 14px; }
   .mf .cta-row .hero-badge .sub { display: none; }
 }
+
+/* 静止画版（3Dが出せない端末・動きを減らす設定）は文章の幅が狭いので、ボタンは折り返して収める */
+@media (min-width: 921px) and (max-width: 1180px) {
+  :is(.mf.mf--static, html:not(.js) .mf) .cta-row { flex-wrap: wrap; }
+}

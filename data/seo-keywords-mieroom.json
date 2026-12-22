@@ -2322,6 +2322,329 @@
       "slug": "anken-status-kimekata",
       "doneAt": "2026-12-21",
       "coverTitle": "案件ステータスの決め方｜賃貸仲介の店舗で反響から入金までの止まりを見つける"
+    },
+    {
+      "id": "m234",
+      "category": "売上管理",
+      "keyword": "賃貸仲介 売上管理表 作り方",
+      "sub": [
+        "仲介手数料 AD 売上 集計",
+        "売上 確定 見込み 分け方"
+      ],
+      "title": "賃貸仲介の売上管理表の作り方｜確定と見込みを分けて集計する列の決め方",
+      "intent": "月末に売上を集計しても、入金済みと見込みが混ざって数字が合わないことに困っている店長・事務の担当者。列の決め方・集計の分け方・入力の決まりを、自分で表を作れるところまで書く（「エクセルテンプレート」「無料」で探す人には、ひな形のページ template/uriage-kanrihyo.html が答える。この記事は作り方・項目の決め方にしぼり、題名と見出しに「テンプレート」「無料」を入れない）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../template/uriage-kanrihyo.html",
+      "related": [
+        "uriage-mikomi-kanri",
+        "getsumatsu-uriage-shukei-jidoka"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m235",
+      "category": "集客・広告",
+      "keyword": "反響管理表 項目 不動産",
+      "sub": [
+        "反響管理表 作り方",
+        "反響 一覧表 項目"
+      ],
+      "title": "不動産の反響管理表に入れる項目と作り方｜返信漏れを防ぐ使い方まで",
+      "intent": "反響をメールの受信箱だけで追っていて、返したか・来店したかが分からなくなる店舗。表の項目・返信までの時間の測り方・次に連絡する日の決め方を、表を作れるところまで書く（反響管理の全体の考え方は hankyo-kanri-hoho にあるので、表の作り方にしぼる）（「エクセルテンプレート」「無料」で探す人には、ひな形のページ template/hankyo-kanrihyo.html が答える。この記事は作り方・項目の決め方にしぼり、題名と見出しに「テンプレート」「無料」を入れない）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../template/hankyo-kanrihyo.html",
+      "related": [
+        "hankyo-kanri-hoho",
+        "hankyo-raiten-ritsu-ageru"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m236",
+      "category": "業務効率化",
+      "keyword": "来店アンケート 項目 賃貸",
+      "sub": [
+        "不動産 来店カード 項目",
+        "お部屋探し アンケート 質問"
+      ],
+      "title": "賃貸の来店アンケートの作り方｜書いてもらう項目と、書きやすい順番",
+      "intent": "来店時に紙へ書いてもらう項目が担当者ごとに違い、あとの提案や追客に使えない店舗。用紙の項目・並べる順番・個人情報の書き方・接客後にスタッフが書き足す欄を整理する（口頭で聞く順番は raiten-hearing-koumoku にあるので、用紙の作り方にしぼる）（「エクセルテンプレート」「無料」で探す人には、ひな形のページ template/raiten-enquete.html が答える。この記事は作り方・項目の決め方にしぼり、題名と見出しに「テンプレート」「無料」を入れない）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../template/raiten-enquete.html",
+      "related": [
+        "raiten-hearing-koumoku",
+        "kojin-joho-toriatsukai"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m237",
+      "category": "売上管理",
+      "keyword": "賃貸仲介 AD 請求書 書き方",
+      "sub": [
+        "広告料 請求書 不動産 送り方",
+        "AD 請求 タイミング"
+      ],
+      "title": "AD（広告料）の請求書の出し方｜送る時期・宛先・控えの残し方",
+      "intent": "契約のあとに管理会社へADを請求するのが担当者まかせで、送り忘れや二重の請求が起きる店舗。請求に要る情報・送る時期の決め方・控えと入金の突き合わせを書く（税務の判断は税理士へ、と添える）（ひな形のExcelは、請求を送った日と入金を追う表。請求書の書式そのものは入っていないので、最後の段落で「請求書のひな形」と書かない）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../template/ato-ad-nyukinhyo.html",
+      "related": [
+        "go-ad-nyukin-kanrihyo",
+        "kanri-gaisha-yaritori-kanri"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m238",
+      "category": "業務効率化",
+      "keyword": "賃貸仲介 業務フロー",
+      "sub": [
+        "不動産 仲介 業務の流れ 図",
+        "賃貸仲介 仕事の流れ"
+      ],
+      "title": "賃貸仲介の業務フロー｜反響から鍵渡し・入金までの流れと、止まりやすい所",
+      "intent": "仕事の流れが人の頭の中にしかなく、新しい人への説明や分担の見直しができない店舗オーナー・店長。段階ごとに、やること・担当・残す記録・止まりやすい所を1つの流れにまとめる（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "anken-status-kimekata",
+        "gyomu-buntan-kimekata"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m239",
+      "category": "集客・広告",
+      "keyword": "AI追客 とは 賃貸仲介",
+      "sub": [
+        "AI 追客 不動産",
+        "自動返信 AI 反響対応"
+      ],
+      "title": "AI追客とは｜賃貸仲介で任せられる返信と、人が返す場面の分け方",
+      "intent": "AIに追客を任せられると聞いたが、何をどこまで任せてよいか分からない店舗。できること・人が返すべき場面・始める前に決めること・確かめ方を書く（ミエルームのAI追客は、あらかじめ決めたひな型と送る回数の上限の中で自動で送り、お客様の返信が来たら止まる機能。「人が1通ずつ確かめて送る」とは書かず、始める前に文面のひな型・回数・止める条件を人が決めて試す、と書く。効果の数字は書かない）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../guide/sms-tsuikyaku.html",
+      "related": [
+        "tsuikyaku-system-erabikata",
+        "hankyo-jido-henshin-tsukurikata"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m240",
+      "category": "組織・育成",
+      "keyword": "不動産 歩合 計算 エクセル",
+      "sub": [
+        "賃貸仲介 歩合給 計算方法",
+        "インセンティブ 計算表"
+      ],
+      "title": "歩合給の計算をエクセルでまちがえないコツ｜賃貸仲介の締め作業を軽くする",
+      "intent": "毎月の歩合の計算を手作業でしていて、対象の売上やキャンセルの扱いでやり直しになる店舗の経理・店長。計算の元になる表・締め日・差し戻しの記録のしかたを書く（率の決め方は buai-kyu-kimekata にあるので、計算の手順にしぼる。率や金額の例は書かない）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../guide/keiri-kintai-kyuyo.html",
+      "related": [
+        "buai-kyu-kimekata",
+        "kyuyo-kintai-shime"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m241",
+      "category": "集客・広告",
+      "keyword": "賃貸仲介 契約後 追客 更新時期",
+      "sub": [
+        "賃貸 更新 2年 連絡",
+        "引っ越し 再来店 リピート"
+      ],
+      "title": "賃貸仲介の契約後の追客｜更新の時期に、もう一度選んでもらう連絡の作り方",
+      "intent": "契約が終わると連絡が途切れ、次の引っ越しで別の店に行かれてしまう店舗。連絡する時期・送る中身・配信を止める条件・同意の取り方を書く（入居直後のフォローは chintai-shokai-repeat-fuyasu にあるので、更新の時期にしぼる）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../guide/line-haishin.html",
+      "related": [
+        "chintai-shokai-repeat-fuyasu",
+        "chintai-tsuikyaku-line-jidoka"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m242",
+      "category": "DX",
+      "keyword": "賃貸仲介 スプレッドシート 管理",
+      "sub": [
+        "不動産 スプレッドシート 共有",
+        "Googleスプレッドシート 反響 管理"
+      ],
+      "title": "スプレッドシートで賃貸仲介の店舗を管理する｜共有の決まりと、限界の見分け方",
+      "intent": "エクセルの共有に困ってスプレッドシートに移したが、消える・重い・権限が分からないことに悩む店舗。閲覧と編集の分け方・列の固定・個人情報の扱い・別の仕組みに移す目安を書く（案内先のひな形はExcelで動作を確かめた物で、スプレッドシートでは確かめていない。最後の段落でもそう書く）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../template/",
+      "related": [
+        "chintai-kokyaku-kanrihyo-koumoku",
+        "kami-excel-konzai-ikou"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m243",
+      "category": "業務効率化",
+      "keyword": "賃貸 初期費用 見積書 作り方",
+      "sub": [
+        "初期費用 見積書 テンプレート",
+        "不動産 見積書 項目"
+      ],
+      "title": "賃貸の初期費用の見積書の作り方｜項目の並べ方と、作り直しを減らす確認",
+      "intent": "接客のたびに初期費用を電卓で計算し、項目の漏れや作り直しが起きる店舗。見積書に入れる項目・日割りの扱い・送る前の確認・残し方を書く（お客様への説明のしかたは shokihiyo-uchiwake-setsumei にあるので、作り方にしぼる）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../guide/shoki-hiyo.html",
+      "related": [
+        "shokihiyo-uchiwake-setsumei",
+        "joken-kousho-susumekata"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m244",
+      "category": "集客・広告",
+      "keyword": "不動産 LINE 追客 例文",
+      "sub": [
+        "賃貸 LINE 返信 例文",
+        "お部屋探し LINE 営業 文章"
+      ],
+      "title": "賃貸仲介のLINE追客の例文｜初回・来店前・検討中・久しぶりの連絡",
+      "intent": "LINEでつながったあと、何を送ればよいか分からず連絡が止まる担当者。場面ごとにそのまま使える短い例文と、送る間隔・やめどき・避けたい書き方を書く（メールの例文は tsuikyaku-mail-reibun にあるので、LINEにしぼる）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../guide/line-haishin.html",
+      "related": [
+        "tsuikyaku-mail-reibun",
+        "chintai-tsuikyaku-line-jidoka"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m245",
+      "category": "組織・育成",
+      "keyword": "賃貸仲介 日報 テンプレート",
+      "sub": [
+        "不動産 営業 日報 項目",
+        "日報 フォーマット 店舗"
+      ],
+      "title": "賃貸仲介の日報テンプレート｜そのまま使える項目と、記入例",
+      "intent": "日報を始めたいが、何を書かせればよいか決まらない店長。反響・接客・申込・翌日の予定の欄と記入例を、そのまま写して使える形で載せる（書き方と運用の考え方は nippou-kakikata にあるので、ひな形と記入例にしぼる。記入例は架空と分かるように書く）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "nippou-kakikata",
+        "tencho-maiasa-suji"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m246",
+      "category": "DX",
+      "keyword": "追客システム 乗り換え",
+      "sub": [
+        "反響管理システム 乗り換え",
+        "不動産 CRM 入れ替え"
+      ],
+      "title": "追客システムを乗り換える前に確かめること｜配信の止め方とデータの持ち出し",
+      "intent": "今の追客・反響管理のシステムを替えたいが、配信が止まる・履歴が消えることが心配な店舗。契約の確認・データの持ち出し・二重の配信を防ぐ切り替えの順番を書く（移行の全体の手順は system-norikae-data-ikou にあるので、追客にしぼる。特定の会社名・サービス名は出さない）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../compare.html",
+      "related": [
+        "system-norikae-data-ikou",
+        "tsuikyaku-system-erabikata"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m247",
+      "category": "売上管理",
+      "keyword": "賃貸仲介 入金予定表 作り方",
+      "sub": [
+        "仲介手数料 入金予定",
+        "不動産 入金管理 エクセル"
+      ],
+      "title": "入金予定表の作り方｜仲介手数料・AD・付帯を、入る日で並べる",
+      "intent": "契約の数字は分かるのに、いつお金が入るかが分からず、支払いの月に困る店舗オーナー。入金の種類ごとの予定日の置き方・遅れの見つけ方・見直す曜日の決め方を書く（見込みの立て方は uriage-mikomi-kanri、後ADの表は go-ad-nyukin-kanrihyo にあるので、全部の入金を日付の順に並べる表の作り方にしぼる）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../guide/moushikomi-nyukin.html",
+      "related": [
+        "keiyakukin-nyukin-kakunin",
+        "uriage-mikomi-kanri"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m248",
+      "category": "業務効率化",
+      "keyword": "賃貸仲介 事務 仕事内容",
+      "sub": [
+        "不動産 事務 効率化",
+        "賃貸事務 業務一覧"
+      ],
+      "title": "賃貸仲介の事務の仕事内容｜一日の流れと、営業から引き取れる作業",
+      "intent": "営業が書類や入力に追われていて、事務を置くか・何を任せるかで迷っている店舗。事務の仕事の一覧・任せる順番・営業との受け渡しの決め方を書く（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "gyomu-buntan-kimekata",
+        "chintai-gyomu-jikan-sakugen"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m249",
+      "category": "売上管理",
+      "keyword": "短期解約 AD 返金",
+      "sub": [
+        "短期解約 違約金 仲介会社",
+        "広告料 返還 不動産"
+      ],
+      "title": "短期解約でADの返金を求められたとき｜確かめる書類と、記録の直し方",
+      "intent": "入居後すぐの解約で管理会社からADの返金を求められ、どう扱えばよいか分からない店舗。取り決めの確かめ方・社内の連絡・売上の記録の直し方・歩合への影響を書く（契約の解釈は書類と専門家で確かめる、と添える。期間や割合の数字は書かない）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../guide/moushikomi-nyukin.html",
+      "related": [
+        "moushikomi-cancel-shori",
+        "go-ad-nyukin-kanrihyo"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m250",
+      "category": "集客・広告",
+      "keyword": "来店予約フォーム 作り方 不動産",
+      "sub": [
+        "賃貸 来店予約 フォーム 項目",
+        "ホームページ 来店予約 設置"
+      ],
+      "title": "来店予約フォームの作り方｜賃貸仲介で入力をやめさせない項目の決め方",
+      "intent": "ホームページに予約フォームを置いたのに使われない、項目が足りず結局電話する店舗。入れる項目・要らない項目・自動で返す文面・予約が入ったあとの受け方を書く（予約の台帳の作り方は raiten-yoyaku-kanri-hoho にあるので、フォームにしぼる）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../guide/form-torikomi.html",
+      "related": [
+        "raiten-yoyaku-kanri-hoho",
+        "jisha-site-hankyo"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m251",
+      "category": "業務効率化",
+      "keyword": "賃貸 物件入力 自動化",
+      "sub": [
+        "物件入力 時間 短縮",
+        "不動産 物件登録 効率化"
+      ],
+      "title": "賃貸の物件入力を自動化する前に｜手で直す所と、任せられる所の分け方",
+      "intent": "毎日の物件入力に時間を取られ、自動化の道具を探している店舗。入力の作業の分け方・自動にしやすい項目・人が確かめる項目・始める順番を書く（ミエルームの「物件コンバータ」の機能名は出さない。最後の案内は二重入力をなくすことにしぼる）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../features.html",
+      "related": [
+        "chintai-niju-nyuryoku-nakusu",
+        "bukken-nyuko-tejun"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m252",
+      "category": "組織・育成",
+      "keyword": "不動産 開業後 管理表",
+      "sub": [
+        "賃貸仲介 開業 エクセル",
+        "不動産 開業 最初に作る 表"
+      ],
+      "title": "開業した月から付けておく5つの表｜賃貸仲介の数字が残る店の作り方",
+      "intent": "免許が下りて営業を始めたばかりで、何を記録しておけばよいか分からない開業者。反響・来店・申込・入金・売上の5つの表の役目と、つながり、毎日の付け方を書く（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../kaigyo.html",
+      "related": [
+        "kaigyo-ichinenme-yarukoto",
+        "hitori-fudosan-kaigyo-tool"
+      ],
+      "status": "todo"
     }
   ]
 }

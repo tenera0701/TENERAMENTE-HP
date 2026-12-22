@@ -191,11 +191,11 @@ function articleHtml(p) {
       {
         '@type': 'BlogPosting',
         headline: p.title, description: p.excerpt,
-        datePublished: p.date, dateModified: p.date, inLanguage: 'ja',
+        datePublished: p.date, dateModified: p.updated || p.date, inLanguage: 'ja',
         mainEntityOfPage: url,
         image: p.cover ? `${MIEROOM_URL}/${p.cover}` : `${MIEROOM_URL}/assets/og-mieroom.png`,
         articleSection: p.category,
-        author: { '@type': 'Organization', name: 'ミエルーム編集部' },
+        author: { '@type': 'Organization', name: '株式会社TENERAMENTE ミエルーム編集部', url: `${MIEROOM_URL}/about.html` },
         publisher: {
           '@type': 'Organization', name: '株式会社TENERAMENTE',
           logo: { '@type': 'ImageObject', url: `${SITE_URL}/assets/img/favicon-512.png` },
@@ -292,7 +292,7 @@ ${p.cover ? `<meta property="og:image" content="${MIEROOM_URL}/${p.cover}">
       ${p.wide ? '<div class="post-hero-grid"><div>' : ''}<h1>${esc(p.title)}</h1>
       <div class="post-meta">
         <span class="av">ミ</span>
-        <span>ミエルーム編集部</span>
+        <a class="by" href="../about.html">ミエルーム編集部</a>
         <span class="sep"></span>
         <span>${dotDate(p.date)}</span>
         <span class="sep"></span>
@@ -313,7 +313,7 @@ ${p.wide || !p.cover ? '' : `<div class="post-cover">
 </div>`}
 <div class="post-body">
 ${p.bodyHtml}
-${tags ? `\n  <div class="post-tags">${tags}</div>` : ''}
+${require('./mieroom-tpl-card').articleBand('../', p.slug)}${tags ? `\n  <div class="post-tags">${tags}</div>` : ''}
 </div>
 <div class="inline-cta">
   <div class="box">
@@ -321,7 +321,7 @@ ${tags ? `\n  <div class="post-tags">${tags}</div>` : ''}
       <h3>記事のノウハウ、ミエルームで実践できます。</h3>
       <p>後AD・申込管理から媒体別ROIまで。賃貸仲介の数字を、ひとつの画面に。お申し込みから最短即日でスタートできます。</p>
     </div>
-    <div class="cta-pair"><a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求（無料）</a><a class="btn btn-ghost" href="https://app.mieroom.cloud/apply" target="_blank" rel="noopener">無料デモアカウント発行</a></div>
+    <div class="cta-pair"><a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求（無料）</a><a class="btn btn-ghost" href="https://app.mieroom.cloud/apply" target="_blank" rel="noopener">無料デモアカウント発行</a><a class="cta-res" href="../reserve.html">オンライン説明を予約する</a></div>
   </div>
 </div>
 ${relatedHtml(p)}
@@ -331,7 +331,7 @@ ${relatedHtml(p)}
     <div class="foot-top">
       <div class="foot-brand">
         <div class="name">ミ<b>エ</b>ルーム</div>
-        <p>賃貸仲介店舗のためのAI業務管理ツール。売上・反響・顧客・広告を、ひとつに。現場が、現場のために。</p>
+        <p>賃貸仲介の店舗のための業務管理システム。申込・入金・売上・反響・顧客・広告を、ひとつに。</p>
       </div>
       <div class="foot-cols">
         <div><h4>機能・事例</h4>
@@ -515,7 +515,8 @@ function main() {
   posts.forEach(p => console.log(`    ・${p.date} [${p.category}] ${p.title.slice(0, 34)}`));
   const stale = fs.readdirSync(ARTICLES_DIR)
     .filter(f => f.endsWith('.html') && !wantFiles.has(f));
-  console.log(`  （手書きの既存記事 ${stale.length}本は作り直していません）`);
+  const nBand = require('./mieroom-tpl-card').applyHandmade(ARTICLES_DIR, stale.map(f => f.replace(/\.html$/, '')));
+  console.log(`  （手書きの既存記事 ${stale.length}本は作り直していません。ひな形の帯だけ ${nBand}本に入れました）`);
   // 全ページのフッターに「おすすめの記事」（手書きの記事・トップ・使い方ページも含む）
   const nPop = require('./mieroom-popular').applyAll(path.join(ROOT, 'mieroom'));
   console.log(`  フッターの「おすすめの記事」: ${nPop}ページ`);
