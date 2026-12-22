@@ -1,0 +1,131 @@
+/* 無料ひな形（template/）・開業（kaigyo.html）・会社情報（about.html）のページ。
+   site.css と guide.css の部品（post-hero・post-body・g-steps・g-check・tw）に足す分だけ。HTML は scripts/build-mieroom-pages.js が作る */
+
+/* 最初の段：左に題名とダウンロード、右に見本の画面 */
+.t-hero{padding:44px 0 30px;overflow:clip visible}   /* 縦は切らない（見本の画像の影が、横一直線に切れて見えるため） */
+.t-page .post-body > p:first-of-type{font-size:16px;line-height:2.05;color:var(--ink-2)}   /* ひな形のページは、最初の段落だけ大きくしない */
+.t-hero-in{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:56px;align-items:center}
+.t-page .post-hero h1{font-size:40px;line-height:1.35;letter-spacing:.01em;margin-top:18px}
+.t-vis{perspective:1400px}
+.t-vis img{display:block;width:100%;height:330px;object-fit:cover;object-position:left top;border-radius:12px;border:1px solid var(--line);background:#fff;
+  box-shadow:0 50px 80px -46px rgba(15,40,30,.6);transform:rotateY(-11deg) rotateX(4deg);transform-origin:0 50%;transition:transform .9s cubic-bezier(.22,1,.36,1)}
+.t-hero-in:hover .t-vis img{transform:none}
+
+/* ダウンロードのボタン（黒。資料請求の緑と役目を分ける） */
+.btn-dl{background:var(--inv);color:#fff;box-shadow:0 16px 30px -16px rgba(12,17,16,.8)}
+.btn-dl .ico{color:#3ee6a8;stroke:currentColor;fill:none}
+.btn-dl:hover{transform:translateY(-2px);background:#17211e}
+.t-dl{margin-top:26px}
+.t-dl p{margin:14px 0 0;font-size:13px;line-height:1.8;color:var(--ink-3);font-weight:600}
+.t-dl--again{margin:44px 0 12px;padding:28px;border:2px solid var(--ink);border-radius:16px;background:#fff;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.post-body .t-dl--again .btn{color:#fff;text-decoration:none}
+.t-dl--again p{margin:0;flex:1 1 220px;font-size:14px;color:var(--ink-2)}
+
+/* 見本の画像 */
+.t-shots{max-width:1080px;margin:18px auto 0;padding:0 24px}
+.t-shot{margin:0 0 30px}
+.t-shot img{display:block;width:100%;height:auto;background:#fff}
+.t-shot:not(.t-shot--wide) img{max-width:760px;margin:0 auto;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+.t-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:var(--shadow);scrollbar-width:thin}
+.t-shot figcaption{margin-top:12px;text-align:center;font-size:13px;color:var(--ink-3);font-weight:600;line-height:1.7}
+.t-hint{display:none}
+@media(max-width:900px){
+  .t-scroll img{width:1180px;max-width:none}
+  .t-hint{display:block;color:var(--blue-d)}
+}
+
+/* 列の説明の表 */
+.post-body .t-cols{min-width:0;width:100%}
+.post-body .t-cols tbody th{text-align:left;font-weight:900;color:var(--ink);background:#fff;font-size:14.5px;line-height:1.7;padding:14px 16px;border-bottom:1px solid var(--line);width:34%;vertical-align:top}
+.post-body .t-cols tbody tr:nth-child(even) th{background:var(--bg-soft)}
+.post-body .t-cols td{font-size:14.5px;line-height:1.85;white-space:normal}
+.post-body .t-cols td:nth-child(3){white-space:nowrap;font-size:13px;color:var(--ink-3);font-weight:700}
+.post-body .t-cols td.is-auto{color:#0a7d58}
+.post-body .t-cols--2 tbody th{width:32%}
+
+/* どちらを選ぶか（右だけ黒に反転） */
+.t-fork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:22px 0 26px;border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:#fff}
+.t-fork>div{padding:26px 26px 24px}
+.post-body .t-fork h3{margin:0 0 12px;font-size:18px;line-height:1.5;border:0;padding:0}
+.post-body .t-fork ul{margin:0;padding:0;gap:0}
+.post-body .t-fork li{padding:10px 0;font-size:14.5px;line-height:1.75;border-top:1px solid var(--line);list-style:none}
+.post-body .t-fork li::before,.post-body .t-fork li::after{content:none}
+.t-fork .is-inv{background:var(--inv)}
+.post-body .t-fork .is-inv h3{color:#fff}
+.post-body .t-fork .is-inv li{color:#c3d6cf;border-top-color:rgba(255,255,255,.18)}
+.post-body .t-next{margin:14px 0 30px}
+.post-body .t-next a{display:inline-flex;align-items:center;gap:12px;font-weight:900;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--blue);padding-bottom:4px}
+.post-body .t-next a::after{content:"";width:8px;height:8px;border-top:2px solid var(--blue);border-right:2px solid var(--blue);transform:rotate(45deg);transition:transform .3s}
+.post-body .t-next a:hover::after{transform:translateX(4px) rotate(45deg)}
+
+/* 行のリスト（ほかのひな形・困りごとから選ぶ） */
+.post-body .tprows{margin:18px 0 34px;border-top:2px solid var(--ink)}
+.post-body .tprow{display:grid;grid-template-columns:minmax(0,1fr) 12px;column-gap:14px;align-items:center;padding:16px 6px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;transition:padding .35s cubic-bezier(.22,1,.36,1),background .3s}
+.post-body .tprow b{font:900 17px/1.55 "Zen Kaku Gothic New",sans-serif;color:var(--ink);background:none;padding:0}
+.post-body .tprow span:not(.og){grid-column:1;font-size:13.5px;line-height:1.7;color:var(--ink-3);font-weight:600}
+.post-body .tprow::after{content:"";grid-column:2;grid-row:1/3;width:9px;height:9px;border-top:2px solid var(--blue);border-right:2px solid var(--blue);transform:rotate(45deg)}
+.post-body .tprow:hover{padding-left:16px;background:#fff}
+
+/* 一覧ページ */
+.t-free{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.t-free span{font:900 14px/1 "Zen Kaku Gothic New",sans-serif;padding:11px 16px;border:2px solid var(--ink);border-radius:8px;color:var(--ink);background:#fff}
+.t-free span:first-child{background:var(--inv);border-color:var(--inv);color:#fff}
+.t-stack{position:relative;height:380px;perspective:1500px}
+.t-stack img{position:absolute;width:78%;height:236px;object-fit:cover;object-position:left top;border-radius:12px;border:1px solid var(--line);background:#fff;box-shadow:0 40px 70px -40px rgba(15,40,30,.65);transition:transform .9s cubic-bezier(.22,1,.36,1)}
+.t-stack img:nth-child(1){right:0;top:0;transform:rotateY(-14deg) rotateX(5deg)}
+.t-stack img:nth-child(2){right:11%;top:72px;transform:rotateY(-14deg) rotateX(5deg)}
+.t-stack img:nth-child(3){right:22%;top:144px;transform:rotateY(-14deg) rotateX(5deg)}
+.t-hero-in:hover .t-stack img:nth-child(1){transform:rotateY(-6deg) rotateX(2deg) translate(8px,-10px)}
+.t-hero-in:hover .t-stack img:nth-child(2){transform:rotateY(-6deg) rotateX(2deg)}
+.t-hero-in:hover .t-stack img:nth-child(3){transform:rotateY(-6deg) rotateX(2deg) translate(-8px,10px)}
+.t-list{display:grid;gap:26px;padding-top:10px;padding-bottom:10px}
+.t-page .t-item{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);padding:0;background:#fff!important;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);transition:box-shadow .4s,transform .4s cubic-bezier(.22,1,.36,1)}
+.t-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.t-item:nth-child(even) .t-item-img{order:2;border-right:0;border-left:1px solid var(--line)}
+.t-item-img{display:block;overflow:hidden;border-right:1px solid var(--line);min-height:330px;position:relative}
+.t-item-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform 1s cubic-bezier(.22,1,.36,1);transform-origin:0 0}
+.t-item:hover .t-item-img img{transform:scale(1.04)}
+.t-item-body{padding:34px 36px 32px;align-self:center}
+.t-item-body i{font:600 15px Oswald,sans-serif;color:var(--blue);letter-spacing:.06em}
+.t-item-body h2{font-size:28px;font-weight:900;line-height:1.4;margin:4px 0 2px}
+.t-item-body h2 a{color:var(--ink)}
+.t-catch{font-size:15px;font-weight:700;color:var(--ink-2)}
+.t-item-body ul{list-style:none;margin:16px 0 0;padding:0}
+.t-item-body li{padding:9px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.7;color:var(--ink-2);font-weight:600}
+.t-item-btn{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:20px}
+.t-more{font-size:14px;font-weight:700;color:var(--blue-d);text-decoration:underline;text-underline-offset:4px}
+
+@media(max-width:920px){
+  .t-vis--dup{display:none}   /* すぐ下に同じ見本が出るので、縦に並ぶ幅では片方だけ */
+  .t-hero-in{grid-template-columns:minmax(0,1fr);gap:30px}
+  .t-page .post-hero h1{font-size:32px}
+  .t-vis img{height:230px;transform:none}
+  .t-stack{height:290px}
+  .t-stack img{height:180px;width:80%}
+  .t-stack img:nth-child(2){top:52px}
+  .t-stack img:nth-child(3){top:104px}
+  .t-page .t-item{grid-template-columns:minmax(0,1fr)}
+  .t-item:nth-child(even) .t-item-img{order:0;border-left:0}
+  .t-item-img{min-height:0;height:210px;border-right:0;border-bottom:1px solid var(--line)}
+  .t-item-body{padding:24px 22px 26px}
+}
+@media(max-width:600px){
+  .t-hero{padding:26px 0 18px}
+  .t-page .post-hero h1{font-size:28px}
+  .t-dl .btn-lg{width:100%;justify-content:center;padding:19px 16px;font-size:17px}
+  .t-dl--again{padding:22px 18px}
+  .t-dl--again .btn{width:100%;justify-content:center}
+  .t-dl--again p{flex-basis:auto}
+  .t-shots{padding:0 18px}
+  .t-fork{grid-template-columns:minmax(0,1fr)}
+  .t-fork>div{padding:22px 20px 20px}
+  .t-item-btn .btn{width:100%;justify-content:center}
+  .t-item-body h2{font-size:24px}
+  /* 3列の表は、項目の下に説明を重ねて、横に動かさずに読めるようにする */
+  .post-body .t-cols thead{display:none}
+  .post-body .t-cols tr{display:block;border-bottom:1px solid var(--line);padding:12px 14px}
+  .post-body .t-cols tr:nth-child(even){background:var(--bg-soft)}
+  .post-body .t-cols tbody th,.post-body .t-cols tbody td{display:block;width:auto!important;padding:0;border:0;background:none!important}
+  .post-body .t-cols td:nth-child(3){margin-top:4px;font-size:12.5px}
+}
+@media(prefers-reduced-motion:reduce){.t-vis img,.t-stack img,.t-item,.t-item-img img{transition:none}}

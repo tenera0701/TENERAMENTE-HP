@@ -134,7 +134,7 @@ header.site{
 .brand .name{font-family:"Zen Kaku Gothic New";font-weight:900;font-size:21px;letter-spacing:.02em}
 .brand .name b{color:var(--blue);font-weight:900}
 .brand .name i{color:var(--peach-d);font-style:normal;font-weight:900}
-.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links{display:flex;gap:22px;align-items:center;margin:0 14px 0 24px}
 .nav-links a{font-size:14px;font-weight:500;color:var(--ink-2)}
 .nav-links a:hover{color:var(--blue)}
 .nav-links a.on{color:var(--blue);font-weight:700}
@@ -502,7 +502,7 @@ footer.site{background:#0a201c;color:#eef5f2;padding:54px 0 30px;font-size:13px}
    社名とメニューが折り返して重なっていたので、すき間とロゴを詰める（2026-09-25。トップ index.html は自前の CSS で同じ対応） */
 .nav-links a,.brand .name,.nav-cta .btn{white-space:nowrap}
 @media(min-width:921px) and (max-width:1180px){
-  .nav-links{gap:18px}
+  .nav-links{gap:15px;margin:0 8px 0 14px}
   .brand img.logo{width:60px;height:60px}
   .nav-cta .btn{padding:10px 14px}
 }
@@ -690,3 +690,44 @@ article:not(.g-page)+footer{margin-top:72px}   /* 自動で作る記事: 黒い�
 .mobile-cta--late{transform:translateY(110%);transition:transform .35s cubic-bezier(.22,1,.36,1),visibility 0s linear .35s;visibility:hidden}
 .mobile-cta--late.on{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.22,1,.36,1),visibility 0s}
 @media(prefers-reduced-motion:reduce){.mobile-cta--late{transition:none}}
+
+/* フッター（2026-12-23〜 上にロゴと説明、下に5列。中身は scripts/mieroom-popular.js が全ページに入れる） */
+.foot-top{display:block}
+.foot-brand{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;margin-bottom:34px}
+.foot-brand .foot-logo{margin-bottom:0}
+.foot-brand p{margin-top:0;max-width:600px;flex:1 1 320px}
+.foot-cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 24px}
+.foot-cols a{margin-bottom:0;padding:4px 0;line-height:1.55}
+.foot-cols a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1000px){.foot-cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.foot-cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}.foot-cols a{padding:6px 0}}
+/* メニューが並びきらない幅では、右上の2本線のボタン（assets/fx.js）から開く */
+@media(max-width:1080px){.nav-links{display:none}}
+
+/* 記事・機能ページの下の案内の箱: オンライン説明の予約へのリンク（ボタンより弱く） */
+.inline-cta .cta-pair .cta-res{color:#c3d6cf;font-size:13px;font-weight:700;text-align:center;text-decoration:underline;text-underline-offset:4px;padding:4px 0}
+.inline-cta .cta-pair .cta-res:hover{color:#fff}
+
+/* 無料ひな形への案内（黒に反転した1本の帯） */
+.post-body .g-tpl{display:grid;grid-template-columns:200px minmax(0,1fr) 14px;align-items:center;gap:22px;margin:30px 0 10px;padding:16px 24px 16px 16px;border-radius:14px;background:var(--inv);color:#fff;text-decoration:none;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.post-body .g-tpl:hover{transform:translateY(-3px)}
+.post-body .g-tpl img{display:block;width:100%;height:92px;object-fit:cover;object-position:left top;border-radius:8px;background:#fff;margin:0;border:0}
+.post-body .g-tpl small{display:block;font-size:12.5px;color:#9fdcc6;font-weight:700;line-height:1.6}
+.post-body .g-tpl b{display:block;font:900 18px/1.5 "Zen Kaku Gothic New",sans-serif;color:#fff}
+.post-body .g-tpl::after{content:"";width:10px;height:10px;border-top:2px solid #3ee6a8;border-right:2px solid #3ee6a8;transform:rotate(45deg)}
+@media(max-width:600px){
+  .post-body .g-tpl{grid-template-columns:96px minmax(0,1fr) 12px;gap:14px;padding:12px 18px 12px 12px}
+  .post-body .g-tpl img{height:76px}
+  .post-body .g-tpl b{font-size:15.5px}
+}
+.post-meta a.by{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.post-meta a.by:hover{text-decoration-color:currentColor}
+
+/* 日本語の折り返し（2026-12-23）: 文節の切れ目で折り返し、最後の1文字だけが次の行に落ちるのを防ぐ。対応していないブラウザでは今までどおり */
+body{word-break:auto-phrase}
+:where(p,li,dd,td,summary){text-wrap:pretty}
+:where(h1,h2,h3){text-wrap:balance}
+.nb{white-space:nowrap}   /* 途中で折り返さない言葉（mieroom-text.js が付ける） */
+@media(max-width:340px){header.site .nav-cta .btn .ico{display:none}}
+@media(max-width:360px){header.site .brand{gap:4px}header.site .brand .name{font-size:18px}header.site .nav-cta .btn{padding-left:13px;padding-right:13px}}
+:is(.bpost,.rel-card) :is(h2,h3,b){word-break:normal}   /* 記事の題名は字ごとに折り返す（「｜」だけが行の頭に来るのを防ぐ） */

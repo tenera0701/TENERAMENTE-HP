@@ -1,22 +1,40 @@
 # ミエルーム
 
-> 賃貸仲介会社のための業務管理ツール（SaaS）。反響・接客・申込・入金（後AD・一部入金）・契約書類の自動作成・物件入力・業者間サイト連携・LINE追客・経理/勤怠/給与までを、ひとつの画面で管理できます。賃貸仲介の店舗を運営する会社（株式会社TENERAMENTE）が開発しました。
+> 賃貸仲介会社のための業務管理システム（クラウド型・SaaS）。反響・接客・申込・入金（後AD・一部入金）・売上・契約書類の自動作成・業者間サイト連携・LINE/SMS追客・経理/勤怠/給与までを、ひとつの画面で管理できます。賃貸仲介の店舗を10店舗経営する株式会社TENERAMENTEが、自社の店舗で使いながら開発しています。1店舗から使えます。
 
 ## 主なページ
-- [トップ](https://mieroom.cloud/): ミエルームでできることの全体
-- [機能・活用事例](https://mieroom.cloud/features.html): 主要機能ごとの使い方と現場での使われ方
-- [賃貸仲介の業務管理システム比較](https://mieroom.cloud/compare.html): 公式サイトの記載をもとにした比較（自社サービスを含む）
+- [トップ](https://mieroom.cloud/): ミエルームでできることの全体と、よくある質問
+- [機能一覧](https://mieroom.cloud/features.html): 主要機能を、実際の画面つきで紹介
+- [賃貸仲介の業務管理システム比較8選](https://mieroom.cloud/compare.html): 各社の公式サイトで2026年12月に確かめた内容の比較（自社サービスを含む）
+- [会社情報と記事の作り方](https://mieroom.cloud/about.html): 開発・提供している会社と、記事を書くときの決まり
 - [ブログ](https://mieroom.cloud/blog.html): 賃貸仲介の業務・売上管理・集客・組織づくりの記事
-- [資料請求](https://mieroom.cloud/request.html): 概要資料（PDF）をメールでお届け
+- [資料請求・お問い合わせ](https://mieroom.cloud/request.html): 概要資料（PDF）をメールでお届け
+- [オンライン説明の予約](https://mieroom.cloud/reserve.html): 画面を見ながらの説明
 
-## 機能の使い方
-- [申込・入金管理](https://mieroom.cloud/guide/moushikomi-nyukin.html)
-- [売上管理](https://mieroom.cloud/guide/uriage-kanri.html)
-- [反響分析](https://mieroom.cloud/guide/hankyo-bunseki.html)
-- [接客管理](https://mieroom.cloud/guide/sekkyaku-kanri.html)
+## 無料のExcelひな形（登録なしでダウンロード）
+- [ひな形の一覧](https://mieroom.cloud/template/)
+- [申込管理表](https://mieroom.cloud/template/moushikomi-kanrihyo.html): 仲介手数料・AD・付帯から、売上の合計と残りを自動で計算
+- [後AD（広告料）の入金表](https://mieroom.cloud/template/ato-ad-nyukinhyo.html): 入金予定日を過ぎた案件が赤くなる
+- [売上管理表](https://mieroom.cloud/template/uriage-kanrihyo.html): 確定と見込みを分けて、月別・担当者別・店舗別に集計
+- [反響管理表](https://mieroom.cloud/template/hankyo-kanrihyo.html): 媒体別の来店率・契約率と、1件あたりの広告費
+- [来店アンケート](https://mieroom.cloud/template/raiten-enquete.html): A4で1枚。スタッフ用のメモつき
+
+## 開業する方へ
+- [賃貸仲介の開業ガイド](https://mieroom.cloud/kaigyo.html): 宅建業免許の流れ・費用・日数（公的な手引きをもとに整理）と、最初にそろえる仕組み
+
+## 機能のくわしいページ
+- [申込管理システム（申込・入金・後AD）](https://mieroom.cloud/guide/moushikomi-nyukin.html)
+- [売上管理システム](https://mieroom.cloud/guide/uriage-kanri.html)
+- [反響分析システム](https://mieroom.cloud/guide/hankyo-bunseki.html)
+- [反響メールの自動取込](https://mieroom.cloud/guide/mail-torikomi.html)
+- [接客管理システム](https://mieroom.cloud/guide/sekkyaku-kanri.html)
+- [追客システム（メール・SMS・AI）](https://mieroom.cloud/guide/sms-tsuikyaku.html)
+- [LINE自動配信](https://mieroom.cloud/guide/line-haishin.html)
 - [契約書類の自動作成](https://mieroom.cloud/guide/keiyaku-shorui.html)
-- [物確（空室確認）](https://mieroom.cloud/guide/bukkaku.html)
+- [物確（空室確認）の自動化](https://mieroom.cloud/guide/bukkaku.html)
+- [勤怠・給与・経理](https://mieroom.cloud/guide/keiri-kintai-kyuyo.html)
 
 ## 補足
-- 無料のお試し期間はありません（デモアカウントの発行と、オンラインでの画面のご説明があります）
+- 費用は、使う機能によって変わるため、お見積りで案内しています
+- 無料のお試し期間はありません（無料のデモアカウントの発行と、オンラインでの画面のご説明があります）
 - 運営会社: 株式会社TENERAMENTE（https://teneramente.jp/company.html）

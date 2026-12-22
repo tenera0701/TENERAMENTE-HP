@@ -23,7 +23,7 @@
 <link rel="stylesheet" href="../assets/site.css">
 <script src="../assets/bp-bg.js" defer></script>
 <script src="../assets/fx.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"後ADの未入金を防ぐ管理表の作り方｜案件ごとの記録と月次チェック","description":"後ADの取りこぼしは、担当者の記憶に頼るほど増えます。案件ごとに請求先・金額・入金予定日を記録する管理表の項目設計、月次で未入金を洗い出す手順、Excelで作るときの注意点、督促の進め方まで整理しました。","datePublished":"2026-09-07","dateModified":"2026-09-07","inLanguage":"ja","mainEntityOfPage":"https://mieroom.cloud/articles/go-ad-nyukin-kanrihyo.html","image":"https://mieroom.cloud/assets/covers/go-ad-nyukin-kanrihyo.png","articleSection":"売上管理","author":{"@type":"Organization","name":"ミエルーム編集部"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"後AD, 入金管理, 売上管理, 賃貸仲介, 未入金"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ミエルーム","item":"https://mieroom.cloud/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://mieroom.cloud/blog.html"},{"@type":"ListItem","position":3,"name":"後ADの未入金を防ぐ管理表の作り方｜案件ごとの記録と月次チェック","item":"https://mieroom.cloud/articles/go-ad-nyukin-kanrihyo.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"後ADは契約時点で売上に計上してよいですか？","acceptedAnswer":{"@type":"Answer","text":"計上の考え方は顧問税理士の方針に従ってください。管理上は、契約が決まった段階の見込みと、入金が確認できた確定分を分けて見ると、実態に近い数字になります。混ぜて集計すると、入っていないお金を売上として見てしまいます。"}},{"@type":"Question","name":"一部入金や分割での入金はどう記録しますか？","acceptedAnswer":{"@type":"Answer","text":"1回の入金ごとに、入金日と入金額を追記できる形にします。行を上書きすると経緯が消えるため、残額と次回の入金予定日を必ず書き足してください。残額が0になった時点で入金済にします。"}},{"@type":"Question","name":"管理表は誰が更新するのが適切ですか？","acceptedAnswer":{"@type":"Answer","text":"請求書の発行と入金確認をする人が更新するのがいちばん漏れません。担当営業が入力する運用にすると、契約後の関心が薄れる分だけ更新が止まります。入力する人を1人決め、月次のチェックだけ店長が見る形が続きやすい形です。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"後ADの未入金を防ぐ管理表の作り方｜案件ごとの記録と月次チェック","description":"後ADの取りこぼしは、担当者の記憶に頼るほど増えます。案件ごとに請求先・金額・入金予定日を記録する管理表の項目設計、月次で未入金を洗い出す手順、Excelで作るときの注意点、督促の進め方まで整理しました。","datePublished":"2026-09-07","dateModified":"2026-09-07","inLanguage":"ja","mainEntityOfPage":"https://mieroom.cloud/articles/go-ad-nyukin-kanrihyo.html","image":"https://mieroom.cloud/assets/covers/go-ad-nyukin-kanrihyo.png","articleSection":"売上管理","author":{"@type":"Organization","name":"株式会社TENERAMENTE ミエルーム編集部","url":"https://mieroom.cloud/about.html"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"後AD, 入金管理, 売上管理, 賃貸仲介, 未入金"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ミエルーム","item":"https://mieroom.cloud/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://mieroom.cloud/blog.html"},{"@type":"ListItem","position":3,"name":"後ADの未入金を防ぐ管理表の作り方｜案件ごとの記録と月次チェック","item":"https://mieroom.cloud/articles/go-ad-nyukin-kanrihyo.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"後ADは契約時点で売上に計上してよいですか？","acceptedAnswer":{"@type":"Answer","text":"計上の考え方は顧問税理士の方針に従ってください。管理上は、契約が決まった段階の見込みと、入金が確認できた確定分を分けて見ると、実態に近い数字になります。混ぜて集計すると、入っていないお金を売上として見てしまいます。"}},{"@type":"Question","name":"一部入金や分割での入金はどう記録しますか？","acceptedAnswer":{"@type":"Answer","text":"1回の入金ごとに、入金日と入金額を追記できる形にします。行を上書きすると経緯が消えるため、残額と次回の入金予定日を必ず書き足してください。残額が0になった時点で入金済にします。"}},{"@type":"Question","name":"管理表は誰が更新するのが適切ですか？","acceptedAnswer":{"@type":"Answer","text":"請求書の発行と入金確認をする人が更新するのがいちばん漏れません。担当営業が入力する運用にすると、契約後の関心が薄れる分だけ更新が止まります。入力する人を1人決め、月次のチェックだけ店長が見る形が続きやすい形です。"}}]}]}</script>
 <style id="mp-nav-fit">
 /* 狭い画面ではヘッダーのボタンを小さくして、右にはみ出さないようにする */
 @media (max-width: 640px) {
@@ -40,12 +40,13 @@
       <img class="logo" src="../assets/logo-mark-sm.webp" alt="ミエルーム">
       <span class="name"><b>ミエ</b><i>ルーム</i></span>
     </a>
-    <nav class="nav-links">
-      <a href="../index.html">ホーム</a>
-      <a href="../features.html">機能・事例</a>
+    <nav class="nav-links" aria-label="メニュー">
+      <a href="../features.html">機能一覧</a>
       <a href="../compare.html">比較</a>
-      <a href="../blog.html" class="on">ブログ</a>
-      <a href="../index.html#faq">料金</a>
+      <a href="../template/">無料ひな形</a>
+      <a href="../kaigyo.html">開業する方へ</a>
+      <a href="../blog.html" class="on" aria-current="page">ブログ</a>
+      <a href="../index.html#faq">よくある質問</a>
     </nav>
     <div class="nav-cta">
       <a class="btn btn-ghost" href="https://app.mieroom.cloud/app-login" style="border-color:transparent;opacity:.8">ログイン</a>
@@ -68,7 +69,7 @@
       <h1>後ADの未入金を防ぐ管理表の作り方｜案件ごとの記録と月次チェック</h1>
       <div class="post-meta">
         <span class="av">ミ</span>
-        <span>ミエルーム編集部</span>
+        <a class="by" href="../about.html">ミエルーム編集部</a>
         <span class="sep"></span>
         <span>2026.09.07</span>
         <span class="sep"></span>
@@ -163,6 +164,7 @@
 <p>後ADの取りこぼしは、督促の強さではなく記録の型で決まります。<strong>案件ごとに入金予定日を持たせ、月に一度その日付で並べ替える</strong>。この2つだけで、未入金は探さなくても目に入るようになります。</p>
 <p>Excelで始めても構いません。年度で分けない、行を消さない、状態を文字の列で持つ。この3つを守れば、しばらくは十分に回ります。ファイルの最新版を探すようになったら、そのときが仕組みに移す時期です。</p>
 <p><a href="../index.html">ミエルーム</a>は、申込から契約・入金・後ADまでを案件ごとに1行で追えるようにしています。一部入金や分割入金の記録、確定した売上と見込みの分離にも対応しており、Excelデータの取り込みと初期設定の代行、デモアカウントの発行、最短即日でのスタートが可能です。後ADの管理表づくりからご相談ください。</p>
+  <a class="g-tpl" href="../template/ato-ad-nyukinhyo.html"><img src="../assets/templates/ato-ad-nyukinhyo-card.webp" alt="" width="880" height="332" loading="lazy" decoding="async"><span><small>この記事とあわせて使える</small><b>後ADの入金表のひな形（無料）</b></span></a>
 
   <div class="post-tags"><span class="pt">#後AD</span><span class="pt">#入金管理</span><span class="pt">#売上管理</span><span class="pt">#賃貸仲介</span><span class="pt">#未入金</span></div>
 </div>
@@ -172,7 +174,7 @@
       <h3>記事のノウハウ、ミエルームで実践できます。</h3>
       <p>後AD・申込管理から媒体別ROIまで。賃貸仲介の数字を、ひとつの画面に。お申し込みから最短即日でスタートできます。</p>
     </div>
-    <div class="cta-pair"><a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求（無料）</a><a class="btn btn-ghost" href="https://app.mieroom.cloud/apply" target="_blank" rel="noopener">無料デモアカウント発行</a></div>
+    <div class="cta-pair"><a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求（無料）</a><a class="btn btn-ghost" href="https://app.mieroom.cloud/apply" target="_blank" rel="noopener">無料デモアカウント発行</a><a class="cta-res" href="../reserve.html">オンライン説明を予約する</a></div>
   </div>
 </div>
 <section class="post-related" aria-labelledby="rel-h">
@@ -195,25 +197,31 @@
     <div class="foot-top">
       <div class="foot-brand">
         <div class="name">ミ<b>エ</b>ルーム</div>
-        <p>賃貸仲介店舗のためのAI業務管理ツール。売上・反響・顧客・広告を、ひとつに。現場が、現場のために。</p>
+        <p>賃貸仲介の店舗のための業務管理システム。申込・入金・売上・反響・顧客・広告を、ひとつに。</p>
       </div>
       <div class="foot-cols">
-        <div><h4>機能・事例</h4>
+        <div>
+          <h4>機能</h4>
           <a href="../features.html">機能一覧</a>
           <a href="../guide/moushikomi-nyukin.html">申込・入金管理</a>
+          <a href="../guide/uriage-kanri.html">売上管理</a>
           <a href="../guide/hankyo-bunseki.html">反響分析</a>
-          <a href="../guide/seiseki-kashika.html">成績可視化</a></div>
-        <div><h4>サービス</h4>
-          <a href="../index.html">ホーム</a>
-          <a href="../blog.html">ブログ</a>
-          <a href="../index.html#faq">よくある質問</a>
-          <a href="../request.html">資料請求</a>
-          <a href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">お問い合わせ</a></div>
-        <div><h4>会社情報</h4>
-          <a href="../../company.html">運営会社</a>
-          <a href="../../privacy.html">プライバシーポリシー</a>
-          <a href="https://app.mieroom.cloud/terms" target="_blank" rel="noopener">利用規約</a></div>
-        <!--popular-->
+          <a href="../guide/sekkyaku-kanri.html">接客管理</a>
+          <a href="../guide/seiseki-kashika.html">成績の可視化</a>
+          <a href="../guide/sms-tsuikyaku.html">SMS・AI追客</a>
+          <a href="../guide/bukkaku.html">物確・掲載ウォッチ</a>
+          <a href="../guide/keiyaku-shorui.html">契約書類の自動作成</a>
+        </div>
+        <div>
+          <h4>無料ひな形・開業</h4>
+          <a href="../template/">ひな形の一覧</a>
+          <a href="../template/moushikomi-kanrihyo.html">申込管理表</a>
+          <a href="../template/ato-ad-nyukinhyo.html">後ADの入金表</a>
+          <a href="../template/uriage-kanrihyo.html">売上管理表</a>
+          <a href="../template/hankyo-kanrihyo.html">反響管理表</a>
+          <a href="../template/raiten-enquete.html">来店アンケート</a>
+          <a href="../kaigyo.html">開業する方へ</a>
+        </div>
         <div class="foot-pop">
           <h4>おすすめの記事</h4>
           <a href="../compare.html">業務管理システム比較8選</a>
@@ -225,7 +233,22 @@
           <a href="../articles/tsuikyaku-system-erabikata.html">追客システムの選び方</a>
           <a href="../articles/go-ad-nyukin-kanrihyo.html">後ADの未入金を防ぐ管理表</a>
         </div>
-        <!--/popular-->
+        <div>
+          <h4>ご検討中の方</h4>
+          <a href="../request.html">資料請求・お問い合わせ</a>
+          <a href="../reserve.html">オンライン説明の予約</a>
+          <a href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">LINEで相談</a>
+          <a href="../compare.html">システムの比較</a>
+          <a href="../index.html#faq">よくある質問</a>
+          <a href="../blog.html">ブログ</a>
+        </div>
+        <div>
+          <h4>会社</h4>
+          <a href="../about.html">会社情報と記事の作り方</a>
+          <a href="../../index.html">運営会社 TENERAMENTE</a>
+          <a href="../../privacy.html">プライバシーポリシー</a>
+          <a href="https://app.mieroom.cloud/terms" target="_blank" rel="noopener">利用規約</a>
+        </div>
       </div>
     </div>
     <div class="foot-bottom">© 2026 ミエルーム. All rights reserved.</div>

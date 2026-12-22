@@ -138,12 +138,13 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
       <img class="logo" src="assets/logo-mark-sm.webp" alt="ミエルーム">
       <span class="name"><b>ミエ</b><i>ルーム</i></span>
     </a>
-    <nav class="nav-links">
-      <a href="index.html">ホーム</a>
-      <a href="features.html">機能・事例</a>
+    <nav class="nav-links" aria-label="メニュー">
+      <a href="features.html">機能一覧</a>
       <a href="compare.html">比較</a>
-      <a href="blog.html" class="on">ブログ</a>
-      <a href="index.html#faq">料金</a>
+      <a href="template/">無料ひな形</a>
+      <a href="kaigyo.html">開業する方へ</a>
+      <a href="blog.html" class="on" aria-current="page">ブログ</a>
+      <a href="index.html#faq">よくある質問</a>
     </nav>
     <div class="nav-cta">
       <a class="btn btn-ghost" href="https://app.mieroom.cloud/app-login" style="border-color:transparent;opacity:.8">ログイン</a>
@@ -1432,10 +1433,10 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
       <img class="xmascot" src="assets/logo-mark-cut.webp" alt="ミエルーム キャラクター">
       <div class="xtext">
         <h2>記事だけじゃない。<br>実際の<span class="u-blue">使い方</span>も見てみる。</h2>
-        <p>ミエルームが現場でどう使われているか、機能別の活用事例でご紹介しています。気になる業務から、ぜひのぞいてみてください。</p>
+        <p>機能ごとに、実際の画面でご紹介しています。気になる業務から、のぞいてみてください。</p>
       </div>
       <div class="xacts">
-        <a class="btn btn-primary" href="features.html">活用事例をすべて見る →</a>
+        <a class="btn btn-primary" href="features.html">機能一覧を見る →</a>
         <a class="btn btn-ghost" href="index.html">サービストップへ</a>
       </div>
     </div>
@@ -1467,32 +1468,31 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
           <img src="assets/logo-mark-cut.webp" alt="ミエルーム">
           <span class="name">ミ<b>エ</b>ルーム</span>
         </div>
-        <p>反響・接客・売上・申込・契約書類・反響分析をひとつに。1〜∞店舗の賃貸仲介会社に特化した業務管理ツールです。</p>
+        <p>反響・接客・売上・申込・契約書類・反響分析をひとつに。1〜∞店舗の賃貸仲介会社に特化した業務管理システムです。</p>
       </div>
       <div class="foot-cols">
         <div>
-          <h4>サービス</h4>
-          <a href="index.html#features">主要機能</a>
-          <a href="features.html">活用事例</a>
-          <a href="blog.html">ブログ</a>
-          <a href="index.html#faq">よくある質問</a>
-          <a href="request.html">資料請求</a>
-        </div>
-        <div>
-          <h4>機能・事例</h4>
+          <h4>機能</h4>
+          <a href="features.html">機能一覧</a>
           <a href="guide/moushikomi-nyukin.html">申込・入金管理</a>
+          <a href="guide/uriage-kanri.html">売上管理</a>
           <a href="guide/hankyo-bunseki.html">反響分析</a>
-          <a href="guide/seiseki-kashika.html">成績可視化</a>
-          <a href="guide/keiyaku-shorui.html">契約書類</a>
+          <a href="guide/sekkyaku-kanri.html">接客管理</a>
+          <a href="guide/seiseki-kashika.html">成績の可視化</a>
+          <a href="guide/sms-tsuikyaku.html">SMS・AI追客</a>
+          <a href="guide/bukkaku.html">物確・掲載ウォッチ</a>
+          <a href="guide/keiyaku-shorui.html">契約書類の自動作成</a>
         </div>
         <div>
-          <h4>会社・規約</h4>
-          <a href="../company.html">運営会社</a>
-          <a href="../privacy.html">プライバシーポリシー</a>
-          <a href="https://app.mieroom.cloud/terms" target="_blank" rel="noopener">利用規約</a>
-          <a href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">お問い合わせ</a>
+          <h4>無料ひな形・開業</h4>
+          <a href="template/">ひな形の一覧</a>
+          <a href="template/moushikomi-kanrihyo.html">申込管理表</a>
+          <a href="template/ato-ad-nyukinhyo.html">後ADの入金表</a>
+          <a href="template/uriage-kanrihyo.html">売上管理表</a>
+          <a href="template/hankyo-kanrihyo.html">反響管理表</a>
+          <a href="template/raiten-enquete.html">来店アンケート</a>
+          <a href="kaigyo.html">開業する方へ</a>
         </div>
-        <!--popular-->
         <div class="foot-pop">
           <h4>おすすめの記事</h4>
           <a href="compare.html">業務管理システム比較8選</a>
@@ -1504,7 +1504,22 @@ src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
           <a href="articles/tsuikyaku-system-erabikata.html">追客システムの選び方</a>
           <a href="articles/go-ad-nyukin-kanrihyo.html">後ADの未入金を防ぐ管理表</a>
         </div>
-        <!--/popular-->
+        <div>
+          <h4>ご検討中の方</h4>
+          <a href="request.html">資料請求・お問い合わせ</a>
+          <a href="reserve.html">オンライン説明の予約</a>
+          <a href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">LINEで相談</a>
+          <a href="compare.html">システムの比較</a>
+          <a href="index.html#faq">よくある質問</a>
+          <a href="blog.html">ブログ</a>
+        </div>
+        <div>
+          <h4>会社</h4>
+          <a href="about.html">会社情報と記事の作り方</a>
+          <a href="../index.html">運営会社 TENERAMENTE</a>
+          <a href="../privacy.html">プライバシーポリシー</a>
+          <a href="https://app.mieroom.cloud/terms" target="_blank" rel="noopener">利用規約</a>
+        </div>
       </div>
     </div>
     <div class="foot-bottom">© 2026 ミエルーム. All rights reserved.</div>

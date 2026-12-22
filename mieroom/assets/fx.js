@@ -7,6 +7,7 @@
  *   5. 大きな英字の見出し [data-fx-drift] がスクロールで横に流れる
  *   6. カバーフロー [data-fx-cover]（実画面が奥行きつきで切り替わる。ルームピックの型）
  *   7. カルーセル [data-fx-carousel]（つかんで動かせる・前後のボタン・自動で送る）
+ *   8. 狭い画面のメニュー（ヘッダー右上の2本線。中身は <nav class="nav-links"> から作る。2026-12-23）
  * 動かすのは transform と opacity だけ（ヘッダーも高さは変えず、帯の見た目だけ縮める＝下の内容がずれない）。
  * 動きを減らす設定の人には、幕・自動送り・横流れ・数え上げを止める。
  * JS が動かないときは、どの部品も今までの並び（グリッドや横スクロール）のまま見える。
@@ -68,6 +69,25 @@
     '.cf-on:focus-visible,.cf-btn:focus-visible,.cf-dots button:focus-visible{outline:2px solid var(--bp-ac,#0a9a6c);outline-offset:4px;border-radius:12px}',
     /* 狭い画面では点の間を詰める（点の定義より後ろに書く。前に書くと上書きされて効かない） */
     '@media(max-width:360px){.cf-nav{gap:8px}.cf-dots button{width:16px}.cf-dots button::after{left:4px;right:4px}.cf-dots button.on{width:32px}}',
+    /* 狭い画面のメニュー */
+    '.fxm-btn{display:none;flex:none;width:44px;height:44px;border:0;padding:0;background:none;cursor:pointer;position:relative;border-radius:10px}',
+    '.fxm-btn i{position:absolute;left:11px;right:11px;height:2px;border-radius:2px;background:#0f1f1a}.fxm-btn i:first-child{top:17px}.fxm-btn i:last-child{top:25px;right:17px}',
+    '@media(max-width:1080px){.fxm-btn{display:block;margin-right:-10px}}',
+    '@media(max-width:560px){.nav-cta a[href*="app-login"]{display:none!important}}',
+    '.fxm{position:fixed;inset:0;z-index:80;background:#fff;color:#0f1f1a;overflow-y:auto;overscroll-behavior:contain;visibility:hidden;clip-path:inset(0 0 100% 0);',
+    'transition:clip-path .5s ' + E + ',visibility 0s .5s;padding:14px 22px 34px}',
+    '.fxm.on{visibility:visible;clip-path:inset(0);transition:clip-path .5s ' + E + ',visibility 0s}',
+    '.fx-still .fxm,.fx-still .fxm.on{transition:none}',
+    '.fxm-in{max-width:560px;margin:0 auto}',
+    '.fxm-top{display:flex;align-items:center;justify-content:space-between;height:52px;font:900 18px "Zen Kaku Gothic New",sans-serif}',
+    '.fxm-x{width:44px;height:44px;margin-right:-8px;border:0;background:none;cursor:pointer;position:relative}',
+    '.fxm-x::before,.fxm-x::after{content:"";position:absolute;left:11px;right:11px;top:21px;height:2px;background:#0f1f1a;transform:rotate(45deg)}.fxm-x::after{transform:rotate(-45deg)}',
+    '.fxm-list{border-top:1px solid rgba(15,40,30,.14);margin:8px 0 24px}',
+    '.fxm-list a{display:flex;align-items:center;gap:16px;padding:15px 2px;border-bottom:1px solid rgba(15,40,30,.14);font:900 20px/1.4 "Zen Kaku Gothic New",sans-serif;color:#0f1f1a;text-decoration:none}',
+    '.fxm-list a span{font:600 12px Oswald,sans-serif;letter-spacing:.08em;color:#0a7f5a;width:20px}.fxm-list a::after{content:"";margin-left:auto;width:8px;height:8px;border-top:2px solid #0a9a6c;border-right:2px solid #0a9a6c;transform:rotate(45deg)}',
+    '.fxm-act{display:grid;gap:10px}.fxm-act a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;font:700 15.5px "Zen Kaku Gothic New",sans-serif;text-decoration:none;border:1.5px solid rgba(15,40,30,.2);color:#0f1f1a}',
+    '.fxm-act a.main{background:#06C755;border-color:#06C755;color:#fff}',
+    '.fxm a:focus-visible,.fxm-x:focus-visible,.fxm-btn:focus-visible{outline:2px solid #0a9a6c;outline-offset:2px}',
     /* カルーセル（横に流れる並び） */
     '.fxc{scrollbar-width:none}.fxc::-webkit-scrollbar{display:none}',
     '@media(hover:hover) and (pointer:fine){.fxc{cursor:grab}}',
@@ -337,7 +357,7 @@
 
     /* ---------- 3. カードの縁が、カーソルを追って光る（カバーフローがカードの位置を決めたあとに足す） ---------- */
     if (fine) {
-      arr('.fcard,.ncard,.p4card,.feat-card,.btcard,.cpoint,.case-card,.bpost,.rcard,.svc,.pick-card,.axis,.g-rel,.ccard,.xcard').forEach(function (el) {
+      arr('.fcard,.ncard,.p4card,.feat-card,.btcard,.cpoint,.case-card,.bpost,.rcard,.svc,.pick-card,.axis,.g-rel,.ccard,.xcard,.tpl-card').forEach(function (el) {
         if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
         var r = d.createElement('i');
         r.className = 'fx-ring';
@@ -354,5 +374,71 @@
       }, { passive: true });
     }
   }
+
+  /* ---------- 8. 狭い画面のメニュー ---------- */
+  function menu() {
+    var links = d.querySelector('header .nav-links'), cta = d.querySelector('header .nav-cta');
+    if (!links || !cta) return;
+    var href = function (q) { var a = cta.querySelector('a[href*="' + q + '"]'); return a ? a.getAttribute('href') : ''; };
+    var doc = href('request.html'), line = href('line-harness'), login = href('app-login');
+    var open = d.createElement('button');
+    open.type = 'button';
+    open.className = 'fxm-btn';
+    open.setAttribute('aria-label', 'メニューを開く');
+    open.setAttribute('aria-expanded', 'false');
+    open.setAttribute('aria-controls', 'fxm');
+    open.innerHTML = '<i></i><i></i>';
+    cta.appendChild(open);
+    var p = d.createElement('div');
+    p.id = 'fxm';
+    p.className = 'fxm';
+    p.setAttribute('role', 'dialog');
+    p.setAttribute('aria-modal', 'true');
+    p.setAttribute('aria-label', 'メニュー');
+    p.innerHTML = '<div class="fxm-in"><div class="fxm-top"><span>メニュー</span><button type="button" class="fxm-x" aria-label="メニューを閉じる"></button></div>'
+      + '<nav class="fxm-list" aria-label="メニュー"></nav><div class="fxm-act"></div></div>';
+    var list = p.querySelector('.fxm-list'), act = p.querySelector('.fxm-act');
+    arr('a', links).forEach(function (a, i) {
+      var c = d.createElement('a');
+      c.href = a.getAttribute('href');
+      c.innerHTML = '<span>0' + (i + 1) + '</span>';
+      c.appendChild(d.createTextNode(a.textContent));
+      if (a.getAttribute('aria-current')) c.setAttribute('aria-current', 'page');
+      list.appendChild(c);
+    });
+    var add = function (url, text, cls, out) {
+      if (!url) return;
+      var c = d.createElement('a');
+      c.href = url;
+      c.textContent = text;
+      if (cls) c.className = cls;
+      if (out) { c.target = '_blank'; c.rel = 'noopener'; }
+      act.appendChild(c);
+    };
+    add(doc, '資料請求（無料）', 'main');
+    add(doc && doc.replace('request.html', 'reserve.html'), 'オンライン説明を予約する');
+    add(line, 'LINEで相談する', '', true);
+    add(login, 'ログイン');
+    d.body.appendChild(p);
+    var on = false;
+    function set(v, focus) {
+      if (on === v) return;
+      on = v;
+      p.classList.toggle('on', v);
+      open.setAttribute('aria-expanded', v ? 'true' : 'false');
+      root.style.overflow = v ? 'hidden' : '';
+      // 開いているあいだは、うしろの画面に Tab で入らないようにする
+      Array.prototype.forEach.call(d.body.children, function (el) { if (el !== p) { if (v) el.setAttribute('inert', ''); else el.removeAttribute('inert'); } });
+      if (v) p.querySelector('.fxm-x').focus({ preventScroll: true });
+      else if (focus) open.focus({ preventScroll: true });
+    }
+    open.addEventListener('click', function () { set(true); });
+    p.querySelector('.fxm-x').addEventListener('click', function () { set(false, true); });
+    p.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    d.addEventListener('keydown', function (e) { if (on && e.key === 'Escape') set(false, true); });
+    window.addEventListener('resize', function () { if (on && window.innerWidth > 1080) set(false); }, { passive: true });
+    window.addEventListener('pageshow', function () { set(false); });
+  }
+  if (d.body) menu(); else d.addEventListener('DOMContentLoaded', menu);
   if (d.body) ready(); else d.addEventListener('DOMContentLoaded', ready);
 })();

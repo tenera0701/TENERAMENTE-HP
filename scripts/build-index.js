@@ -446,7 +446,7 @@ function main() {
     'excel-system-nagoya.html', 'ai-app-shiage.html',
     'lp-milpage.html', 'lp-ldash.html', 'lp-igdash.html', 'mieroom/',
     'mieroom/features.html', 'mieroom/compare.html', 'mieroom/blog.html',
-    'mieroom/request.html', 'privacy.html',
+    'mieroom/request.html', 'mieroom/kaigyo.html', 'mieroom/about.html', 'mieroom/template/', 'privacy.html',
   ];
   // ミエルームのブログ記事（mieroom/articles/*.html）も列挙する
   const mieroomArticles = fs.readdirSync(path.join(ROOT, 'mieroom', 'articles'))
@@ -458,18 +458,27 @@ function main() {
   const mieroomGuides = fs.existsSync(GUIDE_DIR)
     ? fs.readdirSync(GUIDE_DIR).filter(f => f.endsWith('.html')).sort().map(f => `mieroom/guide/${f}`)
     : [];
+  // ミエルームの無料ひな形（mieroom/template/*.html。scripts/build-mieroom-pages.js が作る。一覧は staticUrls の 'mieroom/template/'）
+  const TPL_DIR = path.join(ROOT, 'mieroom', 'template');
+  const mieroomTemplates = fs.existsSync(TPL_DIR)
+    ? fs.readdirSync(TPL_DIR).filter(f => f.endsWith('.html') && f !== 'index.html').sort().map(f => `mieroom/template/${f}`)
+    : [];
   const postUrls = posts.map(p => `${p.slug}.html`);
-  const all = [...staticUrls, ...mieroomGuides, ...mieroomArticles, ...postUrls];
+  const all = [...staticUrls, ...mieroomTemplates, ...mieroomGuides, ...mieroomArticles, ...postUrls];
 
   // URL → 更新日。記事は直した日（無ければ公開日）を使う（ミエルームは元の .md から拾う）
   const lastmod = {};
+  // ミエルームの記事以外のページは、中身を直した日をここに書く（直したら日付を変える。変えていない日に動かさない）
+  const MIEROOM_REVISED = '2026-12-23';
+  [...staticUrls, ...mieroomTemplates, ...mieroomGuides].filter(u => u.startsWith('mieroom/') && u !== 'mieroom/blog.html').forEach(u => { lastmod[u] = MIEROOM_REVISED; });
   posts.forEach(p => { lastmod[`${p.slug}.html`] = p.updated || p.date; });
   const MR_POSTS = path.join(ROOT, 'mieroom', 'posts');
   if (fs.existsSync(MR_POSTS)) {
     mieroomArticles.forEach(u => {
       const md = path.join(MR_POSTS, path.basename(u).replace(/\.html$/, '.md'));
       if (!fs.existsSync(md)) return;   // 手書きの既存記事は日付が分からないので付けない
-      const m = fs.readFileSync(md, 'utf8').match(/"date"\s*:\s*"(\d{4}-\d{2}-\d{2})"/);
+      const src = fs.readFileSync(md, 'utf8');
+      const m = src.match(/"updated"\s*:\s*"(\d{4}-\d{2}-\d{2})"/) || src.match(/"date"\s*:\s*"(\d{4}-\d{2}-\d{2})"/);
       if (m) lastmod[u] = m[1];
     });
   }

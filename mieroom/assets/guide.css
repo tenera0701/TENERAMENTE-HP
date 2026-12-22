@@ -80,3 +80,21 @@ body{word-break:auto-phrase}   /* 対応ブラウザ（Chrome・Edge など）�
   .inline-cta .box{padding:26px 20px}
   .inline-cta .box .btn{width:100%;justify-content:center}
 }
+
+/* 選ぶときに確かめること・できること・よくある失敗（見出しと説明の組。2026-12-23） */
+.post-body .g-check{margin:18px 0 30px;border-top:2px solid var(--ink)}
+.post-body .g-check>div{padding:18px 0 18px;border-bottom:1px solid var(--line)}
+.post-body .g-check dt{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:17.5px;line-height:1.6;color:var(--ink);text-wrap:balance}
+.post-body .g-check dd{margin:6px 0 0;font-size:15px;line-height:1.95}
+.post-body .g-check dd a{color:var(--blue-d);font-weight:700}
+.post-body .g-check--warn dt{padding-left:16px;border-left:4px solid #e0694c}
+
+/* あわせて読みたい記事（題名だけの行） */
+.post-body ul.g-arts{margin:14px 0 26px;padding:0;gap:0;border-top:1px solid var(--line)}
+.post-body ul.g-arts li{padding:0;border-bottom:1px solid var(--line);list-style:none}
+.post-body ul.g-arts li::before,.post-body ul.g-arts li::after{content:none}
+.post-body ul.g-arts a{display:block;padding:14px 4px;color:var(--ink);font-weight:700;font-size:15px;line-height:1.7;text-decoration:none;transition:padding .3s cubic-bezier(.22,1,.36,1),color .2s}
+.post-body ul.g-arts a:hover{padding-left:12px;color:var(--blue-d)}
+@media(max-width:600px){
+  .post-body .g-check dt{font-size:16.5px}
+}

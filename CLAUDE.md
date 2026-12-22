@@ -232,4 +232,4 @@ python3 -m http.server 8000
 
 - 公開先は https://mieroom.cloud/ 。直す場所はこのリポジトリの `mieroom/`（`mieroom-site` は自動で上書きされるので直さない）
 - 記事は `mieroom/posts/<slug>.md`（日付なしの slug）。`node scripts/build-mieroom.js` → `node scripts/build-index.js` の順に実行
-- 書いてよい製品の事実は `docs/mieroom-blog.md` の一覧だけ。**無料お試し期間は無い。毎朝の自動投稿では料金を書かない・`pinned` を付けない／外さない・`mieroom/drafts/` と `mieroom/guide/` を触らない**
+- 書いてよい製品の事実は `docs/mieroom-blog.md` の一覧だけ。**無料お試し期間は無い。料金の金額はどのページにも書かない（2026-12-23 社長）。毎朝の自動投稿では、`pinned` を付けない／外さない・`mieroom/drafts/` と `mieroom/guide/` を触らない**
