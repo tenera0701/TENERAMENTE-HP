@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AIで作りかけたアプリの仕上げ・引き継ぎ｜仕事で使える形にする開発支援</title>
+<meta name="description" content="AIで作ったアプリが、ログイン・データの置き場所・公開のしかたで止まっている方へ。仕事で使う前に確かめる所と、続きから作るか作り直すかの見分け方をまとめました。名古屋のTENERAMENTEが、仕上げから公開後の保守まで引き受けます。" />
+<link rel="canonical" href="https://teneramente.jp/ai-app-shiage.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:title" content="AIで作りかけたアプリの仕上げ・引き継ぎ｜仕事で使える形にする開発支援" />
+<meta property="og:description" content="AIで作ったアプリが、ログイン・データの置き場所・公開のしかたで止まっている方へ。仕事で使う前に確かめる所と、続きから作るか作り直すかの見分け方をまとめました。名古屋のTENERAMENTEが、仕上げから公開後の保守まで引き受けます。" />
+<meta property="og:url" content="https://teneramente.jp/ai-app-shiage.html" />
+<meta property="og:image" content="https://teneramente.jp/assets/img/og/atlas-dash-1600.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://teneramente.jp/assets/img/og/atlas-dash-1600.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/hp.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://teneramente.jp/"}, {"@type": "ListItem", "position": 2, "name": "事業内容", "item": "https://teneramente.jp/services.html"}, {"@type": "ListItem", "position": 3, "name": "AI×WEBアプリ開発", "item": "https://teneramente.jp/lp-ai-app.html"}, {"@type": "ListItem", "position": 4, "name": "作りかけのアプリの仕上げ", "item": "https://teneramente.jp/ai-app-shiage.html"}]}, {"@type": "Service", "@id": "https://teneramente.jp/ai-app-shiage.html#service", "name": "AIで作りかけたアプリの仕上げ・引き継ぎ開発", "serviceType": "業務アプリ開発", "url": "https://teneramente.jp/ai-app-shiage.html", "description": "AIで作りかけた業務アプリを点検し、ログイン・権限・データの控え・公開まで仕上げて保守するサービス。", "provider": {"@type": "Organization", "@id": "https://teneramente.jp/#org", "name": "株式会社TENERAMENTE", "url": "https://teneramente.jp/"}, "areaServed": {"@type": "Country", "name": "日本"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どのAIで作った物でも、見てもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "まず見せてください。当社が作っているのは、ブラウザで使う業務アプリです。スマホ専用のアプリなど作り方が違う物は、中を見てから、お受けできるかをお返事します。"}}, {"@type": "Question", "name": "コードが読めなくても相談できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。「誰が、何のために使うか」が分かれば進められます。コードの中身はこちらで読みます。"}}, {"@type": "Question", "name": "費用はどのくらいですか？", "acceptedAnswer": {"@type": "Answer", "text": "続きから作れるか、作り直すかで変わります。中を見てからお見積もりします。公開したあとは、保守の費用が毎月かかります。新しく作る場合の目安は、AI×WEBアプリ開発に載せています。"}}, {"@type": "Question", "name": "仕上げたあとも、自分で直したいです。", "acceptedAnswer": {"@type": "Answer", "text": "直せます。さわってよい所と、先に相談してほしい所を分けてお渡しします。AIに直してもらうときの頼み方も、お伝えします。"}}]}]}
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];function go(){if(t)return;t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+/* 本体はページの読み込みが終わってから取りに行く（表示を速くするため。計測の呼び出しは上の queue に貯まる）。外部の読み込みが遅れて読み込み完了が来ないときも、4秒たったら取りに行く */
+if(b.readyState==='complete')setTimeout(go,0);else{f.addEventListener('load',function(){setTimeout(go,0)});setTimeout(go,4000)}}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body data-active="services" data-hero="dark" data-svc="app" class="hp">
+
+<div data-chrome="header"></div>
+
+<section class="hv" data-screen-label="ヒーロー"><div class="wrapx">
+<div class="crumb"><a href="index.html">Home</a><i></i><a href="services.html">Services</a><i></i><a href="lp-ai-app.html">AI × Web App</a><i></i><span>作りかけのアプリ</span></div>
+<div class="dogu"><div><h1>AIで作りかけた<br />アプリの、続きを。</h1><p class="sub">画面は動いた。でも、ログインとデータの置き場所で止まっている。そこから先を引き受けます。当社も Claude Code で業務アプリを作り、自社で毎日使っています。</p><div class="cts"><a class="btx" href="#soudan">無料で相談する<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a><a class="btx btx--g" href="works.html">当社が作ったアプリ</a></div></div><div class="sira" data-sira><p class="q">仕事で使う前に。当てはまる物を押してください</p><div class="ls"><label><input type="checkbox" data-h="入口に、ログインを付けます" data-a="会社の情報を入れる前に、ここだけは先に塞ぎます。社員が辞めたときに、すぐ入れなくできることも必要です。" />URLを知っていれば、誰でも見られる</label><label><input type="checkbox" data-h="別の人のつもりで、のぞいてみます" data-a="URLの番号を1つ変えると、他人の情報が出てしまう。よくある穴です。2つのアカウントを作って、実際に試します。" />ほかの人のデータが見えないか、試していない</label><label><input type="checkbox" data-h="そのキーを無効にして、作り直します" data-a="一度でも外に出たキーは、コードから消しても履歴に残ります。発行元の画面で止めてから、新しい物を安全な場所に置きます。" />APIキー（外のサービスを使う鍵）を、コードに書いた</label><label><input type="checkbox" data-h="置き場所と、控えを決めます" data-a="パソコンが壊れると全部なくなる状態です。置き場所を外に移し、毎日の控えと、戻す練習までします。" />データが、自分のパソコンの中にしかない</label><label><input type="checkbox" data-h="さわる前に、確かめる仕組みを作ります" data-a="大事な操作だけでも、自動で試すテストを付けます。直してよい範囲がはっきりします。" />直すたびに、別の所が壊れる</label><label><input type="checkbox" data-h="仕事の流れと、作りを書き残します" data-a="作った人が休むと止まる状態です。何のための画面かを文章にして、ほかの人でも直せるようにします。" />自分しか、直し方を知らない</label></div><div class="ans" aria-live="polite"><b>押すと、先にすることが出ます</b><p>いくつでも選べます。選んだ内容は、そのまま相談フォームに入ります。</p></div><a class="btx" href="#soudan" data-go>この内容で相談する</a></div></div>
+</div></section>
+<section class="secx" data-screen-label="">
+<div class="wrapx">
+<h2 class="h2x reveal">続きから作るか、<br />作り直すか。</h2>
+<p class="lead2 reveal d1">動いている物を捨てる必要はありません。中を見て、下の5つで決めます。</p><div class="tbx reveal"><table><thead><tr><th scope="col">見る所</th><th scope="col">続きから作れる</th><th scope="col">作り直した方が早い</th></tr></thead><tbody>
+<tr><th scope="row">データの形</th><td data-h="続きから作れる">お客様・案件・売上が、別々の表に分かれている</td><td data-h="作り直した方が早い">1つの表に全部入っていて、同じ名前が何度も出てくる</td></tr>
+<tr><th scope="row">ログイン</th><td data-h="続きから作れる">よく使われている仕組みを使っている</td><td data-h="作り直した方が早い">パスワードを、そのまま表に保存している</td></tr>
+<tr><th scope="row">同じ処理</th><td data-h="続きから作れる">1か所にまとまっている</td><td data-h="作り直した方が早い">似たコードが、画面ごとに写されている</td></tr>
+<tr><th scope="row">公開の場所</th><td data-h="続きから作れる">どこに置いてあるか分かる</td><td data-h="作り直した方が早い">作った人のパソコンでしか動かない</td></tr>
+<tr><th scope="row">使う人の数</th><td data-h="続きから作れる">増えても、人を足すだけで済む</td><td data-h="作り直した方が早い">1人で使う前提の作りになっている</td></tr>
+</tbody></table></div><p class="yomu reveal">作り直す場合も、出来上がっている画面はむだになりません。「こう動いてほしい」がもう形になっているので、打ち合わせが短く済みます。</p>
+</div>
+</section>
+<section class="secx dk" data-screen-label="">
+<div class="wrapx">
+<h2 class="h2x reveal">引き受けたあとの、<br />順番。</h2><ol class="nagare reveal" style="--n:5">
+  <li><h3>見せてもらう</h3><p>画面と、コード一式。誰が何に使うかをお聞きします。</p></li>
+  <li><h3>危ない所を塞ぐ</h3><p>キー、公開の範囲、ほかの人のデータ。先に止めます。</p></li>
+  <li><h3>決める</h3><p>続きか、作り直しか。理由と一緒にお伝えします。</p></li>
+  <li><h3>仕上げる</h3><p>ログイン、権限、控え（バックアップ）、スマホの表示まで整えます。</p></li>
+  <li><h3>見守る</h3><p>公開したあとの直しと保守も、同じチームが受けます。</p></li>
+</ol>
+</div>
+</section>
+<section class="secx pp" data-screen-label="">
+<div class="wrapx">
+<h2 class="h2x reveal">見せていただく前に、<br />用意してほしい物。</h2><ol class="look">
+  <li class="reveal"><h3>動いている画面</h3><p>止まっていても構いません。どこまで動いたかを、画面を映しながら教えてください。</p></li>
+  <li class="reveal"><h3>コードの置き場所</h3><p>GitHub のURLか、フォルダを1つにまとめた物。キーやパスワードは、送る前に外してください。</p></li>
+  <li class="reveal"><h3>使ったAIの名前と、やりとり</h3><p>どう頼んで作ったかが残っていると、意図が分かります。</p></li>
+  <li class="reveal"><h3>使う人と、使う場面</h3><p>事務所で3人、現場で10人。人数と場所で、必要な作りが変わります。</p></li>
+</ol>
+</div>
+</section>
+<section class="secx" data-screen-label="">
+<div class="wrapx">
+<h2 class="h2x reveal">AIで作る難しさは、<br />自分たちが知っています。</h2>
+<p class="lead2 reveal d1">当社の業務管理「ATLAS」も、AIを使った開発で作りました。早く形になる代わりに、確かめる手間を省くと必ずあとで困ります。その確かめ方ごと、お渡しします。</p><div class="jis"><article class="ji reveal"><a class="sh" href="works.html"><img class="pc" src="assets/img/atlas-dash-1600.webp" width="1600" height="1000" alt="自社の業務管理システム ATLAS の画面（数字はデモのデータ）" loading="lazy" decoding="async" /></a><div><span class="gy">自社で開発・使用</span><h3>業務管理「ATLAS」</h3><dl><div><dt>作り方</dt><dd>AIを使った開発（Claude Code）</dd></div><div><dt>数字</dt><dd>画面の数字は、デモのデータです</dd></div></dl><a class="go lk" href="works.html">ほかのシステムも見る</a></div></article></div>
+</div>
+</section>
+<section class="secx pp" id="faq" data-screen-label="よくある質問">
+<div class="wrapx">
+<div class="faqx"><div><h2 class="h2x reveal">作りかけのアプリの<br />よくある質問</h2></div><div class="faq-list reveal">
+<details><summary>どのAIで作った物でも、見てもらえますか？</summary><p>まず見せてください。当社が作っているのは、ブラウザで使う業務アプリです。スマホ専用のアプリなど作り方が違う物は、中を見てから、お受けできるかをお返事します。</p></details>
+<details><summary>コードが読めなくても相談できますか？</summary><p>できます。「誰が、何のために使うか」が分かれば進められます。コードの中身はこちらで読みます。</p></details>
+<details><summary>費用はどのくらいですか？</summary><p>続きから作れるか、作り直すかで変わります。中を見てからお見積もりします。公開したあとは、保守の費用が毎月かかります。新しく作る場合の目安は、<a class="lk" href="lp-ai-app.html">AI×WEBアプリ開発</a>に載せています。</p></details>
+<details><summary>仕上げたあとも、自分で直したいです。</summary><p>直せます。さわってよい所と、先に相談してほしい所を分けてお渡しします。AIに直してもらうときの頼み方も、お伝えします。</p></details>
+</div></div>
+</div>
+</section>
+<section class="secx dk" id="soudan" data-screen-label="相談フォーム"><div class="wrapx sdn">
+  <div><h2 class="h2x reveal">どこで止まっているか、教えてください。</h2>
+    <ul class="ato reveal d1"><li><b>1営業日以内</b>に、代表からメールでお返事します。</li><li><b>オンラインか訪問</b>で、いまの状況をお聞きします。訪問は愛知・岐阜・三重です。</li><li>進め方とお見積もりをお伝えします。合わなければ、そこで終わりで大丈夫です。</li></ul>
+    <div class="cts reveal d2"><a class="btx btx--l" href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener">LINEで相談する</a></div></div>
+  <div class="fm" data-mini-form data-svc="app" data-opts="公開前で止まっている|もう使っているが不安|作り直すか迷っている" data-ph="例：AIで日報アプリを作りました。社員10人で使いたいのですが、ログインが作れません。"><p>フォームを読み込んでいます。表示されないときは<a class="lk" href="contact.html?svc=app">お問い合わせページ</a>か、<a class="lk" href="https://line-harness.teneramente0701.workers.dev/r/hp">LINE</a>へ。</p></div>
+</div></section>
+<section class="secx" style="padding-block:60px" data-screen-label="関連">
+<div class="wrapx">
+<p class="lead2" style="margin-top:0;max-width:none">作り方の違いは、<a class="lk" href="2026-09-04-claude-code-app-kaihatsu-chigai.html">Claude Codeでのアプリ開発は何が違う？</a>と、<a class="lk" href="2026-09-07-gyomu-app-naisei-gaichu-handan.html">業務アプリは内製か外注か</a>にまとめています。</p>
+</div>
+</section>
+
+<div data-chrome="footer"></div>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/toiawase.js"></script>
+<script src="assets/hp.js"></script>
+</body>
+</html>

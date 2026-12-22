@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>まさめ工務店｜制作見本（架空の会社）- 株式会社TENERAMENTE</title>
+<meta name="description" content="工務店のホームページの制作見本です。架空の会社で、写真はAIで作った画像、寸法や金額は例です。" />
+<meta name="robots" content="noindex, follow" />
+<meta name="theme-color" content="#12201a" />
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700;900&display=swap" />
+<link rel="preload" as="image" href="img/senga.webp" />
+<link rel="stylesheet" href="../common/demo.css" />
+<style>
+:root{--deep:#12201a;--ivory:#ece4cd;--wood:#c98b4b;--line:rgba(236,228,205,.3);--sumi:#1d211c}
+body{background:var(--ivory);color:var(--sumi);font-family:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;font-size:16px;line-height:2;font-weight:500}
+h1,h2,h3,.m{font-family:"Zen Old Mincho","Hiragino Mincho ProN",serif;font-weight:700;letter-spacing:.02em}
+.d{font-family:"DM Mono",ui-monospace,monospace;letter-spacing:0}
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:0 0 0 34px;height:72px;color:var(--ivory);transition:transform .5s cubic-bezier(.2,.8,.2,1),background .4s}
+.dn .top{transform:translateY(-110%)}.top::before{content:"";position:absolute;inset:0 0 -30px;z-index:-1;background:linear-gradient(rgba(18,32,26,.9),rgba(18,32,26,0))}.top.bg{background:var(--deep)}.top.bg::before,.dn .top::before{display:none}
+.top .m{font-size:21px;font-weight:900}.top nav{display:flex;align-items:center;gap:30px;height:100%;font-size:15px;font-weight:700}
+.top nav a:hover{color:var(--wood)}.top nav .go{background:var(--wood);color:#14100a;height:100%;display:flex;align-items:center;padding:0 28px}.top nav .go:hover{background:var(--ivory);color:#14100a}
+
+/* 線画から、建った家へ */
+.hero{height:340svh;background:var(--deep);color:var(--ivory)}
+.hero .pin{position:sticky;top:0;height:100svh;min-height:580px;overflow:hidden}
+.stage{position:absolute;left:50%;top:50%;width:max(100vw,177.8svh);aspect-ratio:16/9;transform:translate(-50%,-50%) scale(calc(1 + var(--z,0)*.12))}
+.stage>*{position:absolute;inset:0;width:100%;height:100%}
+.stage .grid{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:5% 8.889%;opacity:.28}
+.stage .ln{clip-path:inset(0 calc((1 - var(--d,0))*100%) 0 0)}
+.stage .ph{clip-path:inset(0 calc((1 - var(--p,0))*100%) 0 0)}.stage .ph img{width:100%;height:100%;object-fit:cover}
+.stage .edge{left:calc(var(--p,0)*100%);width:2px;right:auto;background:var(--wood);opacity:var(--e,0)}
+.stage svg{overflow:visible;fill:none;stroke:var(--wood);stroke-width:1.6}
+.stage svg text{fill:var(--wood);stroke:none;font:500 21px "DM Mono",monospace;text-anchor:middle}
+.dim{opacity:calc(var(--m,0)*(1 - var(--p,0)))}
+.hero h1{position:absolute;z-index:3;left:36vw;top:15svh;font-size:clamp(40px,5.7vw,96px);line-height:1.32;font-weight:900;text-shadow:0 2px 40px rgba(10,18,14,.6)}
+.hero h1 span{display:block;clip-path:inset(0 0 0 0)}.js .hero h1 span{animation:wipe 1.3s cubic-bezier(.7,0,.2,1) both}.js .hero h1 span+span{animation-delay:.22s}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -5% 0 0)}}
+.hero .cap{position:absolute;z-index:3;left:34px;right:34px;bottom:82px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;font-size:16px;line-height:1.95}
+.hero .cap p{max-width:27em;background:linear-gradient(90deg,rgba(18,32,26,.82),rgba(18,32,26,.6));padding:14px 18px}
+.hero .mon{font-size:clamp(54px,7.6vw,126px);line-height:.9;color:var(--ivory);text-shadow:0 2px 30px rgba(10,18,14,.7);white-space:nowrap}.hero .mon small{font:700 17px/1 "Zen Kaku Gothic New",sans-serif;margin-left:.5em}
+
+/* 間取り図 */
+.plan{padding:11vw 0 9vw;display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:4vw;align-items:start}
+.plan .l{padding-left:34px}
+.plan h2{font-size:clamp(30px,3.9vw,64px);line-height:1.45;font-weight:900}
+.plan .l>p{margin:14px 0 2.4vw;max-width:33em}
+.plan svg{width:100%;height:auto;display:block;overflow:visible}
+.wall{stroke:var(--sumi);stroke-width:9;fill:none;stroke-linecap:square}.thin{stroke:var(--sumi);stroke-width:1.6;fill:none}.win{stroke:var(--ivory);stroke-width:5;fill:none}.win2{stroke:var(--sumi);stroke-width:1.4;fill:none}
+.room{cursor:pointer}.room rect{fill:transparent;transition:fill .35s}.room:hover rect{fill:rgba(201,139,75,.24)}.room.on rect{fill:var(--wood)}
+.room text,.plan .no{font:700 23px "Zen Old Mincho",serif;fill:var(--sumi);text-anchor:middle;pointer-events:none}.plan .no{font-size:18px;fill:#5d5f55}
+.room .j,.plan .no .j{font:500 15px "DM Mono",monospace}
+.room:focus-visible rect{stroke:var(--wood);stroke-width:4}
+.plan .r{position:sticky;top:0;height:calc(100svh - 48px);min-height:520px;overflow:hidden;background:var(--deep)}
+.plan .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .7s,transform 1.4s cubic-bezier(.16,.9,.2,1)}.plan .r img.on{opacity:1;transform:none}
+.plan .r .tx{position:absolute;left:0;bottom:0;right:16%;background:var(--ivory);padding:24px 30px 4px 26px}
+.plan .r .tx b{display:block;font:900 clamp(21px,1.9vw,29px)/1.5 "Zen Old Mincho",serif}
+
+/* 継ぎ手 */
+.tsugi{background:var(--deep);color:var(--ivory);height:260svh}
+.tsugi .pin{position:sticky;top:0;height:100svh;min-height:580px;overflow:hidden}
+.tsugi svg{max-width:none;overflow:visible;position:absolute;left:0;top:57%;width:100%;height:auto;transform:translateY(-50%)}
+.tsugi h2{position:absolute;left:34px;top:13svh;font-size:clamp(34px,5vw,84px);line-height:1.36;font-weight:900;z-index:2}
+.tsugi .b{position:absolute;right:34px;bottom:92px;max-width:25em;z-index:2;opacity:var(--b,0);transform:translateY(calc((1 - var(--b,0))*24px))}
+.tsugi .mm{position:absolute;left:34px;bottom:92px;font-size:clamp(40px,5.4vw,92px);line-height:1;color:var(--wood);z-index:2}.tsugi .mm small{font-size:.34em;margin-left:.3em}
+
+/* 十二か月の物差し */
+.road{padding:11vw 34px 8vw;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:5vw}
+.road .s{position:sticky;top:110px;align-self:start}.road h2{font-size:clamp(30px,3.9vw,64px);line-height:1.45;font-weight:900}
+.road .s img{width:min(100%,360px);aspect-ratio:4/5;object-fit:cover;margin-top:34px}
+.road ol{list-style:none;position:relative;padding-left:118px}
+.road ol::before{content:"";position:absolute;left:0;top:0;bottom:0;width:64px;background:#dcb886 repeating-linear-gradient(180deg,transparent 0 14px,rgba(29,33,28,.75) 14px 15px);-webkit-mask:linear-gradient(#000,#000);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.road ol::after{content:"";position:absolute;left:28px;top:0;bottom:0;width:36px;background:#dcb886}
+.road ol i{position:absolute;z-index:2;left:0;top:0;width:64px;height:calc(var(--r,0)*100%);background:rgba(18,32,26,.9);border-bottom:5px solid var(--wood)}
+.road li{padding:0 0 74px;position:relative}.road li:last-child{padding-bottom:10px}
+.road li .d{position:absolute;z-index:3;left:-118px;width:64px;text-align:right;padding-right:7px;font-size:21px;font-weight:500;line-height:1.3;color:var(--ivory);mix-blend-mode:difference}
+.road li h3{font-size:clamp(22px,2vw,31px);line-height:1.5;font-weight:900}.road li p{max-width:31em;margin-top:6px}
+
+/* 見学会 */
+.visit{position:relative;color:var(--ivory);min-height:96svh;display:flex;align-items:flex-end;background:var(--deep)}
+.visit picture,.visit picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.visit picture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,32,26,.94) 0,rgba(18,32,26,.78) 38%,rgba(18,32,26,.08) 72%)}
+.visit .t{position:relative;padding:0 34px 8vw;max-width:720px}
+.visit h2{font-size:clamp(36px,5.2vw,86px);line-height:1.36;font-weight:900}
+.visit .t p{margin:20px 0 28px;max-width:28em}
+.btn{display:inline-flex;align-items:center;min-height:62px;padding:0 34px;background:var(--wood);color:#14100a;font-weight:700;font-size:17px;transition:background .25s}.btn:hover{background:var(--ivory)}
+.foot{background:var(--deep);color:var(--ivory);padding:5vw 34px 5vw;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4vw;border-top:1px solid var(--line)}
+.foot .m{font-size:clamp(28px,3.4vw,54px);font-weight:900;line-height:1.4}.foot dl div{display:grid;grid-template-columns:96px 1fr;padding:12px 0;border-top:1px solid var(--line);font-size:15px}.foot dt{opacity:.7}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s,transform 1s cubic-bezier(.16,.9,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+  .top{padding-left:18px;height:60px}.top .m{font-size:18px}.top nav a:not(.go){display:none}.top nav .go{padding:0 18px;font-size:14px}
+  .hero{height:300svh}
+  .stage{left:0;top:auto;bottom:8svh;transform:none;width:250vw;margin-left:calc(var(--z,0)*-128vw);-webkit-mask:linear-gradient(transparent,#000 26%);mask:linear-gradient(transparent,#000 26%)}
+  .stage svg text{font-size:36px}
+  .hero h1{left:18px;top:12svh;font-size:9.8vw}
+  .hero .cap{left:18px;right:18px;bottom:66px;display:block}.hero .cap p{padding:12px 14px;font-size:15px;margin-top:10px}.hero .mon{font-size:15vw}
+  .plan{grid-template-columns:minmax(0,1fr);padding:84px 0 0;gap:0}.plan .l{padding:0 18px}.plan h2{font-size:8.2vw}
+  .plan .l>p{margin-bottom:22px}.room text{font-size:31px}.plan .no{font-size:24px}.room .j,.plan .no .j{font-size:20px}
+  .plan .r{position:relative;height:78svh;min-height:480px;margin-top:26px}.plan .r .tx{right:7%;padding:18px 20px 2px 18px}
+  .tsugi{height:230svh}.tsugi h2{left:18px;top:12svh;font-size:10.4vw}.tsugi svg{width:320%;left:-126%;top:53%}.tsugi .b{left:18px;right:18px;bottom:72px}.tsugi .mm{left:18px;bottom:auto;top:67svh;font-size:14vw}
+  .road{grid-template-columns:minmax(0,1fr);padding:84px 18px 64px;gap:44px}.road .s{position:static}.road h2{font-size:8.2vw}.road .s img{display:none}
+  .road ol{padding-left:82px}.road ol::before,.road ol i{width:50px}.road ol::after{left:22px;width:28px}.road li .d{left:-82px;width:50px;font-size:18px;padding-right:5px}.road li{padding-bottom:54px}
+  .visit picture::after{background:linear-gradient(0deg,rgba(18,32,26,.96) 0,rgba(18,32,26,.72) 46%,rgba(18,32,26,.05) 82%)}.visit .t{padding:0 18px 64px}.visit h2{font-size:10vw}
+  .foot{grid-template-columns:minmax(0,1fr);padding:52px 18px 48px;gap:26px}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body data-mihon="koumuten" data-mihon-name="まさめ工務店">
+<noscript><p style="position:fixed;z-index:99;left:0;right:0;bottom:0;margin:0;padding:12px 16px;background:#0b0b0d;color:#fff;font:700 14px/1.6 sans-serif">制作見本です。架空の会社で、写真はAIで作った画像、料金や数字は例です。お使いの設定では動きが出ません。</p><style>.rv,.tsugi .b{opacity:1!important;transform:none!important}</style></noscript>
+<header class="top" id="hd"><a class="m" href="#top">まさめ工務店</a><nav aria-label="メニュー"><a href="#plan">間取り</a><a href="#tsugi">木組み</a><a href="#road">建つまで</a><a class="go" href="#visit">見学会</a></nav></header>
+
+<main id="top">
+  <section class="hero" aria-label="まさめ工務店">
+    <div class="pin">
+      <div class="stage">
+        <div class="grid"></div>
+        <img class="ln" src="img/senga.webp" width="1500" height="844" alt="" fetchpriority="high" />
+        <picture class="ph"><source media="(max-width:700px)" srcset="img/gaikan-900.webp" /><img src="img/gaikan.webp" width="1672" height="941" alt="夕暮れに明かりの灯る、木の平屋の外観" /></picture>
+        <svg class="dim" viewBox="0 0 1672 941" aria-hidden="true">
+          <path d="M44 846H1612M44 828v36M1612 828v36"/><text x="828" y="832">15,470</text>
+          <path d="M1650 470V668M1636 470h28M1636 668h28"/><text x="1600" y="576" transform="rotate(-90 1632 576)">2,400</text>
+          <path d="M905 712H1205M905 700v24M1205 700v24"/><text x="1055" y="748">3,640</text>
+        </svg>
+        <div class="edge"></div>
+      </div>
+      <h1><span>線を引く人と、</span><span>建てる人が、同じ。</span></h1>
+      <div class="cap"><p>名古屋の木の家の工務店です。最初の相談から上棟、引き渡しのあとの手入れまで、同じ大工が話を聞きます。</p><div class="mon d"><span id="mo">0</span><small>か月目</small></div></div>
+    </div>
+  </section>
+
+  <section class="plan" id="plan" aria-label="間取り">
+    <div class="l">
+      <h2 class="rv">南に五間半、<br />ぜんぶ窓。</h2>
+      <p class="rv">夫婦と子ども二人の平屋、三十一坪の例です。色のつく部屋を押すと、中を見られます。</p>
+      <svg viewBox="0 0 950 560" role="group" aria-label="平屋の間取り図">
+        <g class="room" data-k="genkan" tabindex="0" role="button" aria-label="玄関を見る"><rect x="600" y="310" width="150" height="150"/><text x="675" y="376">玄関</text><text class="j" x="675" y="402">4.5帖</text></g>
+        <g class="room" data-k="ima" tabindex="0" role="button" aria-label="居間を見る"><rect x="50" y="210" width="350" height="200"/><text x="225" y="306">居間</text><text class="j" x="225" y="334">14.0帖</text></g>
+        <g class="room" data-k="daidokoro" tabindex="0" role="button" aria-label="台所を見る"><rect x="400" y="210" width="200" height="200"/><text x="500" y="306">台所</text><text class="j" x="500" y="334">8.0帖</text></g>
+        <g class="room" data-k="engawa" tabindex="0" role="button" aria-label="縁側を見る"><rect x="50" y="410" width="550" height="50"/><text x="325" y="443">縁側</text></g>
+        <text class="no" x="150" y="142">子ども室</text><text class="no" x="350" y="142">子ども室</text><text class="no" x="525" y="142">浴室・洗面</text><text class="no" x="675" y="142">納戸</text><text class="no" x="675" y="266">手洗</text><text class="no" x="825" y="142">書斎</text><text class="no" x="825" y="342">寝室</text>
+        <path class="thin" d="M50 460H600M100 410v50M150 410v50M200 410v50M250 410v50M400 410v50M450 410v50M500 410v50M550 410v50" opacity=".35"/>
+        <path class="wall" d="M50 60H900V460H712M600 460H618M50 60V410M50 210H900M250 60V210M450 60V210M600 60V460M750 60V460M600 310H750"/>
+        <path class="win" d="M66 410H384M416 410H584M110 60h90M300 60h90M500 60h60M780 60h90M775 460h100M900 100v70M900 270v130M180 210h50M270 210h50M540 210h45M600 330v50M750 330v60M640 310h50M800 210h50M600 120v50"/>
+        <path class="win2" d="M66 406H384M66 414H384M416 406H584M416 414H584M110 56h90M110 64h90M300 56h90M300 64h90M500 56h60M500 64h60M780 56h90M780 64h90M775 456h100M775 464h100M896 100v70M904 100v70M896 270v130M904 270v130"/>
+        <path class="thin" d="M620 460a90 90 0 0 1 90 -90M710 460v-90" opacity=".5"/>
+        <path class="win2" d="M50 512H900M50 502v20M600 502v20M750 502v20M900 502v20"/>
+        <text class="no d" x="325" y="542">10,010</text><text class="no d" x="675" y="542">2,730</text><text class="no d" x="825" y="542">2,730</text>
+      </svg>
+    </div>
+    <div class="r" id="ph"><img data-k="ima" src="img/ima.webp" width="1672" height="941" alt="吹き抜けに太い梁が渡る居間" loading="lazy" style="object-position:38% 50%" /><img data-k="daidokoro" src="img/daidokoro.webp" width="900" height="1599" alt="木の扉がそろう台所" loading="lazy" /><img data-k="engawa" src="img/engawa.webp" width="900" height="1599" alt="庭に面した縁側" loading="lazy" /><img data-k="genkan" src="img/gaikan.webp" width="1672" height="941" alt="格子戸の玄関" loading="lazy" style="object-position:62% 50%" />
+      <p class="tx" aria-live="polite"><b id="rt"></b><span id="rd"></span></p></div>
+  </section>
+
+  <section class="tsugi" id="tsugi" aria-label="木組み">
+    <div class="pin">
+      <h2>木と木を、<br />木のまま組む。</h2>
+      <svg viewBox="0 0 1600 420" aria-hidden="true">
+        <defs><linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2b479"/><stop offset=".55" stop-color="#c98b4b"/><stop offset="1" stop-color="#9c6530"/></linearGradient>
+        <pattern id="gr" width="420" height="34" patternUnits="userSpaceOnUse"><path d="M0 6C90 2 150 11 230 6S360 3 420 6M0 17c70 6 160-5 240 1s120 4 180-1M0 28c100-4 170 3 260-1s110-2 160 1" fill="none" stroke="#7d4c20" stroke-width="1.3" opacity=".55"/></pattern></defs>
+        <g id="ja"><path d="M-900 110H760V160H930V140L1000 128V292L930 280V260H760V310H-900Z" fill="url(#w1)"/><path d="M-900 110H760V160H930V140L1000 128V292L930 280V260H760V310H-900Z" fill="url(#gr)"/><path d="M760 110V160H930V140L1000 128V292L930 280V260H760V310" fill="none" stroke="#5a3514" stroke-width="2.5"/></g>
+        <g id="jb"><path d="M2500 110H760V160H930V140L1000 128V292L930 280V260H760V310H2500Z" fill="#b87a3c"/><path d="M2500 110H760V160H930V140L1000 128V292L930 280V260H760V310H2500Z" fill="url(#gr)"/><path d="M760 110V160H930V140L1000 128V292L930 280V260H760V310" fill="none" stroke="#5a3514" stroke-width="2.5"/></g>
+      </svg>
+      <div class="mm d"><span id="gap">384.0</span><small>mm</small></div>
+      <p class="b">鎌継ぎ。長い梁をつなぐ昔からの形です。引っぱるほど、噛み合って抜けなくなります。墨付けも刻みも、自社の作業場でやっています。</p>
+    </div>
+  </section>
+
+  <section class="road" id="road" aria-label="建つまで">
+    <div class="s"><h2 class="rv">相談から<br />十二か月。</h2><img class="rv" src="img/tsugite.webp" width="900" height="1599" alt="のみで継ぎ手を刻む大工の手元" loading="lazy" /></div>
+    <ol id="ol"><i></i>
+      <li><span class="d">0</span><h3>土地を、一緒に歩く</h3><p>図面より先に、朝と夕方の二回、敷地に立ちます。光と風と、お隣の窓の位置を見ます。</p></li>
+      <li><span class="d">2</span><h3>間取りと見積もり</h3><p>木材の一本まで拾った見積もりを出します。ここまでは費用をいただきません。</p></li>
+      <li><span class="d">5</span><h3>木を刻む</h3><p>作業場で二か月。ご家族の柱に、名前を書きに来てください。</p></li>
+      <li><span class="d">7</span><h3>上棟</h3><p>一日で骨組みが立ちます。いちばん家らしい日です。</p></li>
+      <li><span class="d">12</span><h3>引き渡し</h3><p>鍵と一緒に、手入れの帳面をお渡しします。一年、三年、五年、十年に点検へうかがいます。</p></li>
+    </ol>
+  </section>
+
+  <section class="visit" id="visit" aria-label="見学会">
+    <picture><source media="(max-width:700px)" srcset="img/ima-900.webp" /><img src="img/ima.webp" width="1672" height="941" alt="" loading="lazy" /></picture>
+    <div class="t"><h2 class="rv">梁の下に、<br />立ってみる。</h2><p class="rv">毎月第二土曜、住んでいるお宅を一軒お借りして見学会を開いています。一組四十五分、ほかのご家族とは重なりません。</p><a class="btn rv" href="#" data-mihon-act="これは見本です。実際のHPでは、見学会の日と時間を選んで申し込めます。">見学の時間を選ぶ</a></div>
+  </section>
+  <footer class="foot"><p class="m">まさめ工務店</p><dl><div><dt>電話</dt><dd class="d">000-0000-0000</dd></div><div><dt>場所</dt><dd>名古屋市〇〇区〇〇町1-2-3（作業場も同じ所です）</dd></div><div><dt>建てる範囲</dt><dd>作業場から車で一時間まで</dd></div><div><dt>休み</dt><dd>日曜、祝日</dd></div></dl></footer>
+</main>
+
+<script src="../common/demo.js"></script>
+<script>
+(function () {
+  var D = window.Demo, $ = function (s) { return document.querySelector(s); }, hero = $('.hero');
+  /* 線を引く → 寸法が入る → 左から建っていく */
+  var intro = { v: D.reduce ? 1 : 0 }, last = 0, t0 = performance.now();
+  function line(p) { last = p; hero.style.setProperty('--d', Math.max(D.out(intro.v), D.seg(p, 0, .1)).toFixed(4)); hero.style.setProperty('--m', Math.max(D.seg(intro.v, .8, 1), D.seg(p, .05, .15)).toFixed(3)); }
+  (function run(t) { if (intro.v >= 1) return; intro.v = D.clamp((t - t0 - 200) / 1900); line(last); requestAnimationFrame(run); })(t0);
+  D.scrub(hero, function (p) {
+    line(p); var g = D.seg(p, .16, .84);
+    hero.style.setProperty('--p', g.toFixed(4)); hero.style.setProperty('--z', p.toFixed(4)); hero.style.setProperty('--e', g > 0 && g < 1 ? 1 : 0);
+    $('#mo').textContent = Math.round(g * 12); $('#hd').classList.toggle('bg', p >= 1);
+  });
+  /* 間取り図 */
+  var R = { ima: ['居間　十四帖', '梁は長さ七メートルの杉。小屋裏は、子どもの基地にしています。'], daidokoro: ['台所　八帖', '洗い物をしながら庭が見えます。扉は家と同じ木で、大工が作りました。'], engawa: ['縁側　五間半', '雨の日も洗濯物を干せる深さ。夏は日差しを切り、冬は奥まで入れます。'], genkan: ['玄関　四帖半', '格子戸の内側にもう一枚。自転車を入れても、靴が履けます。'] };
+  var rs = document.querySelectorAll('.room'), im = document.querySelectorAll('#ph img');
+  function pick(k) { rs.forEach(function (r) { var on = r.dataset.k === k; r.classList.toggle('on', on); r.setAttribute('aria-pressed', on); }); im.forEach(function (i) { i.classList.toggle('on', i.dataset.k === k); }); $('#rt').textContent = R[k][0]; $('#rd').textContent = R[k][1]; }
+  rs.forEach(function (r) { r.addEventListener('click', function () { pick(r.dataset.k); }); r.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(r.dataset.k); } }); });
+  pick('ima');
+  /* 継ぎ手：鎌の頭を上から落とし込む形なので、右の材を上げてから寄せて落とす */
+  D.scrub($('.tsugi'), function (p) {
+    var a = D.ease(D.seg(p, .04, .5)), b = D.ease(D.seg(p, .54, .74));
+    $('#jb').setAttribute('transform', 'translate(' + ((1 - a) * 620).toFixed(1) + ' ' + (-(1 - b) * 214).toFixed(1) + ')');
+    $('#gap').textContent = ((1 - a) * 300 + (1 - b) * 84).toFixed(1); $('.tsugi').style.setProperty('--b', D.seg(p, .74, .88).toFixed(3));
+  });
+  var ol = $('#ol'); D.onFrame(function () { var b = ol.getBoundingClientRect(); ol.style.setProperty('--r', D.clamp((innerHeight * .62 - b.top) / b.height).toFixed(3)); });
+})();
+</script>
+</body>
+</html>

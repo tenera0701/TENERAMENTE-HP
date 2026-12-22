@@ -10,7 +10,7 @@
 
 - [AI×WEBアプリ開発](https://teneramente.jp/lp-ai-app.html): 業務改善AIアプリ・AIツールの受託開発。Excel・属人化業務のアプリ化（Claude Code活用）
 - [AI×WEBアプリ開発 無料診断](https://teneramente.jp/shindan.html): 業務のAIアプリ化適性を8問・約1分でチェックできる無料診断
-- [HP/LP制作](https://teneramente.jp/lp-hplp.html): テンプレートを使わない完全オリジナルのホームページ制作。月額1万円（税別）から、最低契約6か月。自社CMS「ミルページ」による運用支援つき
+- [HP/LP制作](https://teneramente.jp/lp-hplp.html): テンプレートを使わない完全オリジナルのホームページ制作。月額1万円（税別）から、最低契約6か月。サーバー・保守と、毎月1回までの差し替え代行を含む
 - [MEO/AIO運用代行](https://teneramente.jp/lp-meo.html): Googleマップ・AI検索の順位可視化と運用代行
 - [AI導入支援](https://teneramente.jp/lp-ai-donyu.html): 業務の棚卸し・生成AIツールの選定・利用ルールの策定・1部署での試行・定着までの伴走支援
 - [AI研修（生成AI研修）](https://teneramente.jp/lp-ai-kenshu.html): ChatGPT・Claude・Geminiを自社の業務資料で動かす社員向け研修。活用例・プロンプトの型・利用ルールまで
@@ -18,7 +18,17 @@
 - [名古屋のAI導入支援](https://teneramente.jp/ai-donyu-nagoya.html): 愛知・岐阜・三重は訪問対応。生成AIの社内導入を最初の1業務の選定から研修・定着まで伴走
 - [名古屋のシステム開発・業務アプリ開発](https://teneramente.jp/system-kaihatsu-nagoya.html): 愛知・岐阜・三重は訪問対応。AIを組み込んだ御社専用の業務システム・業務アプリを、試作から保守まで受託開発
 - [名古屋のホームページ制作](https://teneramente.jp/homepage-seisaku-nagoya.html): 名古屋市西区の会社による完全オリジナルのホームページ制作。月額1万円（税別）から、最低契約6か月。打ち合わせはオンライン
-- [開発事例](https://teneramente.jp/works.html): 自社で開発・運用している業務システム・SaaS（ATLAS・ミエルーム・LDash・IGDash・MEOツールほか）を実画面で紹介
+- [ホームページの見本（6業種）](https://teneramente.jp/homepage-mihon.html): 工務店・焼鳥店・美容室・町工場・歯科・焼き菓子店の制作見本を、開いてさわれる形で公開。お店と会社は架空で、受注実績ではない
+- [工務店・外構・リフォームのホームページ制作](https://teneramente.jp/homepage-koumuten.html): 施工事例の書き方、費用の目安と対応エリアの見せ方。外構会社の実例あり
+- [町工場・製造業のホームページ制作](https://teneramente.jp/homepage-seizougyou.html): 寸法・材質・個数・設備を、発注の担当者が探しやすい表で見せる作り方
+- [美容室・サロンのホームページ制作](https://teneramente.jp/homepage-biyoushitsu.html): 予約サイト・Instagram・Googleマップとの役割の分け方
+- [飲食店・菓子店のホームページ制作](https://teneramente.jp/homepage-inshokuten.html): メニューの載せ方、席・予約・取り置きの見せ方
+- [歯科・クリニックのホームページ制作](https://teneramente.jp/homepage-clinic.html): 症状から探せる順番と、医療広告のルールで気をつけること
+- [不動産会社のホームページ制作](https://teneramente.jp/homepage-fudousan.html): 大手の物件サイトとの役割の分け方、反響管理へのつなぎ方。賃貸仲介の実例あり
+- [ホームページの作り直し・乗り換え](https://teneramente.jp/homepage-renewal.html): 制作会社と連絡が取れない・リースが残っている場合の進め方。URLを残す手順と、メールを止めないために先に確かめること
+- [作った人がいないExcel・マクロの業務システム化](https://teneramente.jp/excel-system-nagoya.html): 担当者がいなくなった台帳を読み解き、業務システムへ移す。愛知・岐阜・三重は訪問対応
+- [AIで作りかけたアプリの仕上げ](https://teneramente.jp/ai-app-shiage.html): ログイン・権限・データの控え・公開で止まったアプリを点検し、仕事で使える形にする
+- [開発事例・制作実績](https://teneramente.jp/works.html): 自社で開発・運用している業務システム・SaaS（ATLAS・ミエルーム・LDash・IGDash・MEOツールほか）と、制作したホームページを実画面で紹介
 
 ## 自社プロダクト
 

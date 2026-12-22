@@ -316,6 +316,7 @@ html:not(.js) .lines .line > span, .lines.in .line > span { transform: none; }
 @media (max-width: 640px) {
   :root { --header-h: 60px; }
   .hdr-cta { display: none; }
+  .menu-toggle { margin-left: auto; margin-right: -11px; }
   .brand .mark { height: 21px; }
   .brand .word { height: 10.5px; }
 }
@@ -347,7 +348,7 @@ body.menu-open { overflow: hidden; }
 
 /* ---------- footer ---------- */
 .site-footer { padding: clamp(64px, 8vw, 120px) 0 28px; border-top: 1px solid var(--line); }
-.site-footer .top { display: grid; grid-template-columns: 1.5fr repeat(3, minmax(0, .8fr)); gap: 40px clamp(24px, 3vw, 48px); }
+.site-footer .top { display: grid; grid-template-columns: 1.4fr repeat(4, minmax(0, .8fr)); gap: 40px clamp(20px, 2.4vw, 44px); }
 .site-footer .flogo { display: flex; align-items: center; gap: 14px; }
 .site-footer .flogo .mark { height: 30px; width: auto; }
 .site-footer .flogo .word { height: 14px; width: auto; }
@@ -362,7 +363,7 @@ body.menu-open { overflow: hidden; }
   .site-footer .top { grid-template-columns: 1fr 1fr; gap: 36px 24px; }
   .site-footer .fbrand { grid-column: 1 / -1; }
 }
-@media (max-width: 480px) { .site-footer .top { grid-template-columns: 1fr; } .site-footer .fcol a { padding: 10px 0; font-size: 15px; } }
+@media (max-width: 480px) { .site-footer .top { gap: 34px 14px; } .site-footer .fcol a { padding: 9px 0; font-size: 13.5px; line-height: 1.6; word-break: auto-phrase; } }
 
 /* ---------- floating CTA (mobile) ---------- */
 .float-cta {
@@ -375,6 +376,7 @@ body.menu-open { overflow: hidden; }
 .float-cta a.s { border: 1px solid rgba(244,242,237,.32); }
 .float-cta a.l { background: var(--line-green); color: #fff; }
 .float-cta a.f { background: var(--paper); color: var(--ink); }
+.float-cta { transition: transform .35s var(--ease), visibility .35s; } .float-cta.off { transform: translateY(140%); visibility: hidden; }
 @media (max-width: 920px) { .float-cta { display: flex; } body { padding-bottom: 72px; } }
 @media print { .float-cta, .site-header, .menu-overlay { display: none !important; } }
 
@@ -614,3 +616,19 @@ a.card:hover { border-color: var(--line-2); }
 .pager button[aria-current="page"] { color: var(--bg); background: var(--fg); border-color: var(--fg); }
 .pager button:disabled { opacity: .3; cursor: default; }
 @media (max-width: 560px) { .pager button { min-width: 40px; height: 40px; padding: 0 10px; font-size: 12px; } }
+
+/* ── 動く見本（assets/hp.js と対。2026-12-22） ── */
+.mv { position: relative; display: block; overflow: hidden; background: #000; aspect-ratio: 16 / 10; border-radius: 6px; }
+.mv img, .mv video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left top; display: block; }
+.mv video { opacity: 0; transition: opacity .4s; } .mv.on video { opacity: 1; }
+.mozaik { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; margin-top: clamp(34px, 4vw, 60px); }
+.mz { grid-column: span 5; position: relative; color: #fff; }
+.mz:nth-child(4n+1), .mz:nth-child(4n) { grid-column: span 7; }
+.mz .mv { aspect-ratio: auto; height: clamp(280px, 33vw, 500px); }
+.mz .mv::after { content: ''; position: absolute; inset: auto 0 0; height: 66%; background: linear-gradient(0deg, rgba(0,0,0,.93) 0, rgba(0,0,0,.8) 32%, rgba(0,0,0,0)); }
+.mz .t { position: absolute; z-index: 2; left: 22px; right: 22px; bottom: 18px; display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
+.mz .t b { font-weight: 900; font-size: clamp(25px, 2.6vw, 40px); line-height: 1.2; display: block; }
+.mz .t span { display: block; font-size: 14px; line-height: 1.6; word-break: auto-phrase; text-wrap: balance; }
+.mz .t i { flex: none; font-style: normal; font-weight: 700; font-size: 14px; background: #fff; color: var(--ink); border-radius: 4px; padding: 10px 14px; line-height: 1.2; }
+.mz:hover .t i { background: var(--accent); color: #fff; }
+@media (max-width: 760px) { .mozaik { gap: 10px; } .mz, .mz:nth-child(4n+1), .mz:nth-child(4n) { grid-column: 1 / -1; } .mz .mv { height: auto; aspect-ratio: 16 / 11; } .mz .t { left: 16px; right: 16px; bottom: 14px; } }

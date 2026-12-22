@@ -65,12 +65,14 @@ const SERVICE_CARDS = {
     svc: 'hp', page: 'lp-hplp.html', label: 'ホームページ制作', more: '料金と制作実績を見る',
     mid: '完全オリジナルのホームページを、月額1万円（税別）から作っています。',
     title: '完全オリジナルのHPを、月額1万円（税別）から',
-    text: 'テンプレートを使わず、問い合わせまでの流れから設計します。月額にサーバー・保守・毎月1回までの差し替え代行を含み、見られている数は自社CMS「ミルページ」で確かめられます。最低ご契約は6か月です。',
+    text: 'テンプレートを使わず、問い合わせまでの流れから設計します。月額にサーバー・保守・毎月1回までの差し替え代行を含み、見られている数はGoogleの無料の計測をつないで確かめられます。最低ご契約は6か月です。',
   },
 };
 const PILLAR_TO_CARD = {
   'lp-meo.html': 'meo', 'lp-ai.html': 'ai', 'lp-ai-kenshu.html': 'kenshu', 'lp-ai-donyu.html': 'donyu', 'ai-donyu-nagoya.html': 'donyu', 'system-kaihatsu-nagoya.html': 'app', 'works.html': 'app', 'lp-ai-app.html': 'app', 'lp-ldash.html': 'app', 'lp-igdash.html': 'app',
   'lp-hplp.html': 'hp', 'homepage-seisaku-nagoya.html': 'hp', 'lp-milpage.html': 'hp',
+  'homepage-mihon.html': 'hp', 'homepage-koumuten.html': 'hp', 'homepage-seizougyou.html': 'hp', 'homepage-biyoushitsu.html': 'hp', 'homepage-inshokuten.html': 'hp', 'homepage-clinic.html': 'hp', 'homepage-fudousan.html': 'hp', 'homepage-renewal.html': 'hp',
+  'excel-system-nagoya.html': 'app', 'ai-app-shiage.html': 'app',
 };
 const CATEGORY_TO_CARD = { meo: 'meo', aio: 'meo', ai: 'ai', app: 'app', hp: 'hp' };
 
@@ -297,7 +299,7 @@ function main() {
       <a href="contact.html?svc=${c.svc}" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
       <a href="${c.page}" class="btn btn--ghost btn--lg">${escHtml(c.more)}</a>
     </div>
-    <p class="svc-card-note">お問い合わせは2ステップ・約60秒で送信できます。1営業日以内に代表からご返信します。</p>
+    <p class="svc-card-note">必須はお名前とメールアドレスだけです。1営業日以内に、代表からメールでお返事します。</p>
   </div>
 </section>`;
   }
@@ -440,6 +442,8 @@ function main() {
   const staticUrls = [
     '', 'services.html', 'company.html', 'contact.html', 'blog.html', 'shindan.html',
     'lp-ai-app.html', 'lp-ai.html', 'lp-ai-donyu.html', 'lp-ai-kenshu.html', 'ai-donyu-nagoya.html', 'system-kaihatsu-nagoya.html', 'homepage-seisaku-nagoya.html', 'works.html', 'lp-hplp.html', 'lp-meo.html',
+    'homepage-mihon.html', 'homepage-koumuten.html', 'homepage-seizougyou.html', 'homepage-biyoushitsu.html', 'homepage-inshokuten.html', 'homepage-clinic.html', 'homepage-fudousan.html', 'homepage-renewal.html',
+    'excel-system-nagoya.html', 'ai-app-shiage.html',
     'lp-milpage.html', 'lp-ldash.html', 'lp-igdash.html', 'mieroom/',
     'mieroom/features.html', 'mieroom/compare.html', 'mieroom/blog.html',
     'mieroom/request.html', 'privacy.html',

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>ひつじぐも歯科｜制作見本（架空の医院）- 株式会社TENERAMENTE</title>
+<meta name="description" content="歯科医院のホームページの制作見本です。架空の医院で、写真はAIで作った画像、時間や料金は例です。" />
+<meta name="robots" content="noindex, follow" />
+<meta name="theme-color" content="#ffd23f" />
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" />
+<link rel="preload" as="image" href="img/hitsuji.webp" />
+<link rel="stylesheet" href="../common/demo.css" />
+<style>
+:root{--g:#063f3a;--y:#ffd23f;--w:#fff;--p:#e9f3ef}
+body{background:var(--w);color:var(--g);font-family:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif;font-size:17px;line-height:1.95;font-weight:500}
+h1,h2,h3,b{font-weight:900}
+.top{position:fixed;z-index:50;left:18px;right:18px;top:14px;display:flex;justify-content:space-between;align-items:center;gap:14px;pointer-events:none;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.dn .top{transform:translateY(-140%)}
+.top>*{pointer-events:auto}
+.top .lg{background:var(--w);border-radius:99px;padding:0 24px;height:54px;display:flex;align-items:center;font-weight:900;font-size:18px}
+.top nav{background:var(--w);border-radius:99px;padding:0 8px 0 24px;height:54px;display:flex;align-items:center;gap:24px;font-weight:800;font-size:15px}.top nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.top nav .now{white-space:nowrap;background:var(--g);color:#fff;border-radius:99px;height:38px;padding:0 18px;display:flex;align-items:center;gap:9px}.top nav .now:hover{text-decoration:none}
+.now i{width:11px;height:11px;border-radius:50%;background:#ff7a4d}.now.open i{background:var(--y);animation:pk 1.8s infinite}@keyframes pk{50%{opacity:.35}}
+
+/* 最初の画面が、そのまま問診 */
+.hero{background:var(--y);min-height:calc(100svh - 48px);position:relative;overflow:hidden;padding:clamp(96px,14svh,150px) 34px 0;display:flex;flex-direction:column}
+.hero .hill{position:absolute;left:-10%;right:-10%;bottom:-34vw;height:52vw;background:var(--w);border-radius:50%}
+.hero h1{position:relative;z-index:3;font-size:clamp(42px,6.5vw,106px);line-height:1.26;letter-spacing:.005em}
+.hero .in{position:relative;z-index:3;max-width:min(61vw,900px)}
+.sel{display:flex;flex-wrap:wrap;gap:11px;margin-top:clamp(18px,3svh,34px)}
+.sel button{font:800 17px/1 "M PLUS Rounded 1c",sans-serif;color:var(--g);background:var(--w);border:0;border-radius:99px;min-height:56px;padding:0 24px;cursor:pointer;transition:transform .35s cubic-bezier(.2,1.8,.4,1),background .2s,color .2s}
+.sel button:hover{transform:translateY(-4px) rotate(-1.5deg)}.sel button[aria-pressed=true]{background:var(--g);color:#fff}
+.ans{position:relative;margin-top:22px;background:var(--g);color:#fff;border-radius:34px;padding:26px 32px;min-height:214px;max-width:760px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 26px;align-items:center}
+.ans::after{content:"";position:absolute;right:-22px;top:56px;border:16px solid transparent;border-left-color:var(--g);border-left-width:26px;border-right:0}
+.ans b{font-size:clamp(20px,1.75vw,26px);line-height:1.5;display:block}.ans p{line-height:1.85;margin-top:4px}
+.ans .tm{text-align:center;background:rgba(255,255,255,.12);border-radius:22px;padding:12px 18px;font-weight:800;font-size:14px;line-height:1.5}.ans .tm strong{display:block;font-size:34px;font-weight:900;line-height:1.15;color:var(--y)}
+.ans .go{grid-column:1/-1;justify-self:start;background:var(--y);color:var(--g);font-weight:900;border-radius:99px;min-height:52px;display:inline-flex;align-items:center;padding:0 26px;margin-top:10px}.ans .go:hover{background:#fff}
+.sheep{position:absolute;z-index:2;right:3vw;bottom:44px;width:min(39vw,66svh);transition:transform .7s cubic-bezier(.2,1.6,.4,1)}
+.sheep img{width:100%;animation:fl 5s ease-in-out infinite;transform-origin:50% 90%}@keyframes fl{50%{transform:translateY(-16px) rotate(1.6deg)}}
+.sheep.hop img{animation:hop .7s cubic-bezier(.3,1.5,.5,1)}@keyframes hop{35%{transform:translateY(-54px) scale(.96,1.05) rotate(-4deg)}75%{transform:translateY(0) scale(1.05,.94)}}
+
+/* 羊を数えるあいだに終わる */
+.count{height:270svh;background:var(--w)}
+.count .pin{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden}
+.count h2{position:absolute;left:0;right:0;top:15svh;text-align:center;font-size:clamp(30px,4.6vw,76px);line-height:1.36;z-index:3}
+.count .no{position:absolute;left:50%;top:51%;transform:translate(-50%,-50%);font-size:clamp(210px,41vw,650px);font-weight:900;line-height:1;color:var(--p);white-space:nowrap}
+.count .fence{position:absolute;left:0;right:0;bottom:12svh;height:16svh;z-index:1}
+.count .fence::before,.count .fence::after{content:"";position:absolute;left:0;right:0;height:14px;background:var(--g);border-radius:8px;top:24%}.count .fence::after{top:62%}
+.count .fence i{position:absolute;top:0;bottom:-20svh;width:20px;background:var(--g);border-radius:10px 10px 0 0}
+.count .run{position:absolute;z-index:2;left:0;bottom:16svh;width:min(23vw,34svh);will-change:transform}
+.count p{position:absolute;z-index:4;left:50%;transform:translateX(-50%);bottom:calc(48px + 3.2svh);width:max-content;max-width:calc(100% - 36px);background:var(--y);border-radius:99px;padding:10px 28px;font-weight:800;text-align:center;line-height:1.6}
+
+/* 怖くないための約束 */
+.yak{background:var(--p);border-radius:64px 64px 0 0;padding:9vw 34px 7vw}
+.yak .r{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;margin-top:4vw}
+.yak h2,.sen h2,.tm2 h2{font-size:clamp(32px,4.8vw,80px);line-height:1.34}.tm2 h2{font-size:clamp(27px,3.9vw,66px)}
+.yak article{border-radius:44px;overflow:hidden;position:relative;background:var(--w)}
+.yak .a{grid-column:span 7;min-height:560px}.yak .a img,.yak .c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.yak .a div,.yak .c div{position:absolute;left:22px;bottom:22px;background:var(--w);border-radius:28px;padding:20px 26px;max-width:min(410px,calc(100% - 44px))}
+.yak .b{grid-column:span 5;background:var(--g);color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.yak .b .bar{height:26px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}.yak .b .bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--y);transition:width 2.4s cubic-bezier(.2,.7,.2,1)}.yak .b.in .bar i{width:86%}
+.yak .b strong{font-size:clamp(70px,8.4vw,136px);line-height:1;font-weight:900;color:var(--y)}.yak .b strong small{font-size:.3em}
+.yak .d{grid-column:span 5;background:var(--y);padding:36px;display:flex;flex-direction:column;justify-content:flex-end;min-height:400px}.yak .c{grid-column:span 7;min-height:400px}
+.yak .d svg{width:min(210px,46%);margin:0 0 auto -6px;transform-origin:50% 100%}.yak .d.in svg{animation:te 1.1s .5s ease-in-out 2}@keyframes te{25%{transform:rotate(-13deg)}75%{transform:rotate(13deg)}}
+.yak h3{font-size:clamp(21px,1.9vw,30px);line-height:1.5}
+
+.sen{background:var(--p);padding:4vw 34px 9vw;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:6vw;align-items:center}
+.sen .im{border-radius:50% 50% 44px 44px/38% 38% 44px 44px;overflow:hidden;background:var(--y)}.sen .im img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.sen p{margin-top:20px;max-width:32em}.sen .nm{font-weight:900;font-size:21px}
+
+.tm2{padding:9vw 34px 8vw;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:5vw}
+table{width:100%;border-collapse:separate;border-spacing:0 8px;margin-top:26px;font-weight:800;text-align:center;font-size:16px}
+th,td{padding:14px 2px;background:var(--p)}tr>:first-child{border-radius:18px 0 0 18px;text-align:left;padding-left:20px;white-space:nowrap}tr>:last-child{border-radius:0 18px 18px 0}
+thead th{background:transparent;padding:4px 2px}td.today,th.today{background:var(--y)}thead th.today{border-radius:14px 14px 0 0}td.x{color:#4a6963}
+.tm2 dl div{padding:16px 0;border-bottom:3px solid var(--p);display:grid;grid-template-columns:98px 1fr}.tm2 dt{font-weight:900}
+.end{background:var(--y);border-radius:64px 64px 0 0;padding:7vw 34px 0;position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.end .t{padding-bottom:7vw}.end h2{font-size:clamp(34px,5.8vw,96px);line-height:1.3}.end .tel{display:inline-block;font-size:clamp(34px,4.6vw,76px);font-weight:900;line-height:1.3;margin-top:12px;border-bottom:6px solid var(--g)}
+.end img{width:min(33vw,460px);margin-bottom:-4vw}
+.rv{opacity:0;transform:translateY(34px) scale(.97);transition:opacity .7s,transform .9s cubic-bezier(.2,1.5,.4,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+  body{font-size:16px}
+  .top{left:10px;right:10px;top:10px}.top .lg{height:46px;font-size:15px;padding:0 16px}.top nav{height:46px;padding:0 5px;background:none}.top nav a:not(.now){display:none}
+  .hero{padding:78px 16px 26px}.hero h1{font-size:10.6vw}.hero .in{max-width:none}.sel{gap:8px;margin-top:16px}.sel button{min-height:48px;padding:0 16px;font-size:15px}
+  .ans{margin-top:126px;padding:22px 20px;border-radius:28px;gap:8px 14px;min-height:262px;align-items:start;align-content:start}.ans::after{right:74px;top:-22px;border:14px solid transparent;border-bottom-color:var(--g);border-bottom-width:24px;border-top:0}.ans .tm{padding:10px 12px;font-size:12.5px}.ans .tm strong{font-size:27px}
+  .sheep{right:4px;bottom:auto;top:var(--sy,300px);width:158px}
+  .hero .hill{bottom:-22vw}
+  .count{height:220svh}.count h2{top:14svh;font-size:7.3vw}.count .no{font-size:72vw}.count .run{width:42vw}.count p{border-radius:26px;width:calc(100% - 32px);font-size:15px}
+  .yak{padding:72px 16px 48px;border-radius:40px 40px 0 0}.yak h2,.sen h2{font-size:8.4vw}.tm2 h2{font-size:7.6vw}.yak .r{gap:12px;margin-top:26px}.yak .a,.yak .b,.yak .c,.yak .d{grid-column:1/-1;border-radius:32px}.yak .a{min-height:470px}.yak .c{min-height:380px}.yak .b,.yak .d{padding:28px 24px;min-height:0}.yak .d svg{width:120px;margin-bottom:16px}.yak .b strong{font-size:23vw}
+  .sen{grid-template-columns:minmax(0,1fr);padding:40px 16px 72px;gap:32px}
+  .tm2{grid-template-columns:minmax(0,1fr);padding:72px 16px 56px;gap:32px}table{font-size:14px}tr>:first-child{padding-left:12px}th,td{padding:12px 0}
+  .end{padding:60px 16px 0;border-radius:40px 40px 0 0;display:block}.end h2{font-size:9.6vw}.end .tel{font-size:10vw}.end .t{padding-bottom:12px}.end img{width:58vw;margin:0 0 -8vw auto}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.sheep img{animation:none}}
+</style>
+</head>
+<body data-mihon="shika" data-mihon-name="ひつじぐも歯科">
+<noscript><p style="position:fixed;z-index:99;left:0;right:0;bottom:0;margin:0;padding:12px 16px;background:#0b0b0d;color:#fff;font:700 14px/1.6 sans-serif">制作見本です。架空の医院で、写真はAIで作った画像、料金や数字は例です。お使いの設定では動きが出ません。</p><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<header class="top"><a class="lg" href="#top">ひつじぐも歯科</a><nav aria-label="メニュー"><a href="#yak">こわさを減らす工夫</a><a href="#sen">先生</a><a href="#tm">診療時間</a><a class="now" id="now" href="#tm"><i></i><span>診療時間</span></a></nav></header>
+<main id="top">
+  <section class="hero" aria-label="症状から選ぶ">
+    <div class="hill"></div>
+    <div class="in">
+      <h1>きょうは、<br />どうしましたか？</h1>
+      <div class="sel" id="sel" role="group" aria-label="症状を選ぶ"><button type="button">歯がしみる</button><button type="button">ズキズキ痛い</button><button type="button">つめ物が取れた</button><button type="button">子どもの歯</button><button type="button">久しぶりの検診</button><button type="button">歯医者がこわい</button></div>
+      <div class="ans" aria-live="polite"><div><b id="ab"></b><p id="ap"></p></div><div class="tm">初回の目安<strong id="at"></strong></div><a class="go" id="ag" href="#" data-mihon-act="これは見本です。実際のHPでは、選んだ症状を伝えたまま、空いている時間を予約できます。"></a></div>
+    </div>
+    <div class="sheep" id="sheep"><img src="img/hitsuji.webp" width="760" height="760" alt="歯のマークのスカーフを巻いた、羊のキャラクター" fetchpriority="high" /></div>
+  </section>
+
+  <section class="count" aria-label="麻酔が効くまで">
+    <div class="pin">
+      <div class="no" aria-hidden="true"><span id="cn">0</span></div>
+      <h2>羊を数えているあいだに、<br />麻酔が効きます。</h2>
+      <div class="fence" id="fence"></div>
+      <div class="run" id="run"><img src="img/hitsuji.webp" width="760" height="760" alt="" loading="lazy" /></div>
+      <p>効くまでの時間には個人差があります。効いたのを確かめるまで、削りません。</p>
+    </div>
+  </section>
+
+  <section class="yak" id="yak" aria-label="こわさを減らす工夫">
+    <h2 class="rv">こわさの正体を、<br />ひとつずつ減らす。</h2>
+    <div class="r">
+      <article class="a rv"><img src="img/shinryo.webp" width="1600" height="900" alt="窓の外に緑が見える個室の診療室" loading="lazy" style="object-position:38% 50%" /><div><h3>見えるのは、<span style="display:inline-block">器具より緑。</span></h3><p>診療室はぜんぶ個室です。椅子は窓に向けて、器具は後ろに置いています。</p></div></article>
+      <article class="b rv"><h3>あと何分かが、<br />天井でわかる。</h3><strong>4<small>分</small></strong><div><div class="bar"><i></i></div><p style="margin-top:14px">終わりが見えない時間が、いちばんこわいから。残り時間を天井に映しています。</p></div></article>
+      <article class="d rv"><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#063f3a"><rect x="46" y="84" width="96" height="92" rx="38"/><rect x="46" y="34" width="21" height="90" rx="10.5"/><rect x="71" y="16" width="21" height="100" rx="10.5"/><rect x="96" y="20" width="21" height="100" rx="10.5"/><rect x="121" y="42" width="21" height="80" rx="10.5"/><rect x="138" y="82" width="23" height="72" rx="11.5" transform="rotate(38 149 130)"/></g></svg><h3>左手を上げたら、<br />かならず止めます。</h3><p>「もう少しです」とは言いません。理由も聞きません。まず止めて、口をゆすいでもらいます。</p></article>
+      <article class="c rv"><img src="img/machiai.webp" width="1672" height="941" alt="曲線のベンチがある待合室" loading="lazy" /><div><h3>待合室に、<br />あの音が届かない。</h3><p>診療室とのあいだに、廊下をはさみました。</p></div></article>
+    </div>
+  </section>
+
+  <section class="sen" id="sen" aria-label="先生">
+    <div class="im rv"><img src="img/sensei.webp" width="900" height="1200" alt="紺の診療着を着た、笑顔の歯科医師" loading="lazy" /></div>
+    <div><h2 class="rv">わたしも、<br />歯医者がこわい<br />子どもでした。</h2><p class="rv">六歳のとき、泣いても止めてもらえなかったのを今でも覚えています。だから当院では、治療の前に、きょうすることを紙に描いてお渡しします。描いていないことは、しません。</p><p class="rv nm">院長　羊田 そら</p></div>
+  </section>
+
+  <section class="tm2" id="tm" aria-label="診療時間">
+    <div><h2 class="rv" id="th">診療時間</h2>
+      <table id="tb"><thead><tr><th></th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日</th></tr></thead><tbody><tr><th>9:30—13:00</th><td>〇</td><td>〇</td><td>〇</td><td class="x">休</td><td>〇</td><td>〇</td><td class="x">休</td></tr><tr><th>14:30—19:00</th><td>〇</td><td>〇</td><td>〇</td><td class="x">休</td><td>〇</td><td>17:00</td><td class="x">休</td></tr></tbody></table></div>
+    <dl class="rv"><div><dt>場所</dt><dd>名古屋市〇〇区〇〇町1-2-3</dd></div><div><dt>駐車場</dt><dd>建物の前に8台。ベビーカーのまま入れます。</dd></div><div><dt>急な痛み</dt><dd>当日の枠を、午前と午後に2つずつ空けています。お電話ください。</dd></div><div><dt>支払い</dt><dd>現金、カード、電子マネー</dd></div></dl>
+  </section>
+  <section class="end"><div class="t"><h2 class="rv">こわい、の一言から<br />どうぞ。</h2><a class="tel" href="#" data-mihon-act="これは見本です。実際のHPでは、押すとそのまま電話がかかります。">000-0000-0000</a></div><img src="img/hitsuji.webp" width="760" height="760" alt="" loading="lazy" /></section>
+</main>
+
+<script src="../common/demo.js"></script>
+<script>
+(function () {
+  var D = window.Demo, $ = function (s) { return document.querySelector(s); }, sheep = $('#sheep');
+  var A = [['まず、しみる場所を一緒に探します。', '冷たい風を当てて場所を確かめます。削らずに、薬を塗って済むこともあります。', '30分', 'しみる歯を診てもらう'], ['きょう、来てください。', '当日の枠を空けています。最初の日は、痛みを止めることだけに集中します。', '40分', '今日の空きを見る'], ['取れたつめ物を、持ってきてください。', '形が合えば、その日のうちに付け直せます。接着剤では付けないでくださいね。', '30分', '付け直してもらう'], ['はじめての日は、椅子に座るだけ。', '器具にさわって、名前を覚えて、おしまい。二回目から、歯を見せてもらいます。', '20分', '親子で予約する'], ['何年ぶりでも、怒りません。', '写真を撮って、いまの状態を画面で一緒に見ます。治療は、次の日に決めます。', '45分', '検診を予約する'], ['こわい、と先に教えてください。', '最初の日は、診療椅子ではなくソファで話します。口を開けずに帰って大丈夫です。', '20分', '話だけしに行く']];
+  var bs = [].slice.call(document.querySelectorAll('#sel button'));
+  function pick(i, hop) { bs.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i); }); $('#ab').textContent = A[i][0]; $('#ap').textContent = A[i][1]; $('#at').textContent = A[i][2]; $('#ag').textContent = A[i][3]; if (hop && !D.reduce) { sheep.classList.remove('hop'); void sheep.offsetWidth; sheep.classList.add('hop'); setTimeout(function () { sheep.classList.remove('hop'); }, 720); } }
+  bs.forEach(function (b, i) { b.addEventListener('click', function () { pick(i, true); }); }); pick(5);
+  /* スマホ：羊は答えの箱のすぐ上に立つ */
+  function sit() { var a = $('.ans'); sheep.style.setProperty('--sy', (a.offsetTop + a.offsetParent.offsetTop - 136) + 'px'); } sit(); addEventListener('resize', sit); if (document.fonts) document.fonts.ready.then(sit);
+  /* いま診療中か */
+  var n = new Date(), d = n.getDay(), m = n.getHours() * 60 + n.getMinutes(), am = [570, 780], pm = [870, d === 6 ? 1020 : 1140], off = d === 0 || d === 4;
+  var open = !off && ((m >= am[0] && m < am[1]) || (m >= pm[0] && m < pm[1])), msg = open ? 'いま診療中' : off ? 'きょうは休診' : m < am[0] ? '9:30に開きます' : m < pm[0] && m >= am[1] ? '14:30に開きます' : 'きょうは終わりました';
+  $('#now span').textContent = msg; $('#now').classList.toggle('open', open); $('#th').textContent = open ? 'いま、開いています。' : msg + '。';
+  document.querySelectorAll('#tb tr').forEach(function (r) { var c = r.children[d === 0 ? 7 : d]; if (c) c.classList.add('today'); });
+  /* 羊が柵を跳びこえる */
+  var f = $('#fence'); for (var i = 0; i < 15; i++) { var s = document.createElement('i'); s.style.left = (i * 7.14 - .6) + '%'; f.appendChild(s); }
+  var run = $('#run'); D.scrub($('.count'), function (p) { var k = p * 3, c = Math.min(2.9999, k), u = c % 1, w = innerWidth, rw = run.offsetWidth; $('#cn').textContent = p >= .995 ? 3 : Math.floor(c) + (u > .5 ? 1 : 0); var x = D.lerp(-rw, w, u), y = -Math.abs(Math.sin(u * Math.PI * 3)) * innerHeight * (u > .33 && u < .67 ? .3 : .06); run.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0) rotate(' + (Math.cos(u * Math.PI * 3) * (u > .33 && u < .67 ? 10 : 3)).toFixed(1) + 'deg)'; }, .3);
+})();
+</script>
+</body>
+</html>

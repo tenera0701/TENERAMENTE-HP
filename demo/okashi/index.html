@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>焼き菓子 ここのつ｜制作見本（架空のお店）- 株式会社TENERAMENTE</title>
+<meta name="description" content="洋菓子店のホームページの制作見本です。架空のお店で、写真はAIで作った画像、値段は例です。" />
+<meta name="robots" content="noindex, follow" />
+<meta name="theme-color" content="#f0361c" />
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" />
+<link rel="preload" as="image" href="img/futa.webp" />
+<link rel="stylesheet" href="../common/demo.css" />
+<style>
+:root{--r:#f0361c;--c:#fff1dc;--k:#3b130b}
+body{background:var(--r);color:var(--k);font-family:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;font-size:16px;line-height:1.95;font-weight:500}
+h1,h2,h3,.k{font-family:"Kaisei Decol","Hiragino Mincho ProN",serif;font-weight:700;letter-spacing:0}
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;height:78px;padding:0 30px;color:var(--c);transition:transform .5s cubic-bezier(.2,.8,.2,1),color .3s}.dn .top{transform:translateY(-110%)}.top.dk{color:var(--k)}
+.top .k{font-size:22px}.top nav{display:flex;gap:28px;align-items:center;font-weight:700;font-size:15px}.top nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.top nav .go{background:var(--c);color:var(--r);border-radius:99px;height:46px;padding:0 24px;display:flex;align-items:center}.top nav .go:hover{background:var(--k);color:var(--c);text-decoration:none}
+
+/* 缶のフタが開く */
+.hero{height:290svh}
+.hero .pin{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;background:var(--r)}
+.hero .bigt{position:absolute;left:0;right:0;top:50%;display:flex;justify-content:space-between;padding:0 1.6vw;font-size:14.6vw;line-height:1;color:var(--c);transform:translateY(-56%);opacity:calc(1 - var(--b,0))}.hero .bigt span:nth-child(2){margin-right:auto}
+.hero .bigt span{transform:translateY(calc(var(--s,0)*var(--d)*1svh)) rotate(calc(var(--s,0)*var(--e)*1deg))}
+.can{position:absolute;left:50%;top:50%;width:min(43vw,76svh);aspect-ratio:1;transform:translate(-50%,-53%) scale(calc(.86 + var(--s,0)*.3)) rotate(calc(var(--s,0)*-24deg));will-change:transform}
+.can>img{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 26px 34px rgba(90,14,2,.42))}
+.lid{position:absolute;inset:-10.5%;transform:translate3d(calc(var(--l,0)*78vw),calc(var(--l,0)*-46svh),0) rotate(calc(var(--l,0)*150deg));will-change:transform;filter:drop-shadow(0 14px 20px rgba(90,14,2,.36))}
+.lid img{width:100%;height:100%}.lid svg{position:absolute;inset:0;width:100%;height:100%}.lid text{fill:var(--r);font-family:"Kaisei Decol",serif;font-weight:700}
+.hero .a{position:absolute;left:30px;bottom:86px;color:var(--c);font-weight:700;font-size:17px;line-height:1.85;opacity:calc(1 - var(--l,0)*3);z-index:3}
+.hero .b{position:absolute;z-index:4;left:30px;right:30px;bottom:84px;display:flex;justify-content:space-between;align-items:flex-end;color:var(--c);opacity:var(--b,0)}
+.hero .b::before{content:'';position:absolute;z-index:-1;inset:-150px -30px -84px;background:linear-gradient(0deg,rgba(176,24,6,.86),rgba(196,30,10,.6) 52%,rgba(240,54,28,0))}.hero .b h2{font-size:clamp(38px,6.6vw,112px);line-height:1.16;text-shadow:0 2px 26px rgba(120,18,4,.6)}.hero .b p{max-width:17em;font-weight:700}
+
+/* 九つが、一枚ずつ */
+.nine{height:920svh}.nine .pin{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;background:var(--bg,#f8c04a);transition:background .55s}
+.nine .nm{position:absolute;left:0;right:0;top:23svh;text-align:center;font-size:min(17vw,31svh);line-height:1;white-space:nowrap;color:var(--fg,#3b130b);transition:color .4s}
+.nine .nm span{position:absolute;left:0;right:0;top:0;transform:translateY(-50%) translateX(calc((var(--i) - var(--n,0))*104vw));will-change:transform;font-size:min(1em,calc(93vw/var(--len)))}
+.nine .ck{position:absolute;left:50%;top:56%;width:min(52svh,58vw);aspect-ratio:1;margin:calc(min(52svh,58vw)*-.54) 0 0 calc(min(52svh,58vw)*-.5);will-change:transform;filter:drop-shadow(0 34px 30px rgba(40,12,4,.32))}
+.nine .inf{position:absolute;left:30px;right:30px;bottom:84px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;color:var(--fg,#3b130b);font-weight:700;transition:color .4s}
+.nine .inf p{max-width:23em;font-size:18px;line-height:1.8;min-height:3.6em}.nine .inf .k{font-size:clamp(34px,4vw,64px);line-height:1;white-space:nowrap}.nine .inf small{font-size:.5em}
+
+/* 自分で詰める */
+.tume{background:var(--c);padding:9vw 30px 8vw;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4vw;align-items:center}
+.tume h2{font-size:clamp(38px,5.6vw,96px);line-height:1.25}.tume .p{margin-top:12px;max-width:27em}
+.pal{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;margin-top:3vw}
+.pal button{border:0;background:none;padding:0;cursor:pointer;transition:transform .35s cubic-bezier(.2,1.9,.4,1);touch-action:manipulation}.pal button:hover{transform:translateY(-9px) rotate(-7deg)}.pal button img{width:100%;filter:drop-shadow(0 5px 6px rgba(59,19,11,.25))}
+.box{position:relative;width:min(100%,74svh);margin:0 auto;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 44%,#c9b795 0 56%,#a8946f 61%,#e9dfc8 62.5% 66%,#cdbf9f 68%);box-shadow:0 30px 50px rgba(59,19,11,.26)}
+.box .sl{position:absolute;width:29%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;background:none;padding:0;cursor:pointer;border-radius:50%}
+.box .sl::before{content:"";position:absolute;inset:9%;border-radius:50%;border:2px dashed rgba(59,19,11,.42)}.box .sl.in::before{display:none}
+.box .sl img{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 6px 7px rgba(59,19,11,.36))}.js .box .sl.in img{animation:pt .5s cubic-bezier(.2,1.7,.4,1)}@keyframes pt{from{transform:translateY(-120px) rotate(-60deg) scale(1.3);opacity:0}}
+.sum{display:flex;align-items:flex-end;gap:26px;margin-top:2.4vw;flex-wrap:wrap}.sum .k{font-size:clamp(44px,5.6vw,92px);line-height:1;color:var(--r);min-width:3.7em}.sum .k small{font-size:.36em;margin-left:.2em}
+.sum p{font-weight:700;min-height:2em}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;min-height:60px;padding:0 32px;border-radius:99px;background:var(--r);color:#fff;font:700 17px/1 "Zen Kaku Gothic New",sans-serif;transition:background .2s}.btn:hover{background:var(--k)}.btn.s{background:none;color:var(--k);box-shadow:inset 0 0 0 2.5px var(--k)}.btn.s:hover{background:var(--k);color:var(--c)}
+.bt{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+
+.asa{background:var(--k);color:var(--c);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.asa .im{overflow:hidden;min-height:112svh}.asa img{width:100%;height:100%;object-fit:cover}
+.asa .t{padding:8vw 5vw;display:flex;flex-direction:column;justify-content:space-between;gap:50px}.asa h2{font-size:clamp(36px,5vw,86px);line-height:1.3}
+.asa ol{list-style:none}.asa li{display:grid;grid-template-columns:138px 1fr;gap:18px;padding:18px 0;border-top:1px solid rgba(255,241,220,.3);align-items:baseline}.asa li .k{font-size:30px;line-height:1.2;color:#ffb43c}
+.okuri{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff}.okuri picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.okuri picture::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(59,19,11,.86) 0,rgba(59,19,11,.5) 32%,rgba(59,19,11,0) 64%)}
+.okuri .t{position:relative;padding:0 30px 7vw;display:flex;justify-content:space-between;align-items:flex-end;width:100%;gap:30px;flex-wrap:wrap}.okuri h2{font-size:clamp(40px,7vw,120px);line-height:1.2}
+.foot{background:var(--r);color:var(--c);padding:7vw 30px 6vw;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:4vw;align-items:end}.foot .k{font-size:11.6vw;line-height:1;white-space:nowrap}.foot dl div{display:grid;grid-template-columns:90px 1fr;padding:12px 0;border-top:1px solid rgba(255,241,220,.45);font-weight:700;font-size:15px}
+.rv{opacity:0;transform:translateY(40px) rotate(1.4deg);transition:opacity .8s,transform .9s cubic-bezier(.2,1.3,.4,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+  .top{height:62px;padding:0 16px}.top .k{font-size:18px}.top nav a:not(.go){display:none}.top nav .go{height:40px;padding:0 18px;font-size:14px}
+  .hero{height:250svh}.hero .bigt{font-size:42vw;flex-wrap:wrap;top:0;bottom:48px;align-content:space-between;transform:none;padding:64px 3vw 74px}.hero .bigt span{width:50%;text-align:center}
+  .can{width:82vw}.hero .a{left:50%;transform:translateX(-50%);bottom:64px;width:max-content;background:var(--r);padding:4px 14px;font-size:15px;text-align:center}.hero .b{left:16px;right:16px;bottom:74px;display:block}.hero .b h2{font-size:10.9vw}.hero .b p{margin-top:10px;max-width:none}
+  .nine{height:760svh}.nine .nm{font-size:25vw;top:25svh}.nine .nm span{transform:translateY(-50%) translateX(calc((var(--i) - var(--n,0))*130vw))}.nine .ck{top:52%;width:76vw;margin:-36vw 0 0 -38vw}.nine .inf{left:16px;right:16px;bottom:72px}.nine .inf p{font-size:16px}
+  .tume{grid-template-columns:minmax(0,1fr);padding:80px 16px 64px;gap:26px}.tume .l{display:contents}.tume .l>*{margin-top:0}.tume h2{font-size:11vw;order:1}.tume .p{order:2}.box{order:3;width:100%}.pal{order:4;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.sum{order:5;gap:6px 18px}.sum .k{font-size:15vw}.bt{order:6}.bt .btn{flex:1 1 auto;padding:0 18px}
+  .asa{grid-template-columns:minmax(0,1fr)}.asa .im{min-height:0;height:70svh}.asa .t{padding:60px 16px 52px;gap:34px}.asa h2{font-size:10vw}.asa li{grid-template-columns:96px 1fr;gap:12px}.asa li .k{font-size:24px}
+  .okuri picture img{object-position:36% 50%}.okuri .t{padding:0 16px 52px}.okuri h2{font-size:10.9vw}
+  .foot{grid-template-columns:minmax(0,1fr);padding:56px 16px 48px;gap:26px}.foot .k{font-size:21.5vw}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body data-mihon="okashi" data-mihon-name="焼き菓子 ここのつ">
+<noscript><p style="position:fixed;z-index:99;left:0;right:0;bottom:0;margin:0;padding:12px 16px;background:#0b0b0d;color:#fff;font:700 14px/1.6 sans-serif">制作見本です。架空のお店で、写真はAIで作った画像、料金や数字は例です。お使いの設定では動きが出ません。</p><style>.rv,.hero .b{opacity:1!important;transform:none!important}</style></noscript>
+<header class="top" id="hd"><a class="k" href="#top">ここのつ</a><nav aria-label="メニュー"><a href="#nine">九つの味</a><a href="#asa">お店の朝</a><a href="#mise">行き方</a><a class="go" href="#tume">缶に詰める</a></nav></header>
+<main id="top">
+  <section class="hero" id="hero" aria-label="焼き菓子 ここのつ">
+    <div class="pin">
+      <h1 class="bigt" aria-label="ここのつ"><span aria-hidden="true" style="--d:-34;--e:-16">こ</span><span aria-hidden="true" style="--d:42;--e:10">こ</span><span aria-hidden="true" style="--d:-44;--e:12">の</span><span aria-hidden="true" style="--d:32;--e:-14">つ</span></h1>
+      <div class="can"><img src="img/kan.webp" width="900" height="900" alt="九種類のクッキーが入った丸い缶" fetchpriority="high" />
+        <div class="lid"><img src="img/futa.webp" width="900" height="900" alt="" /><svg viewBox="0 0 400 400" aria-hidden="true"><defs><path id="cp" d="M200 200m-128 0a128 128 0 1 1 256 0a128 128 0 1 1 -256 0"/></defs><text font-size="23" letter-spacing="9.6"><textPath href="#cp">九つ入って、ひと缶。　九つ入って、ひと缶。</textPath></text><text x="200" y="196" font-size="60" text-anchor="middle">九</text><text x="200" y="238" font-size="19" text-anchor="middle" letter-spacing="3">焼き菓子ここのつ</text></svg></div></div>
+      <p class="a">九種類しか、焼きません。<br />かわりに、毎朝ぜんぶ焼きます。</p>
+      <div class="b"><h2>ふたを開けたら、<br />まず匂い。</h2><p>朝に焼いて、昼に詰めて、その日のうちに送り出します。</p></div>
+    </div>
+  </section>
+
+  <section class="nine" id="nine" aria-label="九つの味">
+    <div class="pin"><div class="nm k" id="nm" aria-hidden="true"></div><div id="cks"></div><div class="inf"><p id="nd"></p><div class="k"><span id="np"></span><small>円</small></div></div></div>
+  </section>
+
+  <section class="tume" id="tume" aria-label="缶に詰める">
+    <div class="l"><h2 class="rv">きょうの缶を、<br />自分で詰める。</h2><p class="p rv">好きな九枚を押してください。同じ物ばかりでも大丈夫です。缶の中を押すと、取り出せます。</p>
+      <div class="pal" id="pal" role="group" aria-label="クッキーを選ぶ"></div>
+      <div class="sum"><div class="k"><span id="yen">0</span><small>円</small></div><p id="msg" aria-live="polite"></p></div>
+      <div class="bt"><button class="btn" type="button" id="buy">この缶を取り置く</button><button class="btn s" type="button" id="auto">おまかせで詰める</button></div></div>
+    <div class="box" id="box"></div>
+  </section>
+
+  <section class="asa" id="asa" aria-label="お店の朝">
+    <div class="im"><img src="img/oven.webp" width="900" height="1350" alt="オーブンから天板を引き出すところ" loading="lazy" /></div>
+    <div class="t"><h2 class="rv">十時に開くために、<br />五時に火を入れる。</h2>
+      <ol><li class="rv"><span class="k">五時</span><p>オーブンに火。前の晩に寝かせた生地を切ります。</p></li><li class="rv"><span class="k">六時半</span><p>一枚目の天板。色のうすい物から順に焼きます。</p></li><li class="rv"><span class="k">九時</span><p>冷めたら、割って食べます。だめな日は、並べません。</p></li><li class="rv"><span class="k">十時</span><p>開店。売り切れたら、その日はおしまいです。</p></li></ol></div>
+  </section>
+
+  <section class="okuri" aria-label="贈り物"><picture><source media="(max-width:700px)" srcset="img/tewatashi-900.webp" /><img src="img/tewatashi.webp" width="1536" height="1024" alt="クッキー缶を手渡すところ" loading="lazy" /></picture><div class="t"><h2 class="rv">缶は、<br />返さなくていい。</h2><a class="btn" href="#" data-mihon-act="これは見本です。実際のHPでは、贈り先と日にちを選んで注文できます。">贈り先を決める</a></div></section>
+  <footer class="foot" id="mise"><p class="k">ここのつ</p><dl><div><dt>営業</dt><dd>10:00から売り切れまで</dd></div><div><dt>休み</dt><dd>月曜、火曜</dd></div><div><dt>場所</dt><dd>名古屋市〇〇区〇〇町1-2-3</dd></div><div><dt>電話</dt><dd>000-0000-0000</dd></div></dl></footer>
+</main>
+
+<script src="../common/demo.js"></script>
+<script>
+(function () {
+  var D = window.Demo, $ = function (s) { return document.querySelector(s); };
+  var K = [['塩バター', 280, 'はじめの一枚に。角の塩がなくなる前に、甘さが来ます。', '#ffc845', '#3b130b'], ['しぼり', 260, '口の中でほどける、いちばん軽い一枚。', '#f0361c', '#fff1dc'], ['チョコ角', 300, '刻んだチョコは大きめ。割れた所がおいしい。', '#8fd0e8', '#3b130b'], ['抹茶', 320, '砂糖をへらして、苦さを残しました。', '#f3b6c4', '#25401a'], ['ココア', 280, '焼き切る手前で止めて、しっとりさせています。', '#ff8a3c', '#3b130b'], ['飴アーモンド', 360, '飴がかたまる前の三十秒で、のせきります。', '#204a3f', '#ffe3ad'], ['雪だま', 280, 'くるみ入り。粉がこぼれるので、上を向いてどうぞ。', '#2f63d8', '#ffffff'], ['苺ジャム', 340, 'まんなかのジャムは、店で煮ています。', '#ffe08a', '#b3170a'], ['紅茶', 300, '茶葉ごと練りこみ。冷たい牛乳によく合います。', '#5a2a1a', '#ffe9cf']];
+  /* 缶 */
+  var hero = $('#hero'); D.scrub(hero, function (p) { hero.style.setProperty('--l', D.ease(D.seg(p, .04, .52)).toFixed(4)); hero.style.setProperty('--s', D.ease(D.seg(p, .1, .85)).toFixed(4)); hero.style.setProperty('--b', D.seg(p, .6, .78).toFixed(3)); });
+  /* 九つ */
+  var nine = $('#nine'), nm = $('#nm'), ck = $('#cks'), im = []; K.forEach(function (k, i) { var s = document.createElement('span'); s.textContent = k[0]; s.style.setProperty('--i', i); s.style.setProperty('--len', k[0].length); nm.appendChild(s); var g = new Image(); g.src = 'img/c' + (i + 1) + '.webp'; g.width = g.height = 340; g.alt = k[0]; g.className = 'ck'; g.loading = 'lazy'; ck.appendChild(g); im.push(g); });
+  var at = -1; function show(i) { if (i === at) return; at = i; nine.style.setProperty('--bg', K[i][3]); nine.style.setProperty('--fg', K[i][4]); $('#nd').textContent = K[i][2]; $('#np').textContent = K[i][1]; } show(0);
+  D.scrub(nine, function (p) { var raw = p * 8.6 - .3, b = Math.floor(raw), f = raw - b, n = D.clamp(b + D.ease(D.seg(f, .22, .78)), 0, 8); show(Math.round(n)); nine.style.setProperty('--n', n.toFixed(4)); im.forEach(function (g, i) { var d = i - n, a = Math.abs(d); g.style.visibility = a > 1.05 ? 'hidden' : 'visible'; g.style.transform = 'translate3d(' + (d * 18).toFixed(2) + 'vw,' + (d * 104).toFixed(2) + 'svh,0) rotate(' + (d * 170 + raw * 9).toFixed(1) + 'deg)'; }); }, .24);
+  /* 詰める */
+  var box = $('#box'), S = [], P = [[50, 50]]; for (var i = 0; i < 8; i++) { var a = (i / 8) * Math.PI * 2 - Math.PI / 2; P.push([50 + Math.cos(a) * 33.4, 50 + Math.sin(a) * 33.4]); }
+  P.forEach(function (q, i) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sl'; b.style.left = q[0] + '%'; b.style.top = q[1] + '%'; b.setAttribute('aria-label', (i + 1) + '番目の場所'); if (i) b.style.width = '25.4%'; b.onclick = function () { if (S[i] !== undefined) { S[i] = undefined; draw(i); } }; box.appendChild(b); });
+  var sl = box.children;
+  function draw(i) { var b = sl[i], k = S[i]; b.innerHTML = ''; b.classList.toggle('in', k !== undefined); if (k !== undefined) { var g = new Image(); g.src = 'img/c' + (k + 1) + '.webp'; g.alt = K[k][0]; g.style.rotate = ((i * 47) % 40 - 20) + 'deg'; b.appendChild(g); } sum(); }
+  function sum() { var n = 0, y = 0, c = {}; for (var i = 0; i < 9; i++) if (S[i] !== undefined) { n++; y += K[S[i]][1]; c[S[i]] = (c[S[i]] || 0) + 1; } $('#yen').textContent = y.toLocaleString(); var kinds = Object.keys(c).length; $('#msg').textContent = !n ? 'まだ空っぽです。' : n < 9 ? 'あと' + (9 - n) + '枚。' : kinds === 9 ? '九種類そろいました。' : kinds === 1 ? K[Object.keys(c)[0]][0] + 'だけの缶。わかります。' : kinds + '種類の缶ができました。'; }
+  K.forEach(function (k, i) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', k[0] + 'を入れる'); b.title = k[0]; b.innerHTML = '<img src="img/c' + (i + 1) + '.webp" width="340" height="340" alt="" loading="lazy" />'; b.onclick = function () { for (var j = 0; j < 9; j++) if (S[j] === undefined) { S[j] = i; draw(j); return; } D.toast('いっぱいです。缶の中を押すと、取り出せます。'); }; $('#pal').appendChild(b); });
+  $('#auto').onclick = function () { var o = [0, 1, 2, 3, 4, 5, 6, 7, 8].sort(function () { return Math.random() - .5; }); S = []; for (var j = 0; j < 9; j++) draw(j); o.forEach(function (k, j) { setTimeout(function () { S[j] = k; draw(j); }, D.reduce ? 0 : 90 * j); }); };
+  $('#buy').onclick = function () { D.toast(S.filter(function (x) { return x !== undefined; }).length < 9 ? 'あと少し。九枚そろうと、取り置きできます。' : 'これは見本です。実際のHPでは、この中身のまま取り置きを受け付けます。'); };
+  [5, 0, 7, 3].forEach(function (k, j) { S[j] = k; draw(j); });
+  var hd = $('#hd'), tu = $('#tume'); D.onFrame(function () { var r = tu.getBoundingClientRect(), n = nine.getBoundingClientRect(); hd.classList.toggle('dk', (r.top < 60 && r.bottom > 60) || (n.top < 60 && n.bottom > 60 && K[at][4] !== '#fff1dc' && K[at][4] !== '#ffffff' && K[at][4] !== '#ffe3ad' && K[at][4] !== '#ffe9cf')); });
+})();
+</script>
+</body>
+</html>

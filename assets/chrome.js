@@ -14,6 +14,7 @@
 (function () {
   const NAV = [
     { key: 'services', href: 'services.html', label: '事業内容' },
+    { key: 'mihon',    href: 'homepage-mihon.html', label: 'HPの見本' },
     { key: 'products', href: 'services.html#products', label: 'プロダクト' },
     { key: 'company',  href: 'company.html',  label: '会社概要' },
     { key: 'blog',     href: 'blog.html',     label: 'ブログ' },
@@ -22,6 +23,9 @@
   const LINE_URL = 'https://line-harness.teneramente0701.workers.dev/r/hp';
   const LINE_ICO = '<svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>';
   const active = document.body.getAttribute('data-active') || '';
+  /* <body data-svc="hp"> などのページでは、相談ボタンから種別を選んだ状態で問い合わせへ進む */
+  const svc = document.body.getAttribute('data-svc') || '';
+  const CONTACT = 'contact.html' + (svc ? '?svc=' + svc : '');
 
   const navLinks = NAV.map(n =>
     `<a href="${n.href}"${n.key === active ? ' class="on"' : ''}>${n.label}</a>`
@@ -39,7 +43,7 @@
       <nav class="nav" aria-label="メインメニュー">${navLinks}</nav>
       <div class="hdr-cta">
         <a href="${LINE_URL}" target="_blank" rel="noopener" class="btn btn--line">${LINE_ICO}LINEで相談</a>
-        <a href="contact.html" class="btn btn--primary">無料相談</a>
+        <a href="${CONTACT}" class="btn btn--primary">無料相談</a>
       </div>
       <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="menuOverlay"><span></span><span></span></button>
     </div>
@@ -51,7 +55,7 @@
     </nav>
     <div class="ctas">
       <a href="${LINE_URL}" target="_blank" rel="noopener" class="btn btn--line btn--lg">${LINE_ICO}LINEで相談する</a>
-      <a href="contact.html" class="btn btn--primary btn--lg">無料相談する</a>
+      <a href="${CONTACT}" class="btn btn--primary btn--lg">無料相談する</a>
     </div>
     <div class="meta">TENERAMENTE Inc. — Nagoya, Japan / Est. 2022</div>
   </div>`;
@@ -71,7 +75,10 @@
         </div>
         <div class="fcol"><h4>Services</h4>
           <a href="lp-ai-app.html">AI×WEBアプリ開発</a>
+          <a href="excel-system-nagoya.html">Excel・マクロの移行</a>
+          <a href="ai-app-shiage.html">作りかけのアプリの仕上げ</a>
           <a href="lp-hplp.html">HP/LP作成</a>
+          <a href="homepage-mihon.html">HPの見本（6業種）</a>
           <a href="lp-meo.html">MEO/AIO運用代行</a>
           <a href="lp-ai-donyu.html">AI導入支援</a>
           <a href="lp-ai-kenshu.html">AI研修</a>
@@ -84,6 +91,15 @@
           <a href="lp-ldash.html">LDash</a>
           <a href="lp-igdash.html">IGDash</a>
           <a href="lp-meo.html">MEOツール</a>
+        </div>
+        <div class="fcol"><h4>Website</h4>
+          <a href="homepage-koumuten.html">工務店・外構のHP</a>
+          <a href="homepage-seizougyou.html">町工場・製造業のHP</a>
+          <a href="homepage-biyoushitsu.html">美容室のHP</a>
+          <a href="homepage-inshokuten.html">飲食店・菓子店のHP</a>
+          <a href="homepage-clinic.html">歯科・クリニックのHP</a>
+          <a href="homepage-fudousan.html">不動産会社のHP</a>
+          <a href="homepage-renewal.html">HPの作り直し・乗り換え</a>
         </div>
         <div class="fcol"><h4>Company</h4>
           <a href="company.html">会社概要</a>
@@ -99,13 +115,17 @@
   </footer>`;
 
   const floatCta = `<div class="float-cta" aria-label="お問い合わせ">
-    <a href="shindan.html" class="s">AI無料診断</a>
+    ${/homepage-mihon/.test(location.pathname) ? '<a href="lp-hplp.html#price" class="s">HPの料金</a>' : svc === 'hp' ? '<a href="homepage-mihon.html" class="s">HPの見本</a>' : '<a href="shindan.html" class="s">AI無料診断</a>'}
     <a href="${LINE_URL}" target="_blank" rel="noopener" class="l">${LINE_ICO.replace('class="ico"', '')}LINE</a>
-    <a href="contact.html" class="f">無料相談</a>
+    <a href="${document.getElementById('soudan') ? '#soudan' : CONTACT}" class="f">無料相談</a>
   </div>`;
 
   document.querySelectorAll('[data-chrome="header"]').forEach(el => { el.outerHTML = header; });
   document.querySelectorAll('[data-chrome="footer"]').forEach(el => { el.outerHTML = footer + floatCta; });
+
+  /* 相談フォームが見えている間は、下の固定ボタンを引っ込める（入力欄に被らないように） */
+  const fm = document.querySelector('#soudan .fm, .ctx .fm'), fc = document.querySelector('.float-cta');
+  if (fm && fc && 'IntersectionObserver' in window) new IntersectionObserver((es) => es.forEach((e) => fc.classList.toggle('off', e.isIntersecting)), { rootMargin: '0px 0px -12% 0px' }).observe(fm);
 
   /* header: 黒ヒーロー上は白文字、スクロールで紙色に */
   const hdr = document.getElementById('siteHeader');

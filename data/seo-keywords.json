@@ -1,6 +1,6 @@
 {
   "note": "毎日の自動投稿が上から順に消化する「狙いキーワードの待ち行列」。status が todo のものを1日1件使う。追加したいキーワードは同じ形式で末尾に足す（id は重複しなければ何でもよい）。title は仮題で、書き手が検索意図に合わせて整えてよい。pillar は本文中で1回リンクする自社ページ、related は関連記事のslug。",
-  "rotation": "app（業務システム・アプリ開発）とSEO（hp）を主軸に、meo を継続して挟む。aio は後半にまとめている",
+  "rotation": "2026-12-23〜 依頼を考えている人の言葉（業種別のHP制作・作り直し・Excelの引き継ぎ・AIで作ったアプリ）を先に並べ、AI活用の言葉をはさむ。前の並び：app と hp を主軸に、meo を継続して挟む",
   "items": [
     {
       "id": "u001",
@@ -2196,19 +2196,86 @@
       "coverTitle": "AI導入支援の費用はどこで決まるか｜頼む範囲ごとの見積もりの読み方"
     },
     {
-      "id": "k134",
-      "category": "ai",
-      "keyword": "法人 ChatGPT Claude Gemini 選び方",
+      "id": "k151",
+      "category": "hp",
+      "keyword": "工務店 ホームページ 施工事例 書き方",
       "sub": [
-        "生成AI 法人プラン 比較",
-        "AI ツール 社内 選定"
+        "外構 施工事例 載せ方",
+        "リフォーム ホームページ 事例"
       ],
-      "title": "法人で使う生成AIの選び方｜ChatGPT・Claude・Geminiを決める前に確かめること",
-      "intent": "会社として使うAIツールを決めたい（他社を批判しない）",
-      "pillar": "lp-ai-donyu.html",
+      "title": "工務店・外構の施工事例の書き方｜見積もりにつながる5つの項目",
+      "intent": "施工事例が写真だけで、問い合わせにつながっていない工務店・外構会社（キャンペーンの「制作費0円」は書かない。順位や成果を約束しない）",
+      "pillar": "homepage-koumuten.html",
       "related": [
-        "2026-10-27-chatgpt-claude-gemini-chigai",
-        "2026-09-06-seisei-ai-shanai-rule-template"
+        "2026-11-08-koumuten-meo-taisaku",
+        "2026-11-07-homepage-toiawase-fuenai"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k152",
+      "category": "app",
+      "keyword": "Excel マクロ 作った人 退職",
+      "sub": [
+        "マクロ 引き継ぎ",
+        "VBA 直せる人がいない"
+      ],
+      "title": "マクロを作った人が辞めたときの引き継ぎ方｜ファイルを読み解く順番と移す判断",
+      "intent": "担当者が辞め、マクロ入りの台帳を直せる人がいない（マクロの修正だけを請けるとは書かない。費用の数字は書かない）",
+      "pillar": "excel-system-nagoya.html",
+      "related": [
+        "2026-06-11-excel-kanri-genkai-systemka",
+        "2026-10-11-excel-kyoyu-doji-henshu-genkai"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k150",
+      "category": "hp",
+      "keyword": "ホームページ 制作会社 変更 乗り換え",
+      "sub": [
+        "ホームページ 管理会社 変更",
+        "ホームページ ドメイン 移管"
+      ],
+      "title": "ホームページの制作会社を変えるときの手順｜ドメインとデータの引き継ぎ",
+      "intent": "今の制作会社から変えたいが、URLやデータがどうなるか不安（キャンペーンの「制作費0円」は書かない。自社は新規ドメインが当社名義で、お客様へ移すときは移管の作業費10万円・税別。助言と食い違わせない）",
+      "pillar": "homepage-renewal.html",
+      "related": [
+        "2026-11-21-homepage-renewal-irai-nagare",
+        "2026-12-06-homepage-koushin-tomaru"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k153",
+      "category": "hp",
+      "keyword": "町工場 ホームページ 新規 取引先",
+      "sub": [
+        "製造業 ホームページ 載せる内容",
+        "加工 会社 ホームページ 問い合わせ"
+      ],
+      "title": "町工場のホームページに載せること｜新しい取引先が見る寸法・材質・設備の書き方",
+      "intent": "下請けの仕事だけでは不安で、新しい取引先から声がかかるようにしたい町工場（キャンペーンの「制作費0円」は書かない。順位や成果を約束しない）",
+      "pillar": "homepage-seizougyou.html",
+      "related": [
+        "2026-11-07-homepage-toiawase-fuenai"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k154",
+      "category": "app",
+      "keyword": "AI 作ったアプリ 業務 使う 注意",
+      "sub": [
+        "Claude Code 作ったアプリ 公開",
+        "生成AI アプリ セキュリティ 確認"
+      ],
+      "title": "AIで作ったアプリを仕事で使う前に確かめること｜ログイン・データ・鍵の置き場所",
+      "intent": "AIで社内用のアプリを作ったが、このまま使ってよいか不安な人（費用の数字は書かない）",
+      "pillar": "ai-app-shiage.html",
+      "related": [
+        "2026-09-04-claude-code-app-kaihatsu-chigai",
+        "2026-09-07-gyomu-app-naisei-gaichu-handan"
       ],
       "status": "todo"
     },
@@ -2230,53 +2297,36 @@
       "status": "todo"
     },
     {
-      "id": "k040",
-      "category": "ai",
-      "keyword": "AI 社内 定着 しない",
+      "id": "k155",
+      "category": "hp",
+      "keyword": "ホームページ リース契約 解約",
       "sub": [
-        "生成AI 使われない",
-        "AI 活用 浸透"
+        "ホームページ リース 残っている",
+        "ホームページ 長期契約 乗り換え"
       ],
-      "title": "AIが社内で定着しない理由と、使われ続ける仕組みの作り方",
-      "intent": "導入したが使われていない",
-      "pillar": "lp-ai-kenshu.html",
+      "title": "ホームページのリース契約が残っているときの確かめ方｜満了日・自動更新・データの扱い",
+      "intent": "リースや長期契約の途中で、作り直したいがどうすればよいか分からない（法律の判断を断定しない。争いは弁護士・消費生活センターなどの窓口へ案内。特定の会社を批判しない）",
+      "pillar": "homepage-renewal.html",
       "related": [
-        "2026-06-14-ai-donyu-shippai-kaihi",
-        "2026-06-26-ai-first-step"
+        "2026-09-09-homepage-renewal-timing",
+        "2026-11-21-homepage-renewal-irai-nagare"
       ],
       "status": "todo"
     },
     {
-      "id": "k146",
-      "category": "ai",
-      "keyword": "AI導入 社内 説得 稟議",
+      "id": "k156",
+      "category": "hp",
+      "keyword": "美容室 ホームページ 予約サイト 違い",
       "sub": [
-        "AI導入 稟議書 書き方",
-        "AI導入 反対 社員"
+        "美容室 ホームページ 必要",
+        "サロン 自社サイト 集客"
       ],
-      "title": "AI導入の社内の合意の取り方｜反対が出る理由と、稟議に書くこと",
-      "intent": "AIを入れたいが、上司や現場の合意が取れない（始めたあとの失敗や定着の話は既存記事に任せる）",
-      "pillar": "lp-ai-donyu.html",
+      "title": "美容室のホームページは予約サイトと何が違う？｜役割の分け方と載せる中身",
+      "intent": "予約サイトだけに頼っていてよいか迷っている美容室・サロン（特定の予約サイトを批判しない）（キャンペーンの「制作費0円」は書かない。順位や成果を約束しない）",
+      "pillar": "homepage-biyoushitsu.html",
       "related": [
-        "2026-06-14-ai-donyu-shippai-kaihi",
-        "2026-11-03-ai-donyu-sodansaki"
-      ],
-      "status": "todo"
-    },
-    {
-      "id": "k135",
-      "category": "ai",
-      "keyword": "管理職 向け AI研修",
-      "sub": [
-        "経営者 AI 研修",
-        "マネージャー 生成AI 教育"
-      ],
-      "title": "管理職・経営者向けAI研修｜部下に使わせる前に決めておくこと",
-      "intent": "現場より先に、管理職が何を学ぶべきか知りたい",
-      "pillar": "lp-ai-kenshu.html",
-      "related": [
-        "2026-09-04-hojin-ai-kenshu-erabikata",
-        "2026-06-14-ai-donyu-shippai-kaihi"
+        "2026-10-10-biyoushitsu-meo-taisaku",
+        "2026-11-01-tenpo-homepage-hitsuyo-ka"
       ],
       "status": "todo"
     },
@@ -2298,18 +2348,35 @@
       "status": "todo"
     },
     {
-      "id": "k044",
-      "category": "ai",
-      "keyword": "AIエージェント とは 中小企業",
+      "id": "k157",
+      "category": "hp",
+      "keyword": "ホームページ スマホ 見にくい 直す",
       "sub": [
-        "AI エージェント 業務",
-        "自律型AI 使い方"
+        "スマホ対応 されていない ホームページ",
+        "ホームページ スマホ 文字が小さい"
       ],
-      "title": "AIエージェントとは｜中小企業の業務で現実的に使える範囲と注意点",
-      "intent": "話題のAIエージェントを自社で使えるか知りたい",
-      "pillar": "lp-ai-donyu.html",
+      "title": "スマホで見にくいホームページの直し方｜直せる場合と作り直す場合の見分け方",
+      "intent": "スマホで見ると文字が小さい・はみ出す。直すだけで済むのか知りたい（キャンペーンの「制作費0円」は書かない。順位や成果を約束しない）",
+      "pillar": "homepage-renewal.html",
       "related": [
-        "2026-07-12-ai-gyomu-kaizen-app-kaihatsu"
+        "2026-09-09-homepage-renewal-timing",
+        "2026-12-21-homepage-hyoji-sokudo-kaizen"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k158",
+      "category": "hp",
+      "keyword": "歯科 ホームページ 医療広告 注意点",
+      "sub": [
+        "クリニック ホームページ 体験談",
+        "医療広告ガイドライン ホームページ"
+      ],
+      "title": "歯科・クリニックのホームページで気をつける表現｜医療広告のルールと書き換え方",
+      "intent": "医療広告のルールに触れないホームページを作りたい院長・事務長（根拠は厚生労働省の資料にリンクする。最後の判断は先生と管轄の窓口へ）",
+      "pillar": "homepage-clinic.html",
+      "related": [
+        "2026-10-20-clinic-meo-taisaku"
       ],
       "status": "todo"
     },
@@ -2323,10 +2390,43 @@
       ],
       "title": "古い業務システムの置き換え｜業務を止めずに乗り換える手順",
       "intent": "今のシステムが古く、入れ替えを考えている",
-      "pillar": "lp-ai-app.html",
+      "pillar": "system-kaihatsu-nagoya.html",
       "related": [
         "2026-06-11-excel-kanri-genkai-systemka",
         "2026-10-08-api-renkei-toha"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k159",
+      "category": "hp",
+      "keyword": "不動産会社 ホームページ 反響 増やす",
+      "sub": [
+        "賃貸仲介 自社ホームページ",
+        "不動産 ホームページ 集客"
+      ],
+      "title": "不動産会社の自社ホームページで反響を増やす｜大手の物件サイトとの役割分担",
+      "intent": "大手の物件サイト以外からの問い合わせを増やしたい賃貸仲介・不動産会社（特定のサイトを批判しない）（キャンペーンの「制作費0円」は書かない。順位や成果を約束しない）",
+      "pillar": "homepage-fudousan.html",
+      "related": [
+        "2026-11-07-homepage-toiawase-fuenai"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k160",
+      "category": "hp",
+      "keyword": "飲食店 ホームページ メニュー 載せ方",
+      "sub": [
+        "飲食店 ホームページ 必要な情報",
+        "メニュー PDF ホームページ"
+      ],
+      "title": "飲食店のホームページのメニューの載せ方｜写真・文字・PDFの使い分け",
+      "intent": "メニューを画像やPDFだけで載せている飲食店（キャンペーンの「制作費0円」は書かない。順位や成果を約束しない）",
+      "pillar": "homepage-inshokuten.html",
+      "related": [
+        "2026-10-16-inshokuten-meo-taisaku",
+        "2026-10-29-tenpo-homepage-contents"
       ],
       "status": "todo"
     },
@@ -2348,6 +2448,123 @@
       "status": "todo"
     },
     {
+      "id": "k139",
+      "category": "app",
+      "keyword": "システム開発 契約 注意点",
+      "sub": [
+        "アプリ開発 契約書 確認",
+        "受託開発 著作権"
+      ],
+      "title": "アプリ開発の契約で確かめること｜成果物の権利・保守・追加費用の決め方",
+      "intent": "開発会社と契約する前に確かめるべき点を知りたい（法律の断定はしない。専門家への相談を促す）",
+      "pillar": "lp-ai-app.html",
+      "related": [
+        "2026-10-31-app-kaihatsu-mitsumori-mikata",
+        "2026-11-24-gyomu-app-hoshu-hiyo-uchiwake"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k146",
+      "category": "ai",
+      "keyword": "AI導入 社内 説得 稟議",
+      "sub": [
+        "AI導入 稟議書 書き方",
+        "AI導入 反対 社員"
+      ],
+      "title": "AI導入の社内の合意の取り方｜反対が出る理由と、稟議に書くこと",
+      "intent": "AIを入れたいが、上司や現場の合意が取れない（始めたあとの失敗や定着の話は既存記事に任せる）",
+      "pillar": "lp-ai-donyu.html",
+      "related": [
+        "2026-06-14-ai-donyu-shippai-kaihi",
+        "2026-11-03-ai-donyu-sodansaki"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k052",
+      "category": "app",
+      "keyword": "勤怠 シフト 管理 アプリ 自社",
+      "sub": [
+        "シフト表 Excel 限界",
+        "勤怠管理 システム 中小企業"
+      ],
+      "title": "勤怠・シフト管理をExcelから自社アプリへ｜現場が使い続ける画面の条件",
+      "intent": "シフト作成と勤怠集計の負担を減らしたい",
+      "pillar": "lp-ai-app.html",
+      "related": [
+        "2026-06-11-excel-kanri-genkai-systemka"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k134",
+      "category": "ai",
+      "keyword": "法人 ChatGPT Claude Gemini 選び方",
+      "sub": [
+        "生成AI 法人プラン 比較",
+        "AI ツール 社内 選定"
+      ],
+      "title": "法人で使う生成AIの選び方｜ChatGPT・Claude・Geminiを決める前に確かめること",
+      "intent": "会社として使うAIツールを決めたい（他社を批判しない）",
+      "pillar": "lp-ai-donyu.html",
+      "related": [
+        "2026-10-27-chatgpt-claude-gemini-chigai",
+        "2026-09-06-seisei-ai-shanai-rule-template"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k040",
+      "category": "ai",
+      "keyword": "AI 社内 定着 しない",
+      "sub": [
+        "生成AI 使われない",
+        "AI 活用 浸透"
+      ],
+      "title": "AIが社内で定着しない理由と、使われ続ける仕組みの作り方",
+      "intent": "導入したが使われていない",
+      "pillar": "lp-ai-kenshu.html",
+      "related": [
+        "2026-06-14-ai-donyu-shippai-kaihi",
+        "2026-06-26-ai-first-step"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k135",
+      "category": "ai",
+      "keyword": "管理職 向け AI研修",
+      "sub": [
+        "経営者 AI 研修",
+        "マネージャー 生成AI 教育"
+      ],
+      "title": "管理職・経営者向けAI研修｜部下に使わせる前に決めておくこと",
+      "intent": "現場より先に、管理職が何を学ぶべきか知りたい",
+      "pillar": "lp-ai-kenshu.html",
+      "related": [
+        "2026-09-04-hojin-ai-kenshu-erabikata",
+        "2026-06-14-ai-donyu-shippai-kaihi"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "k044",
+      "category": "ai",
+      "keyword": "AIエージェント とは 中小企業",
+      "sub": [
+        "AI エージェント 業務",
+        "自律型AI 使い方"
+      ],
+      "title": "AIエージェントとは｜中小企業の業務で現実的に使える範囲と注意点",
+      "intent": "話題のAIエージェントを自社で使えるか知りたい",
+      "pillar": "lp-ai-donyu.html",
+      "related": [
+        "2026-07-12-ai-gyomu-kaizen-app-kaihatsu"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "k049",
       "category": "ai",
       "keyword": "生成AI 業務効率化 部門別 アイデア",
@@ -2361,23 +2578,6 @@
       "pillar": "lp-ai-kenshu.html",
       "related": [
         "2026-06-20-chatgpt-gyomu-katsuyo"
-      ],
-      "status": "todo"
-    },
-    {
-      "id": "k150",
-      "category": "hp",
-      "keyword": "ホームページ 制作会社 変更 乗り換え",
-      "sub": [
-        "ホームページ 管理会社 変更",
-        "ホームページ ドメイン 移管"
-      ],
-      "title": "ホームページの制作会社を変えるときの手順｜ドメインとデータの引き継ぎ",
-      "intent": "今の制作会社から変えたいが、URLやデータがどうなるか不安（キャンペーンの「制作費0円」は書かない。自社は新規ドメインが当社名義で、お客様へ移すときは移管の作業費10万円・税別。助言と食い違わせない）",
-      "pillar": "lp-hplp.html",
-      "related": [
-        "2026-11-21-homepage-renewal-irai-nagare",
-        "2026-12-06-homepage-koushin-tomaru"
       ],
       "status": "todo"
     },
@@ -2428,39 +2628,6 @@
       "related": [
         "2026-09-04-hojin-ai-kenshu-erabikata",
         "2026-06-26-ai-first-step"
-      ],
-      "status": "todo"
-    },
-    {
-      "id": "k052",
-      "category": "app",
-      "keyword": "勤怠 シフト 管理 アプリ 自社",
-      "sub": [
-        "シフト表 Excel 限界",
-        "勤怠管理 システム 中小企業"
-      ],
-      "title": "勤怠・シフト管理をExcelから自社アプリへ｜現場が使い続ける画面の条件",
-      "intent": "シフト作成と勤怠集計の負担を減らしたい",
-      "pillar": "lp-ai-app.html",
-      "related": [
-        "2026-06-11-excel-kanri-genkai-systemka"
-      ],
-      "status": "todo"
-    },
-    {
-      "id": "k139",
-      "category": "app",
-      "keyword": "システム開発 契約 注意点",
-      "sub": [
-        "アプリ開発 契約書 確認",
-        "受託開発 著作権"
-      ],
-      "title": "アプリ開発の契約で確かめること｜成果物の権利・保守・追加費用の決め方",
-      "intent": "開発会社と契約する前に確かめるべき点を知りたい（法律の断定はしない。専門家への相談を促す）",
-      "pillar": "lp-ai-app.html",
-      "related": [
-        "2026-10-31-app-kaihatsu-mitsumori-mikata",
-        "2026-11-24-gyomu-app-hoshu-hiyo-uchiwake"
       ],
       "status": "todo"
     },

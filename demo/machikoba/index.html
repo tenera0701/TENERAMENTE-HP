@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>株式会社 朔精工｜制作見本（架空の会社）- 株式会社TENERAMENTE</title>
+<meta name="description" content="金属加工の町工場のホームページの制作見本です。架空の会社で、写真はAIで作った画像、寸法や設備は例です。" />
+<meta name="robots" content="noindex, follow" />
+<meta name="theme-color" content="#d9dcde" />
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;600&family=Murecho:wght@400;500;700;900&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@900&display=swap&text=%E6%9C%94%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE" />
+<link rel="stylesheet" href="../common/demo.css" />
+<style>
+:root{--bg:#d9dcde;--ink:#0d0f10;--lime:#d6ff1c;--mid:#c6cacd}
+body{background:var(--bg);color:var(--ink);font-family:"Murecho","Hiragino Sans",sans-serif;font-size:16px;line-height:1.95;font-weight:500}
+h1,h2,h3{font-weight:900;letter-spacing:-.01em}.n{font-family:"Chivo Mono",ui-monospace,monospace;letter-spacing:-.04em}
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:stretch;height:64px;padding-left:30px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.dn .top{transform:translateY(-110%)}
+.top .lg,.foot b{font-family:"Noto Sans JP",sans-serif}.top .lg{display:flex;align-items:center;font-weight:900;font-size:19px}.top nav{display:flex;align-items:stretch;gap:28px;font-weight:700;font-size:15px}.top nav a{display:flex;align-items:center}.top nav a:hover{box-shadow:inset 0 -4px 0 var(--ink)}
+.top nav .go{background:var(--ink);color:var(--lime);padding:0 28px}.top nav .go:hover{background:var(--lime);color:var(--ink);box-shadow:none}
+
+/* 1本の丸棒が、部品になるまで */
+.lathe{height:760svh}
+.lathe .pin{position:sticky;top:0;height:100svh;min-height:580px;overflow:hidden;background:radial-gradient(120% 90% at 60% 40%,#eceeef 0,#d9dcde 48%,#bfc4c8 100%)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.alt{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none}.noweb .alt{display:block}.noweb #cv{display:none}
+.lathe h1{position:absolute;left:30px;top:13svh;font-size:clamp(46px,8.6vw,146px);line-height:1.12;opacity:calc(1 - var(--h,0));transform:translateX(calc(var(--h,0)*-8vw));z-index:1}
+.lathe .ld{position:absolute;left:30px;bottom:92px;max-width:27em;opacity:calc(1 - var(--h,0));z-index:3}
+.op{position:absolute;left:30px;top:15svh;z-index:3;opacity:0;visibility:hidden;transition:opacity .3s}.op.on{opacity:1;visibility:visible}
+.op h2{font-size:clamp(38px,6vw,102px);line-height:1.18}.op p{margin-top:14px;max-width:25em}
+.read{position:absolute;right:30px;bottom:86px;z-index:3;display:flex;gap:34px;align-items:flex-end;text-align:right;opacity:var(--h,0)}
+.read div{font-size:14px;font-weight:700;line-height:1.5}.read .n{display:block;font-size:clamp(34px,4.6vw,78px);line-height:1;font-weight:600}.read small{font-size:.38em;margin-left:.2em}
+.prog{position:absolute;left:30px;bottom:86px;width:min(27vw,380px);height:8px;background:rgba(13,15,16,.16);z-index:3;opacity:var(--h,0)}.prog i{display:block;height:100%;background:var(--lime);width:calc(var(--q,0)*100%);box-shadow:0 0 0 1.5px var(--ink)}
+.mat{position:absolute;z-index:4;left:30px;bottom:118px;opacity:0;visibility:hidden;transition:opacity .35s;display:flex;flex-wrap:wrap;gap:8px;max-width:54vw}.mat.on{opacity:1;visibility:visible}
+.mat button{font:700 16px/1 "Murecho",sans-serif;min-height:52px;padding:0 20px;background:rgba(236,238,239,.86);border:2px solid var(--ink);color:var(--ink);cursor:pointer;transition:background .2s}.mat button[aria-pressed=true]{background:var(--lime)}.mat button:hover{background:#fff}
+
+/* できる範囲：数字を物の長さで見せる */
+.han{background:var(--ink);color:var(--bg);padding:10vw 30px 9vw}
+.han h2,.soudan h2,.saiyo h2,.ken h2{font-size:clamp(34px,5.6vw,96px);line-height:1.2}.ken h2{font-size:clamp(34px,4vw,76px)}
+.han .row{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:28px;align-items:end;border-bottom:1px solid rgba(217,220,222,.28);padding:30px 0 22px}
+.han .row:first-of-type{margin-top:5vw}
+.han .row b{font-size:18px;font-weight:700;line-height:1.5}.han .row .v{font-size:clamp(42px,7.2vw,122px);line-height:.95;font-weight:600;white-space:nowrap}.han .row .v small{font-size:.3em;margin-left:.25em}
+.han .row .m{height:34px;position:relative;background:repeating-linear-gradient(90deg,rgba(217,220,222,.5) 0 1px,transparent 1px 2.5%) 0 100%/100% 12px no-repeat}
+.han .row .m i{position:absolute;left:var(--a);bottom:12px;height:12px;background:var(--lime);width:0;transition:width 1.4s cubic-bezier(.16,.9,.2,1)}.han .row.in .m i{width:calc(var(--b) - var(--a))}
+
+/* 工場と機械 */
+.fac{position:relative;height:210svh;background:var(--ink)}.fac .pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.fac .pin>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(calc(1 + var(--p,0)*.45));transform-origin:47% 50%;filter:brightness(calc(1 - var(--p,0)*.42))}
+.fac ul{list-style:none;position:absolute;left:0;top:50%;display:flex;gap:7vw;white-space:nowrap;color:#fff;font-weight:900;font-size:clamp(60px,12vw,200px);line-height:1;transform:translate3d(var(--x,60vw),-50%,0)}.fac li small{display:block;font-size:.2em;font-weight:700;margin-bottom:.8em}
+
+.ken{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--lime)}.ken img{width:100%;height:100%;min-height:92svh;object-fit:cover}.ken>div{padding:8vw 5vw;display:flex;flex-direction:column;justify-content:space-between;gap:40px}.ken p{max-width:28em}
+.ken .big{font-size:clamp(64px,10.4vw,176px);line-height:.95;font-weight:600}.ken .big small{font-size:.26em}
+
+/* 図面の相談 */
+.soudan{padding:10vw 30px}.soudan .z{margin-top:4vw;border:3px solid var(--ink);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);min-height:340px;transition:background .3s}.soudan .z:hover{background:var(--lime)}
+.soudan .z>span{display:flex;flex-direction:column;justify-content:flex-end;padding:30px 32px}.soudan .z b{font-size:clamp(26px,3.6vw,60px);line-height:1.3;font-weight:900}
+.soudan .z svg{width:100%;height:100%;border-left:3px solid var(--ink);padding:26px;fill:none;stroke:var(--ink);stroke-width:2.2}.soudan .z svg text{font:600 17px "Chivo Mono",monospace;fill:var(--ink);stroke:none}
+.saiyo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:0;background:var(--mid);align-items:end}.saiyo>div{padding:8vw 30px}.saiyo img{width:100%;aspect-ratio:3/4;object-fit:cover}.saiyo p{margin:22px 0 30px;max-width:29em}
+.btn{display:inline-flex;align-items:center;min-height:60px;padding:0 30px;background:var(--ink);color:var(--lime);font-weight:700;font-size:17px}.btn:hover{background:var(--lime);color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+.foot{background:var(--ink);color:var(--bg);padding:5vw 30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4vw}.foot b{font-size:clamp(26px,3.4vw,56px);font-weight:900;line-height:1.3}.foot dl div{display:grid;grid-template-columns:100px 1fr;padding:11px 0;border-top:1px solid rgba(217,220,222,.28);font-size:15px}
+.rv{opacity:0;transform:translateX(-36px);transition:opacity .7s,transform .8s cubic-bezier(.16,.9,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+  .top{height:56px;padding-left:16px}.top .lg{font-size:16px}.top nav a:not(.go){display:none}.top nav .go{padding:0 18px;font-size:14px}
+  .lathe{height:640svh}.lathe h1{left:16px;top:12svh;font-size:12.4vw}.lathe .ld{left:16px;right:16px;bottom:70px;font-size:15px}
+  .op{left:16px;right:16px;top:11svh}.op h2{font-size:11vw}.op p{font-size:15px;margin-top:8px}
+  .read{left:16px;right:16px;bottom:88px;justify-content:space-between;gap:10px}.read .n{font-size:9.6vw}.read div{font-size:12.5px;text-align:left}.prog{left:16px;right:16px;width:auto;bottom:68px;height:7px}
+  .mat{left:16px;right:16px;max-width:none;bottom:160px;gap:6px}.mat button{min-height:46px;padding:0 9px;font-size:13px;letter-spacing:-.02em}
+  .han{padding:80px 16px 64px}.han h2,.soudan h2,.saiyo h2,.ken h2{font-size:9.4vw}.han .row{grid-template-columns:minmax(0,1fr);gap:8px;padding:24px 0 20px}.han .row .v{font-size:14.5vw}.han .row .m{order:3}
+  .fac{height:190svh}.fac ul{font-size:21vw;gap:14vw}
+  .ken{grid-template-columns:minmax(0,1fr)}.ken img{min-height:0;height:56svh}.ken>div{padding:56px 16px 48px}.ken .big{font-size:24vw}
+  .soudan{padding:80px 16px 64px}.soudan .z{grid-template-columns:minmax(0,1fr)}.soudan .z svg{border-left:0;border-top:3px solid var(--ink)}.soudan .z>span{padding:26px 20px}
+  .saiyo{grid-template-columns:minmax(0,1fr)}.saiyo>div{padding:64px 16px 40px}.saiyo img{aspect-ratio:4/5}
+  .foot{grid-template-columns:minmax(0,1fr);padding:48px 16px;gap:24px}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body data-mihon="machikoba" data-mihon-name="株式会社 朔精工">
+<noscript><p style="position:fixed;z-index:99;left:0;right:0;bottom:0;margin:0;padding:12px 16px;background:#0b0b0d;color:#fff;font:700 14px/1.6 sans-serif">制作見本です。架空の会社で、写真はAIで作った画像、料金や数字は例です。お使いの設定では動きが出ません。</p><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<header class="top"><a class="lg" href="#top">朔精工</a><nav aria-label="メニュー"><a href="#han">できる範囲</a><a href="#fac">設備</a><a href="#saiyo">採用</a><a class="go" href="#soudan">図面を送る</a></nav></header>
+<main id="top">
+  <section class="lathe" id="lathe" aria-label="1本の丸棒が部品になるまで">
+    <div class="pin">
+      <img class="alt" src="img/senban.webp" width="1672" height="941" alt="旋盤で金属の丸棒を削るところ" loading="lazy" />
+      <h1>丸棒一本から、<br />承ります。</h1>
+      <canvas id="cv" aria-hidden="true"></canvas>
+      <p class="ld">名古屋の金属加工の会社です。試作の一個から、旋盤とフライスで削り出します。下へ送ると、一本の丸棒が部品になります。</p>
+      <div class="op"><h2>外径を引く</h2><p>黒皮を落として、芯を出します。ここで芯がずれると、あとの寸法はぜんぶずれます。</p></div>
+      <div class="op"><h2>段をつける</h2><p>軸受けが入る所だけ、千分の五ミリで追い込みます。ほかは図面の公差どおり。</p></div>
+      <div class="op"><h2>溝を入れる</h2><p>止め輪の溝。刃の幅そのままではなく、二度に分けて角をきれいに出します。</p></div>
+      <div class="op"><h2>穴をあける</h2><p>先に細い穴、それから中ぐり。切りくずを逃がしながら、まっすぐ奥まで。</p></div>
+      <div class="op"><h2>ねじを切る</h2><p>最後にねじ。ゲージが手で止まる所まで、少しずつ深くします。</p></div>
+      <div class="op"><h2>材質を選ぶ</h2><p>同じ形でも、材料で重さは三倍以上変わります。押して比べてください。</p></div>
+      <div class="mat" id="mat" role="group" aria-label="材質"><button type="button">鉄 S45C</button><button type="button">ステンレス SUS304</button><button type="button">アルミ A5052</button><button type="button">真ちゅう C3604</button><button type="button">チタン 64</button></div>
+      <div class="read"><div>刃の位置の径<span class="n"><span id="dia">60.0</span><small>mm</small></span></div><div>いまの重さ<span class="n"><span id="wt">0</span><small>g</small></span></div></div>
+      <div class="prog"><i></i></div>
+    </div>
+  </section>
+
+  <section class="han" id="han" aria-label="できる範囲">
+    <h2 class="rv">図面を見る前に、<br />まず入るかどうか。</h2>
+    <div class="row rv" style="--a:1%;--b:62%"><b>外径</b><div class="m"><i></i></div><div class="v n">3–250<small>mm</small></div></div>
+    <div class="row rv" style="--a:2%;--b:88%"><b>長さ</b><div class="m"><i></i></div><div class="v n">5–600<small>mm</small></div></div>
+    <div class="row rv" style="--a:49%;--b:51%"><b>寸法の差</b><div class="m"><i></i></div><div class="v n">±0.005<small>mm</small></div></div>
+    <div class="row rv" style="--a:0%;--b:72%"><b>数</b><div class="m"><i></i></div><div class="v n">1–3,000<small>個</small></div></div>
+  </section>
+
+  <section class="fac" id="fac" aria-label="設備">
+    <div class="pin"><picture><source media="(max-width:700px)" srcset="img/kouba-900.webp" /><img src="img/kouba.webp" width="1672" height="941" alt="工作機械が並ぶ明るい工場" loading="lazy" /></picture>
+      <ul><li><small>丸い物を削る</small>NC旋盤 六台</li><li><small>角い物を削る</small>マシニング 四台</li><li><small>千分の一まで仕上げる</small>研削盤 二台</li><li><small>三方向から測る</small>測定機 一台</li></ul></div>
+  </section>
+
+  <section class="ken" aria-label="検査">
+    <div><h2 class="rv">測っていない物は、<br />箱に入れない。</h2><div class="rv"><div class="big n">20.0<small>℃</small></div><p>金属は、1℃違うだけで伸び縮みします。検査室は一年中この温度。測った数字は、部品と一緒に一枚の紙でお渡しします。</p></div></div>
+    <img src="img/hakaru.webp" width="900" height="1200" alt="マイクロメーターで部品を測る手元" loading="lazy" />
+  </section>
+
+  <section class="soudan" id="soudan" aria-label="図面の相談">
+    <h2 class="rv">手書きの図でも、<br />見積もれます。</h2>
+    <a class="z rv" href="#" data-mihon-act="これは見本です。実際のHPでは、図面の写真やPDFをそのまま送れます。"><span><b>図面か、写真を送る</b>PDF・写真・手書き、どれでも。翌営業日までに、できる・できない・いくらかをお返事します。</span>
+      <svg viewBox="0 0 420 260" aria-hidden="true"><path d="M50 80H150V60H260V92H290V80H370V150H290V138H260V170H150V150H50Z"/><path d="M30 115H392" stroke-dasharray="16 5 3 5" stroke-width="1.2"/><path d="M50 196V226M150 176V226M260 176V226M370 156V226M50 218H370" stroke-width="1.2"/><text x="82" y="212">50</text><text x="192" y="212">55</text><text x="302" y="212">55</text><path d="M150 40H260M150 30V56M260 30V56" stroke-width="1.2"/><text x="180" y="32">Φ55 h7</text></svg></a>
+  </section>
+
+  <section class="saiyo" id="saiyo" aria-label="採用">
+    <div><h2 class="rv">最初の一本は、<br />失敗していい。</h2><p class="rv">入って半年は、先輩の隣で端材を削ります。壊していい材料を、毎月決まった量だけ用意しています。未経験から始めた人が、いまの工場の半分以上です。</p><a class="btn rv" href="#" data-mihon-act="これは見本です。実際のHPでは、工場見学の日を選んで申し込めます。">工場を見に行く</a></div>
+    <img src="img/hito.webp" width="900" height="1200" alt="工場に立つ、作業着の社員" loading="lazy" />
+  </section>
+  <footer class="foot"><b>株式会社 朔精工</b><dl><div><dt>電話</dt><dd class="n">000-0000-0000</dd></div><div><dt>場所</dt><dd>名古屋市〇〇区〇〇町1-2-3</dd></div><div><dt>営業</dt><dd>8:30—17:30　土曜、日曜、祝日は休み</dd></div></dl></footer>
+</main>
+
+<script src="../common/demo.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function () {
+  var D = window.Demo, $ = function (s) { return document.querySelector(s); }, sec = $('#lathe'), ops = document.querySelectorAll('.op'), G = null;
+  var DENS = [7.85, 7.93, 2.68, 8.5, 4.43], COL = [0xaeb4ba, 0xc9cdd0, 0xe2e5e8, 0xd9a93f, 0x9b948b], ROU = [.34, .22, .3, .24, .4], mat = 0, prog = 0;
+  /* 寸法（mm）。x は左端から 0～160、先に右端から削る */
+  var L = 160, R0 = 30, TH = { a: 118, b: 158, pitch: 4, dep: 1.9 };
+  function state(p) { return { o: D.seg(p, .10, .26), s1: D.seg(p, .28, .37), s2: D.seg(p, .37, .44), g: D.seg(p, .47, .57), h: D.seg(p, .60, .73), t: D.seg(p, .76, .88) }; }
+  function rad(x, s) {
+    var r = R0; if (x > L * (1 - s.o)) r = 27.5;
+    if (s.s1 > 0 && x > L - (L - 50) * s.s1) r = Math.min(r, 21); if (s.s2 > 0 && x > L - (L - 104) * s.s2) r = Math.min(r, 15.5);
+    if (s.g > 0 && x > 92 && x < 97) r = Math.min(r, 21 - 4 * s.g); if (s.g > .5 && x > 104 && x < 108) r = Math.min(r, 15.5 - 2.4 * D.seg(s.g, .5, 1));
+    if (s.s2 >= 1 && x > L - 2) r = Math.min(r, 15.5 - (x - L + 2) * .9);
+    return r;
+  }
+  function bore(s) { return s.h > 0 ? 7.5 : 0; }
+  function weight(s) { var v = 0, n = 320, i, x; for (i = 0; i < n; i++) { x = (i + .5) * L / n; var r = rad(x, s), b = x > L - 92 * s.h ? 7.5 : 0; if (s.t > 0 && x > TH.a && x < TH.b && x > TH.b - (TH.b - TH.a) * s.t) r -= TH.dep * .5; v += Math.PI * (r * r - b * b) * (L / n); } return v / 1000 * DENS[mat]; }
+  function read(p) {
+    var s = state(p), d = 60;
+    if (p < .27) d = s.o > 0 ? 55 : 60; else if (p < .455) d = s.s2 > 0 ? 31 : 42; else if (p < .585) d = 42 - 8 * s.g; else if (p < .745) d = 15; else if (p < .89) d = 31 - TH.dep * 2 * s.t; else d = 31;
+    $('#dia').textContent = d.toFixed(1); $('#wt').textContent = Math.round(weight(s)).toLocaleString();
+    var k = p < .085 ? -1 : p < .27 ? 0 : p < .455 ? 1 : p < .585 ? 2 : p < .745 ? 3 : p < .89 ? 4 : 5;
+    ops.forEach(function (o, i) { o.classList.toggle('on', i === k); }); $('#mat').classList.toggle('on', k === 5);
+    sec.style.setProperty('--h', D.seg(p, .03, .085).toFixed(3)); sec.style.setProperty('--q', D.seg(p, .1, .88).toFixed(3));
+  }
+  D.scrub(sec, function (p) { prog = p; read(p); if (G) G.set(p); }, .2);
+  var bs = [].slice.call(document.querySelectorAll('#mat button'));
+  function pick(i) { mat = i; bs.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i); }); read(prog); if (G) G.mat(i); } bs.forEach(function (b, i) { b.addEventListener('click', function () { pick(i); }); }); pick(0);
+
+  function start() {
+    var T = window.THREE, cv = $('#cv'), re; try { if (!T) throw 0; re = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); } catch (e) { sec.classList.add('noweb'); return; }
+    re.setPixelRatio(Math.min(devicePixelRatio || 1, 1.75)); re.outputEncoding = T.sRGBEncoding; re.toneMapping = T.ACESFilmicToneMapping; re.toneMappingExposure = 1.05;
+    var sc = new T.Scene(), cam = new T.PerspectiveCamera(30, 1, 1, 2000), grp = new T.Group(); sc.add(grp);
+    /* 工場の天井灯のような映りこみ */
+    var es = new T.Scene(); es.background = new T.Color(0x6d757b);
+    [[0, 9, -6, 26, .5, 3, 9], [0, 9, 3, 26, .5, 2, 7], [0, 1, 14, 30, 9, .4, 1.1], [-14, 3, 0, .5, 8, 12, 2.4], [14, 2, 4, .5, 6, 8, 3.5], [0, -8, 0, 30, .5, 30, .12], [0, 4, -14, 30, 3, .5, .16]].forEach(function (b) { var m = new T.Mesh(new T.BoxGeometry(b[3], b[4], b[5]), new T.MeshBasicMaterial({ color: new T.Color(b[6], b[6], b[6] * 1.02) })); m.position.set(b[0], b[1], b[2]); es.add(m); });
+    var pm = new T.PMREMGenerator(re); sc.environment = pm.fromScene(es, .035).texture;
+    var key = new T.DirectionalLight(0xffffff, .9); key.position.set(60, 160, 140); sc.add(key);
+    /* 削り目（軸にそった細かい明暗） */
+    var tc = document.createElement('canvas'); tc.width = 1024; tc.height = 4; var tx = tc.getContext('2d'); for (var i = 0; i < 1024; i++) { var g = 150 + Math.floor(Math.sin(i * 1.7) * 28 + Math.random() * 62); tx.fillStyle = 'rgb(' + g + ',' + g + ',' + g + ')'; tx.fillRect(i, 0, 1, 4); }
+    var rt = new T.CanvasTexture(tc); rt.wrapS = rt.wrapT = T.RepeatWrapping; rt.anisotropy = 8;
+    var M = new T.MeshStandardMaterial({ color: COL[0], metalness: 1, roughness: ROU[0] * 1.5, roughnessMap: rt }), DK = new T.MeshStandardMaterial({ color: 0x2b2e31, metalness: .8, roughness: .6, side: T.BackSide });
+    /* 回転体：区間ごとに面を分けて、角をくっきり出す */
+    var N = 340, S = 72, V = N * 2 * (S + 1), pos = new Float32Array(V * 3), nor = new Float32Array(V * 3), uv = new Float32Array(V * 2), ix = [], geo = new T.BufferGeometry(), cs = [], sn = [];
+    for (var j = 0; j <= S; j++) { cs.push(Math.cos(j / S * Math.PI * 2)); sn.push(Math.sin(j / S * Math.PI * 2)); }
+    for (i = 0; i < N; i++) for (j = 0; j < S; j++) { var a = i * 2 * (S + 1) + j, b = a + S + 1; ix.push(a, a + 1, b, b, a + 1, b + 1); }
+    geo.setAttribute('position', new T.BufferAttribute(pos, 3)); geo.setAttribute('normal', new T.BufferAttribute(nor, 3)); geo.setAttribute('uv', new T.BufferAttribute(uv, 2)); geo.setIndex(ix);
+    function build(s) {
+      var tb = TH.b - (TH.b - TH.a) * s.t, k = 0, u = 0;
+      for (var i = 0; i < N; i++) { var x0 = i * L / N, x1 = (i + 1) * L / N, r0 = rad(x0 + .001, s), r1 = rad(x1 + .001, s), th = s.t > 0 && x0 > tb && x1 < TH.b;
+        for (var e = 0; e < 2; e++) { var x = e ? x1 : x0, r = e ? r1 : r0; for (var j = 0; j <= S; j++) { var q = r, sl = (r1 - r0) / (x1 - x0); if (th) { var ph = x / TH.pitch + j / S, f = ph - Math.floor(ph), tri = f < .5 ? f * 2 : 2 - f * 2; q = r - TH.dep * (1 - tri); sl = (f < .5 ? 1 : -1) * TH.dep * 2 / TH.pitch; } var n = Math.sqrt(1 + sl * sl); pos[k] = x - L / 2; pos[k + 1] = q * cs[j]; pos[k + 2] = q * sn[j]; nor[k] = -sl / n; nor[k + 1] = cs[j] / n; nor[k + 2] = sn[j] / n; uv[u] = x / 24; uv[u + 1] = j / S; k += 3; u += 2; } } }
+      geo.attributes.position.needsUpdate = geo.attributes.normal.needsUpdate = geo.attributes.uv.needsUpdate = true;
+    }
+    var bar = new T.Mesh(geo, M); bar.frustumCulled = false; grp.add(bar);
+    var FM = M.clone(); FM.roughnessMap = null; FM.roughness = .3;
+    var face = new T.Mesh(new T.RingGeometry(.001, 1, 96, 1), FM); face.rotation.y = Math.PI / 2; grp.add(face); var back = new T.Mesh(new T.CircleGeometry(R0, 72), FM); back.rotation.y = -Math.PI / 2; back.position.x = -L / 2; grp.add(back);
+    var hole = new T.Mesh(new T.CylinderGeometry(7.5, 7.5, 1, 48, 1, true), DK); hole.rotation.z = Math.PI / 2; grp.add(hole); var hb = new T.Mesh(new T.CircleGeometry(7.5, 48), new T.MeshBasicMaterial({ color: 0x0b0c0d })); hb.rotation.y = Math.PI / 2; grp.add(hb);
+    /* 刃物 */
+    var tool = new T.Group(), sh = new T.Shape(); sh.moveTo(0, 0); sh.lineTo(9, 7); sh.lineTo(4, 20); sh.lineTo(-9, 15); sh.closePath();
+    var ins = new T.Mesh(new T.ExtrudeGeometry(sh, { depth: 4, bevelEnabled: true, bevelSize: .5, bevelThickness: .5, bevelSegments: 2 }), new T.MeshStandardMaterial({ color: 0xd6ff1c, metalness: .1, roughness: .36 })); ins.position.z = -2; tool.add(ins);
+    var hd = new T.Mesh(new T.BoxGeometry(20, 74, 15), new T.MeshStandardMaterial({ color: 0x1a1d1f, metalness: .7, roughness: .42 })); hd.position.set(3, 50, -1); tool.add(hd); sc.add(tool); grp.add(tool);
+    var drill = new T.Mesh(new T.CylinderGeometry(7.2, 7.2, 110, 36), new T.MeshStandardMaterial({ color: 0xd6ff1c, metalness: .3, roughness: .34 })); drill.rotation.z = Math.PI / 2; grp.add(drill); var tip = new T.Mesh(new T.ConeGeometry(7.2, 6, 36), drill.material); tip.rotation.z = Math.PI / 2; grp.add(tip);
+    /* 切りくず */
+    var CN = 46, ch = [], cg = new T.TorusGeometry(3.2, .42, 5, 18, 4.6); for (i = 0; i < CN; i++) { var c = new T.Mesh(cg, M); c.visible = false; c.scale.z = 2.4; grp.add(c); ch.push({ m: c, l: 0, v: new T.Vector3(), w: new T.Vector3() }); }
+    var ci = 0; function spit(x, y) { var c = ch[ci = (ci + 1) % CN]; c.l = 1; c.m.visible = true; c.m.position.set(x, y, 6); c.v.set((Math.random() - .2) * 1.7, .9 + Math.random() * 1.9, 1 + Math.random() * 1.9); c.w.set(Math.random(), Math.random(), Math.random()).multiplyScalar(.3); c.m.scale.setScalar(.6 + Math.random() * .9); }
+    var P = -1, spin = 0, cur = { p: 0 }, col = new T.Color(COL[0]), vis = true, W, H, sp;
+    function size() { W = cv.clientWidth; H = cv.clientHeight; sp = W < 861; re.setSize(W, H, false); cam.aspect = W / H; cam.updateProjectionMatrix(); place(cur.p); }
+    function place(p) {
+      var a = D.ease(D.seg(p, .02, .12)), z = D.ease(D.seg(p, .58, .68)) * (1 - D.ease(D.seg(p, .74, .8))), e = D.ease(D.seg(p, .88, .96));
+      grp.rotation.set(.1, D.lerp(D.lerp(-.62, -.36, a), -1.02, Math.max(z, e * .28)), D.lerp(-.2, -.05, a)); var k = sp ? .96 : 1;
+      grp.position.set(sp ? D.lerp(8, 2, a) : D.lerp(46, 30, a), sp ? D.lerp(-10, -30, a) : D.lerp(-26, -14, a), 0); grp.scale.setScalar(k); cam.position.set(0, 26, sp ? D.lerp(640, 800, a) : D.lerp(370, 430, a)); cam.lookAt(0, 0, 0);
+    }
+    function set(p) {
+      cur.p = p; var s = state(p); build(s); place(p);
+      var fr = rad(L - .01, s), br = s.h > 0 ? 7.5 : .001; face.geometry.dispose(); face.geometry = new T.RingGeometry(br, fr, 80, 1); face.position.x = L / 2;
+      var hl = Math.max(.01, 92 * s.h); hole.visible = hb.visible = s.h > 0; hole.scale.y = hl; hole.position.x = L / 2 - hl / 2; hb.position.x = L / 2 - hl;
+      /* 刃の居場所 */
+      var x = L + 26, r = 40, on = false, near = function (t) { return t > 0 && t < 1; };
+      if (p < .27) { x = near(s.o) ? L * (1 - s.o) : s.o >= 1 ? -8 : L + 16; r = 27.5; on = near(s.o); } else if (p < .455) { if (s.s1 < 1) { x = L - (L - 50) * s.s1; r = 21; on = near(s.s1); } else { x = L - (L - 104) * s.s2; r = 15.5; on = near(s.s2); } } else if (p < .585) { if (s.g < .55) { x = 94.5; r = 21 - 4 * s.g; } else { x = 106; r = 15.5 - 2.4 * D.seg(s.g, .5, 1); } on = near(s.g); } else if (p > .745 && p < .9) { x = TH.b - (TH.b - TH.a) * s.t; r = 15.5 - TH.dep; on = near(s.t); }
+      tool.visible = !(p >= .585 && p <= .745) && p < .9; tool.userData.t = [x - L / 2, r]; tool.userData.on = on;
+      var dv = p > .57 && p < .76; drill.visible = tip.visible = dv; if (dv) { var dx = L / 2 - hl + (p < .6 ? (.6 - p) * 1800 : 0) + (p > .73 ? (p - .73) * 6000 : 0); drill.position.x = dx + 55 + 3; tip.position.x = dx + 1; }
+      if (Math.abs(p - P) > .0006) { if (on) { spit(x - L / 2, r); spit(x - L / 2, r); } else if (near(s.h)) spit(L / 2 + 2, 4); P = p; }
+    }
+    G = { set: set, mat: function (i) { col.setHex(COL[i]); M.userData.r = ROU[i]; } }; M.userData.r = ROU[0];
+    function loop() {
+      if (!vis) return; requestAnimationFrame(loop); if (!D.reduce) spin += .14; bar.rotation.x = -spin; face.rotation.x = 0;
+      M.color.lerp(col, .12); M.roughness += (M.userData.r * 1.5 - M.roughness) * .12; FM.color.copy(M.color);
+      var u = tool.userData.t; if (u) { tool.position.x += (u[0] - tool.position.x) * .34; tool.position.y += (u[1] - tool.position.y) * .34; }
+      ch.forEach(function (c) { if (c.l <= 0) return; c.l -= .017; c.v.y -= .075; c.m.position.add(c.v); c.m.rotation.x += c.w.x; c.m.rotation.y += c.w.y; c.m.rotation.z += c.w.z; if (c.l <= 0) c.m.visible = false; });
+      re.render(sc, cam);
+    }
+    addEventListener('resize', size); size(); set(prog);
+    new IntersectionObserver(function (e) { var v = e[0].isIntersecting; if (v && !vis) { vis = true; loop(); } else vis = v; }).observe(sec); loop();
+  }
+  addEventListener('DOMContentLoaded', start);
+  var fac = $('.fac'), ul = fac.querySelector('ul'); D.scrub(fac, function (p) { fac.style.setProperty('--p', p.toFixed(4)); fac.style.setProperty('--x', D.lerp(innerWidth * .9, -(ul.scrollWidth - innerWidth * .55), p).toFixed(0) + 'px'); });
+})();
+</script>
+</body>
+</html>

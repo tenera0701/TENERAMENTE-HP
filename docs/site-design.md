@@ -17,6 +17,15 @@
 - **ブログのカバー画像**: `scripts/gen-covers.js` が紙白ベースで自動生成。フォントは `C:/Users/<user>/.teneramente/cover-tools/fonts/`（Zen Kaku Gothic New / IBM Plex Mono / Shippori Mincho の TTF）を参照。作り直すときは `assets/img/covers/*.png` を消して `node scripts/build-index.js`
 - **スマホの折り返し**: `assets/site.js` の orphanGuard が段落末尾の4文字（＋句読点）を `<span class="og">` で包み、「す。」だけが次行に落ちる“ぶら下がり”を全ページで自動防止する。見出しは `.lines`（1行=1ブロック）と `text-wrap: balance`、〜400px では見出しを一段小さくする（site.css 末尾）。新しい段落クラスを作ったら OG_SEL に追加する
 
+### ホームページ制作のページと、さわれる見本（2026-12-23〜）
+- **見本**は `demo/<名前>/index.html` の6つ（koumuten 工務店・yakitori 焼鳥店・biyoushitsu 美容室・machikoba 町工場・shika 歯科・okashi 焼き菓子店）。お店と会社は架空。`noindex` で、下の帯に「制作見本」と書く。
+  色・書体・動きは業種ごとに別々で、8章の「黒×紙白×青」の縛りは受けない。受注した実績と混ぜて書かない。電話は 000-0000-0000、住所は 名古屋市〇〇区〇〇町1-2-3
+- **見本を並べる部品**は `assets/site.css` の `.mozaik > .mz`（動画つき。`assets/hp.js` が画面に入ったときだけ読み込む）。写真と動画は `assets/img/mihon/`（`<名前>.mp4`・`.webp`・`-760.webp`・`-sp.webp`、解説用の `-1`〜`-4.webp`、スマホ用の軽い動画 `-m.mp4`）。見本の文や見た目を直したら、動画と写真も撮り直す。共有用の画像は `assets/img/og/` の JPEG
+- **業種別ページと AI側の2ページ**（`homepage-*.html`・`excel-system-nagoya.html`・`ai-app-shiage.html`）と `lp-hplp.html`・`contact.html` は、共通CSSのほかに `assets/hp.css` を使う。`<body class="hp" data-svc="hp">`（開発のページは `data-svc="app"`）で、相談ボタンの行き先と下の固定ボタンが変わる。ページの中に `#soudan`（相談フォーム）があれば「無料相談」はそこへ動く
+- **フォーム**は `assets/toiawase.js` の1か所。短い相談（`data-mini-form`）と `contact.html` が同じ送り方を使う。必須はお名前とメールだけ。送信は止めない（営業らしい文面には、届いた側に印が付くだけ）。営業・ご提案の窓口は `contact.html?type=eigyo`
+- **制作費0円のキャンペーンの文**は、`assets/hp.js` の `CAMP` が `[data-camp]` に入れる（空にすれば業種別ページと見本一覧から全部消える）。ほかに直接書いてあるのは `lp-hplp.html`・`homepage-seisaku-nagoya.html`・`lp-milpage.html`
+- 業種別ページを足すときは、`chrome.js` のフッター・`homepage-mihon.html`・`scripts/build-index.js` の `staticUrls` と `PILLAR_TO_CARD`・`llms.txt` にも足す
+
 ### トップページに出す「おすすめ記事」
 - TENERAMENTE のトップ（index.html）のブログ3件は、`scripts/build-index.js` の `HOME_PICKUP` に並べた slug の順で表示される。ここを空にすると従来どおり最新3件になる。
 - ミエルームのトップ（mieroom/index.html）のブログ3件は、HTML に直接書いてある（`a.btcard` が3つ）。画像は `assets/cover-bg/<name>.webp` を使う。
