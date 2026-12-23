@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">Excelマクロを作った人が退職したら｜読み解く順番と移す判断 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="Excelのマクロを作った人が退職し、直せる人がいなくなった会社に向けて、触る前に守るもの、在籍中に聞くこと、ファイルを読み解く順番、使い続けるか業務システムへ移すかの判断を、チェックリストつきで整理しました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="Excelマクロを作った人が退職したら｜読み解く順番と移す判断" />
+<meta property="og:description" data-meta="og:description" content="Excelのマクロを作った人が退職し、直せる人がいなくなった会社に向けて、触る前に守るもの、在籍中に聞くこと、ファイルを読み解く順番、使い続けるか業務システムへ移すかの判断を、チェックリストつきで整理しました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2026-12-24-excel-macro-taishoku-hikitsugi.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2026-12-24-excel-macro-taishoku-hikitsugi.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2026-12-24-excel-macro-taishoku-hikitsugi.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="Excelマクロを作った人が退職したら｜読み解く順番と移す判断" />
+<meta name="twitter:description" data-meta="twitter:description" content="Excelのマクロを作った人が退職し、直せる人がいなくなった会社に向けて、触る前に守るもの、在籍中に聞くこと、ファイルを読み解く順番、使い続けるか業務システムへ移すかの判断を、チェックリストつきで整理しました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2026-12-24-excel-macro-taishoku-hikitsugi.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2026-12-24-excel-macro-taishoku-hikitsugi";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"Excelマクロを作った人が退職したら｜読み解く順番と移す判断","description":"Excelのマクロを作った人が退職し、直せる人がいなくなった会社に向けて、触る前に守るもの、在籍中に聞くこと、ファイルを読み解く順番、使い続けるか業務システムへ移すかの判断を、チェックリストつきで整理しました。","datePublished":"2026-12-24","dateModified":"2026-12-24","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2026-12-24-excel-macro-taishoku-hikitsugi.html","image":"https://teneramente.jp/assets/img/covers/2026-12-24-excel-macro-taishoku-hikitsugi.png","articleSection":"Web App","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"Excel, マクロ, 引き継ぎ, 属人化, 業務システム"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"Excelマクロを作った人が退職したら｜読み解く順番と移す判断","item":"https://teneramente.jp/2026-12-24-excel-macro-taishoku-hikitsugi.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"マクロにパスワードがかかっていて、中を見られません。どうすればよいですか？","acceptedAnswer":{"@type":"Answer","text":"まず、作った本人に確かめるのが確実です。退職していても、会社の業務で作ったファイルであれば、人事や元の上司を通じて尋ねてみてください。分からない場合でも、入れるものと出てくるものは画面から調べられます。その記録をもとに、同じ結果になる仕組みを作り直す道があります。"}},{"@type":"Question","name":"退職した人に、直してもらう約束をしてもよいですか？","acceptedAnswer":{"@type":"Answer","text":"一時的な助けにはなりますが、それだけに頼るのは避けたい方法です。本人の都合で連絡が取れなくなることもありますし、社外の人に顧客の情報を見せることにもなります。お願いする場合は、範囲と期間、情報の扱いを書面で決め、直すことよりも内容を聞き取ることに時間を使ってください。"}},{"@type":"Question","name":"生成AIにコードを読ませて、説明してもらえますか？","acceptedAnswer":{"@type":"Answer","text":"処理のおおまかな流れをつかむ助けになります。ただし、なぜその処理が必要なのかという業務の事情まではコードに書かれていないため、説明が正しいかは画面の動きと照らして確かめます。コードの中に取引先名やパスワードが書かれていることもあるので、会社の決まりを確認し、消してから使ってください。"}},{"@type":"Question","name":"業務システムへ移すとき、これまでのデータは使えますか？","acceptedAnswer":{"@type":"Answer","text":"多くの場合は引き継げますが、整える作業が要ります。会社名の書き方がそろっていない、同じ行が重なっている、日付が文字で入っているといった所は、そのままでは正しく集計できません。よく使う台帳から先に、書き方をそろえておくと移しやすくなります。"}},{"@type":"Question","name":"同じことを繰り返さないために、何を決めておけばよいですか？","acceptedAnswer":{"@type":"Answer","text":"業務で使うマクロや自動化の道具を、一覧にして会社で持つことです。名前、使う仕事、作った人、置き場所、止まったときの方法を書いておきます。新しく作るときは、もう1人が内容を説明できる状態になってから使い始める、という決まりにすると、1人だけが知っているファイルが増えにくくなります。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">WEB APP</span></div>
+  <span class="post-cat" data-post="category">Web App</span>
+  <h1 class="post-title" data-post="title">Excelマクロを作った人が退職したら｜読み解く順番と移す判断</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Dec 24, 2026</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2026-12-24-excel-macro-taishoku-hikitsugi.webp" alt="Excelマクロを作った人が退職したら｜読み解く順番と移す判断" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>マクロを作った人が退職したら、直す前に守る</a><a href="#h2"><span class="n">02</span>まだ在籍しているなら、コードより「業務の決まり」を聞く</a><a href="#h3"><span class="n">03</span>ファイルを読み解く順番は、外側から内側へ</a><a href="#h4"><span class="n">04</span>読み解いた内容は、1枚の表に書き出す</a><a href="#h5"><span class="n">05</span>急に動かなくなったときは、コードの外から疑う</a><a href="#h6"><span class="n">06</span>使い続けるか、業務システムへ移すかの判断</a><a href="#h7"><span class="n">07</span>引き継ぎのチェックリストと、よくある失敗</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：動いている今が、いちばん引き継ぎやすい</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">毎月の請求も、日々の受注も、あの人が作ったボタンひとつで動いている。ところが本人は退職し、中身を分かる人が社内にいない。<strong>Excelのマクロを作った人が退職したら、最初にするのは直すことではなく、いま動いている状態を守り、何をしているファイルなのかを外側から書き出すこと</strong>です。コードを読めない方でも、できる作業はたくさんあります。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>引き継ぎは<strong>「守る → 仕事の流れを書き出す → 残すか移すかを決める」の順</strong>で進めます。マクロのコードを読むのは最後で構いません。何を入れて、どのボタンを押し、何が出てくるかが書けていれば、直すときも作り直すときも、その紙がそのまま土台になります。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>マクロを作った人が退職したら、直す前に守る</h2>
+<p>動いているうちに、元に戻せる状態を作ります。マクロが書き込んだ内容は、いつもの「元に戻す」では戻せないことが多く、試しに押したボタンで本物の台帳が書き換わることもあるためです。</p>
+<ul>
+<li><strong>原本の控え</strong>を取る。日付を付けた写しを、ふだん使わない場所に置く</li>
+<li>調べる作業は、すべて写しのほうで行う。写しでも、ほかのファイルへの書き込みやメール送信が動くことはあるので、中身が分かるまでボタンは押さない</li>
+<li>作った人が使っていたパソコンを、すぐに初期化しない</li>
+<li>ファイルやマクロにかかっているパスワードを確かめる</li>
+</ul>
+<p>見落とされやすいのがパソコンです。Excelには「個人用マクロブック」という、そのパソコンの中だけに保存されるマクロの置き場所があります。共有フォルダのファイルを全部そろえても、本人の席でしか動かなかった処理は、ここに入っているかもしれません。決まった時刻に自動で動かす設定も、パソコンの側に残ります。</p>
+<div class="callout warn">
+  <span class="ico">!</span>
+  <div>
+    <h4>「使っていないようだから消す」は後回しに</h4>
+    <p>古そうに見えるシートやファイルを、マクロが裏で読みに行っていることがあります。用途が分かるまでは、消す・名前を変える・置き場所を移すの3つを止めてください。どれも、動いていたマクロが止まる原因になります。</p>
+  </div>
+</div>
+
+<h2 id="h2"><span class="h-num">02</span>まだ在籍しているなら、コードより「業務の決まり」を聞く</h2>
+<p>退職日まで時間があるとき、マクロの書き方を教わろうとすると、たいてい途中で終わります。コードはファイルに残りますが、<strong>なぜその処理が必要なのかは、本人の頭の中にしかありません</strong>。限られた時間は、残らないほうに使います。</p>
+<p>聞いておきたいのは、次のような内容です。</p>
+<ul>
+<li>このファイルが止まると、誰のどの仕事が止まるか</li>
+<li>いつ、誰が、どのボタンを押すか。押す順番に決まりはあるか</li>
+<li>特定の取引先や月末だけの、例外の扱いはあるか</li>
+<li>手で直している所はどこか。なぜ手で直すのか</li>
+<li>過去に止まったとき、何をして直したか</li>
+<li>年度や税率、担当者が変わったときに書き換える場所はどこか</li>
+</ul>
+<p>いちばんよいのは、本人に画面を操作してもらい、話しながら進める様子を録画することです。文書だけの引き継ぎでは抜けやすい「ここは一度保存してから」のような一言が、画面と一緒に残ります。聞く相手は本人だけに限りません。毎日そのファイルに入力している人は、作った人の知らない使い方をしていることがあります。</p>
+<h2 id="h3"><span class="h-num">03</span>ファイルを読み解く順番は、外側から内側へ</h2>
+<p>最初からコードを開くと、知らない言葉の並びで手が止まります。仕事の結果から逆にたどると、コードが読めなくても全体の形が見えてきます。</p>
+<figure class="fig"><img src="assets/img/figures/2026-12-24-excel-macro-taishoku-hikitsugi.png" alt="出てくるもの、入れるもの、ボタン、つながり、コードという順番で、マクロ入りのファイルを外側から内側へ読み解く5つの段階を縦に並べた図" width="1600" height="717" loading="lazy" decoding="async"><figcaption>コードを開くのは最後です。結果から逆にたどると、全体の形が見えてきます。</figcaption></figure>
+
+<ol>
+<li><strong>出てくるもの</strong>を見る。請求書、集計表、取り込み用のデータなど、最後に誰へ渡しているか</li>
+<li><strong>入れるもの</strong>を見る。人が入力する欄と、ほかのファイルから貼り付ける所を分ける</li>
+<li><strong>ボタン</strong>を並べる。シートにあるボタンの名前と、押す人、押すタイミングを書く</li>
+<li><strong>つながり</strong>を調べる。ほかのファイル、共有フォルダ、メール、プリンターなど、外に出ていく先を探す</li>
+<li><strong>コード</strong>を開く。ここまでの内容と照らし合わせ、どのボタンがどの処理かを結び付ける</li>
+</ol>
+<p>ボタンを右クリックして「マクロの登録」を開くと、そのボタンが呼び出すマクロの名前が分かります。コードは、Altキーを押しながらF11を押すと開く編集画面で見られます。中にファイルの置き場所や人の名前が直接書かれていれば、環境が変わったときに止まる候補です。読むだけにとどめ、書き換えはしません。</p>
+<p>隠れているシートも忘れずに確かめてください。計算の途中や、取引先ごとの単価の表が置かれていることがあります。</p>
+<h2 id="h4"><span class="h-num">04</span>読み解いた内容は、1枚の表に書き出す</h2>
+<p>調べたことは、ボタン1つにつき1行で表にします。文章で長くまとめるより、抜けている所が見つけやすくなります。下は、受注台帳を例にした書き方です。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>書く欄</th>
+<th>書く内容</th>
+<th>例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ボタンの名前</td>
+<td>画面に見えている文字</td>
+<td>納品書を作る</td>
+</tr>
+<tr>
+<td>使う人と時期</td>
+<td>誰が、いつ押すか</td>
+<td>事務の担当が、出荷の前に</td>
+</tr>
+<tr>
+<td>入れるもの</td>
+<td>もとになるシートや欄</td>
+<td>受注シートの選んだ行</td>
+</tr>
+<tr>
+<td>出てくるもの</td>
+<td>できあがる紙やデータ</td>
+<td>納品書のシートと印刷</td>
+</tr>
+<tr>
+<td>つながる先</td>
+<td>ほかのファイルや機器</td>
+<td>単価表のファイル、事務所のプリンター</td>
+</tr>
+<tr>
+<td>止まったとき</td>
+<td>手でやる場合の代わりの方法</td>
+<td>ひな形に手で入力して印刷する</td>
+</tr>
+</tbody></table></div>
+<p>大事なのは最後の「止まったとき」の欄です。代わりの方法が書けない行は、マクロが止まった日に仕事も止まる行です。そこから順に、手作業でのやり方を決めておきます。</p>
+<p>表が埋まったら、ふだん使っている人に見てもらいます。「このボタンは、もう誰も押していない」と分かることもあり、残すべき処理が思ったより少ないと気づく場面です。<strong>引き継ぐ量を減らすことも、引き継ぎの一部</strong>と考えてください。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — AI×WEBアプリ開発</span>
+  <p class="svc-mid-text">Excelや既製のツールでは足りない業務を、御社専用の業務アプリにしています。</p>
+  <div class="svc-mid-links"><a href="lp-ai-app.html">AI×WEBアプリ開発を見る</a><a href="contact.html?svc=app">無料で相談する</a></div>
+</section>
+<h2 id="h5"><span class="h-num">05</span>急に動かなくなったときは、コードの外から疑う</h2>
+<p>昨日まで動いていたマクロが止まったとき、コードそのものが勝手に変わることはまずありません。変わったのは、周りの環境か、入れたデータのほうです。次の順で確かめると、書き換えずに済むことがあります。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>見えている様子</th>
+<th>先に確かめること</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ボタンを押しても何も起きない</td>
+<td>マクロが無効になっていないか。開いたときに注意の帯が出ていないか</td>
+</tr>
+<tr>
+<td>ファイルが見つからないと出る</td>
+<td>共有フォルダの名前や、つながる先のファイルの場所を変えていないか</td>
+</tr>
+<tr>
+<td>特定のパソコンだけで止まる</td>
+<td>Excelの版や、追加の部品の有無がほかのパソコンと違わないか</td>
+</tr>
+<tr>
+<td>途中の行で止まる</td>
+<td>その行に、空欄や文字の混ざった数字、見慣れない日付が入っていないか</td>
+</tr>
+<tr>
+<td>動くが、結果の数字が違う</td>
+<td>行や列を足していないか。もとの表の並びを変えていないか</td>
+</tr>
+</tbody></table></div>
+<p>エラーの画面が出たら、閉じる前に写真か画面の写しを残します。直せる人に相談するとき、文言と、直前にした操作があるだけで話が早く進みます。</p>
+<p>気をつけたいのは最後の行です。止まってくれれば気づけますが、<strong>間違った数字のまま動き続けるほうが、見つかるのは遅くなります</strong>。月に一度は、出てきた合計を別の方法でも計算して、合うかどうかを見てください。</p>
+<h2 id="h6"><span class="h-num">06</span>使い続けるか、業務システムへ移すかの判断</h2>
+<p>中身が見えたら、次は残し方を決めます。すべてを作り直す必要はありません。止まったときの困り方と、これから変わる予定があるかで分けます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>いまの状態</th>
+<th>向いている進め方</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>使う人が1人で、止まっても手作業で間に合う</td>
+<td>そのまま使い、書き出した表と代わりの方法を残す</td>
+</tr>
+<tr>
+<td>処理が単純で、数式や標準の機能でも同じ結果が出る</td>
+<td>マクロをやめて、普通の表に置き換える</td>
+</tr>
+<tr>
+<td>複数の人が毎日使い、止まると受注や請求が止まる</td>
+<td>業務システムへ移す準備を始める</td>
+</tr>
+<tr>
+<td>取引先の様式や社内の決まりが、これからも変わる</td>
+<td>直せる人がいる形へ移すことを優先する</td>
+</tr>
+<tr>
+<td>誰も使っていない</td>
+<td>控えを残して、使うのをやめる</td>
+</tr>
+</tbody></table></div>
+<p>迷ったときは、「<strong>次に決まりが変わったとき、誰が直すのか</strong>」を考えてみてください。名前が挙がらないなら、いま動いていても、直せない日が先に来るというだけです。マクロ以外の面も合わせて見たい場合は、<a href="2026-06-11-excel-kanri-genkai-systemka.html">Excel管理の限界を示す5つのサイン</a>が判断の助けになります。複数の人が同時に開く台帳なら、<a href="2026-10-11-excel-kyoyu-doji-henshu-genkai.html">Excelの共有・同時編集の限界</a>も確かめておくと、移す範囲を決めやすくなります。</p>
+<h2 id="h7"><span class="h-num">07</span>引き継ぎのチェックリストと、よくある失敗</h2>
+<p>ここまでの内容を、そのまま使える形にまとめます。</p>
+<ul>
+<li>原本の控えを取り、置き場所を2人以上が知っている</li>
+<li>作った人のパソコンの中に、動いている処理が残っていないか確かめた</li>
+<li>パスワードの有無を確かめ、会社として管理している</li>
+<li>ボタンごとの表が埋まっている</li>
+<li>つながっているファイルの置き場所が分かっている</li>
+<li>止まったときの代わりの方法を、実際に一度やってみた</li>
+<li>次に直す人、または相談する先が決まっている</li>
+</ul>
+<p>よくある失敗は3つあります。1つ目は、<strong>詳しそうな社員を次の担当にして終わる</strong>ことです。その人が辞めれば同じことが起きるため、人ではなく書き出した表のほうを引き継ぎ先にします。</p>
+<p>2つ目は、分からないまま少しずつ書き換えることです。どこを変えたか追えなくなり、元の動きも分からなくなります。変えるときは写しで試し、変えた日と理由を残します。</p>
+<p>3つ目は、いまの画面をそっくりそのまま作り直すことです。昔の事情で付いた手順まで引き継いでしまいます。移すなら、表を見ながら、いらない処理を外してからにします。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>引き継ぎの前半は、業務を知っている社内の人のほうが向いています。一方、後半には経験がものをいう場面があります。</p>
+<p>社内で進めやすいのは、次のような場合です。</p>
+<ul>
+<li>ボタンが少なく、何が出てくるかを全員が知っている</li>
+<li>つながる先がなく、1つのファイルの中で終わっている</li>
+<li>作った人に、まだ連絡して聞ける</li>
+<li>止まっても、しばらくは手作業でしのげる</li>
+</ul>
+<p>専門家に任せることを考えたいのは、次のような場合です。</p>
+<ul>
+<li>止まると、受注・請求・給与など、期限のある仕事が止まる</li>
+<li>複数のファイルが互いに読み合っていて、全体が見えない</li>
+<li>出てくる数字が正しいかどうかを、社内の誰も説明できない</li>
+<li>複数の人が同時に使う、外出先から見るなど、使い方が作った当時と変わっている</li>
+</ul>
+<p>任せる場合も、ボタンごとの表とファイルの写しがあれば、見積もりの前提がそろいます。相談先には、「中を読み解いて文書に残してくれるか」「いまのExcelと並べて結果を比べる期間があるか」「公開したあとに直す人は誰か」を聞いてください。ここがあいまいだと、作った人しか直せない状態が、別の形で繰り返されます。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>マクロにパスワードがかかっていて、中を見られません。どうすればよいですか？</summary><div class="faq-a">まず、作った本人に確かめるのが確実です。退職していても、会社の業務で作ったファイルであれば、人事や元の上司を通じて尋ねてみてください。分からない場合でも、入れるものと出てくるものは画面から調べられます。その記録をもとに、同じ結果になる仕組みを作り直す道があります。</div></details>
+
+<details class="faq"><summary>退職した人に、直してもらう約束をしてもよいですか？</summary><div class="faq-a">一時的な助けにはなりますが、それだけに頼るのは避けたい方法です。本人の都合で連絡が取れなくなることもありますし、社外の人に顧客の情報を見せることにもなります。お願いする場合は、範囲と期間、情報の扱いを書面で決め、直すことよりも内容を聞き取ることに時間を使ってください。</div></details>
+
+<details class="faq"><summary>生成AIにコードを読ませて、説明してもらえますか？</summary><div class="faq-a">処理のおおまかな流れをつかむ助けになります。ただし、なぜその処理が必要なのかという業務の事情まではコードに書かれていないため、説明が正しいかは画面の動きと照らして確かめます。コードの中に取引先名やパスワードが書かれていることもあるので、会社の決まりを確認し、消してから使ってください。</div></details>
+
+<details class="faq"><summary>業務システムへ移すとき、これまでのデータは使えますか？</summary><div class="faq-a">多くの場合は引き継げますが、整える作業が要ります。会社名の書き方がそろっていない、同じ行が重なっている、日付が文字で入っているといった所は、そのままでは正しく集計できません。よく使う台帳から先に、書き方をそろえておくと移しやすくなります。</div></details>
+
+<details class="faq"><summary>同じことを繰り返さないために、何を決めておけばよいですか？</summary><div class="faq-a">業務で使うマクロや自動化の道具を、一覧にして会社で持つことです。名前、使う仕事、作った人、置き場所、止まったときの方法を書いておきます。新しく作るときは、もう1人が内容を説明できる状態になってから使い始める、という決まりにすると、1人だけが知っているファイルが増えにくくなります。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：動いている今が、いちばん引き継ぎやすい</h2>
+<p>マクロを作った人が辞めたあとの引き継ぎは、控えを取り、外側から順に読み解き、ボタンごとの表に書き出すところから始まります。そのうえで、止まったときの困り方と、次に誰が直すのかを基準に、残すものと移すものを分けます。壊れてからでは、正しい動きを確かめる手本がなくなります。まずは、止まると一番困るファイルを1つ選び、控えを取ってボタンの名前を書き出してみてください。</p>
+<p>TENERAMENTEなら、作った人がもういない台帳の数式とマクロを読み解いて仕事の流れの図に書き直し、困っている台帳1つから、さわれる試作の画面をお作りします。いまのExcelと並べて使い、数字が合うことを確かめてから切り替えるので、仕事を止めずに移せます。壊れるのを心配しながら開く毎日がなくなり、図に書き直した流れは次の担当者への引き継ぎにもそのまま使えます。進め方は<a href="excel-system-nagoya.html">Excel・マクロの業務システム化</a>のページにまとめています。何のファイルか説明しきれない段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#Excel</span><span>#マクロ</span><span>#引き継ぎ</span><span>#属人化</span><span>#業務システム</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — AI×WEBアプリ開発</span>
+    <p class="svc-card-title">Excelと属人化を、御社専用のアプリに</p>
+    <p class="svc-card-text">Excel・属人化・既製SaaSのすき間を埋める、御社専用の業務アプリを短い工期で開発します。初期費用は30万円から。まずは今の業務の流れをお聞きするところから始めます。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=app" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-ai-app.html" class="btn btn--ghost btn--lg">AI×WEBアプリ開発を見る</a>
+    </div>
+    <p class="svc-card-note">必須はお名前とメールアドレスだけです。1営業日以内に、代表からメールでお返事します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-20-gyomu-webapp-sumaho-app-chigai.html">
+        <span class="cat">Web App</span>
+        <h4>業務用はWebアプリかスマホアプリか｜社内で使うツールの選び方</h4>
+      </a>
+      <a class="related-card" href="2026-12-19-line-yoyaku-uketsuke-shikumi.html">
+        <span class="cat">Web App</span>
+        <h4>LINEで予約を受ける仕組みの作り方｜公式アカウントと予約の連携</h4>
+      </a>
+      <a class="related-card" href="2026-12-17-spreadsheet-unyo-genkai-app.html">
+        <span class="cat">Web App</span>
+        <h4>スプレッドシート運用の限界とは？アプリ化に踏み切るタイミングと進め方</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

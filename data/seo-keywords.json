@@ -2230,7 +2230,9 @@
         "2026-06-11-excel-kanri-genkai-systemka",
         "2026-10-11-excel-kyoyu-doji-henshu-genkai"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-24-excel-macro-taishoku-hikitsugi",
+      "doneAt": "2026-12-23"
     },
     {
       "id": "k150",

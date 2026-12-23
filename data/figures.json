@@ -7887,6 +7887,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-24-excel-macro-taishoku-hikitsugi",
+      "site": "teneramente",
+      "article": "posts/2026-12-24-excel-macro-taishoku-hikitsugi.md",
+      "anchor": "ファイルを読み解く順番は、外側から内側へ",
+      "type": "rows",
+      "label": "READING ORDER",
+      "title": "マクロ入りファイルを読み解く順番",
+      "alt": "出てくるもの、入れるもの、ボタン、つながり、コードという順番で、マクロ入りのファイルを外側から内側へ読み解く5つの段階を縦に並べた図",
+      "caption": "コードを開くのは最後です。結果から逆にたどると、全体の形が見えてきます。",
+      "items": [
+        {
+          "title": "出てくるもの",
+          "note": "最後に誰へ渡しているか"
+        },
+        {
+          "title": "入れるもの",
+          "note": "入力する欄と貼り付ける所"
+        },
+        {
+          "title": "ボタン",
+          "note": "名前と、押す人・時期"
+        },
+        {
+          "title": "つながり",
+          "note": "ほかのファイルや機器"
+        },
+        {
+          "title": "コード",
+          "note": "ボタンと処理を結び付ける"
+        }
+      ]
+    },
+    {
+      "id": "hankyo-kanrihyo-koumoku-tsukurikata",
+      "site": "mieroom",
+      "article": "mieroom/posts/hankyo-kanrihyo-koumoku-tsukurikata.md",
+      "anchor": "反響管理表に入れる項目は、5つのまとまりで決める",
+      "type": "pipeline",
+      "label": "FIVE GROUPS",
+      "title": "反響管理表の項目は5つのまとまりで決める",
+      "alt": "受付は反響に気づいたらすぐ、お客様は返信する前か返信のとき、返信は返した直後、進み具合はその段階に進んだ日、次の動きは連絡が終わるたびに書く、という反響管理表の5つのまとまりと書くタイミングを流れで表した図",
+      "caption": "反響が届いてから契約するまでの流れに沿って並べると、要る項目を選びやすくなります。",
+      "stages": [
+        {
+          "name": "受付",
+          "sub": "気づいたらすぐ"
+        },
+        {
+          "name": "お客様",
+          "sub": "返信する前か返信時"
+        },
+        {
+          "name": "返信",
+          "sub": "返した直後"
+        },
+        {
+          "name": "進み具合",
+          "sub": "進んだ日に日付で"
+        },
+        {
+          "name": "次の動き",
+          "sub": "連絡が終わるたび"
+        }
+      ]
     }
   ]
 }
