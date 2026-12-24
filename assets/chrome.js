@@ -1,5 +1,7 @@
 /* ミルページ（自社CMS）連携を読み込む。設定は assets/milpage.js にまとめてある。 */
 (function () {
+  /* 社内の端末の印（?noanalytics=1）は、ほかの部品が住所を書き換える前に覚える */
+  try { if (/[?&]noanalytics=1/.test(location.search)) localStorage.setItem('tnr-no-analytics', '1'); } catch (e) {}
   const here = document.currentScript && document.currentScript.src;
   const s = document.createElement('script');
   s.src = here ? here.replace(/chrome\.js(\?.*)?$/, 'milpage.js') : 'assets/milpage.js';
@@ -157,4 +159,24 @@
     a.setAttribute('data-analytics', '');
     document.head.appendChild(a);
   }
+})();
+
+/* 次のページの先読み：リンクに触れた（乗せた・指を置いた）時点で、行き先のページを先に取りに行く。
+   取りに行くのは文章（HTML）だけで、ページは動かさない＝アクセス解析には数えられない。通信量を抑える設定の人にはしない */
+(function () {
+  const c = navigator.connection || {};
+  if (c.saveData || /2g/.test(c.effectiveType || '')) return;
+  const seen = new Set([location.pathname]);
+  const canLink = (() => { try { return document.createElement('link').relList.supports('prefetch'); } catch (e) { return false; } })();
+  const ahead = (e) => {
+    const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || a.origin !== location.origin || a.hasAttribute('download') || !/(\/|\.html)$/.test(a.pathname) || seen.has(a.pathname)) return;
+    seen.add(a.pathname);
+    const url = a.origin + a.pathname + a.search;
+    if (canLink) { const l = document.createElement('link'); l.rel = 'prefetch'; l.href = url; document.head.appendChild(l); }
+    else fetch(url, { credentials: 'same-origin' }).catch(() => {});
+  };
+  document.addEventListener('mouseover', ahead, { passive: true });
+  document.addEventListener('touchstart', ahead, { passive: true });
+  document.addEventListener('focusin', ahead);
 })();

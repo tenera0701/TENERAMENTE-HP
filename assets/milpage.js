@@ -32,7 +32,10 @@
   var s = document.createElement('script');
   s.src = ATLAS + '/t/' + key + '/site.js';
   s.async = true;
-  (document.head || document.documentElement).appendChild(s);
+  // 画面の表示を待たせないよう、ページが出そろってから読む（回線が遅いときも4秒で読む）
+  var done = false;
+  function go() { if (done) return; done = true; (document.head || document.documentElement).appendChild(s); }
+  if (document.readyState === 'complete') go(); else { window.addEventListener('load', go); setTimeout(go, 4000); }
 })();
 
 /* ------------------------------------------------------------

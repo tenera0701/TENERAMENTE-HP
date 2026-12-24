@@ -120,6 +120,8 @@
   }
 
   // Markdown レンダリング
+  // 描画の部品は、ここまで来たとき（ビルド前の記事を ?slug= で開いたとき）だけ読む
+  await new Promise((ok, ng) => { const s = document.createElement('script'); s.src = 'assets/vendor/marked-12.0.2.min.js'; s.onload = ok; s.onerror = ng; document.head.appendChild(s); });
   marked.setOptions({ gfm: true, breaks: false, headerIds: false, mangle: false });
   const html = marked.parse(body);
   bodyHost.innerHTML = html;

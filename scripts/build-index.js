@@ -219,6 +219,14 @@ function main() {
   fs.mkdirSync(DATA_DIR, { recursive: true });
   fs.writeFileSync(OUT_JSON, JSON.stringify(posts, null, 2) + '\n', 'utf8');
 
+  // トップに出す3本だけの小さな一覧（index.html が読む。全部の一覧は大きいので、開くのが遅くなる）
+  const picked = posts.filter(p => p.pickup).sort((a, b) => a.pickup - b.pickup);
+  const homePosts = (picked.length ? picked : posts).slice(0, 3).map(p => ({
+    slug: p.slug, title: p.title, date: p.date, dateLabel: p.dateLabel, category: p.category, categoryLabel: p.categoryLabel,
+    excerpt: p.excerpt, readMin: p.readMin, image: p.image, imageCard: p.imageCard, pickup: p.pickup,
+  }));
+  fs.writeFileSync(path.join(DATA_DIR, 'home-posts.json'), JSON.stringify(homePosts, null, 2) + '\n', 'utf8');
+
   // 記事ごとの静的ページ <slug>.html を生成。
   // blog-post.html をテンプレートに、<head> のメタに加えて題名・本文・目次・関連記事・サービス案内まで
   // HTML に書き込む（2026-10-28〜）。以前は本文を JS で後から描いていたため、検索エンジンが最初に受け取る

@@ -220,3 +220,4 @@
 /* 行末に「す。」だけが残る・行の頭に「ー」が来るのを減らす。押す所は指で押せる高さに */
 .hp :is(p, li, dd, td) { text-wrap: pretty; line-break: strict; } .hv .tagx, .tbx tbody th, .hoka span, .obi [data-camp], .hp :is(h2, h3, summary, .lead2) { text-wrap: balance; word-break: auto-phrase; }
 .hp .crumb a { padding: 10px 0; margin: -10px 0; } .ji .go { padding: 12px 0; margin-top: 6px !important; }
+/* 見本の題名（HP制作のページだけ太く） */ .mz .t b { font-weight: 900; }

@@ -37,7 +37,7 @@
   --font-min:   'Shippori Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif;
   --font-en:    'Instrument Sans', 'Zen Kaku Gothic New', sans-serif;
   --font-serif: 'Instrument Serif', 'Shippori Mincho', serif;
-  --font-mono:  'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-mono:  'TNR Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   /* layout / motion */
   --gutter:      clamp(20px, 5vw, 84px);
@@ -627,7 +627,7 @@ a.card:hover { border-color: var(--line-2); }
 .mz .mv { aspect-ratio: auto; height: clamp(280px, 33vw, 500px); }
 .mz .mv::after { content: ''; position: absolute; inset: auto 0 0; height: 66%; background: linear-gradient(0deg, rgba(0,0,0,.93) 0, rgba(0,0,0,.8) 32%, rgba(0,0,0,0)); }
 .mz .t { position: absolute; z-index: 2; left: 22px; right: 22px; bottom: 18px; display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
-.mz .t b { font-weight: 900; font-size: clamp(25px, 2.6vw, 40px); line-height: 1.2; display: block; }
+.mz .t b { font-weight: 700; font-size: clamp(25px, 2.6vw, 40px); line-height: 1.2; display: block; }
 .mz .t span { display: block; font-size: 14px; line-height: 1.6; word-break: auto-phrase; text-wrap: balance; }
 .mz .t i { flex: none; font-style: normal; font-weight: 700; font-size: 14px; background: #fff; color: var(--ink); border-radius: 4px; padding: 10px 14px; line-height: 1.2; }
 .mz:hover .t i { background: var(--accent); color: #fff; }

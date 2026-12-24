@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "2026-07-02-meo-taisaku-complete-guide",
+    "title": "MEO対策とは？やり方・費用相場・業者選びまで完全ガイド【2026年版】",
+    "date": "2026-07-02",
+    "dateLabel": "Jul 2, 2026",
+    "category": "meo",
+    "categoryLabel": "MEO",
+    "excerpt": "「近くの○○」で選ばれるお店になるためのMEO対策を、基礎から徹底解説。自分でできる施策のチェックリスト、費用相場の目安、業者選びで失敗しないポイントまで、この1本で全体像がつかめます。",
+    "readMin": 6,
+    "image": "assets/img/covers/2026-07-02-meo-taisaku-complete-guide.png",
+    "imageCard": "assets/img/covers/2026-07-02-meo-taisaku-complete-guide-card.webp",
+    "pickup": 1
+  },
+  {
+    "slug": "2026-07-12-ai-gyomu-kaizen-app-kaihatsu",
+    "title": "AI業務改善アプリ開発 完全ガイド｜Claude Code時代の進め方・費用・AI開発企業の選び方",
+    "date": "2026-07-12",
+    "dateLabel": "Jul 12, 2026",
+    "category": "app",
+    "categoryLabel": "Web App",
+    "excerpt": "「業務改善のためにAIでアプリを作りたい」「AIツール開発を頼める会社を探している」——そんな方へ。AI業務改善アプリ開発の進め方、費用相場の考え方、Claude Codeで変わった開発スピード、失敗しないAI開発企業の選び方までをまとめた実践ガイドです。",
+    "readMin": 5,
+    "image": "assets/img/covers/2026-07-12-ai-gyomu-kaizen-app-kaihatsu.png",
+    "imageCard": "assets/img/covers/2026-07-12-ai-gyomu-kaizen-app-kaihatsu-card.webp",
+    "pickup": 2
+  },
+  {
+    "slug": "2026-09-04-gyomu-kaizen-ai-tsukaikata",
+    "title": "業務改善にAIをどう使う？中小企業がまず手をつける業務の見つけ方",
+    "date": "2026-09-04",
+    "dateLabel": "Sep 4, 2026",
+    "category": "ai",
+    "categoryLabel": "AI",
+    "excerpt": "業務改善にAIを使う最初の一手は「AIが効く業務」を見つけることです。効く業務・効かない業務の見分け方、営業・事務・経理・採用・カスタマー対応の部門別の使い方、効果が出やすくリスクが低い順の始め方、ありがちなつまずきを整理します。",
+    "readMin": 6,
+    "image": "assets/img/covers/2026-09-04-gyomu-kaizen-ai-tsukaikata.png",
+    "imageCard": "assets/img/covers/2026-09-04-gyomu-kaizen-ai-tsukaikata-card.webp",
+    "pickup": 3
+  }
+]
