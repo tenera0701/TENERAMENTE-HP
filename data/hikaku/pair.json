@@ -1,0 +1,49 @@
+{
+ "category": "pair",
+ "note": "4社の違いのページの文の証拠。表には出さず、check-mieroom-hikaku.py の点検と出典の欄に使う",
+ "services": [
+  {
+   "id": "pair-ielove",
+   "name": "いえらぶCLOUDの料金の案内",
+   "facts": {
+    "プランの決め方": {
+     "value": "業種や会社の規模に合わせたプランを提案する",
+     "evidence": "お客様の業種・会社規模・ご希望費用などに合わせて最適なプランをご提案します",
+     "url": "https://ielove-cloud.jp/price/"
+    },
+    "料金の案内": {
+     "value": "お見積り",
+     "evidence": "プラン・料金｜お見積り",
+     "url": "https://ielove-cloud.jp/price/"
+    }
+   }
+  },
+  {
+   "id": "pair-itandi",
+   "name": "ITANDI 賃貸仲介の説明",
+   "facts": {
+    "業者間サイトとのつながり": {
+     "value": "ITANDI BBの物件データとつながっている",
+     "evidence": "「ITANDI BB」の物件データベースと連携しているため",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    },
+    "前の名前": {
+     "value": "ノマドクラウド",
+     "evidence": "旧：ノマドクラウド",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    }
+   }
+  },
+  {
+   "id": "pair-eseikatsu",
+   "name": "いい生活 物件広告の説明",
+   "facts": {
+    "業者間サイトとのつながり": {
+     "value": "いい生活Squareとつながっている",
+     "evidence": "いい生活Square連携による全自動取込・自動更新",
+     "url": "https://www.es-service.net/service/eb-rent/"
+    }
+   }
+  }
+ ]
+}

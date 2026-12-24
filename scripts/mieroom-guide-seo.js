@@ -97,8 +97,8 @@ module.exports = {
     articles: ['chintai-tsuikyaku-line-jidoka', 'chintai-shokai-repeat-fuyasu', 'tsuikyaku-system-erabikata'], tpl: 'hankyo-kanrihyo',
   },
   'sms-tsuikyaku': {
-    title: '不動産の追客システム｜メール・SMSの自動返信とAIの追客',
-    h1: ['不動産の', '追客システム'],
+    title: '追客の機能｜メール・SMSの自動返信とAIの追客',
+    h1: ['メール・SMSの', '追客の機能'],
     desc: '賃貸仲介の業務管理システム「ミエルーム」の自動返信・自動追客を、実際の画面で紹介します。反響が届いた瞬間にお礼メールを送り、テンプレートを送り切ったあとはAIが追客メールを作って送ります。電話番号だけの反響にはSMSも送れます（オプション）。',
     check: [
       ['最初の返信が、すぐ出るか', '営業時間の外に届いた反響にも、受け付けたことが伝わるかを確かめます。'],
@@ -131,8 +131,8 @@ module.exports = {
     articles: ['shokihiyo-uchiwake-setsumei', 'keiyakukin-nyukin-kakunin', 'joken-kousho-susumekata'], tpl: 'moushikomi-kanrihyo',
   },
   'madori-maisoku': {
-    title: '間取り図・マイソク作成ソフト｜下絵をなぞって社内で作図',
-    h1: ['間取り図・マイソク', '作成ソフト'],
+    title: '間取り図・マイソクの作成機能｜下絵をなぞって社内で作図',
+    h1: ['間取り図・マイソクの', '作成機能'],
     desc: '賃貸仲介の業務管理システム「ミエルーム」の間取り作成とマイソク作成を、実際の画面で紹介します。手元の間取り画像を下絵にしてなぞって間取り図を作り、物件情報から募集図面（マイソク）をA4 1枚で作って印刷・PDF保存できます（オプション）。',
     check: [
       ['はじめての人でも、1枚作れるか', '作図に慣れた人しか使えないと、けっきょくその人に仕事が集まります。'],

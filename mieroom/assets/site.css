@@ -134,7 +134,7 @@ header.site{
 .brand .name{font-family:"Zen Kaku Gothic New";font-weight:900;font-size:21px;letter-spacing:.02em}
 .brand .name b{color:var(--blue);font-weight:900}
 .brand .name i{color:var(--peach-d);font-style:normal;font-weight:900}
-.nav-links{display:flex;gap:22px;align-items:center;margin:0 14px 0 24px}
+.nav-links{display:flex;gap:18px;align-items:center;margin:0 12px 0 20px}
 .nav-links a{font-size:14px;font-weight:500;color:var(--ink-2)}
 .nav-links a:hover{color:var(--blue)}
 .nav-links a.on{color:var(--blue);font-weight:700}
@@ -485,6 +485,7 @@ footer.site{background:#0a201c;color:#eef5f2;padding:54px 0 30px;font-size:13px}
 .post-body th,.post-body td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.75}
 .post-body thead th{background:var(--sky);color:var(--ink);font-family:"Zen Kaku Gothic New";font-weight:900;font-size:13.5px;white-space:nowrap}
 .post-body tbody tr:last-child td{border-bottom:0}
+@media(min-width:900px){.post-body .tw thead th{white-space:normal}.post-body .tw th,.post-body .tw td{padding:12px 11px;font-size:14px}}   /* 列の多い表も、パソコンでは右に切らずに収める */
 .post-body tbody tr:nth-child(even) td{background:var(--bg-soft)}
 
 .post-body details.faq{border:1px solid var(--line);border-radius:14px;margin:12px 0;background:#fff;overflow:hidden}
@@ -528,6 +529,7 @@ footer.site{background:#0a201c;color:#eef5f2;padding:54px 0 30px;font-size:13px}
 .post-body .pick h3.cvh .no{background:var(--peach-d)}
 .post-body .spec{margin:14px 0 18px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .post-body .spec table{min-width:0;font-size:14px}
+@media(max-width:600px){.post-body .spec table{table-layout:fixed;width:100%}.post-body .spec th:first-child{width:38%}.post-body .spec th,.post-body .spec td{overflow-wrap:anywhere;padding-left:12px;padding-right:12px}}   /* スマホで表の右端が切れないように、枠の幅に収める */
 .post-body .spec th{width:30%;background:var(--sky);color:var(--ink);font-family:"Zen Kaku Gothic New";font-weight:900;font-size:13.5px;border-bottom:1px solid #fff}
 .post-body .spec tbody tr:nth-child(even) td{background:#fff}
 .post-body .good{border:1px solid var(--sky-2);background:var(--bg-soft);border-radius:14px;padding:16px 20px 4px;margin:16px 0}
@@ -537,6 +539,9 @@ footer.site{background:#0a201c;color:#eef5f2;padding:54px 0 30px;font-size:13px}
 .post-body p.offi a{display:inline-flex;align-items:baseline;gap:10px;font-weight:700;color:var(--blue-d);text-decoration:underline;text-underline-offset:3px;line-height:1.6}
 .post-body p.offi a .tg{flex:none;background:var(--peach-d);color:#fff;font-size:11.5px;font-weight:900;padding:2px 10px;border-radius:4px;text-decoration:none;letter-spacing:.04em}
 .post-body .tw a{color:var(--blue-d);font-weight:700}
+/* 本文の中のリンク。ふつうの文字と見分けられるように、緑と下線を付ける（2026-12-24） */
+.post-body>p:not([class])>a:not([class]),.post-body>ul:not([class])>li>a:not([class]),.post-body>ol:not([class])>li>a:not([class]),.post-body .callout p a:not([class]),.post-body details.faq .faq-a a:not([class]){color:var(--blue-d);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.post-body .conclusion p a:not([class]){color:#3ee6a8;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:600px){
   .post-body h3.cvh{font-size:17px;padding:12px 14px}
   .post-body .pick{padding:4px 14px 16px}
@@ -685,7 +690,7 @@ article:not(.g-page)+footer{margin-top:72px}   /* 自動で作る記事: 黒い�
 }
 @media(max-width:360px){.rel-cov{width:86px}.rel-txt{padding:9px 10px}.rel-txt b{font-size:13px;-webkit-line-clamp:4}}
 /* フッターの「おすすめの記事」（scripts/mieroom-popular.js が全ページに入れる） */
-.foot-cols .foot-pop a{max-width:16em;line-height:1.5}
+.foot-cols .foot-pop a{max-width:16em;line-height:1.55}
 /* 記事のスマホの資料請求ボタン: 本文を半分読んだら下から出る（fx.js が .on を付ける） */
 .mobile-cta--late{transform:translateY(110%);transition:transform .35s cubic-bezier(.22,1,.36,1),visibility 0s linear .35s;visibility:hidden}
 .mobile-cta--late.on{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.22,1,.36,1),visibility 0s}
@@ -696,7 +701,7 @@ article:not(.g-page)+footer{margin-top:72px}   /* 自動で作る記事: 黒い�
 .foot-brand{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;margin-bottom:34px}
 .foot-brand .foot-logo{margin-bottom:0}
 .foot-brand p{margin-top:0;max-width:600px;flex:1 1 320px}
-.foot-cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 24px}
+.foot-cols{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px 22px}
 .foot-cols a{margin-bottom:0;padding:4px 0;line-height:1.55}
 .foot-cols a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:1000px){.foot-cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -731,3 +736,18 @@ body{word-break:auto-phrase}
 @media(max-width:340px){header.site .nav-cta .btn .ico{display:none}}
 @media(max-width:360px){header.site .brand{gap:4px}header.site .brand .name{font-size:18px}header.site .nav-cta .btn{padding-left:13px;padding-right:13px}}
 :is(.bpost,.rel-card) :is(h2,h3,b){word-break:normal}   /* 記事の題名は字ごとに折り返す（「｜」だけが行の頭に来るのを防ぐ） */
+
+/* 記事の下の「不動産ツール比較」の帯（写真なし。ひな形の帯と見分けられるように白地。2026-12-24） */
+.post-body .g-tpl--hk{grid-template-columns:minmax(0,1fr) 14px;margin:12px 0 10px;padding:16px 24px;background:#fff;border:2px solid var(--ink);color:var(--ink)}
+.post-body .g-tpl--hk small{color:var(--blue-d)}
+.post-body .g-tpl--hk b{color:var(--ink)}
+.post-body .g-tpl--hk::after{border-color:var(--blue)}
+@media(max-width:600px){.post-body .g-tpl--hk{grid-template-columns:minmax(0,1fr) 12px;padding:14px 18px}}
+
+/* そのまま使える例文（記事の <div class="callout rei">。コピーのボタンは site.js が付ける。2026-12-24） */
+.callout.rei{padding:20px 24px 18px}
+.callout.rei .ct{font-size:15px;color:var(--ink);margin-bottom:10px}
+.callout.rei p{padding:14px 0 0;border-top:1px solid var(--line);color:var(--ink);line-height:1.95}
+.callout.rei p+p{margin-top:14px}
+.rei-copy{appearance:none;cursor:pointer;margin:16px 0 0;border:1.5px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font:700 13.5px/1 "Zen Kaku Gothic New","Noto Sans JP",sans-serif;padding:12px 16px;min-height:42px;transition:background .2s,color .2s}
+.rei-copy:hover,.rei-copy.done{background:var(--inv);color:#fff}

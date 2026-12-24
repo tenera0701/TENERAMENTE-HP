@@ -226,7 +226,7 @@ function articleHtml(p) {
 <script data-moved>if(location.hostname==='teneramente.jp'){var p=location.pathname;if(p.indexOf('/mieroom')===0)p=p.slice(8)||'/';location.replace('https://mieroom.cloud'+p+location.search+location.hash)}</script>
 <meta http-equiv="refresh" content="0;url=${url}" data-moved>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(pageTitle(p.title))}</title>
+<title>${esc(pageTitle(p.seoTitle || p.title))}</title>
 <meta name="description" content="${esc(p.excerpt)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">
@@ -463,7 +463,7 @@ function main() {
     return {
       slug,
       title: meta.title, date: meta.date, category: meta.category,
-      excerpt: meta.excerpt, tags: meta.tags || [],
+      excerpt: meta.excerpt, seoTitle: meta.seoTitle || '', tags: meta.tags || [],
       hook: meta.hook || '',
       pinned: meta.pinned === true,
       // "wide": true の記事はPCで横に広く使う（目次を左に固定・題名の横にカバー）。比較表の多い記事向け（2026-11-04 社長の指示「PCはPCサイズに」）

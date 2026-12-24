@@ -1,0 +1,991 @@
+{
+ "category": "gyoshakan",
+ "checked": "2026-12-24",
+ "services": [
+  {
+   "id": "reins",
+   "name": "レインズ（REINS）",
+   "company": "公益財団法人東日本不動産流通機構ほか（全国4機構）",
+   "official": "https://www.reins.or.jp/",
+   "target": [
+    "売買仲介",
+    "賃貸仲介"
+   ],
+   "type": "公的な流通機構",
+   "summary": "国が指定した流通機構が運営する、不動産会社どうしの物件共有の仕組みです。宅建業者が入会し、売買と賃貸の物件を登録・検索します。",
+   "about": {
+    "value": "国の指定を受けた流通機構が運営する、不動産会社間の物件共有システム",
+    "evidence": "不動産会社間で物件情報を共有するためのシステム",
+    "url": "https://www.reins.or.jp/about/"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "売買・賃貸の物件",
+     "evidence": "「売りたい方」や「貸したい方」からの依頼内容をもとに物件情報を登録",
+     "url": "https://www.reins.or.jp/about/"
+    },
+    "使える会社・登録の条件": {
+     "value": "宅建業者だけ。原則は宅建協会・全日などの構成団体に入会して使う",
+     "evidence": "レインズの利用は宅地建物取引業者（不動産会社）であることが必要です",
+     "url": "https://www.reins.or.jp/qa/"
+    },
+    "仲介会社の利用料": {
+     "value": "団体に入らず会員外で使う場合は別途費用（金額の記載なし）",
+     "evidence": "東日本不動産流通機構指定の手続き（別途費用が発生）により利用する",
+     "url": "https://www.reins.or.jp/qa/"
+    },
+    "内見予約": null,
+    "物確の自動応答": null,
+    "申込との連動": null,
+    "スマホ・外部連携": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.reins.or.jp/qa/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.reins.or.jp/qa/"
+   },
+   "good_for": "売買を扱う店。専任媒介の登録や、成約の事例を調べることが多い会社"
+  },
+  {
+   "id": "atbb",
+   "name": "ATBB（アットビービー）",
+   "company": "アットホーム株式会社",
+   "official": "https://business.athome.jp/service/atbb/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介",
+    "賃貸管理"
+   ],
+   "type": "業者間サイト",
+   "summary": "アットホームの加盟店が使う業務の総合サイト。物件の登録・公開・検索に加え、内見予約や入居申込、電子契約の機能も用意されています。",
+   "about": {
+    "value": "物件の流通から集客・接客・契約までを支える不動産業務の総合支援サイト",
+    "evidence": "物件情報の登録・公開・検索から、集客、接客、契約までをワンストップで支援",
+    "url": "https://business.athome.jp/service/atbb/"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "賃貸（ATBB賃貸）・売買（ATBB売買）",
+     "evidence": "賃貸業務に特化した「ATBB賃貸」と売買業務に特化した「ATBB売買」",
+     "url": "https://business.athome.jp/service/atbb/"
+    },
+    "使える会社・登録の条件": {
+     "value": "アットホームへの入会が必要",
+     "evidence": "「ATBB賃貸」「ATBB売買」のご利用にはアットホームへの入会が必要です",
+     "url": "https://business.athome.jp/service/atbb/"
+    },
+    "仲介会社の利用料": null,
+    "内見予約": {
+     "value": "スマート案内予約で24時間365日受付（賃貸・売買、居住用・事業用）",
+     "evidence": "システムが24時間365日内見予約の受付を行います",
+     "url": "https://business.athome.jp/service/smart_annaiyoyaku/"
+    },
+    "物確の自動応答": {
+     "value": "別サービスの「スマート物確」が、ATBBの公開物件をもとに電話へ自動応答",
+     "evidence": "公開しているATBB登録物件情報からも連携されている",
+     "url": "https://business.athome.jp/service/smart_bukkaku/"
+    },
+    "申込との連動": {
+     "value": "スマート申込で入居申込から受付までWebで完結（賃貸居住用）",
+     "evidence": "賃貸居住用物件の入居申込から受付までを、Web上で完結できる",
+     "url": "https://business.athome.jp/service/atbb/"
+    },
+    "スマホ・外部連携": {
+     "value": "各種ポータルサイトへの出稿と連携",
+     "evidence": "物件情報の出稿可能な範囲を拡大し、各種ポータルサイトとの連携を強化",
+     "url": "https://business.athome.jp/service/atbb/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/atbb/"
+   },
+   "trial": {
+    "value": "無料の資料ダウンロード",
+    "evidence": "無料資料ダウンロード",
+    "url": "https://business.athome.jp/service/atbb/"
+   },
+   "good_for": "アットホームに加盟し、物件探しから契約までを1つのサイトで進めたい店"
+  },
+  {
+   "id": "itandi-bb",
+   "name": "ITANDI BB",
+   "company": "イタンジ株式会社",
+   "official": "https://service.itandi.co.jp/services/bb",
+   "target": [
+    "賃貸仲介",
+    "売買仲介",
+    "賃貸管理"
+   ],
+   "type": "業者間サイト",
+   "summary": "管理会社の募集状況がリアルタイムで変わる業者間サイト。仲介会社は無料で登録でき、24時間いつでも内見予約とWeb申込ができます。",
+   "about": {
+    "value": "空室情報がリアルタイムで更新される業者間サイト",
+    "evidence": "リアルタイムで空室情報が更新され、機会損失を防いで客付力を上げる",
+    "url": "https://service.itandi.co.jp/services/bb"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "賃貸物件・売物件",
+     "evidence": "賃貸物件の内見予約だけでなく、売物件における空室時の即時内見予約に対応",
+     "url": "https://corp.itandi.co.jp/news_posts/260911"
+    },
+    "使える会社・登録の条件": {
+     "value": "国土交通省のデータベースに載っている店舗ごとに登録（代表電話で認証）",
+     "evidence": "国土交通省のデータベースに登録されている店舗ごとにアカウントを作成",
+     "url": "https://support.itandi.co.jp/itandibb/220713113123"
+    },
+    "仲介会社の利用料": {
+     "value": "無料（スタンダードプラン）。有料のアドバンスプランは任意",
+     "evidence": "これまで無料でご利用いただいておりましたITANDI BBの業者間サイト",
+     "url": "https://support.itandi.co.jp/itandibb/221264306728"
+    },
+    "内見予約": {
+     "value": "24時間365日、画面から予約",
+     "evidence": "仲介会社様が24時間365日内見予約や申込が可能で",
+     "url": "https://service.itandi.co.jp/services/bb"
+    },
+    "物確の自動応答": {
+     "value": "申込・契約の状況がリアルタイムで更新（画面で確認）",
+     "evidence": "最新の申込や契約の情報がリアルタイムで更新されるため",
+     "url": "https://service.itandi.co.jp/services/bb"
+    },
+    "申込との連動": {
+     "value": "物件の画面からWeb申込。申込者の入力と仲介会社の代理入力の両方に対応",
+     "evidence": "仲介会社様が申込フォームを代理入力",
+     "url": "https://support.itandi.co.jp/itandibb/221525204494"
+    },
+    "スマホ・外部連携": {
+     "value": "スマホで利用可。ECHOES経由でポータル掲載も依頼できる（管理会社向け）",
+     "evidence": "スマホで利用される仲介会社様も多く",
+     "url": "https://service.itandi.co.jp/services/bb"
+    }
+   },
+   "price": {
+    "value": "無料／アドバンスプランは月額2,000円（税別）。帯替えは月10件を超えると1件10円（税別）",
+    "evidence": "月額 2,000円（税別）",
+    "url": "https://support.itandi.co.jp/itandibb/221264306728"
+   },
+   "trial": {
+    "value": "アドバンスプランは初回の申込から14日間無料。新規登録は初回ログインから31日間も無料",
+    "evidence": "期間：初回申込日から14日間",
+    "url": "https://support.itandi.co.jp/itandibb/221264306728"
+   },
+   "good_for": "賃貸の客付けが多く、内見予約と申込を電話なしで済ませたい店"
+  },
+  {
+   "id": "ielove-bb",
+   "name": "いえらぶBB",
+   "company": "株式会社いえらぶGROUP",
+   "official": "https://bb.ielove.jp/",
+   "target": [
+    "賃貸仲介",
+    "賃貸管理"
+   ],
+   "type": "業者間サイト",
+   "summary": "基本機能を無料で使える賃貸の業者間サイト。内見予約とWeb申込のあと、保証審査や電子契約まで同じ申込の情報を引き継げます。",
+   "about": {
+    "value": "リーシング業務をまとめて支える業者間の流通サイト",
+    "evidence": "リーシング業務を一気通貫で支援する業者間流通プラットフォーム",
+    "url": "https://bb.ielove.jp/"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "管理会社が登録した賃貸の空室",
+     "evidence": "管理会社が登録した空室情報を、全国10,000社以上の仲介会社に",
+     "url": "https://bb.ielove.jp/"
+    },
+    "使える会社・登録の条件": null,
+    "仲介会社の利用料": {
+     "value": "無料登録。基本機能は無料",
+     "evidence": "流通掲載・内見予約・Web申込み・保証会社連携が無料",
+     "url": "https://bb.ielove.jp/"
+    },
+    "内見予約": {
+     "value": "Webで24時間365日受付",
+     "evidence": "Webで24時間365日内見予約受付が可能",
+     "url": "https://bb.ielove.jp/"
+    },
+    "物確の自動応答": {
+     "value": "変更がリアルタイムで反映。電話には「ぶっかく自動応答」が対応",
+     "evidence": "「ぶっかく自動応答」の自動音声で対応できます",
+     "url": "https://bb.ielove.jp/"
+    },
+    "申込との連動": {
+     "value": "Web申込の情報を保証審査・電子契約にそのまま使用",
+     "evidence": "受け付けた申込み情報をそのまま保証審査・電子契約に使用",
+     "url": "https://bb.ielove.jp/"
+    },
+    "スマホ・外部連携": {
+     "value": "物件の取り込みと、ポータル・自社HPへの転載がワンクリック",
+     "evidence": "物件取込みやポータルサイト･ホームページへの転載がワンクリックででき",
+     "url": "https://bb.ielove.jp/"
+    }
+   },
+   "price": {
+    "value": "基本機能は無料（オプションの金額は記載なし）",
+    "evidence": "いえらぶBBは基本機能が完全無料!!",
+    "url": "https://bb.ielove.jp/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://bb.ielove.jp/"
+   },
+   "good_for": "費用をかけずに業者間サイトを増やし、申込までWebで済ませたい店"
+  },
+  {
+   "id": "iiseikatsu-square",
+   "name": "いい生活Square",
+   "company": "株式会社いい生活",
+   "official": "https://www.es-service.net/service/square-broker",
+   "target": [
+    "賃貸仲介",
+    "賃貸管理"
+   ],
+   "type": "業者間サイト",
+   "summary": "管理会社の空室がリアルタイムで見える賃貸の業者間サイト。仲介会社は物件検索・内見予約・入居申込をすべて無料で使えます。",
+   "about": {
+    "value": "管理会社の空室をリアルタイムで確認できる業者間の流通サイト",
+    "evidence": "全国の不動産管理会社の空室状況をリアルタイムで確認できる業者間流通サイト",
+    "url": "https://www.es-service.net/service/square-broker"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "賃貸物件（公開物件数は約20万以上）",
+     "evidence": "公開物件数約20万物件以上",
+     "url": "https://www.es-service.net/service/square-broker"
+    },
+    "使える会社・登録の条件": {
+     "value": "宅建業の会社（登録に宅建業免許証の画像が必要）",
+     "evidence": "お手元に宅建業免許証の画像をご用意ください",
+     "url": "https://www.es-service.net/service/square-broker"
+    },
+    "仲介会社の利用料": {
+     "value": "すべて無料",
+     "evidence": "仲介会社様はすべて無料でお使いいただけます！",
+     "url": "https://www.es-service.net/service/square-broker"
+    },
+    "内見予約": {
+     "value": "Webで24時間受付",
+     "evidence": "内見予約はWeb完結のため24時間受付可能！",
+     "url": "https://www.es-service.net/service/square-broker"
+    },
+    "物確の自動応答": {
+     "value": "1分単位で情報を更新（画面で確認）",
+     "evidence": "1分単位で最新の情報を更新！",
+     "url": "https://www.es-service.net/service/square-broker"
+    },
+    "申込との連動": {
+     "value": "Webで24時間申込。保証会社への審査依頼も自動",
+     "evidence": "入居申込はWeb完結のため24時間受付可能！",
+     "url": "https://www.es-service.net/service/square-broker"
+    },
+    "スマホ・外部連携": {
+     "value": "パソコン・タブレット・スマホに対応",
+     "evidence": "Squareの物件サイトはマルチデバイスでの閲覧に対応！",
+     "url": "https://www.es-service.net/service/square-broker"
+    }
+   },
+   "price": {
+    "value": "仲介会社は無料。管理会社も掲載は基本無料（内見予約・入居申込はオプション）",
+    "evidence": "全国の不動産管理会社・賃貸仲介会社が、基本無料で物件情報の掲載や検索",
+    "url": "https://www.es-service.net/service/square-broker"
+   },
+   "trial": {
+    "value": "無料でアカウントを作成",
+    "evidence": "無料アカウントを作成する（無料）",
+    "url": "https://www.es-service.net/service/square-broker"
+   },
+   "good_for": "賃貸の客付けが中心で、無料の業者間サイトを広く使い分けたい店"
+  },
+  {
+   "id": "reapro-bb-plus",
+   "name": "リアプロBB+（リアプロ）",
+   "company": "日本情報クリエイト株式会社",
+   "official": "https://www.rnp.jp/mediation/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介",
+    "賃貸管理"
+   ],
+   "type": "業者間サイト",
+   "summary": "元付会社だけが物件を載せる業者間サイト。仲介会社はアカウントを作れば無料で、空室の確認・図面の取得・Web入居申込ができます。",
+   "about": {
+    "value": "空室をリアルタイムで確認できる、仲介会社向けの業者間サイト",
+    "evidence": "空室物件情報をリアルタイムに物件確認できる",
+    "url": "https://www.rnp.jp/mediation/"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "元付会社が載せた賃貸の空室（別に売買業者間もあり）",
+     "evidence": "元付会社のみの掲載により常に最新の募集物件情報の確認が可能です",
+     "url": "https://www.rnp.jp/mediation/"
+    },
+    "使える会社・登録の条件": {
+     "value": "宅建免許番号を持つ不動産会社",
+     "evidence": "宅建免許番号をお持ちの不動産会社様であればどなたでもアカウントの作成可能です",
+     "url": "https://www.n-create.co.jp/pr/product/reapro-bb/"
+    },
+    "仲介会社の利用料": {
+     "value": "無料（アカウント登録だけ）",
+     "evidence": "アカウント登録をするだけで利用料等は一切かかりません",
+     "url": "https://www.rnp.jp/mediation/"
+    },
+    "内見予約": {
+     "value": "24時間365日、自動または手動で対応",
+     "evidence": "24時間365日いつでも自動または手動で対応可能です",
+     "url": "https://www.n-create.co.jp/pr/product/naiken-yoyaku/"
+    },
+    "物確の自動応答": {
+     "value": "管理会社の更新がリアルタイムで反映（画面で確認）",
+     "evidence": "管理会社が更新した情報は、リアルタイムにサイト反映",
+     "url": "https://www.rnp.jp/mediation/"
+    },
+    "申込との連動": {
+     "value": "Web入居申込も無料",
+     "evidence": "（電子入居申込）も無料でご利用いただけます",
+     "url": "https://www.rnp.jp/mediation/"
+    },
+    "スマホ・外部連携": {
+     "value": "自社HP・くらさぽ・SUUMOへの掲載に対応",
+     "evidence": "自社ホームページ・SUUMOへの掲載に対応",
+     "url": "https://www.rnp.jp/261007-product/"
+    }
+   },
+   "price": {
+    "value": "仲介会社は無料。料金ページには月額25,000円〜の表示もあり（対象は公式サイトで確認）",
+    "evidence": "無料月額25,000円〜",
+    "url": "https://www.rnp.jp/price/"
+   },
+   "trial": {
+    "value": "無料でアカウントを作成",
+    "evidence": "無料で空室物件の閲覧、アカウント作成、",
+    "url": "https://www.rnp.jp/mediation/"
+   },
+   "good_for": "元付の最新の空室だけを見て、図面の取得と申込までを無料で済ませたい店"
+  },
+  {
+   "id": "kimaroom-b2b",
+   "name": "キマルーム B2B",
+   "company": "株式会社キマルーム（大東建託グループ）",
+   "official": "https://service.kimaroom.co.jp/service/b2b",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "管理会社が自社物件を出すサイト",
+   "summary": "管理会社が仲介会社へ空室を公開するための賃貸の業者間サイト。共通のポータル型と、自社専用のサイトを作る型の両方があります。",
+   "about": {
+    "value": "専用型とポータル型の両方で使える、賃貸の業者間流通サイト",
+    "evidence": "管理物件の情報流通量の最大化からオンラインによる申込契約回収まで",
+    "url": "https://service.kimaroom.co.jp/service/b2b"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "管理会社の賃貸物件",
+     "evidence": "新着物件や新たに更新した管理物件を仲介会社様に",
+     "url": "https://service.kimaroom.co.jp/service/b2b"
+    },
+    "使える会社・登録の条件": {
+     "value": "管理会社が、公開する仲介会社を選べる",
+     "evidence": "どの仲介会社様に情報を公開するか否かの設定も可能",
+     "url": "https://service.kimaroom.co.jp/service/b2b"
+    },
+    "仲介会社の利用料": null,
+    "内見予約": {
+     "value": "内見の日時や鍵の手配をWebで予約",
+     "evidence": "物件の内見日時や鍵の手配などをWeb上でやり取り・予約できる機能です",
+     "url": "https://service.kimaroom.co.jp/service/b2b"
+    },
+    "物確の自動応答": {
+     "value": "入居状況・賃料の変更をリアルタイムで反映（画面で確認）",
+     "evidence": "入居ステータス･家賃等の条件変更のリアルタイム反映",
+     "url": "https://service.kimaroom.co.jp/service/b2b"
+    },
+    "申込との連動": {
+     "value": "「キマルーム 電子申込・契約」と合わせて申込・契約まで",
+     "evidence": "仲介会社への物件公開から申込･契約のオンライン受付まで一気通貫",
+     "url": "https://service.kimaroom.co.jp/service/b2b"
+    },
+    "スマホ・外部連携": {
+     "value": "管理ソフトと連携し、状況の変更が自動で反映",
+     "evidence": "各種管理ソフト会社様と連携しているため",
+     "url": "https://service.kimaroom.co.jp/service/b2b"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://service.kimaroom.co.jp/service/b2b"
+   },
+   "trial": {
+    "value": "資料ダウンロード",
+    "evidence": "サービス資料をご希望の方はこちら",
+    "url": "https://service.kimaroom.co.jp/service/b2b"
+   },
+   "good_for": "自社で管理する賃貸物件を、仲介会社へ早く正しく公開したい管理会社"
+  },
+  {
+   "id": "hatosapo-bb",
+   "name": "ハトサポBB",
+   "company": "公益社団法人全国宅地建物取引業協会連合会（全宅連）",
+   "official": "https://www.zentaku.or.jp/hatosapo/",
+   "target": [
+    "売買仲介",
+    "賃貸仲介"
+   ],
+   "type": "業者間サイト",
+   "summary": "宅建協会の会員だけが使える物件の流通システム。物件の検索や図面の作成に加え、民間ポータルとの連携や契約書式とのつながりもあります。",
+   "about": {
+    "value": "宅建協会の会員専用の流通システム",
+    "evidence": "宅建協会会員だけの新流通システム",
+    "url": "https://www.zentaku.or.jp/hatosapo/"
+   },
+   "facts": {
+    "扱う物件": null,
+    "使える会社・登録の条件": {
+     "value": "宅建協会の会員だけ",
+     "evidence": "宅建協会会員だけの新流通システム",
+     "url": "https://www.zentaku.or.jp/hatosapo/"
+    },
+    "仲介会社の利用料": null,
+    "内見予約": null,
+    "物確の自動応答": {
+     "value": "物件確認が要るかどうかを表示",
+     "evidence": "物件確認要否表示機能",
+     "url": "https://www.zentaku.or.jp/hatosapo/"
+    },
+    "申込との連動": null,
+    "スマホ・外部連携": {
+     "value": "民間ポータル・契約書式の作成システムと連携",
+     "evidence": "民間ポータル連携 Web書式システム連携機能",
+     "url": "https://www.zentaku.or.jp/hatosapo/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.zentaku.or.jp/hatosapo/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.zentaku.or.jp/hatosapo/"
+   },
+   "good_for": "宅建協会の会員で、物件の検索・図面・契約書式をまとめて使いたい店"
+  },
+  {
+   "id": "rabbynet-bb",
+   "name": "ラビーネットBB by ITANDI BB",
+   "company": "公益社団法人全日本不動産協会（システムはイタンジ株式会社）",
+   "official": "https://www.zennichi.or.jp/rabbynet_release/",
+   "target": [
+    "売買仲介",
+    "賃貸仲介"
+   ],
+   "type": "業者間サイト",
+   "summary": "全日本不動産協会の会員が無料で使える物件の登録・検索システム。レインズや大手ポータルへの連携も、ここからまとめて行えます。",
+   "about": {
+    "value": "全日の会員向けの物件登録・検索システム（ITANDI BBを採用）",
+    "evidence": "手間がかかる物件登録や物件検索の負担を軽減します",
+    "url": "https://www.zennichi.or.jp/rabbynet_release/"
+   },
+   "facts": {
+    "扱う物件": null,
+    "使える会社・登録の条件": {
+     "value": "全日本不動産協会の会員だけ",
+     "evidence": "会員限定で無料でご利用いただけます",
+     "url": "https://www.zennichi.or.jp/rabbynet_release/"
+    },
+    "仲介会社の利用料": {
+     "value": "無料（会員限定）",
+     "evidence": "会員限定で無料でご利用いただけます",
+     "url": "https://www.zennichi.or.jp/rabbynet_release/"
+    },
+    "内見予約": {
+     "value": "24時間の自動予約システムを追加できる",
+     "evidence": "休業日も業務時間外も24時間予約自動対応",
+     "url": "https://www.zennichi.or.jp/rabbynet_release/"
+    },
+    "物確の自動応答": {
+     "value": "電話の自動応答システムを追加できる",
+     "evidence": "営業時間外も安心。物確電話の自動応答システム",
+     "url": "https://www.zennichi.or.jp/rabbynet_release/"
+    },
+    "申込との連動": {
+     "value": "申込・電子契約などを、課題に合わせて追加できる",
+     "evidence": "課題に合わせてサービスごとに導入でき、組み合わせてもっと便利に",
+     "url": "https://www.zennichi.or.jp/rabbynet_release/"
+    },
+    "スマホ・外部連携": {
+     "value": "レインズ・SUUMOなどへの連携が無料（件数制限・各サイトの掲載料は別）",
+     "evidence": "レインズ及びSUUMOなど大手ポータルサイトへのコンバートが無料",
+     "url": "https://www.zennichi.or.jp/rabbynet_release/"
+    }
+   },
+   "price": {
+    "value": "会員は無料（追加のサービスの金額は記載なし）",
+    "evidence": "会員限定で無料でご利用いただけます",
+    "url": "https://www.zennichi.or.jp/rabbynet_release/"
+   },
+   "trial": {
+    "value": "資料請求",
+    "evidence": "詳細な資料は、フォームよりご請求ください",
+    "url": "https://www.zennichi.or.jp/rabbynet_release/"
+   },
+   "good_for": "全日の会員で、レインズとポータルへの登録をまとめて済ませたい店"
+  },
+  {
+   "id": "dk-portal",
+   "name": "DK PORTAL",
+   "company": "大東建託パートナーズ株式会社",
+   "official": "https://www.kentaku-partners.co.jp/agency/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "管理会社が自社物件を出すサイト",
+   "summary": "大東建託パートナーズが、提携する不動産会社向けに空室情報を出すサイト。物件の検索と、契約に使う資料の取得ができます。",
+   "about": {
+    "value": "協力不動産会社向けに空室情報を提供する専用サイト",
+    "evidence": "協力不動産会社様専用の空室情報やお得な最新情報を提供",
+    "url": "https://www.kentaku-partners.co.jp/agency/"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "大東建託パートナーズが提供する賃貸物件",
+     "evidence": "弊社が提供する不動産物件情報の検索",
+     "url": "https://www.dk-portal.jp/daitokima/entry"
+    },
+    "使える会社・登録の条件": {
+     "value": "宅建業の免許を持つ会社（登録を申請し、後日IDが発行される）",
+     "evidence": "申請後、後日DKポータルへログインするためのIDを発行",
+     "url": "https://www.dk-portal.jp/daitokima/entry"
+    },
+    "仲介会社の利用料": null,
+    "内見予約": null,
+    "物確の自動応答": null,
+    "申込との連動": {
+     "value": "記載なし",
+     "evidence": "",
+     "url": "https://www.kentaku-partners.co.jp/news/1695/"
+    },
+    "スマホ・外部連携": {
+     "value": "スマホ専用アプリあり",
+     "evidence": "スマートフォン専用アプリはこちら",
+     "url": "https://www.kentaku-partners.co.jp/agency/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.kentaku-partners.co.jp/agency/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.kentaku-partners.co.jp/agency/"
+   },
+   "good_for": "大東建託グループの管理物件を、お客様によく案内する賃貸仲介の店"
+  },
+  {
+   "id": "d-room-navi",
+   "name": "D-ROOM NAVI",
+   "company": "大和リビング株式会社",
+   "official": "https://www.daiwaliving.co.jp/partner/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "管理会社が自社物件を出すサイト",
+   "summary": "大和リビングが管理する賃貸住宅「D-ROOM」の空室を、仲介会社へ知らせる専用サイト。公式には部屋探しから契約まで支援とあります。",
+   "about": {
+    "value": "募集する業者向けの物件情報の専用サイト",
+    "evidence": "募集業者向け専用サイト「D-ROOM NAVI」への物件情報の掲載",
+    "url": "https://www.daiwaliving.co.jp/owner/manage/"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "大和リビングが管理する賃貸住宅",
+     "evidence": "募集業者向け専用サイト「D-ROOM NAVI」への物件情報の掲載",
+     "url": "https://www.daiwaliving.co.jp/owner/manage/"
+    },
+    "使える会社・登録の条件": {
+     "value": "仲介会社（D-Partner）向け",
+     "evidence": "D-Partner／仲介会社の皆様へ 新D-ROOM NAVI",
+     "url": "https://www.daiwaliving.co.jp/partner/"
+    },
+    "仲介会社の利用料": null,
+    "内見予約": null,
+    "物確の自動応答": null,
+    "申込との連動": null,
+    "スマホ・外部連携": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.daiwaliving.co.jp/partner/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.daiwaliving.co.jp/partner/"
+   },
+   "good_for": "大和ハウスグループの賃貸住宅を、お客様によく案内する賃貸仲介の店"
+  },
+  {
+   "id": "halo-link",
+   "name": "HALO!Link（ハローリンク）",
+   "company": "株式会社長谷工ライブネット",
+   "official": "https://halolink.haseko-hln.com",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "管理会社が自社物件を出すサイト",
+   "summary": "長谷工ライブネットが管理する賃貸物件を、仲介会社が直接探せるサイト。イタンジの内見予約・申込の画面へそのまま進めます。",
+   "about": {
+    "value": "長谷工ライブネットの、仲介会社向け空室物件サイト",
+    "evidence": "仲介会社さま向け空室物件情報サイト",
+    "url": "https://halolink.haseko-hln.com"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "長谷工ライブネットの賃貸物件（首都圏・仙台・札幌・中部圏など）",
+     "evidence": "長谷工ライブネットの仲介会社さま向け空室物件情報サイト",
+     "url": "https://halolink.haseko-hln.com"
+    },
+    "使える会社・登録の条件": {
+     "value": "仲介会社（IDの登録が必要）",
+     "evidence": "IDをお持ちでない仲介会社さま",
+     "url": "https://halolink.haseko-hln.com"
+    },
+    "仲介会社の利用料": null,
+    "内見予約": {
+     "value": "イタンジの内見予約へ直接リンク",
+     "evidence": "イタンジ内見予約・申込への直接リンク",
+     "url": "https://corp.itandi.co.jp/news_posts/260708"
+    },
+    "物確の自動応答": {
+     "value": "リアルタイムで情報を更新（画面で確認）",
+     "evidence": "リアルタイムでの情報更新、豊富な情報量の掲載",
+     "url": "https://corp.itandi.co.jp/news_posts/260708"
+    },
+    "申込との連動": {
+     "value": "イタンジの申込へ直接リンク",
+     "evidence": "物件検索から内見予約、申込、契約締結まで一貫した",
+     "url": "https://corp.itandi.co.jp/news_posts/260708"
+    },
+    "スマホ・外部連携": {
+     "value": "「ITANDI 賃貸管理」と連携",
+     "evidence": "「HALO！Link（ハローリンク）」と「ITANDI 賃貸管理」を連携し",
+     "url": "https://corp.itandi.co.jp/news_posts/260708"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://halolink.haseko-hln.com"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://halolink.haseko-hln.com"
+   },
+   "good_for": "長谷工ライブネットの管理物件を、お客様によく案内する賃貸仲介の店"
+  },
+  {
+   "id": "smart-bukkaku",
+   "name": "スマート物確",
+   "company": "アットホーム株式会社",
+   "official": "https://business.athome.jp/service/smart_bukkaku/",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "物確の自動化",
+   "summary": "物件確認の電話に、音声認識の自動応答で24時間365日答えるサービス。ATBBに公開中の物件情報を使い、図面のFAX送信もできます。",
+   "about": {
+    "value": "客付会社からの物件確認の電話に自動で応答するサービス",
+    "evidence": "客付会社さまからの物件確認の電話に24時間365日自動応答するサービスです",
+    "url": "https://business.athome.jp/service/smart_bukkaku/"
+   },
+   "facts": {
+    "扱う物件": null,
+    "使える会社・登録の条件": {
+     "value": "アットホームの加盟店（料金も加盟店のログイン後に表示）",
+     "evidence": "加盟店の方は、会員ログインでご覧いただけます",
+     "url": "https://business.athome.jp/service/smart_bukkaku/"
+    },
+    "仲介会社の利用料": null,
+    "内見予約": null,
+    "物確の自動応答": {
+     "value": "物件名を話すと、自動音声が24時間365日回答",
+     "evidence": "物件名を発声するだけで、24時間365日、自動音声で対応します",
+     "url": "https://business.athome.jp/service/smart_bukkaku/"
+    },
+    "申込との連動": null,
+    "スマホ・外部連携": {
+     "value": "ATBBの公開物件・CSVの取り込み・LINE（有料オプション）",
+     "evidence": "LINEアプリで物件確認が可能に",
+     "url": "https://business.athome.jp/service/smart_bukkaku/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/smart_bukkaku/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/smart_bukkaku/"
+   },
+   "good_for": "ATBBに物件を公開していて、物件確認の電話を減らしたい管理会社"
+  },
+  {
+   "id": "ielove-bukkaku-jido",
+   "name": "ぶっかく自動応答（いえらぶCLOUD）",
+   "company": "株式会社いえらぶGROUP",
+   "official": "https://ielove-cloud.jp/service/bukkaku-auto/",
+   "target": [
+    "賃貸管理"
+   ],
+   "type": "物確の自動化",
+   "summary": "仲介会社からの物件確認の電話に、自動音声が24時間365日答える機能。いえらぶCLOUDの空室情報とつながり、図面のFAXも送れます。",
+   "about": {
+    "value": "物件確認の電話に自動音声で応答する機能",
+    "evidence": "仲介会社からの物件確認の電話に自動音声で応答する機能です",
+    "url": "https://ielove-cloud.jp/service/bukkaku-auto/"
+   },
+   "facts": {
+    "扱う物件": null,
+    "使える会社・登録の条件": null,
+    "仲介会社の利用料": null,
+    "内見予約": null,
+    "物確の自動応答": {
+     "value": "自動音声で24時間365日応答。図面のFAX送付も自動",
+     "evidence": "自動応答で図面をFAX送付することができます",
+     "url": "https://ielove-cloud.jp/service/bukkaku-auto/"
+    },
+    "申込との連動": null,
+    "スマホ・外部連携": {
+     "value": "いえらぶCLOUDの最新の空室情報と連動",
+     "evidence": "管理している物件の最新空室情報と連動しているため",
+     "url": "https://ielove-cloud.jp/service/bukkaku-auto/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://ielove-cloud.jp/service/bukkaku-auto/"
+   },
+   "trial": {
+    "value": "電話で試せるデモ番号あり",
+    "evidence": "まずはデモをお試しください!",
+    "url": "https://ielove-cloud.jp/service/bukkaku-auto/"
+   },
+   "good_for": "いえらぶCLOUDで物件を管理し、物件確認の電話を減らしたい管理会社"
+  },
+  {
+   "id": "itandi-bukkaku",
+   "name": "ITANDI 賃貸管理 物確システム（旧 ぶっかくん）",
+   "company": "イタンジ株式会社",
+   "official": "https://service.itandi.co.jp/services/kanri",
+   "target": [
+    "賃貸管理"
+   ],
+   "type": "物確の自動化",
+   "summary": "仲介会社からの空室確認の電話に自動音声で答える、管理会社向けのシステム。今は「ITANDI 賃貸管理」の中の1つになっています。",
+   "about": {
+    "value": "物件確認から契約・退去までの管理業務を支える「ITANDI 賃貸管理」の中の物確の機能",
+    "evidence": "物件確認から内見、申込、契約、入居者管理、原状回復などを始めとした",
+    "url": "https://service.itandi.co.jp/services/kanri"
+   },
+   "facts": {
+    "扱う物件": null,
+    "使える会社・登録の条件": null,
+    "仲介会社の利用料": null,
+    "内見予約": {
+     "value": "同じシリーズの内見システムで24時間365日の予約受付",
+     "evidence": "24時間365日いつでも内見予約をすることができる",
+     "url": "https://corp.itandi.co.jp/news_posts/261130"
+    },
+    "物確の自動応答": {
+     "value": "空室確認の電話に自動音声で応答（2015年の公式発表）",
+     "evidence": "空室確認の応答を自動音声化し業務効率を図る「ぶっかくん」",
+     "url": "https://corp.itandi.co.jp/news_posts/25"
+    },
+    "申込との連動": {
+     "value": "同じシリーズの申込システムが国内97社の保証会社と連携",
+     "evidence": "国内97社の保証会社と連携",
+     "url": "https://corp.itandi.co.jp/news_posts/261130"
+    },
+    "スマホ・外部連携": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://service.itandi.co.jp/services/kanri"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://service.itandi.co.jp/services/kanri"
+   },
+   "good_for": "物件確認の電話が多く、内見や申込の受付もまとめて自動にしたい管理会社"
+  },
+  {
+   "id": "itandi-baibai-bukkaku",
+   "name": "ITANDI 売買 物確システム",
+   "company": "イタンジ株式会社",
+   "official": "https://service.itandi.co.jp/services/baibai/bukkaku",
+   "target": [
+    "売買仲介"
+   ],
+   "type": "物確の自動化",
+   "summary": "販売図面に貼ったQRコードを読み取ると、売買物件の確認や資料の請求、広告掲載の許諾までWebで済むシステム。売買専用です。",
+   "about": {
+    "value": "売買物件の問い合わせに自動で対応するシステム",
+    "evidence": "売買物件の問い合わせに自動対応し、受電対応を削減して",
+    "url": "https://service.itandi.co.jp/services/baibai/bukkaku"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "売買物件",
+     "evidence": "売買物件に特化 世の中には多くのツールが存在していますが",
+     "url": "https://service.itandi.co.jp/services/baibai/bukkaku"
+    },
+    "使える会社・登録の条件": null,
+    "仲介会社の利用料": null,
+    "内見予約": {
+     "value": "空室は鍵の情報まで即時に返信。居住中は承認のあとに返信",
+     "evidence": "空室であれば、鍵情報まで即時返信します",
+     "url": "https://service.itandi.co.jp/services/baibai/bukkaku"
+    },
+    "物確の自動応答": {
+     "value": "QRコードを読み取ると物確が完了（定休日も対応）",
+     "evidence": "QRコードを読み取るだけで、物確が完了",
+     "url": "https://service.itandi.co.jp/services/baibai/bukkaku"
+    },
+    "申込との連動": null,
+    "スマホ・外部連携": {
+     "value": "業者間サイトのITANDI BBでも使える",
+     "evidence": "リアルタイム不動産業者間サイト「ITANDI BB」において",
+     "url": "https://corp.itandi.co.jp/news_posts/260121"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://service.itandi.co.jp/services/baibai/bukkaku"
+   },
+   "trial": {
+    "value": "資料ダウンロード・説明の依頼",
+    "evidence": "サービスの詳しい説明を依頼する",
+    "url": "https://service.itandi.co.jp/services/baibai/bukkaku"
+   },
+   "good_for": "売主側の物件が多く、確認の電話と広告の許諾のやり取りを減らしたい売買の店"
+  },
+  {
+   "id": "iimon-bukkaku",
+   "name": "賃貸物確速いもん",
+   "company": "株式会社iimon",
+   "official": "https://iimon.co.jp/confirmation_input",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "物確の自動化",
+   "summary": "掲載中の物件が募集中かどうかを、自動で調べて一覧にする仲介会社向けのツール。電話やFAXをせずに、まとめて確認できます。",
+   "about": {
+    "value": "物件の募集状況を自動で集めて一覧にするツール",
+    "evidence": "物件の募集状況を自動で取得・一覧化",
+    "url": "https://iimon.co.jp/confirmation_input"
+   },
+   "facts": {
+    "扱う物件": {
+     "value": "賃貸の掲載物件",
+     "evidence": "掲載物件の確認をまとめて行えるツールです",
+     "url": "https://iimon.co.jp/confirmation_input"
+    },
+    "使える会社・登録の条件": {
+     "value": "賃貸仲介会社向け",
+     "evidence": "賃貸仲介会社様向けの「賃貸物確速いもん」",
+     "url": "https://iimon.co.jp/confirmation_input"
+    },
+    "仲介会社の利用料": null,
+    "内見予約": null,
+    "物確の自動応答": {
+     "value": "電話をかけずに自動で確認。確認する日の予約もできる",
+     "evidence": "確認したい日付を予約して、確認を自動的に行うことが可能です",
+     "url": "https://iimon.co.jp/confirmation_input"
+    },
+    "申込との連動": null,
+    "スマホ・外部連携": {
+     "value": "業者間サイトを直接検索・CSVで書き出し",
+     "evidence": "普段お使いの業者間サイトを直接検索することができます",
+     "url": "https://iimon.co.jp/confirmation_input"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://iimon.co.jp/confirmation_input"
+   },
+   "trial": {
+    "value": "無料トライアルの相談・資料請求",
+    "evidence": "お問い合わせ項目必須 資料請求 無料トライアル",
+    "url": "https://iimon.co.jp/confirmation_input"
+   },
+   "good_for": "ポータルの掲載数が多く、掲載中の物件の確認に時間がかかる賃貸の店"
+  },
+  {
+   "id": "iimon-nyuryoku",
+   "name": "賃貸入力速いもん",
+   "company": "株式会社iimon",
+   "official": "https://iimon.co.jp/rent_input",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "物件入力の補助",
+   "summary": "業者間サイトで見つけた物件を保存し、物件の入力システムへ少ない操作で写すツール。画像の保存や編集もまとめてできます。",
+   "about": {
+    "value": "業者間サイトの物件を保存し、入力システムへ写すツール",
+    "evidence": "業者間サイトの物件情報を1クリック※1で保存",
+    "url": "https://iimon.co.jp/rent_input"
+   },
+   "facts": {
+    "扱う物件": null,
+    "使える会社・登録の条件": {
+     "value": "賃貸仲介会社向け（管理会社向けの機能もあり）",
+     "evidence": "賃貸仲介会社様向けの「賃貸入力速いもん」",
+     "url": "https://iimon.co.jp/rent_input"
+    },
+    "仲介会社の利用料": null,
+    "内見予約": null,
+    "物確の自動応答": null,
+    "申込との連動": null,
+    "スマホ・外部連携": {
+     "value": "入力システムへ転記。一部のポータルサイトには直接入力",
+     "evidence": "一部のポータルサイトへ直接入力することも可能です",
+     "url": "https://iimon.co.jp/rent_input"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://iimon.co.jp/rent_input"
+   },
+   "trial": {
+    "value": "無料トライアルの相談・資料請求",
+    "evidence": "お問い合わせ項目必須 資料請求 無料トライアル",
+    "url": "https://iimon.co.jp/rent_input"
+   },
+   "good_for": "業者間サイトから物件を選び、毎日たくさん入力している賃貸の店"
+  }
+ ]
+}

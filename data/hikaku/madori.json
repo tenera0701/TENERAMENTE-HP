@@ -1,0 +1,892 @@
+{
+ "category": "madori",
+ "checked": "2026-12-24",
+ "services": [
+  {
+   "id": "madori-cloud",
+   "name": "間取りクラウド",
+   "company": "株式会社ピーシーコネクト",
+   "official": "https://www.madori.jp/product/md_cloud/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介",
+    "賃貸管理"
+   ],
+   "type": "仲介会社向けの間取りソフト",
+   "summary": "Windowsのパソコンに入れて使う間取り図の作成ソフト。下絵の取り込みと、画像から間取りを作るAIの機能があります。",
+   "about": {
+    "value": "Windowsパソコン用の間取り図面作成ソフト",
+    "evidence": "Windowsパソコン用間取り図面作成ソフトです。",
+    "url": "https://www.madori.jp/product/md_cloud/"
+   },
+   "facts": {
+    "作り方": {
+     "value": "部屋を並べる・下絵の上に描く・画像からAIで作る",
+     "evidence": "ファイルから下絵画像を取り込んでその上に作図が可能",
+     "url": "https://www.madori.jp/product/md_cloud/"
+    },
+    "動く場所": {
+     "value": "Windows 11／10",
+     "evidence": "対応OS:Windows 11/10/",
+     "url": "https://www.madori.jp/product/md_cloud/"
+    },
+    "3D・家具の配置": {
+     "value": "建具や設備などの部品を400種類以上から選んで置ける",
+     "evidence": "400種類以上の中から選んでマウスで配置",
+     "url": "https://www.madori.jp/product/md_cloud/"
+    },
+    "マイソク・帯替え": {
+     "value": "別製品のチラシ作成ソフト「ひな形Bank21」がビジネスプランに1本付く",
+     "evidence": "ひな形Bank21が1本付き",
+     "url": "https://www.madori.jp/"
+    },
+    "書き出し形式": {
+     "value": "JPG・PNG・BMP・EMF・SVG（SVGはビジネスプラン）",
+     "evidence": "「SVGファイル（※）」の5つの形式で出力ができるので",
+     "url": "https://www.madori.jp/product/md_cloud/detail_01.html"
+    },
+    "仕事での利用": {
+     "value": "不動産業者の日常業務での間取り図作成を想定",
+     "evidence": "間取り図面作成は不動産業者の日常業務において欠かせない作業です。",
+     "url": "https://www.madori.jp/product/md_cloud/"
+    },
+    "写真・AIの加工": {
+     "value": "AIが間取り画像を認識して間取りを作る（毎月5回まで。ビジネスプランは毎月30回まで）",
+     "evidence": "AIによる間取り画像認識で",
+     "url": "https://madori.jp/ai/"
+    },
+    "共有・保存": {
+     "value": "クラウドの保存領域に自動で保存",
+     "evidence": "クラウドストレージ（保存領域）にも自動保存（アップロード）されるので",
+     "url": "https://www.madori.jp/product/md_cloud/detail_03.html"
+    }
+   },
+   "price": {
+    "value": "ベーシック: 初期費用39,800円（税込43,780円）・月額0円／ビジネス: 初期費用は税込32,780円＋月額1,500円（税込1,650円）",
+    "evidence": "ベーシックプラン:初期費用39,800円(税込43,780円)月額0円",
+    "url": "https://www.madori.jp/product/md_cloud/"
+   },
+   "trial": {
+    "value": "無料体験版あり",
+    "evidence": "各種不動産ソフトの無料体験版はこちら",
+    "url": "https://www.madori.jp/product/md_cloud/"
+   },
+   "good_for": "月額をかけずに、Windowsのパソコンで間取り図を作りたい店"
+  },
+  {
+   "id": "ielove-madori",
+   "name": "いえらぶCLOUD 間取り図作成（いえらぶAI間取り）",
+   "company": "株式会社いえらぶGROUP",
+   "official": "https://ielove-cloud.jp/service/makingtool/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介",
+    "賃貸管理"
+   ],
+   "type": "業務システムの一部",
+   "summary": "不動産業務システム「いえらぶCLOUD」の間取り図の機能。画像を読み込むとAIが間取りを作り、物件情報と一緒に管理できます。",
+   "about": {
+    "value": "間取りの画像を読み込むと、AIが間取り図を作る機能",
+    "evidence": "作成したい間取り画像を読み込むだけで、AIが最短1分で間取りを自動作成！",
+    "url": "https://ielove-cloud.jp/service/makingtool/"
+   },
+   "facts": {
+    "作り方": {
+     "value": "画像を読み込んでAIが作る",
+     "evidence": "作成したい間取り画像を読み込むだけで、AIが最短1分で間取りを自動作成！",
+     "url": "https://ielove-cloud.jp/service/makingtool/"
+    },
+    "動く場所": null,
+    "3D・家具の配置": null,
+    "マイソク・帯替え": {
+     "value": "チラシのひな型を登録してPDFで出せる。業者間サイト「いえらぶBB」では図面の帯を自社の情報に替えられる",
+     "evidence": "ひな型として登録しておけば、こだわりのチラシをすぐにPDF出力、印刷が可能！",
+     "url": "https://ielove-cloud.jp/service/flyer/"
+    },
+    "書き出し形式": null,
+    "仕事での利用": {
+     "value": "いえらぶCLOUD・間取りクラウドを使う不動産会社向け",
+     "evidence": "「いえらぶCLOUD」や「間取りクラウド」をお使いの方がご利用いただける機能です",
+     "url": "https://www.ielove-group.jp/news/detail-984"
+    },
+    "写真・AIの加工": {
+     "value": "間取り画像のAI読み取り",
+     "evidence": "作成したい間取り画像を読み込むだけで、AIが最短1分で間取りを自動作成！",
+     "url": "https://ielove-cloud.jp/service/makingtool/"
+    },
+    "共有・保存": {
+     "value": "物件情報と一緒に管理し、ポータルサイトにも連動",
+     "evidence": "物件情報と共に各ポータルサイトに連動も出来る!",
+     "url": "https://ielove-cloud.jp/service/makingtool/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://ielove-cloud.jp/service/makingtool/"
+   },
+   "trial": {
+    "value": "資料ダウンロード（いえらぶCLOUD）",
+    "evidence": "簡単１分！サービス資料ダウンロード",
+    "url": "https://ielove-cloud.jp/service/flyer/"
+   },
+   "good_for": "物件の管理からポータル掲載まで、1つのシステムにまとめたい店"
+  },
+  {
+   "id": "athome-madori",
+   "name": "間取図作成ツール（ATBB）",
+   "company": "アットホーム株式会社",
+   "official": "https://business.athome.jp/service/madori_tool/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介",
+    "賃貸管理"
+   ],
+   "type": "業務システムの一部",
+   "summary": "アットホームの加盟店向けサイト「ATBB」で使う間取り図の作成ツール。素材を組み合わせて作り、ATBBの物件に登録できます。",
+   "about": {
+    "value": "素材を組み合わせて間取り図を作り、ATBBに登録できるツール",
+    "evidence": "間取り図の作成は、豊富な素材を組み合わせるだけ",
+    "url": "https://business.athome.jp/service/madori_tool/"
+   },
+   "facts": {
+    "作り方": {
+     "value": "素材を組み合わせる・下絵を取り込む",
+     "evidence": "間取り図の作成は、豊富な素材を組み合わせるだけ",
+     "url": "https://business.athome.jp/service/madori_tool/"
+    },
+    "動く場所": {
+     "value": "どのパソコンからでも使える（IDの数だけ）",
+     "evidence": "どのパソコンからでもIDの数だけ操作可能",
+     "url": "https://business.athome.jp/service/madori_tool/"
+    },
+    "3D・家具の配置": {
+     "value": "建具40種類以上・設備160種類以上の素材を置ける",
+     "evidence": "設備（160種類以上）",
+     "url": "https://business.athome.jp/service/madori_tool/"
+    },
+    "マイソク・帯替え": null,
+    "書き出し形式": null,
+    "仕事での利用": {
+     "value": "アットホームの加盟店向け。作った図をATBBに登録できる",
+     "evidence": "「ATBB」へ作成した間取り図を登録",
+     "url": "https://business.athome.jp/service/madori_tool/"
+    },
+    "写真・AIの加工": null,
+    "共有・保存": {
+     "value": "クラウドに1,000件まで保存",
+     "evidence": "1,000件まで保存可能",
+     "url": "https://business.athome.jp/service/madori_tool/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/madori_tool/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/madori_tool/"
+   },
+   "good_for": "アットホームに加盟していて、ATBBに載せる間取り図を作りたい店"
+  },
+  {
+   "id": "madream-cloud",
+   "name": "madreamCloud（まどりーむクラウド）",
+   "company": "株式会社ケイ･アイ･テック",
+   "official": "https://madream.com/PRsite/index.html",
+   "target": [
+    "共通"
+   ],
+   "type": "仲介会社向けの間取りソフト",
+   "summary": "ブラウザで使う間取り図の作成サービス。部品をドラッグして並べる作り方と、スキャンした下絵をなぞる作り方があります。",
+   "about": {
+    "value": "インストールのいらない、クラウド型の間取り図作成システム",
+    "evidence": "インストール不要！クラウド型間取り図作成システム。",
+    "url": "https://madream.com/PRsite/index.html"
+   },
+   "facts": {
+    "作り方": {
+     "value": "部品をドラッグして並べる・スキャンした下絵をなぞる",
+     "evidence": "部品を選んでドラッグ＆ドロップするだけ",
+     "url": "https://madream.com/PRsite/madreampro_functions.html"
+    },
+    "動く場所": {
+     "value": "ブラウザ（インストール不要）",
+     "evidence": "必要なのはブラウザとインターネットだけ。",
+     "url": "https://madream.com/PRsite/index.html"
+    },
+    "3D・家具の配置": {
+     "value": "部屋と一部の部品を3Dで表示できる",
+     "evidence": "部屋と一部の部品を３D表示することができます。",
+     "url": "https://madream.com/PRsite/madreampro_functions.html"
+    },
+    "マイソク・帯替え": null,
+    "書き出し形式": {
+     "value": "JPEG・PNG",
+     "evidence": "「JPEG」、「PNG」で画像出力できます。",
+     "url": "https://madream.com/PRsite/madreampro_functions.html"
+    },
+    "仕事での利用": {
+     "value": "不動産・建築・インテリアの図面向け",
+     "evidence": "不動産から建築、インテリアの図面まで。",
+     "url": "https://madream.com/PRsite/index.html"
+    },
+    "写真・AIの加工": null,
+    "共有・保存": {
+     "value": "作ったデータはクラウドにたまる",
+     "evidence": "作成したデータはクラウドに蓄積されるので",
+     "url": "https://madream.com/PRsite/index.html"
+    }
+   },
+   "price": {
+    "value": "1人プラン: 3か月3,300円・12か月13,200円／3人プラン: 12か月33,000円／5人プラン: 12か月52,800円（いずれも税込。人数は同時に使える数）",
+    "evidence": "1人プラン 3,300円 13,200円",
+    "url": "https://madream.com/PRsite/index.html"
+   },
+   "trial": {
+    "value": "7日間のお試し",
+    "evidence": "お試し期間は７日間！",
+    "url": "https://madream.com/PRsite/index.html"
+   },
+   "good_for": "パソコンにソフトを入れず、少ない人数で間取り図を作っていきたい店"
+  },
+  {
+   "id": "madorid",
+   "name": "間取りっど6",
+   "company": "有限会社ライラックシステム",
+   "official": "https://www.lilacsys.com/mad6/",
+   "target": [
+    "共通"
+   ],
+   "type": "仲介会社向けの間取りソフト",
+   "summary": "Windows用の買い切りの間取り作成ソフト。2点を指定して部屋を描くほか、画像を下書きにして上からなぞることもできます。",
+   "about": {
+    "value": "2点を指定して部屋を描く間取り作成ソフト",
+    "evidence": "２点を指定して部屋を作成します",
+    "url": "https://www.lilacsys.com/mad6/"
+   },
+   "facts": {
+    "作り方": {
+     "value": "2点を指定して部屋を描く・画像を下書きにしてなぞる",
+     "evidence": "画像を下書きとして、上から壁や線をなぞって間取りを作成することも可能です。",
+     "url": "https://www.lilacsys.com/mad6/"
+    },
+    "動く場所": {
+     "value": "Windows 11 など",
+     "evidence": "日本語版 Microsoft Windows 11",
+     "url": "https://www.lilacsys.com/mad6/"
+    },
+    "3D・家具の配置": {
+     "value": "建具・家具・住宅設備などの部品を置ける",
+     "evidence": "建具・家具・住宅設備・オフィス・屋外・店舗・介護や電気",
+     "url": "https://www.lilacsys.com/mad6/"
+    },
+    "マイソク・帯替え": {
+     "value": "このソフトだけではチラシは作れない（公式の記載）",
+     "evidence": "「間取りっど６」単独でチラシを作成する機能はございません。",
+     "url": "https://www.lilacsys.com/mad6/",
+     "no": true
+    },
+    "書き出し形式": {
+     "value": "JPEG・GIF・EMF・PNG",
+     "evidence": "画像ファイル（JPEG,GIF,EMF(拡張メタファイル）,PNG）形式に出力できます。",
+     "url": "https://www.lilacsys.com/mad6/"
+    },
+    "仕事での利用": {
+     "value": "不動産・建築業などの業務向けと案内",
+     "evidence": "不動産・建築業・電気水道工事の方、業務のスピードアップを目指す方",
+     "url": "https://www.lilacsys.com/mad6/"
+    },
+    "写真・AIの加工": null,
+    "共有・保存": null
+   },
+   "price": {
+    "value": "ダウンロード版8,338円（税込）・パッケージ版8,778円（税込）。買い切り",
+    "evidence": "間取り作成ソフトのダウンロード版です。 8,338円(税込)",
+    "url": "https://www.lilacsys.com/cad/orderall.htm"
+   },
+   "trial": {
+    "value": "体験版あり（保存・印刷・画像出力の回数に制限）",
+    "evidence": "体験版は保存と印刷・画像出力の回数制限",
+    "url": "https://www.lilacsys.com/cad/download.htm"
+   },
+   "good_for": "月額の費用をかけず、買い切りのソフトで間取り図だけを作りたい店"
+  },
+  {
+   "id": "fudosan-chirashi-designer",
+   "name": "不動産チラシデザイナー3 Lite",
+   "company": "メガソフト株式会社",
+   "official": "https://www.megasoft.co.jp/fudousan3/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介"
+   ],
+   "type": "マイソク・帯替え",
+   "summary": "不動産のチラシを作るWindows用ソフト。ひな形の文字と画像を差し替えて作り、間取り図も同じソフトの中で描けます。",
+   "about": {
+    "value": "文字と画像を差し替えて不動産チラシを作るソフト",
+    "evidence": "文字と画像を差し替えるだけで不動産チラシが完成！",
+    "url": "https://www.megasoft.co.jp/fudousan3/"
+   },
+   "facts": {
+    "作り方": {
+     "value": "部屋をドラッグして並べる・下絵をなぞる",
+     "evidence": "下絵を読み込んでなぞれるので、素早く間取りを作成できます。",
+     "url": "https://www.megasoft.co.jp/fudousan3/function_madori.php"
+    },
+    "動く場所": {
+     "value": "Windows 11／10／8.1／8",
+     "evidence": "日本語版 Windows 11/10/8.1/8",
+     "url": "https://www.megasoft.co.jp/fudousan3/spec.php"
+    },
+    "3D・家具の配置": null,
+    "マイソク・帯替え": {
+     "value": "不動産チラシのひな形180点以上から作れる",
+     "evidence": "180点以上の豊富な不動産チラシテンプレート",
+     "url": "https://www.megasoft.co.jp/fudousan3/"
+    },
+    "書き出し形式": {
+     "value": "BMP・JPG・EPS・PDF",
+     "evidence": "イメージファイル：BMP、JPG、EPS、PDF",
+     "url": "https://www.megasoft.co.jp/fudousan3/spec.php"
+    },
+    "仕事での利用": {
+     "value": "不動産チラシの作成用",
+     "evidence": "文字と画像を差し替えるだけで不動産チラシが完成！",
+     "url": "https://www.megasoft.co.jp/fudousan3/"
+    },
+    "写真・AIの加工": {
+     "value": "画像の回転・不要な部分の削除・ファイルサイズの削減",
+     "evidence": "画像の回転や不要部分の削除、ファイルサイズの削減など",
+     "url": "https://www.megasoft.co.jp/fudousan3/newfunc.php"
+    },
+    "共有・保存": {
+     "value": "作った間取りはクラウドに自動で保管",
+     "evidence": "作成した間取りはクラウド上に自動で保管されるので",
+     "url": "https://www.megasoft.co.jp/fudousan3/function_madori.php"
+    }
+   },
+   "price": {
+    "value": "ダウンロード版27,500円・パッケージ版35,200円（買い切り。税の区分は記載なし）",
+    "evidence": "ダウンロード版 通常価格 27,500 円",
+    "url": "https://ec.megasoft.co.jp/collections/%E4%B8%8D%E5%8B%95%E7%94%A3%E3%83%81%E3%83%A9%E3%82%B7%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC"
+   },
+   "trial": {
+    "value": "30日間の体験版",
+    "evidence": "体験期間は、インストールから30日間です。",
+    "url": "https://www.megasoft.co.jp/fudousan3/try.php"
+   },
+   "good_for": "不動産のチラシと間取り図の両方を、1本の買い切りソフトで作りたい店"
+  },
+  {
+   "id": "sekkei-club",
+   "name": "せっけい倶楽部",
+   "company": "株式会社ハウテック",
+   "official": "https://www.houtec.co.jp/club/",
+   "target": [
+    "共通"
+   ],
+   "type": "個人でも使える間取りソフト",
+   "summary": "無料で公開されているWindows用の間取りソフト。部屋をパズルのように並べ、入力した間取りを3Dでも見られます。",
+   "about": {
+    "value": "無料で提供されている、間取りと3Dのソフト",
+    "evidence": "高性能なのにフリーソフトとして無料提供。",
+    "url": "https://www.houtec.co.jp/club/introduction.htm"
+   },
+   "facts": {
+    "作り方": {
+     "value": "部屋をパズルのピースのように並べる",
+     "evidence": "部屋をパズルの１ピースと考えて間取りを配置していきます。",
+     "url": "https://www.houtec.co.jp/club/introduction.htm"
+    },
+    "動く場所": {
+     "value": "Windows 11 など",
+     "evidence": "・Microsoft Windows11",
+     "url": "https://www.houtec.co.jp/club/pc.htm"
+    },
+    "3D・家具の配置": {
+     "value": "間取り図をもとに3Dで表示",
+     "evidence": "入力した間取り図を元に、３次元描画でリアルに再現。",
+     "url": "https://www.houtec.co.jp/club/introduction.htm"
+    },
+    "マイソク・帯替え": null,
+    "書き出し形式": null,
+    "仕事での利用": null,
+    "写真・AIの加工": null,
+    "共有・保存": null
+   },
+   "price": {
+    "value": "無料（フリーソフト）",
+    "evidence": "高性能なのにフリーソフトとして無料提供。",
+    "url": "https://www.houtec.co.jp/club/introduction.htm"
+   },
+   "trial": {
+    "value": "無料で使える",
+    "evidence": "高性能なのにフリーソフトとして無料提供。",
+    "url": "https://www.houtec.co.jp/club/introduction.htm"
+   },
+   "good_for": "費用をかけずに間取りを作り、お客様に3Dの表示でも見せてみたい店"
+  },
+  {
+   "id": "madoritchi",
+   "name": "まどりっち",
+   "company": "福井コンピュータアーキテクト株式会社",
+   "official": "https://archi.fukuicompu.co.jp/products/madoritchi/index.html",
+   "target": [
+    "共通"
+   ],
+   "type": "個人でも使える間取りソフト",
+   "summary": "iPadに手描きの感覚で間取りを描ける無料アプリ。画像やPDFで書き出せて、同じ会社の建築CADとも連携できます。",
+   "about": {
+    "value": "手描きの感覚で間取りを描けるアプリ",
+    "evidence": "『手描き感覚』で間取りを描き上げることができ",
+    "url": "https://archi.fukuicompu.co.jp/products/madoritchi/index.html"
+   },
+   "facts": {
+    "作り方": {
+     "value": "画面に手描きの感覚で描く",
+     "evidence": "『手描き感覚』で間取りを描き上げることができ",
+     "url": "https://archi.fukuicompu.co.jp/products/madoritchi/index.html"
+    },
+    "動く場所": {
+     "value": "iPad（iPadOS 18／26）",
+     "evidence": "対応OS：iPadOS 18/26",
+     "url": "https://archi.fukuicompu.co.jp/products/madoritchi/index.html"
+    },
+    "3D・家具の配置": {
+     "value": "「3D カタログ.com」に間取りのデータを送れる",
+     "evidence": "・3D カタログ.comにプランをアップロードします。",
+     "url": "https://apps.apple.com/jp/app/id1488730314"
+    },
+    "マイソク・帯替え": null,
+    "書き出し形式": {
+     "value": "PNG・PDF",
+     "evidence": "作成した間取り図をPNG画像やPDFファイルとしてエクスポートできます。",
+     "url": "https://apps.apple.com/jp/app/id1488730314"
+    },
+    "仕事での利用": {
+     "value": "新築の初期の間取り作りやリフォームの現況調査向けと案内",
+     "evidence": "新築の初期プランニングやリフォーム現況調査などで活用できます。",
+     "url": "https://archi.fukuicompu.co.jp/products/madoritchi/index.html"
+    },
+    "写真・AIの加工": null,
+    "共有・保存": null
+   },
+   "price": {
+    "value": "無料",
+    "evidence": "下記リンクよりアプリを無料ダウンロードいただけます。",
+    "url": "https://archi.fukuicompu.co.jp/products/madoritchi/index.html"
+   },
+   "trial": {
+    "value": "無料で使える",
+    "evidence": "下記リンクよりアプリを無料ダウンロードいただけます。",
+    "url": "https://archi.fukuicompu.co.jp/products/madoritchi/index.html"
+   },
+   "good_for": "iPadを持って現地へ行き、手描きの感覚で間取りを書きとめたい店"
+  },
+  {
+   "id": "madrix",
+   "name": "マドリックス（MADRIX）",
+   "company": "DLF一級建築士事務所",
+   "official": "https://madrixclub.chottu.net/",
+   "target": [
+    "共通"
+   ],
+   "type": "個人でも使える間取りソフト",
+   "summary": "一級建築士事務所が無料で公開している間取り作成ツール。会員登録なしで、ブラウザですぐに使えます。",
+   "about": {
+    "value": "一級建築士事務所が無料で公開する間取り作成ツール",
+    "evidence": "一級建築士事務所が無料で公開している間取り作成ツールです。",
+    "url": "https://madrixclub.chottu.net/"
+   },
+   "facts": {
+    "作り方": {
+     "value": "壁・ドア・窓・階段・家具を置いて作る",
+     "evidence": "壁・ドア・窓・階段・家具も置けて、延床面積は自動計算。",
+     "url": "https://madrixclub.chottu.net/"
+    },
+    "動く場所": {
+     "value": "ブラウザ（スマホ対応）。Windows用のソフト版もある",
+     "evidence": "インストール不要・スマホ対応",
+     "url": "https://madrixclub.chottu.net/floor_plan_designer2.html"
+    },
+    "3D・家具の配置": {
+     "value": "家具を置ける",
+     "evidence": "壁・ドア・窓・階段・家具も置けて、延床面積は自動計算。",
+     "url": "https://madrixclub.chottu.net/"
+    },
+    "マイソク・帯替え": null,
+    "書き出し形式": {
+     "value": "PNG",
+     "evidence": "3階まで／PNG保存",
+     "url": "https://madrixclub.chottu.net/"
+    },
+    "仕事での利用": null,
+    "写真・AIの加工": null,
+    "共有・保存": null
+   },
+   "price": {
+    "value": "無料",
+    "evidence": "一級建築士事務所が無料で公開している間取り作成ツールです。",
+    "url": "https://madrixclub.chottu.net/"
+   },
+   "trial": {
+    "value": "無料で使える（会員登録不要）",
+    "evidence": "インストールも会員登録もいりません。",
+    "url": "https://madrixclub.chottu.net/"
+   },
+   "good_for": "会員登録や費用なしで、まず簡単な間取り図を1枚作ってみたい店"
+  },
+  {
+   "id": "maisoku-express",
+   "name": "不動産業務エクスプレス（旧マイソクメーカー）",
+   "company": "ISAMI WORKS（個人の事業者の屋号）",
+   "official": "https://maisoku-maker.jp",
+   "target": [
+    "賃貸仲介",
+    "売買仲介"
+   ],
+   "type": "マイソク・帯替え",
+   "summary": "販売図面・間取り図・帯替えをまとめて行うサービス。資料のPDFをAIが読み取り、図面の欄に入れる候補を出します。",
+   "about": {
+    "value": "概要書や謄本のPDFから販売図面を作るサービス",
+    "evidence": "概要書や謄本のPDFから販売図面を自分で作れます",
+    "url": "https://maisoku-maker.jp"
+   },
+   "facts": {
+    "作り方": {
+     "value": "AIで読み取って清書・下絵をなぞる・定番の形から始める",
+     "evidence": "下絵をなぞる方法と定番の形から始める方法はフリープランで使えます。",
+     "url": "https://maisoku-maker.jp/madorizu-sakusei"
+    },
+    "動く場所": {
+     "value": "パソコンとスマホ（別の端末で続きから使える）",
+     "evidence": "別のPCとスマホで続きから",
+     "url": "https://maisoku-maker.jp"
+    },
+    "3D・家具の配置": null,
+    "マイソク・帯替え": {
+     "value": "届いたPDFの帯を自社の帯に替えて出し直せる（プロ以上）",
+     "evidence": "届いた図面のPDFを入れると 下の帯を自社の帯に替えて出し直します",
+     "url": "https://maisoku-maker.jp"
+    },
+    "書き出し形式": {
+     "value": "印刷用PDF・FAX用の白黒・ポータル用の画像",
+     "evidence": "印刷用のPDF FAX用の白黒 ポータルに載せる画像",
+     "url": "https://maisoku-maker.jp"
+    },
+    "仕事での利用": {
+     "value": "作った図面や書類のデータは利用者に帰属すると規約に記載",
+     "evidence": "利用者が作成した図面・書類のデータは利用者に帰属します。",
+     "url": "https://maisoku-maker.jp/terms"
+    },
+    "写真・AIの加工": {
+     "value": "AIが概要書・謄本・間取り図の写真を読み取る（プロは月30回・プロ＋は月90回）",
+     "evidence": "資料をAIが読んで入力する",
+     "url": "https://maisoku-maker.jp"
+    },
+    "共有・保存": {
+     "value": "別のパソコンやスマホで続きから使える",
+     "evidence": "別のPCとスマホで続きから",
+     "url": "https://maisoku-maker.jp"
+    }
+   },
+   "price": {
+    "value": "フリーは無料（販売図面は月3物件まで）／プロ月額980円／プロ＋月額2,900円（いずれも税込）。プロは2027年1月1日以降の新規申込から月額1,980円",
+    "evidence": "プロ：月額980円（税込）。2026年12月31日までにお申し込みの場合",
+    "url": "https://maisoku-maker.jp/tokushoho"
+   },
+   "trial": {
+    "value": "登録から3日間、プロの機能を無料でお試し（AIは3回まで）",
+    "evidence": "登録から3日間は、プロのすべてを無料でお試しいただけます。",
+    "url": "https://maisoku-maker.jp"
+   },
+   "good_for": "販売図面作りと帯替えを、少ない費用で1つにまとめたい小さな店"
+  },
+  {
+   "id": "obigaesan2",
+   "name": "オビガエさん2",
+   "company": "株式会社アイクリック",
+   "official": "https://obigae-san.net",
+   "target": [
+    "賃貸仲介",
+    "売買仲介"
+   ],
+   "type": "マイソク・帯替え",
+   "summary": "図面の帯を自店の帯に替えるためのオンラインサービス。1店舗ごとの年間契約で、店の中なら使う人数に制限がありません。",
+   "about": {
+    "value": "図面の帯を自店の帯に差し替えるオンラインサービス",
+    "evidence": "自店のオビに手軽に差し替えるためのオンラインサービスです。",
+    "url": "https://obigae-san.net/2b/guide/about.html"
+   },
+   "facts": {
+    "作り方": null,
+    "動く場所": {
+     "value": "パソコンやタブレットなど、PDFを扱える端末",
+     "evidence": "PDFが取り扱えるパソコンやタブレットなどの端末があればご利用いただけますが",
+     "url": "https://obigae-san.net/2b/guide/about.html"
+    },
+    "3D・家具の配置": null,
+    "マイソク・帯替え": {
+     "value": "図面の帯を自店の帯に差し替え。塗りつぶしもできる",
+     "evidence": "塗りつぶしができるので、「編集ソフト」を使わなくても",
+     "url": "https://obigae-san.net/2b/guide/can.html"
+    },
+    "書き出し形式": null,
+    "仕事での利用": {
+     "value": "1店舗ごとに1契約。同じ店の中なら人数や台数に制限なし",
+     "evidence": "同一店舗内であれば、利用する従業員数や端末(パソコン)の台数に制限はありません。",
+     "url": "https://obigae-san.net/2b/guide/price.html"
+    },
+    "写真・AIの加工": null,
+    "共有・保存": {
+     "value": "複数人で同時にログインして作業できる",
+     "evidence": "複数人で同時にオビガエさん2にログインし、作業することができます。",
+     "url": "https://obigae-san.net/2b/guide/can.html"
+    }
+   },
+   "price": {
+    "value": "年9,840円（税込）・初期費用0円。1店舗1契約・1年契約の一括払い。帯の追加は10枚ごとに1,000円（税込）",
+    "evidence": "【1年契約】利用料金：9,840円(税込)",
+    "url": "https://obigae-san.net/2b/guide/price.html"
+   },
+   "trial": {
+    "value": "無料お試しあり",
+    "evidence": "無料お試し実施中です！",
+    "url": "https://obigae-san.net"
+   },
+   "good_for": "帯替えをするスタッフが多く、1年分の費用を先に決めておきたい店"
+  },
+  {
+   "id": "obigae-go",
+   "name": "帯替えGO‼︎",
+   "company": "東京ベイハウス株式会社",
+   "official": "https://obigae-go.com",
+   "target": [
+    "賃貸仲介",
+    "売買仲介"
+   ],
+   "type": "マイソク・帯替え",
+   "summary": "業者間サイトの画面から、募集図面の帯を自社の帯に替えるChromeの拡張機能。複数の物件を1つのPDFにまとめられます。",
+   "about": {
+    "value": "募集図面の帯替えを行う、不動産の営業担当者向けのChrome拡張機能",
+    "evidence": "不動産営業マン向けのChrome拡張機能です。",
+    "url": "https://obigae-go.com"
+   },
+   "facts": {
+    "作り方": null,
+    "動く場所": {
+     "value": "Google Chrome（同じ仕組みのブラウザを含む）",
+     "evidence": "最新版の Google Chrome ／ Chromium ベースのブラウザ",
+     "url": "https://obigae-go.com/legal/tokushoho.html"
+    },
+    "3D・家具の配置": null,
+    "マイソク・帯替え": {
+     "value": "業者間サイトの募集図面の帯を自社の帯に差し替え",
+     "evidence": "業者間サイト（ATBB / レインズ / イタンジBB）の募集図面に",
+     "url": "https://app.obigae-go.com/manual"
+    },
+    "書き出し形式": {
+     "value": "PDF（JPEG・PNG・PDFの図面を読み込み）",
+     "evidence": "JPEG・PNG・PDFを自動判定して1ページPDFにまとめます。",
+     "url": "https://obigae-go.com"
+    },
+    "仕事での利用": {
+     "value": "不動産の営業担当者向け。賃貸・売買どちらの図面にも対応",
+     "evidence": "賃貸・売買どちらの図面にも対応",
+     "url": "https://obigae-go.com"
+    },
+    "写真・AIの加工": {
+     "value": "元の帯を自動で白塗りし、隠したい部分にはシールを貼れる",
+     "evidence": "他社帯を白塗りし、自社帯を正確に焼き込み。",
+     "url": "https://obigae-go.com"
+    },
+    "共有・保存": {
+     "value": "帯替えした図面と写真を1つのページにしてURLで送れる（30日で消える）",
+     "evidence": "帯替えした図面と物件の写真が1つのページになり、URLがその場でコピーされます。",
+     "url": "https://obigae-go.com"
+    }
+   },
+   "price": {
+    "value": "個人プラン月額990円（税込・月50件まで、超過は1件11円）／店舗プラン月額2,970円（税込）・初期費用0円",
+    "evidence": "個人プランが月額990円（税込）、店舗プランが月額2,970円（税込）です。",
+    "url": "https://obigae-go.com"
+   },
+   "trial": {
+    "value": "14日間無料",
+    "evidence": "初期費用はかからず、14日間は無料で試せます。",
+    "url": "https://obigae-go.com"
+   },
+   "good_for": "業者間サイトから毎日たくさんの図面を出している、仲介の会社や店"
+  },
+  {
+   "id": "canva",
+   "name": "Canva",
+   "company": "Canva Pty Ltd",
+   "official": "https://www.canva.com/ja_jp/flyers/templates/maisoku/",
+   "target": [
+    "共通"
+   ],
+   "type": "マイソク・帯替え",
+   "summary": "ブラウザで使うデザイン作成サービス。マイソク用のひな形と間取り図の素材があり、文字や写真を差し替えて作れます。",
+   "about": {
+    "value": "マイソクのひな形があるデザイン作成サービス",
+    "evidence": "アイコンを使ってマイソクデザインが作成できます。",
+    "url": "https://www.canva.com/ja_jp/flyers/templates/maisoku/"
+   },
+   "facts": {
+    "作り方": {
+     "value": "間取り図の素材をドラッグして並べる",
+     "evidence": "間取り図の素材をドラッグ&ドロップして",
+     "url": "https://www.canva.com/ja_jp/create/floor-plans/"
+    },
+    "動く場所": null,
+    "3D・家具の配置": null,
+    "マイソク・帯替え": {
+     "value": "マイソクのひな形から作れる",
+     "evidence": "アイコンを使ってマイソクデザインが作成できます。",
+     "url": "https://www.canva.com/ja_jp/flyers/templates/maisoku/"
+    },
+    "書き出し形式": {
+     "value": "PDF・JPG・PNG",
+     "evidence": "PDF、JPG、PNG形式でデザインを出力",
+     "url": "https://www.canva.com/ja_jp/pricing/"
+    },
+    "仕事での利用": {
+     "value": "素材を使ったデザインの商用利用の条件を、公式ヘルプで案内",
+     "evidence": "さまざまな商品をデザイン・販売することが認められています",
+     "url": "https://www.canva.com/ja_jp/help/using-canva-to-create-products-for-sale/"
+    },
+    "写真・AIの加工": {
+     "value": "背景の透過・サイズ変更などのAI機能（プロ）",
+     "evidence": "AI機能（サイズ変更、翻訳、背景透過など）",
+     "url": "https://www.canva.com/ja_jp/pricing/"
+    },
+    "共有・保存": {
+     "value": "作ったデザインを共有できる",
+     "evidence": "数回クリックするだけで、プロジェクトを共有することが可能です。",
+     "url": "https://www.canva.com/ja_jp/create/floor-plans/"
+    }
+   },
+   "price": {
+    "value": "無料0円／プロ月1,180円／ビジネス月1,880円（1人あたり・月単位の表示）",
+    "evidence": "1,880 /月間、1人あたり",
+    "url": "https://www.canva.com/ja_jp/pricing/"
+   },
+   "trial": {
+    "value": "無料プランあり。プロとビジネスは無料体験あり",
+    "evidence": "1,180 /月間、1人あたり 無料体験を開始",
+    "url": "https://www.canva.com/ja_jp/pricing/"
+   },
+   "good_for": "マイソクのほかに、SNSの画像やチラシも同じ道具で作りたい店"
+  },
+  {
+   "id": "grung-plan",
+   "name": "グラングプラン（Grung plan）",
+   "company": "株式会社グラング",
+   "official": "https://grung.co.jp/plan",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "仲介会社向けの間取りソフト",
+   "summary": "賃貸仲介の物件登録を想定した、ブラウザで使う間取り図の作成システム。部品を並べる方法と、AIで作る方法を選べます。",
+   "about": {
+    "value": "賃貸仲介の物件登録に使う間取り図の作成システム",
+    "evidence": "賃貸仲介業の物件登録に欠かせない、間取り図作成。",
+    "url": "https://grung.co.jp/plan"
+   },
+   "facts": {
+    "作り方": {
+     "value": "部品をドラッグして並べる・下絵をなぞる・画像からAIで作る",
+     "evidence": "パーツをドラッグ＆ドロップで組み合わせるだけ！",
+     "url": "https://grung.co.jp/plan"
+    },
+    "動く場所": {
+     "value": "Windows・MacのGoogle Chrome",
+     "evidence": "【Windows】Google Chrome 最新版",
+     "url": "https://grung.co.jp/plan"
+    },
+    "3D・家具の配置": null,
+    "マイソク・帯替え": null,
+    "書き出し形式": {
+     "value": "JPG・JSON",
+     "evidence": "「.jpg」「.json」ファイルでのダウンロードが可能です。",
+     "url": "https://grung.co.jp/plan"
+    },
+    "仕事での利用": {
+     "value": "賃貸仲介業の物件登録向け",
+     "evidence": "賃貸仲介業の物件登録に欠かせない、間取り図作成。",
+     "url": "https://grung.co.jp/plan"
+    },
+    "写真・AIの加工": {
+     "value": "AIが画像を解析して間取り図を作る（手書きなど一部は対象外）",
+     "evidence": "AIが画像を解析して間取り図を自動作成します。",
+     "url": "https://grung.co.jp/plan"
+    },
+    "共有・保存": null
+   },
+   "price": {
+    "value": "スタンダード月1,650円／人＋AI作成1回110円、AI使い放題 月3,300円／人。初期費用0円・1年分を一括払い（税の区分は記載なし）",
+    "evidence": "1,650 円/ユーザー・月 AI作成料金： 110 円/回",
+    "url": "https://grung.co.jp/plan"
+   },
+   "trial": {
+    "value": "14日間無料お試し（AI作成10回まで）",
+    "evidence": "14日間・AI作成10回　無料でお試し",
+    "url": "https://grung.co.jp/plan"
+   },
+   "good_for": "元の図面からAIで間取り図を作り、物件登録の時間を短くしたい店"
+  },
+  {
+   "id": "madoriman",
+   "name": "まどりマン",
+   "company": "株式会社プロキシー",
+   "official": "https://www.madoriman.jp/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "作成代行",
+   "summary": "賃貸住宅の間取り図を1件から頼める作成代行サービス。元の図面を送ると、画像のデータで納品されます。",
+   "about": {
+    "value": "1件から頼める間取り図の作成代行サービス",
+    "evidence": "間取り図の作成代行サービスです。",
+    "url": "https://www.madoriman.jp/"
+   },
+   "facts": {
+    "作り方": {
+     "value": "元の図面を送り、スタッフがなぞって作る",
+     "evidence": "図面は原則、原本の通りにトレースいたします。",
+     "url": "https://www.madoriman.jp/pricing"
+    },
+    "動く場所": null,
+    "3D・家具の配置": null,
+    "マイソク・帯替え": null,
+    "書き出し形式": {
+     "value": "PNG・JPEG（発注のときに選ぶ）",
+     "evidence": "※納品形式は発注画面で指定可能（PNG、JPEG）。",
+     "url": "https://www.madoriman.jp/pricing"
+    },
+    "仕事での利用": {
+     "value": "賃貸の不動産仲介の業務向け",
+     "evidence": "賃貸不動産仲介業務をサポートする",
+     "url": "https://www.madoriman.jp/"
+    },
+    "写真・AIの加工": null,
+    "共有・保存": null
+   },
+   "price": {
+    "value": "集合住宅（〜4LDK）1件330円〜・戸建てなど1件660円〜（税込）。初期費用なし・チケットの前払い",
+    "evidence": "4LDKまでの集合住宅ならどれでも1件330円～（税込）！",
+    "url": "https://www.madoriman.jp/pricing"
+   },
+   "trial": {
+    "value": "3件1,000円（税込）のお試し価格（1回限り）",
+    "evidence": "お試し価格！ 1回限り",
+    "url": "https://www.madoriman.jp/pricing"
+   },
+   "good_for": "間取り図を作る人手が足りず、必要な分だけを1件ずつ外に頼みたい店"
+  }
+ ]
+}

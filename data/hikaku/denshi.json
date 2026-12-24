@@ -1,0 +1,853 @@
+{
+ "category": "denshi",
+ "checked": "2026-12-24",
+ "services": [
+  {
+   "id": "itandi-moushikomi",
+   "name": "ITANDI 賃貸管理 申込システム・電子契約オプション（旧 申込受付くん・電子契約くん）",
+   "company": "イタンジ株式会社",
+   "official": "https://service.itandi.co.jp/services/kanri",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "申込から契約まで",
+   "summary": "入居申込の受付から保証会社の審査、電子契約までWebでつなぐ管理会社向けのシステム。仲介会社はITANDI BBから申し込みます。",
+   "about": {
+    "value": "賃貸の入居申込をWebで受け付け、契約までつなげるシステム",
+    "evidence": "申込システムは不動産賃貸入居申込書のWeb受付システムです",
+    "url": "https://service.itandi.co.jp/services/kanri/moushikomi"
+   },
+   "facts": {
+    "申込の受付": {
+     "value": "入居希望者のスマホ入力と、仲介会社の代理入力に対応",
+     "evidence": "仲介会社様が申込フォームを代理入力",
+     "url": "https://support.itandi.co.jp/itandibb/221525204494"
+    },
+    "審査・保証会社との連携": {
+     "value": "国内97社の保証会社と連携（2026年7月末時点）",
+     "evidence": "国内97社の保証会社と連携",
+     "url": "https://corp.itandi.co.jp/news_posts/261130"
+    },
+    "電子契約": {
+     "value": "電子契約オプションで、審査のあと、その日のうちに契約まで進められる",
+     "evidence": "審査完了後即日に賃貸借契約を締結することが可能です",
+     "url": "https://corp.itandi.co.jp/news_posts/260708"
+    },
+    "IT重説": {
+     "value": "契約の画面からビデオ通話につなげる",
+     "evidence": "IT重説を実施する場合、「ビデオ通話に接続」をクリック",
+     "url": "https://support.itandi.co.jp/itandibb/221997867415"
+    },
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": {
+     "value": "必要書類を会社に合わせて変更できる",
+     "evidence": "必要書類はカスタマイズができ、不動産会社のニーズに沿って",
+     "url": "https://corp.itandi.co.jp/news_posts/260708"
+    },
+    "外部連携": {
+     "value": "契約後の書類をAPIで基幹システムへ渡した例あり",
+     "evidence": "APIを通じて長谷工ライブネットの基幹システムへ自動連携",
+     "url": "https://corp.itandi.co.jp/news_posts/260708"
+    },
+    "本人確認": {
+     "value": "メール認証と本人確認用コード（仲介会社が署名するとき）",
+     "evidence": "法人名・本人確認用コードを入力し、「本人確認を行う」をクリック",
+     "url": "https://support.itandi.co.jp/itandibb/221997867415"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://service.itandi.co.jp/services/kanri"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://service.itandi.co.jp/services/kanri"
+   },
+   "good_for": "ITANDI BBをよく使う仲介会社や、申込から契約まで続けて電子化したい管理会社"
+  },
+  {
+   "id": "ielove-sign",
+   "name": "いえらぶサイン（いえらぶCLOUD）",
+   "company": "株式会社いえらぶGROUP",
+   "official": "https://ielove-cloud.jp/service/sign/",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "申込から契約まで",
+   "summary": "いえらぶCLOUDに入っている申込や管理の情報を、そのまま契約書類に使える電子契約。新規の契約のほか、更新と解約にも対応します。",
+   "about": {
+    "value": "不動産業界に特化した電子契約システム",
+    "evidence": "不動産業界に特化した電子契約システム「いえらぶサイン」",
+    "url": "https://ielove-cloud.jp/service/sign/"
+   },
+   "facts": {
+    "申込の受付": {
+     "value": "いえらぶの業者間サイトでWeb申込を受付",
+     "evidence": "入居申込みの進捗確認をサイト上で行うことができます",
+     "url": "https://ielove-cloud.jp/service/leasing/"
+    },
+    "審査・保証会社との連携": {
+     "value": "Web申込からボタン1つで保証会社へ審査依頼",
+     "evidence": "Web申込みからボタン1つで審査依頼をすることができます",
+     "url": "https://ielove-cloud.jp/service/leasing/"
+    },
+    "電子契約": {
+     "value": "賃貸借契約・更新・解約に対応",
+     "evidence": "賃貸借契約・更新・解約にも対応している電子契約サービスです",
+     "url": "https://ielove-cloud.jp/service/sign/"
+    },
+    "IT重説": {
+     "value": "Web接客システムで実施。録画もできる",
+     "evidence": "WEB接客システムを使ったオンライン内見やIT重説で",
+     "url": "https://ielove-cloud.jp/service/meeting/"
+    },
+    "仲介会社の利用料": {
+     "value": "いえらぶBBのWeb申込は無料（電子契約の費用は記載なし）",
+     "evidence": "流通掲載・内見予約・Web申込み・保証会社連携が無料",
+     "url": "https://bb.ielove.jp/"
+    },
+    "書類の雛形・作成": {
+     "value": "申込と賃貸管理の情報を書類に流用",
+     "evidence": "申込時に入力された情報や、賃貸管理システムに登録されている情報を流用",
+     "url": "https://ielove-cloud.jp/service/sign/"
+    },
+    "外部連携": {
+     "value": "クラウドサイン・GMOサイン",
+     "evidence": "連携した電子契約サービスが、｢クラウドサイン｣｢GMOサイン｣です",
+     "url": "https://ielove-cloud.jp/service/sign/"
+    },
+    "本人確認": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://ielove-cloud.jp/service/sign/"
+   },
+   "trial": {
+    "value": "サービス資料のダウンロード",
+    "evidence": "いえらぶサインについてご紹介した資料をお送りします",
+    "url": "https://ielove-cloud.jp/service/sign/"
+   },
+   "good_for": "いえらぶCLOUDを使っていて、更新や解約の書類も電子にしたい会社"
+  },
+  {
+   "id": "iiseikatsu-moushikomi",
+   "name": "いい生活Square 入居申込（電子契約は連携）",
+   "company": "株式会社いい生活",
+   "official": "https://www.es-service.net/service/square-broker",
+   "target": [
+    "賃貸仲介",
+    "賃貸管理"
+   ],
+   "type": "申込の受付が中心",
+   "summary": "業者間サイトのいい生活Squareから、仲介会社が無料で使えるWeb入居申込。電子契約はGMOサインとクラウドサインにつなげます。",
+   "about": {
+    "value": "業者間サイトから、内見予約と入居申込をオンラインで済ませるサービス",
+    "evidence": "内見予約・入居申込もオンラインで完結できます",
+    "url": "https://www.es-service.net/service/square-broker"
+   },
+   "facts": {
+    "申込の受付": {
+     "value": "Webで24時間受付。スマホでも入力できる",
+     "evidence": "入居申込はWeb完結のため24時間受付可能！",
+     "url": "https://www.es-service.net/service/square-broker"
+    },
+    "審査・保証会社との連携": {
+     "value": "11社以上の保証会社へ審査依頼データを自動送信",
+     "evidence": "入居申込フォームから保証会社への審査依頼データを自動送信します",
+     "url": "https://www.es-service.net/service/square"
+    },
+    "電子契約": {
+     "value": "GMOサイン・クラウドサインと連携して締結",
+     "evidence": "「GMOサイン」「クラウドサイン」を用いてワンストップで賃貸借契約締結まで",
+     "url": "https://www.es-service.net/service/otherservice"
+    },
+    "IT重説": {
+     "value": "提携のビデオ通話「ビデオトーク」を案内",
+     "evidence": "不動産業界のWeb接客・IT重説向けに最適化したビデオ通話クラウド",
+     "url": "https://www.es-service.net/service/otherservice"
+    },
+    "仲介会社の利用料": {
+     "value": "すべて無料",
+     "evidence": "仲介会社様はすべて無料でお使いいただけます！",
+     "url": "https://www.es-service.net/service/square-broker"
+    },
+    "書類の雛形・作成": null,
+    "外部連携": {
+     "value": "いい生活の基幹システムと連携",
+     "evidence": "基幹システムおよび内見予約・入居申込サービスとリアルタイム連携する",
+     "url": "https://www.es-service.net/service/square-broker"
+    },
+    "本人確認": null
+   },
+   "price": {
+    "value": "仲介会社は無料。管理会社の入居申込はオプション（金額は記載なし）",
+    "evidence": "仲介会社様はすべて無料でお使いいただけます！",
+    "url": "https://www.es-service.net/service/square-broker"
+   },
+   "trial": {
+    "value": "無料でアカウントを作成",
+    "evidence": "無料アカウントを作成する（無料）",
+    "url": "https://www.es-service.net/service/square-broker"
+   },
+   "good_for": "無料で使えるWeb申込を、業者間サイトと一緒に使いたい賃貸仲介の店"
+  },
+  {
+   "id": "kimaroom-sign",
+   "name": "キマルーム 電子申込・契約（旧 キマルーム Sign）",
+   "company": "株式会社キマルーム（大東建託グループ）",
+   "official": "https://service.kimaroom.co.jp/service/sign",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "申込から契約まで",
+   "summary": "賃貸の入居申込から重説・契約までを扱う電子申込・契約システム。重説の署名が済むまで契約書に進めないなど、順番を守る作りです。",
+   "about": {
+    "value": "賃貸に特化した電子申込・契約システム",
+    "evidence": "賃貸不動産業界に特化した、オンライン型の電子申込・契約システムです",
+    "url": "https://service.kimaroom.co.jp/service/sign"
+   },
+   "facts": {
+    "申込の受付": {
+     "value": "SMS・メール・店頭のQRコードから申込",
+     "evidence": "店舗申込用QRコードから、タブレットやスマートフォンでも手続き可能です",
+     "url": "https://service.kimaroom.co.jp/service/sign"
+    },
+    "審査・保証会社との連携": {
+     "value": "家賃保証・付帯・少額短期保険と連携",
+     "evidence": "家賃保証・付帯・少額短期保険との連携実績が多数ございます",
+     "url": "https://service.kimaroom.co.jp/service/sign"
+    },
+    "電子契約": {
+     "value": "重説のあとに契約、の順番をシステムで守る",
+     "evidence": "「重説→契約」の順序をシステムで守ることができ",
+     "url": "https://service.kimaroom.co.jp/service/sign"
+    },
+    "IT重説": {
+     "value": "IT重説まで利用できる（2024年の公式発表）",
+     "evidence": "入居審査・付帯申請・IT重説・電子契約」までの機能を利用可能",
+     "url": "https://service.kimaroom.co.jp/news/20241007/"
+    },
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": null,
+    "外部連携": {
+     "value": "基幹システムと連携",
+     "evidence": "基幹システムとの連携により入力業務・更新業務が大幅に削減でき",
+     "url": "https://service.kimaroom.co.jp/service/sign"
+    },
+    "本人確認": {
+     "value": "認証機関（GMOグローバルサイン）を通じて署名",
+     "evidence": "本人確認済みの認証機関（GMOグローバルサイン）を通じて署名を行う仕組みです",
+     "url": "https://service.kimaroom.co.jp/service/sign"
+    }
+   },
+   "price": {
+    "value": "月額1.5万円〜＋1契約ごとの従量課金（税の表記・初期費用は記載なし）",
+    "evidence": "導入まで最短3日月額費用1.5万円～",
+    "url": "https://service.kimaroom.co.jp/service/sign"
+   },
+   "trial": {
+    "value": "資料ダウンロード・見積もりの相談",
+    "evidence": "サービス資料をご希望の方はこちら",
+    "url": "https://service.kimaroom.co.jp/service/sign"
+   },
+   "good_for": "賃貸の契約が多く、重説と契約の順番の間違いを仕組みで防ぎたい会社"
+  },
+  {
+   "id": "smart-moushikomi",
+   "name": "スマート申込",
+   "company": "アットホーム株式会社",
+   "official": "https://business.athome.jp/service/smart_moushikomi/",
+   "target": [
+    "賃貸仲介",
+    "賃貸管理"
+   ],
+   "type": "申込の受付が中心",
+   "summary": "アットホームの加盟店向けの、賃貸のWeb入居申込。入力した申込の情報を管理会社へ送り、保証会社への審査依頼にも使えます。",
+   "about": {
+    "value": "賃貸の入居申込書のWeb受付システム",
+    "evidence": "不動産賃貸入居申込書のWeb受付システム",
+    "url": "https://business.athome.jp/service/smart_moushikomi/"
+   },
+   "facts": {
+    "申込の受付": {
+     "value": "Webで受け付け、管理会社へボタン1つで送信（賃貸居住用）",
+     "evidence": "お客さまからの申込情報をボタン一つで管理会社さまに送信",
+     "url": "https://business.athome.jp/service/smart_moushikomi/"
+    },
+    "審査・保証会社との連携": {
+     "value": "申込の情報を保証会社の審査依頼に使える",
+     "evidence": "保証会社さまへの入居審査依頼もスムーズに",
+     "url": "https://business.athome.jp/service/smart_moushikomi/"
+    },
+    "電子契約": {
+     "value": "別サービスの「スマート契約」",
+     "evidence": "不動産取引に特化した電子契約サービスです",
+     "url": "https://business.athome.jp/service/smart_moushikomi/"
+    },
+    "IT重説": {
+     "value": "別サービスの「スマート接客」",
+     "evidence": "IT重説にも利用可能です",
+     "url": "https://business.athome.jp/service/smart_moushikomi/"
+    },
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": {
+     "value": "入居申込フォームを用意",
+     "evidence": "入力しやすい入居申込フォームをご用意",
+     "url": "https://business.athome.jp/service/smart_moushikomi/"
+    },
+    "外部連携": null,
+    "本人確認": {
+     "value": "本人確認書類を添付できる（2019年の公式発表）",
+     "evidence": "本人確認書類の添付機能により、正確な情報をスムーズに受け付けられます",
+     "url": "https://www.athome.co.jp/corporate/news/release/services/smart-moushikomi-201908/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/smart_moushikomi/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/smart_moushikomi/"
+   },
+   "good_for": "アットホームに加盟していて、紙とFAXの申込をWebに変えたい店"
+  },
+  {
+   "id": "smart-keiyaku",
+   "name": "スマート契約",
+   "company": "アットホーム株式会社",
+   "official": "https://business.athome.jp/service/smart_keiyaku/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介",
+    "賃貸管理"
+   ],
+   "type": "電子契約が中心",
+   "summary": "電子交付の同意の取得から、書類の事前確認、署名、保管までを1つで進める電子契約。署名は3社の電子サインから選べます。",
+   "about": {
+    "value": "不動産取引に特化した電子契約サービス",
+    "evidence": "不動産取引に特化した電子契約サービス「スマート契約」",
+    "url": "https://business.athome.jp/service/smart_keiyaku/"
+   },
+   "facts": {
+    "申込の受付": {
+     "value": "別サービスの「スマート申込」",
+     "evidence": "賃貸居住用物件の入居申込とそれに伴う受付業務をWeb上で完結",
+     "url": "https://business.athome.jp/service/smart_jusetsu/"
+    },
+    "審査・保証会社との連携": null,
+    "電子契約": {
+     "value": "賃貸・売買・駐車場・更新・解約に対応",
+     "evidence": "賃貸・売買・駐車場・更新・解約など、自社書式を登録して再利用",
+     "url": "https://business.athome.jp/service/smart_keiyaku/"
+    },
+    "IT重説": {
+     "value": "別サービスの「スマート接客」",
+     "evidence": "IT重説にも利用可能です",
+     "url": "https://business.athome.jp/service/smart_jusetsu/"
+    },
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": {
+     "value": "自社の書式をテンプレートとして登録",
+     "evidence": "賃貸・売買・駐車場・更新・解約など、自社書式を登録して再利用",
+     "url": "https://business.athome.jp/service/smart_keiyaku/"
+    },
+    "外部連携": {
+     "value": "クラウドサイン・GMOサイン・Adobe Acrobat Sign（各社との契約は不要）",
+     "evidence": "クラウドサイン・GMOサイン・Adobe Acrobat Signから選択",
+     "url": "https://business.athome.jp/service/smart_keiyaku/"
+    },
+    "本人確認": null
+   },
+   "price": {
+    "value": "従量課金（金額は会員のログイン後に表示）",
+    "evidence": "契約業務を電子化するサービスです。※1従量課金となります",
+    "url": "https://business.athome.jp/service/atbb/"
+   },
+   "trial": {
+    "value": "無料の資料ダウンロード",
+    "evidence": "無料資料ダウンロード",
+    "url": "https://business.athome.jp/service/smart_keiyaku/"
+   },
+   "good_for": "アットホームに加盟し、賃貸・売買・駐車場の契約をまとめて電子にしたい店"
+  },
+  {
+   "id": "smart-sekkyaku",
+   "name": "スマート接客（IT重説に対応）",
+   "company": "アットホーム株式会社",
+   "official": "https://business.athome.jp/service/smart_jusetsu/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介",
+    "賃貸管理"
+   ],
+   "type": "重説・ビデオ通話",
+   "summary": "お客様がアプリを入れずに参加できるビデオ接客のサービス。IT重説にも使え、説明の内容を録画してあとから確かめられます。",
+   "about": {
+    "value": "接客や打合せをオンラインで行うサービス",
+    "evidence": "インターネットを利用したコミュニケーションを行うことで",
+    "url": "https://business.athome.jp/service/smart_jusetsu/"
+   },
+   "facts": {
+    "申込の受付": null,
+    "審査・保証会社との連携": null,
+    "電子契約": {
+     "value": "別サービスの「スマート契約」",
+     "evidence": "不動産取引に特化した電子契約サービスです",
+     "url": "https://business.athome.jp/service/smart_jusetsu/"
+    },
+    "IT重説": {
+     "value": "対応。録画もできる",
+     "evidence": "後日、説明内容を確認できるよう録画も可能",
+     "url": "https://business.athome.jp/service/smart_jusetsu/"
+    },
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": null,
+    "外部連携": null,
+    "本人確認": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/smart_jusetsu/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/smart_jusetsu/"
+   },
+   "good_for": "アットホームに加盟し、遠方のお客様への接客や重説をオンラインで行いたい店"
+  },
+  {
+   "id": "reapro-moushikomi",
+   "name": "電子入居申込（リアプロBB+）",
+   "company": "日本情報クリエイト株式会社",
+   "official": "https://www.n-create.co.jp/pr/product/denshi_nyukyo_moushikomi/",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "申込の受付が中心",
+   "summary": "業者間サイトのリアプロBB+の中で使うWeb入居申込。仲介会社は無料のアカウントだけで、申込から審査の結果の確認まで進められます。",
+   "about": {
+    "value": "入居申込から審査までをオンラインで済ませる申込システム",
+    "evidence": "入居申込から審査までオンラインで完結できる入居申込システムです",
+    "url": "https://www.n-create.co.jp/pr/product/denshi_nyukyo_moushikomi/"
+   },
+   "facts": {
+    "申込の受付": {
+     "value": "入居者がスマホやパソコンで入力。仲介会社とはチャットでやり取り",
+     "evidence": "申込書の記入がスマホやPCなどからできるため",
+     "url": "https://www.n-create.co.jp/pr/product/denshi_nyukyo_moushikomi/"
+    },
+    "審査・保証会社との連携": {
+     "value": "保証会社とAPIで連携（FAXでの連携を含む）",
+     "evidence": "保証会社とAPI連携をしているため、保証審査や付帯サービスへの流れも迅速",
+     "url": "https://www.n-create.co.jp/pr/product/denshi_nyukyo_moushikomi/"
+    },
+    "電子契約": {
+     "value": "別製品の「不動産専用 電子契約」",
+     "evidence": "オンラインで締結できる不動産専用の電子契約システムです",
+     "url": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/"
+    },
+    "IT重説": {
+     "value": "別製品の「IT重説ツール」",
+     "evidence": "IT重説をどなたでも簡単＆スムーズに行うことができるサービス",
+     "url": "https://www.n-create.co.jp/pr/product/it-jusetsu/"
+    },
+    "仲介会社の利用料": {
+     "value": "無料",
+     "evidence": "（電子入居申込）も無料でご利用いただけます",
+     "url": "https://www.rnp.jp/mediation/"
+    },
+    "書類の雛形・作成": null,
+    "外部連携": {
+     "value": "賃貸管理ソフト「賃貸革命」へ申込の情報を取り込める",
+     "evidence": "入居申込された入居者の情報は、賃貸革命に取り込むことができます",
+     "url": "https://www.n-create.co.jp/pr/product/denshi_nyukyo_moushikomi/"
+    },
+    "本人確認": null
+   },
+   "price": {
+    "value": "仲介会社は無料（管理会社の金額は記載なし）",
+    "evidence": "（電子入居申込）も無料でご利用いただけます",
+    "url": "https://www.rnp.jp/mediation/"
+   },
+   "trial": {
+    "value": "無料の設定サポート・資料ダウンロード",
+    "evidence": "無料設定サポートを依頼する",
+    "url": "https://www.n-create.co.jp/pr/product/denshi_nyukyo_moushikomi/"
+   },
+   "good_for": "リアプロBB+で物件を探し、そのままWebで申し込みたい賃貸仲介の店"
+  },
+  {
+   "id": "ncreate-denshikeiyaku",
+   "name": "不動産専用 電子契約",
+   "company": "日本情報クリエイト株式会社",
+   "official": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介",
+    "売買仲介"
+   ],
+   "type": "電子契約が中心",
+   "summary": "重説や契約書をオンラインで結ぶ、不動産専用の電子契約。今あるExcel・Word・PDFの書類を使い、契約の流れも設定できます。",
+   "about": {
+    "value": "重説と契約書をオンラインで締結できる不動産専用の電子契約システム",
+    "evidence": "オンラインで締結できる不動産専用の電子契約システムです",
+    "url": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/"
+   },
+   "facts": {
+    "申込の受付": {
+     "value": "別製品の「電子入居申込」と組み合わせ",
+     "evidence": "日本情報クリエイトのIT重説や電子入居申込と合わせると",
+     "url": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/"
+    },
+    "審査・保証会社との連携": null,
+    "電子契約": {
+     "value": "35条・37条の書面のほか、一般の契約書にも対応",
+     "evidence": "秘密保持契約書、雇用契約書などの一般的な契約まで電子契約が可能です",
+     "url": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/"
+    },
+    "IT重説": {
+     "value": "別製品の「IT重説ツール」",
+     "evidence": "IT重説をどなたでも簡単＆スムーズに行うことができるサービス",
+     "url": "https://www.n-create.co.jp/pr/product/it-jusetsu/"
+    },
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": {
+     "value": "今あるExcel・Word・PDFのひな形を使える",
+     "evidence": "Excel,Word,PDFで作成された既存の契約書ひな型",
+     "url": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/"
+    },
+    "外部連携": {
+     "value": "賃貸管理ソフト「賃貸革命」（無くても使える）",
+     "evidence": "「賃貸革命」のデータで電子契約ができるので",
+     "url": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/"
+    },
+    "本人確認": {
+     "value": "2要素認証",
+     "evidence": "２要素認証によりセキュリティ強化できるので",
+     "url": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/"
+   },
+   "trial": {
+    "value": "デモの依頼・資料ダウンロード",
+    "evidence": "資料ダウンロード デモ依頼",
+    "url": "https://www.n-create.co.jp/pr/product/denshi_keiyaku/"
+   },
+   "good_for": "今の契約書のひな形を変えずに、賃貸と売買の契約を電子にしたい会社"
+  },
+  {
+   "id": "videotalk",
+   "name": "ビデオトーク",
+   "company": "NTTドコモビジネスX株式会社（不動産向けの案内は株式会社いい生活）",
+   "official": "https://www.nttcoms.com/service/videotalk/",
+   "target": [
+    "共通"
+   ],
+   "type": "重説・ビデオ通話",
+   "summary": "お客様の電話番号へSMSでURLを送るとすぐ始まるビデオ通話。アプリもアカウントも要らず、録画や画面の共有ができます。",
+   "about": {
+    "value": "電話番号へSMSを送って始めるビデオ通話サービス",
+    "evidence": "電話番号にSMS送信で、すぐビデオ通話ができるサービスです",
+    "url": "https://www.nttcoms.com/service/videotalk/"
+   },
+   "facts": {
+    "申込の受付": null,
+    "審査・保証会社との連携": null,
+    "電子契約": null,
+    "IT重説": {
+     "value": "不動産のWeb接客・IT重説向けとして、いい生活が提携して案内",
+     "evidence": "不動産業界のWeb接客・IT重説向けに最適化したビデオ通話クラウド",
+     "url": "https://www.es-service.net/service/otherservice"
+    },
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": null,
+    "外部連携": {
+     "value": "API連携あり",
+     "evidence": "お客様システムと連携しシームレスなビデオ通話を実現",
+     "url": "https://www.nttcoms.com/service/videotalk/"
+    },
+    "本人確認": null
+   },
+   "price": {
+    "value": "いい生活の料金ページ: 月額10,000円〜・初期費用30,000円〜（1セッションプランの場合。税の表記なし）",
+    "evidence": "IT重説・Web接客 月額10,000円〜 初期費用 30,000円〜",
+    "url": "https://www.es-service.net/price"
+   },
+   "trial": {
+    "value": "2週間の無料トライアル",
+    "evidence": "2週間のお試し利用が可能です",
+    "url": "https://www.nttcoms.com/service/videotalk/"
+   },
+   "good_for": "遠方のお客様への重説や内見を、アプリなしのビデオ通話で行いたい店"
+  },
+  {
+   "id": "cloudsign",
+   "name": "クラウドサイン",
+   "company": "弁護士ドットコム株式会社",
+   "official": "https://www.cloudsign.jp/realestate/",
+   "target": [
+    "共通"
+   ],
+   "type": "電子契約が中心",
+   "summary": "業種を問わず使われる電子契約サービス。契約書をアップロードして送り、相手が承認すると締結できます。賃貸と売買にも対応します。",
+   "about": {
+    "value": "不動産の賃貸・売買の契約にも使える電子契約サービス",
+    "evidence": "電子契約で不動産取引（賃貸・売買）における契約業務を効率化します",
+    "url": "https://www.cloudsign.jp/realestate/"
+   },
+   "facts": {
+    "申込の受付": null,
+    "審査・保証会社との連携": null,
+    "電子契約": {
+     "value": "書類をアップロードし、相手の承認で締結",
+     "evidence": "契約交渉済の契約書をアップロードし、相手方が承認するだけで",
+     "url": "https://www.cloudsign.jp/realestate/"
+    },
+    "IT重説": null,
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": {
+     "value": "テンプレートの作成・管理",
+     "evidence": "テンプレート作成・管理",
+     "url": "https://www.cloudsign.jp/realestate/"
+    },
+    "外部連携": {
+     "value": "Salesforce・kintone・多くの不動産システム",
+     "evidence": "もちろん多くの不動産システムとも連携可能です",
+     "url": "https://www.cloudsign.jp/realestate/"
+    },
+    "本人確認": {
+     "value": "マイナンバーカード署名（Corporate以上のプラン）",
+     "evidence": "マイナンバーカード署名※3",
+     "url": "https://www.cloudsign.jp/price/"
+    }
+   },
+   "price": {
+    "value": "Light 月額11,000円（税込12,100円）／Corporate 月額28,000円（税込30,800円）＋送信1件220円（税込242円）",
+    "evidence": "月額 11,000円 税込12,100円",
+    "url": "https://www.cloudsign.jp/price/"
+   },
+   "trial": {
+    "value": "無料のフリープラン（月2件・1名まで）",
+    "evidence": "送信件数：月2件まで、ユーザー数：1名まで",
+    "url": "https://www.cloudsign.jp/price/"
+   },
+   "good_for": "不動産以外の契約もあり、使っている書類をそのまま電子にしたい会社"
+  },
+  {
+   "id": "gmosign",
+   "name": "電子印鑑GMOサイン（不動産DX）",
+   "company": "GMOグローバルサイン・ホールディングス株式会社",
+   "official": "https://www.gmosign.com/price/realestate-dx/",
+   "target": [
+    "共通"
+   ],
+   "type": "電子契約が中心",
+   "summary": "賃貸借にも売買にも使える電子契約サービス。SMSでの送信や本人確認書類の添付など、不動産向けのオプションがそろっています。",
+   "about": {
+    "value": "不動産の契約に役立つ機能をまとめた電子契約サービス",
+    "evidence": "不動産契約に役立つオプション機能をパッケージ化",
+    "url": "https://www.gmosign.com/price/realestate-dx/"
+   },
+   "facts": {
+    "申込の受付": null,
+    "審査・保証会社との連携": null,
+    "電子契約": {
+     "value": "賃貸借・売買の両方に対応。メールとSMSで送信（SMSはオプション）",
+     "evidence": "メール送信に加えSMS送信機能もご用意しております",
+     "url": "https://www.gmosign.com/price/realestate-dx/"
+    },
+    "IT重説": null,
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": null,
+    "外部連携": {
+     "value": "基幹システムとのAPI連携（スタンダード以上）",
+     "evidence": "基幹システムとの「API連携」で契約業務をよりスムーズに！",
+     "url": "https://www.gmosign.com/price/realestate-dx/"
+    },
+    "本人確認": {
+     "value": "本人確認書類の添付・二要素認証・マイナンバー（オプション）",
+     "evidence": "二要素認証(メール+SMS)、マイナンバーによる認証など",
+     "url": "https://www.gmosign.com/price/realestate-dx/"
+    }
+   },
+   "price": {
+    "value": "年間契約でライト月額8,800円（税込9,680円）／スタンダード月額24,000円（税込26,400円）＋送信1件100円〜（税抜）",
+    "evidence": "8,800円〜/月（税込9,680円〜）",
+    "url": "https://www.gmosign.com/price/realestate-dx/"
+   },
+   "trial": {
+    "value": "無料のフリープラン（月5件まで・1ユーザー・契約印タイプのみ）",
+    "evidence": "基本料金0円、月5件までの署名依頼が無料でご利用いただけます",
+    "url": "https://www.gmosign.com/price/"
+   },
+   "good_for": "賃貸と売買の両方を扱い、SMSや本人確認の強さを選びたい会社"
+  },
+  {
+   "id": "docusign",
+   "name": "Docusign eSignature（不動産向けプラン）",
+   "company": "ドキュサイン・ジャパン株式会社",
+   "official": "https://ecom.docusign.com/ja-JP/plans-and-pricing/real-estate",
+   "target": [
+    "共通"
+   ],
+   "type": "電子契約が中心",
+   "summary": "世界で使われる電子署名サービスの不動産向けプラン。44の言語に対応し、何度も使えるテンプレートで書類を送れます。",
+   "about": {
+    "value": "不動産向けの料金プランがある電子署名サービス",
+    "evidence": "迅速な取引を実現する、不動産向けDocusignの料金プラン",
+    "url": "https://ecom.docusign.com/ja-JP/plans-and-pricing/real-estate"
+   },
+   "facts": {
+    "申込の受付": null,
+    "審査・保証会社との連携": null,
+    "電子契約": {
+     "value": "売買契約・賃貸借契約・更新の手続き",
+     "evidence": "不動産の売買契約や賃貸借契約、更新手続きなどで活用されています",
+     "url": "https://www.docusign.com/ja-jp/blog/electronic-contracts-in-real-estate"
+    },
+    "IT重説": null,
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": {
+     "value": "再利用できるテンプレート",
+     "evidence": "監査証跡、再利用可能なテンプレートを使用して",
+     "url": "https://ecom.docusign.com/ja-JP/plans-and-pricing/real-estate"
+    },
+    "外部連携": {
+     "value": "1,000を超えるシステムと連携（kintoneの例あり）",
+     "evidence": "1000を超えるパートナーシステムとの連携",
+     "url": "https://ecom.docusign.com/ja-JP/plans-and-pricing/real-estate"
+    },
+    "本人確認": {
+     "value": "本人確認と認証（拡張プラン）",
+     "evidence": "本人確認と認証 シングルサインオン（SSO）",
+     "url": "https://ecom.docusign.com/ja-JP/plans-and-pricing/real-estate"
+    }
+   },
+   "price": {
+    "value": "Real Estate Starter 年16,000円（月あたり1,333円・月5通）／Real Estate 1人あたり年39,600円（月あたり3,300円・年100通）。別途税金の場合あり",
+    "evidence": "¥16,000年間一括払い",
+    "url": "https://ecom.docusign.com/ja-JP/plans-and-pricing/real-estate"
+   },
+   "trial": {
+    "value": "無料トライアル",
+    "evidence": "Docusign eSignatureの無料トライアルで、電子契約の進め方をお試しください",
+    "url": "https://www.docusign.com/ja-jp/blog/electronic-contracts-in-real-estate"
+   },
+   "good_for": "外国籍のお客様や海外のオーナー様との契約があり、少ない件数から始めたい会社"
+  },
+  {
+   "id": "release",
+   "name": "レリーズプラットフォーム（Release）",
+   "company": "GOGEN株式会社",
+   "official": "https://release.estate/platform",
+   "target": [
+    "売買仲介"
+   ],
+   "type": "申込から契約まで",
+   "summary": "不動産の売買に特化した取引支援サービス。契約書の作成から電子契約、本人確認までをつなぎ、お客様には専用のマイページを出します。",
+   "about": {
+    "value": "売買の電子契約・本人確認などをつなぐ取引支援サービス",
+    "evidence": "電子契約・デジタル本人確認・物件調査などをつなぐ不動産取引支援ハブ",
+    "url": "https://release.estate/platform"
+   },
+   "facts": {
+    "申込の受付": {
+     "value": "新築マンションの販売でオンライン申込に対応",
+     "evidence": "在庫管理からオンライン申込、契約手続きまで",
+     "url": "https://release.estate/"
+    },
+    "審査・保証会社との連携": null,
+    "電子契約": {
+     "value": "売買のあらゆる契約をオンラインでも",
+     "evidence": "あらゆる契約を紙だけでなくオンラインでも",
+     "url": "https://release.estate/platform"
+    },
+    "IT重説": null,
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": {
+     "value": "登記情報の読み取りとフォーム入力で契約書を自動作成",
+     "evidence": "登記情報からの読み取り、フォーム入力で契約書作成を自動化",
+     "url": "https://release.estate/platform"
+    },
+    "外部連携": {
+     "value": "今ある顧客管理システムと連携",
+     "evidence": "既存のCRMシステムとシームレスに連携",
+     "url": "https://release.estate/platform"
+    },
+    "本人確認": {
+     "value": "「レリーズ本人確認」でICチップの読み取りに対応",
+     "evidence": "マイナンバーカード等のICチップ読み取り",
+     "url": "https://release.estate/kyc"
+    }
+   },
+   "price": {
+    "value": "プラットフォームは記載なし。「レリーズ本人確認」のライトプランは月額基本料20,000円＋従量課金・初期費用なし（税の表記なし）",
+    "evidence": "月額基本料 20,000 円",
+    "url": "https://release.estate/kyc"
+   },
+   "trial": {
+    "value": "資料請求",
+    "evidence": "機能群と生成AIで事業成長を支援します まずは資料請求",
+    "url": "https://release.estate/"
+   },
+   "good_for": "売買仲介や買取再販で、契約書の作成と本人確認をまとめて電子にしたい会社"
+  },
+  {
+   "id": "gmo-chintaidx",
+   "name": "GMO賃貸DX オーナーアプリ（電子契約オプション）",
+   "company": "GMO ReTech株式会社",
+   "official": "https://chintaidx.com/owner/",
+   "target": [
+    "賃貸管理"
+   ],
+   "type": "電子契約が中心",
+   "summary": "管理会社がオーナー様とやり取りするアプリ。オプションの電子契約で、工事の発注書や賃貸借契約書などの書類も電子にできます。",
+   "about": {
+    "value": "オーナー様との連絡や書類のやり取りをまとめるアプリ",
+    "evidence": "管理会社の業務効率化を実現しながらもオーナー満足度が向上するプラットフォーム",
+    "url": "https://chintaidx.com/owner/"
+   },
+   "facts": {
+    "申込の受付": null,
+    "審査・保証会社との連携": null,
+    "電子契約": {
+     "value": "発注書・請負契約書・賃貸借契約書など（オプション）",
+     "evidence": "各種契約書類を、アプリ / Web上で電子化できます",
+     "url": "https://chintaidx.com/owner/"
+    },
+    "IT重説": null,
+    "仲介会社の利用料": null,
+    "書類の雛形・作成": null,
+    "外部連携": null,
+    "本人確認": null
+   },
+   "price": {
+    "value": "月額・初期費用は管理戸数で変わる（金額の記載なし）。電子契約オプションは別途見積もり",
+    "evidence": "電子契約オプションや他のオプション機能が必要な場合には別途御見積り致します",
+    "url": "https://chintaidx.com/owner/"
+   },
+   "trial": {
+    "value": "資料ダウンロード",
+    "evidence": "3分でわかる資料ダウンロード",
+    "url": "https://chintaidx.com/owner/"
+   },
+   "good_for": "オーナー様との書類のやり取りを、アプリでまとめて電子にしたい管理会社"
+  }
+ ]
+}

@@ -15,6 +15,24 @@ const RULES = [
   [/raiten|sekkyaku|gakusei|gaikokujin|naiken-junbi/, 'raiten-enquete'],
 ];
 
+// 記事の下に出す「この記事に近い不動産ツールの比較」（2026-12-24〜）。上から順に見て、最初に当たった1つ。本文の途中には入れない
+const HIKAKU = [
+  [/^bukken-converter-hikaku$/, null],
+  [/converter|nyuko|bukken-data|niju-nyuryoku/, 'articles/bukken-converter-hikaku.html', '物件コンバーターを、公式サイトの情報で比べる'],
+  [/gyoshakan|bukkaku|keisai-bukken|kagi-kanri|kanri-gaisha/, 'hikaku/gyoshakan-site.html', '業者間サイトの違いと、使い分けを比べる'],
+  [/madorizu|zumen|shashin/, 'hikaku/madorizu-maisoku.html', '間取り図・マイソクの作成ソフトを比べる'],
+  [/(^|-)ai-|shokaibun/, 'hikaku/ai-tool.html', '不動産のAIツールを、仕事別に比べる'],
+  [/denshi|moushikomi|keiyakusho|hosho-gaisha|shinsa|houjin-keiyaku|online-naiken/, 'hikaku/denshi-moushikomi-keiyaku.html', '電子申込・電子契約のシステムを比べる'],
+  [/tsuikyaku|crm|kokyaku-|kokyaku$|shitchu|repeat|tantou-hikitsugi/, 'hikaku/kokyaku-tsuikyaku.html', '追客システム・顧客管理ツールを比べる'],
+  [/hankyo|lead-response|media-roi|jikangai|raiten/, 'hikaku/hankyo-kanri.html', '賃貸の反響管理システムを比べる'],
+  [/system|tool|ichigen|excel|dx|uriage|kpi|kaigyo|fukusu|month-end|staff-visualization|keiri|kyuyo|gyomu|nyukin|go-ad|buai|soneki|tencho|zokujinka|seiseki|anken-status/, 'compare.html', '賃貸仲介の業務管理システムを比べる'],
+];
+function hikakuBand(prefix, articleSlug) {
+  const hit = HIKAKU.find(([re]) => re.test(articleSlug));
+  if (!hit || !hit[1]) return '';
+  return `  <a class="g-tpl g-tpl--hk" href="${prefix}${hit[1]}"><span><small>不動産ツール比較（各社の公式サイトで確認）</small><b>${esc(hit[2])}</b></span></a>\n`;
+}
+
 function band(prefix, href, slug, small, title) {
   const b = fs.readFileSync(path.join(DIR, `${slug}-card.webp`));   // 幅と高さを HTML に書いて、読み込み中のガタつきを防ぐ
   const kind = b.toString('ascii', 12, 16);
@@ -28,8 +46,10 @@ function tplBand(prefix, slug, small = 'まずはExcelで始めたい方に') {
   return t ? band(prefix, `template/${slug}.html`, slug, small, `${t.name}のひな形（無料）`) : '';
 }
 
-/** 記事の slug から、合う帯を選ぶ */
-function articleBand(prefix, articleSlug) {
+/** 記事の下の帯：ひな形・開業ガイドと、不動産ツールの比較 */
+const articleBand = (prefix, articleSlug) => tplArticleBand(prefix, articleSlug) + hikakuBand(prefix, articleSlug);
+/** 記事の slug から、合うひな形の帯を選ぶ */
+function tplArticleBand(prefix, articleSlug) {
   const hit = RULES.find(([re]) => re.test(articleSlug));
   if (!hit) return '';
   if (hit[1] === 'kaigyo') return band(prefix, 'kaigyo.html', 'moushikomi-kanrihyo', '免許の申請から、開業の日の準備まで', '賃貸仲介の開業ガイドを見る');

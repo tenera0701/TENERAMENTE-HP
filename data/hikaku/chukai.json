@@ -1,0 +1,1198 @@
+{
+ "category": "chukai",
+ "checked": "2026-12-24",
+ "services": [
+  {
+   "id": "ielove-cloud",
+   "name": "いえらぶCLOUD",
+   "company": "株式会社いえらぶGROUP",
+   "official": "https://ielove-cloud.jp/chukai/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介",
+    "賃貸管理"
+   ],
+   "type": "仲介の業務全体（賃貸仲介・売買仲介・賃貸管理の機能を選んで使う）",
+   "summary": "ポータルへの出稿、反響の取り込みと追客、契約書類の作成、ホームページまでを1つにまとめた不動産業向けのクラウドです。",
+   "about": {
+    "value": "賃貸・売買・管理に対応した不動産業務支援システム",
+    "evidence": "賃貸･売買･管理すべてに対応したオールインワン不動産業務支援システム",
+    "url": "https://ielove-cloud.jp/service/"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "30を超えるポータルサイトと自社ホームページの反響を取り込み",
+     "evidence": "30を超えるポータルサイトや自社ホームページからの反響を取り込む",
+     "url": "https://ielove-cloud.jp/service/crm/"
+    },
+    "自動返信・自動追客": {
+     "value": "反響への自動返信、シナリオメールと物件提案メールの配信",
+     "evidence": "シナリオメールの配信や物件提案メールの配信ができます",
+     "url": "https://ielove-cloud.jp/service/crm/"
+    },
+    "LINE・SMS": {
+     "value": "LINE連携・SMSの機能あり",
+     "evidence": "LINE連携 SMS 顧客マイページ",
+     "url": "https://ielove-cloud.jp/service/crm/"
+    },
+    "来店予約・接客": {
+     "value": "顧客マイページから来店予約と希望条件の変更ができる",
+     "evidence": "来店予約、希望条件変更が可能",
+     "url": "https://ielove-cloud.jp/service/crm/"
+    },
+    "申込管理": {
+     "value": "物件確認・内見予約とあわせてWeb申込みの機能がある",
+     "evidence": "物確・内見予約・Web申込み",
+     "url": "https://ielove-cloud.jp/price/"
+    },
+    "売上管理": null,
+    "契約書類・電子契約": {
+     "value": "賃貸借契約書・重要事項説明書などを出力。電子契約は別の機能「いえらぶサイン」",
+     "evidence": "賃貸借契約書や重要事項説明書など、作成が面倒な書類もらくらく出力",
+     "url": "https://ielove-cloud.jp/chukai/"
+    },
+    "物件の入稿・コンバーター": {
+     "value": "55サイトのポータルへワンクリックで出稿",
+     "evidence": "55サイトのポータルにワンクリックで出稿できる連動システム",
+     "url": "https://ielove-cloud.jp/chukai/"
+    },
+    "反響分析": {
+     "value": "期間別と、エリア別・路線別・価格帯別など物件の条件ごとの反響数。スタッフの対応に関するデータも見られる",
+     "evidence": "エリア別・路線別・価格帯別など物件の条件ごとの反響数をチェック",
+     "url": "https://ielove-cloud.jp/service/crm/"
+    },
+    "スマホ・アプリ": {
+     "value": "アプリの通知とスマホ機能あり",
+     "evidence": "自動返信やアプリからの通知で即レスを実現します",
+     "url": "https://ielove-cloud.jp/service/crm/"
+    },
+    "サポート": {
+     "value": "基本操作を覚えるまで繰り返し案内",
+     "evidence": "基本操作を覚えていただけるまで何度でもご案内可能",
+     "url": "https://ielove-cloud.jp/service/crm/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://ielove-cloud.jp/price/"
+   },
+   "trial": {
+    "value": "資料ダウンロード（無料）",
+    "evidence": "無料資料ダウンロード サービス概要資料",
+    "url": "https://ielove-cloud.jp/chukai/"
+   },
+   "good_for": "賃貸仲介に加えて売買や管理も手がけ、集客から契約までまとめたい会社"
+  },
+  {
+   "id": "itandi-chintai-chukai",
+   "name": "ITANDI 賃貸仲介",
+   "company": "イタンジ株式会社",
+   "official": "https://service.itandi.co.jp/services/chukai",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "反響管理・追客に特化（売上管理などもあり）",
+   "summary": "ポータルの反響を自動で取り込み、物件の提案や追客の連絡を自動化する賃貸仲介向けのシステムです。旧名はノマドクラウド。",
+   "about": {
+    "value": "反響・追客・来店・申込までの賃貸仲介の業務を効率化するサービス",
+    "evidence": "反響・追客・来店・申込までの一連の仲介業務における課題を解決し",
+    "url": "https://service.itandi.co.jp/services/chukai"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "ポータルの反響を自動取込（媒体の数は記載なし）",
+     "evidence": "ポータル反響の自動取込",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    },
+    "自動返信・自動追客": {
+     "value": "反響への一次対応・物件提案・追客メールを自動化",
+     "evidence": "反響一次対応、物件提案、追客メールを自動化",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    },
+    "LINE・SMS": {
+     "value": "LINE連携・SMSに対応",
+     "evidence": "LINE連携 SMS (ショートメッセージ)",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    },
+    "来店予約・接客": {
+     "value": "来店・内見予約カレンダー、顧客専用マイページ、ビデオ通話",
+     "evidence": "来店・内見予約カレンダー 顧客専用マイページ",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    },
+    "申込管理": null,
+    "売上管理": {
+     "value": "売上管理の機能あり",
+     "evidence": "データ分析、売上管理など様々な機能が揃っています",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    },
+    "契約書類・電子契約": {
+     "value": "AI帳票生成（オプション）",
+     "evidence": "AI帳票生成 オプション",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    },
+    "物件の入稿・コンバーター": null,
+    "反響分析": {
+     "value": "データ分析の機能あり（見られる項目の詳細は記載なし）",
+     "evidence": "顧客行動ログの見える化 店舗運営 データ分析",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    },
+    "スマホ・アプリ": null,
+    "サポート": {
+     "value": "電話・メール・チャット",
+     "evidence": "サポートチームが電話・メール・チャットで丁寧かつスピーディーに対応",
+     "url": "https://service.itandi.co.jp/services/chukai"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://service.itandi.co.jp/services/chukai"
+   },
+   "trial": {
+    "value": "資料ダウンロード",
+    "evidence": "ITANDI 賃貸仲介 資料ダウンロード",
+    "url": "https://service.itandi.co.jp/downloads/chukai"
+   },
+   "good_for": "ポータルからの反響が多く、最初の返信と追客を自動にしたい賃貸仲介の店"
+  },
+  {
+   "id": "e-seikatsu-chintai-cloud",
+   "name": "いい生活賃貸クラウド（営業支援・物件広告・One）",
+   "company": "株式会社いい生活",
+   "official": "https://www.es-service.net/service/sales-support/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "仲介の業務全体（製品を組み合わせて使う）",
+   "summary": "反響と追客の「営業支援」、ポータル掲載の「物件広告」、契約書類の「One」を組み合わせて使う賃貸仲介向けのクラウドです。",
+   "about": {
+    "value": "賃貸仲介に合わせた顧客管理・営業支援システム（営業支援）",
+    "evidence": "賃貸仲介業務に最適化された顧客管理・営業支援システムです",
+    "url": "https://www.es-service.net/service/sales-support/"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "20以上のポータルサイトの反響を自動取込（営業支援）",
+     "evidence": "20以上のポータルサイトの反響をリアルタイムで自動取込・自動返信",
+     "url": "https://www.es-service.net/service/sales-support/"
+    },
+    "自動返信・自動追客": {
+     "value": "自動返信。シナリオを決めて続ける自動追客はオプション（営業支援）",
+     "evidence": "シナリオ自動追客（オプション）",
+     "url": "https://www.es-service.net/service/sales-support/"
+    },
+    "LINE・SMS": {
+     "value": "メール・Webチャット・LINE・SMSに対応（営業支援）",
+     "evidence": "メール・Webチャット・LINE・SMSに対応しており",
+     "url": "https://www.es-service.net/service/sales-support/"
+    },
+    "来店予約・接客": {
+     "value": "顧客専用マイページから24時間来店予約、来店アンケート（営業支援）",
+     "evidence": "顧客専用マイページから24時間いつでも来店予約が可能",
+     "url": "https://www.es-service.net/service/sales-support/"
+    },
+    "申込管理": {
+     "value": "電子申込に対応（One）",
+     "evidence": "電子申込・IT重説対応",
+     "url": "https://www.es-service.net/service/contract/"
+    },
+    "売上管理": {
+     "value": "契約の進み具合と成績の管理（営業支援）。取引台帳の作成・管理はOne",
+     "evidence": "契約進捗・成績管理 分析レポート",
+     "url": "https://www.es-service.net/service/sales-support/"
+    },
+    "契約書類・電子契約": {
+     "value": "重要事項説明書・賃貸借契約書の作成と出力、電子契約サービスとの連携（One）",
+     "evidence": "重要事項説明書・賃貸借契約書の作成・出力 取引台帳の作成・管理",
+     "url": "https://www.es-service.net/service/contract/"
+    },
+    "物件の入稿・コンバーター": {
+     "value": "複数のポータルサイトへ一括掲載（物件広告）",
+     "evidence": "複数の不動産ポータルサイトに一括で掲載することができます",
+     "url": "https://www.es-service.net/service/eb-rent/"
+    },
+    "反響分析": {
+     "value": "媒体別・担当者別の分析レポート（営業支援）",
+     "evidence": "分析レポート（媒体別・担当者別）",
+     "url": "https://www.es-service.net/service/sales-support/"
+    },
+    "スマホ・アプリ": {
+     "value": "スマホやタブレットで現地の写真撮影と登録ができる（物件広告）",
+     "evidence": "スマホやタブレットを利用し現地で写真の撮影",
+     "url": "https://www.es-service.net/service/eb-rent/"
+    },
+    "サポート": {
+     "value": "電話・メール・チャット。10:00〜18:00、土日祝も対応",
+     "evidence": "電話、メール、チャットなど 多様なチャネルで迅速に対応",
+     "url": "https://www.es-service.net/support/"
+    }
+   },
+   "price": {
+    "value": "営業支援：月額20,000円〜・初期150,000円。物件広告：月額15,000円〜・初期150,000円。One：月額20,000円〜・初期200,000円（初期費用はいずれもプラン500の場合。税の表記なし）",
+    "evidence": "初期費用 150,000円(プラン500の場合) 不動産仲介業務に特化した",
+    "url": "https://www.es-service.net/price/"
+   },
+   "trial": {
+    "value": "資料ダウンロード（無料）・オンライン相談",
+    "evidence": "資料ダウンロード(無料)",
+    "url": "https://www.es-service.net/service/sales-support/"
+   },
+   "good_for": "反響・広告・契約書類のうち、必要な製品から順に入れたい賃貸仲介の会社"
+  },
+  {
+   "id": "canary-cloud",
+   "name": "カナリークラウド",
+   "company": "株式会社カナリー",
+   "official": "https://biz.canary-app.jp/cloud",
+   "target": [
+    "賃貸仲介",
+    "売買仲介"
+   ],
+   "type": "反響管理・追客が中心（入稿・間取り図の製品もあり）",
+   "summary": "反響の取り込みと追客を行う顧客管理（CRM）に、AIコンバーターや間取り図作成を組み合わせられる仲介会社向けのクラウドです。",
+   "about": {
+    "value": "賃貸・売買の仲介に特化した顧客管理システム（CRM）",
+    "evidence": "不動産賃貸・売買仲介に特化した顧客管理システム",
+    "url": "https://biz.canary-app.jp/cloud/crm"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "ポータルサイトの反響を自動取込（媒体の数は記載なし）",
+     "evidence": "ポータルサイトからの反響は自動で取り込まれます",
+     "url": "https://biz.canary-app.jp/cloud/crm"
+    },
+    "自動返信・自動追客": {
+     "value": "追客シナリオを自動で開始。AIが返信文を作成",
+     "evidence": "追客シナリオを、24時間いつでも自動でスタート",
+     "url": "https://biz.canary-app.jp/cloud/crm"
+    },
+    "LINE・SMS": {
+     "value": "メール・LINE・電話記録・SMSに対応",
+     "evidence": "メール・LINE・電話記録・SMSに対応しているため",
+     "url": "https://biz.canary-app.jp/cloud/crm"
+    },
+    "来店予約・接客": {
+     "value": "来店のWeb予約。来店中の会話からAIが接客の助言を表示",
+     "evidence": "来店WEB予約もスムーズにご案内",
+     "url": "https://biz.canary-app.jp/cloud/crm"
+    },
+    "申込管理": null,
+    "売上管理": null,
+    "契約書類・電子契約": null,
+    "物件の入稿・コンバーター": {
+     "value": "業者間サイトからワンクリックで入稿（AIコンバーター）",
+     "evidence": "業者間サイトから、ワンクリックで入稿",
+     "url": "https://biz.canary-app.jp/cloud"
+    },
+    "反響分析": {
+     "value": "ポータルごとの反響、返信率、成約率",
+     "evidence": "複数ポータルからの反響や返信率、成約率がひと目で分かる",
+     "url": "https://biz.canary-app.jp/cloud/crm"
+    },
+    "スマホ・アプリ": null,
+    "サポート": {
+     "value": "専任の担当者が付く",
+     "evidence": "専任の担当者がご一緒します",
+     "url": "https://biz.canary-app.jp/cloud"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://biz.canary-app.jp/cloud/crm"
+   },
+   "trial": {
+    "value": "デモ画面の無料体験",
+    "evidence": "デモ画面にて無料で体験できます",
+    "url": "https://biz.canary-app.jp/cloud/crm"
+   },
+   "good_for": "追客の自動化と、業者間サイトからの物件入稿を同じ会社の製品で揃えたい店"
+  },
+  {
+   "id": "grung-core",
+   "name": "グラングコア",
+   "company": "株式会社グラング",
+   "official": "https://grung.co.jp/core",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "仲介の業務全体",
+   "summary": "物件管理、反響と追客、契約と入出金、売上の集計までを1つにまとめた賃貸仲介向けのシステムです。1店舗から使えます。",
+   "about": {
+    "value": "物件管理・顧客管理・契約・分析までをまとめた賃貸仲介のシステム",
+    "evidence": "物件管理・CRM・契約・分析まで一気通貫",
+    "url": "https://grung.co.jp/core"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "反響管理の機能あり（自動取込の媒体は記載なし）",
+     "evidence": "顧客管理機能 反響管理 自動追客",
+     "url": "https://grung.co.jp/core",
+     "no": true
+    },
+    "自動返信・自動追客": {
+     "value": "自動追客、空室のお知らせ、追客のリマインド",
+     "evidence": "チャット 空室お知らせ 追客リマインド",
+     "url": "https://grung.co.jp/core"
+    },
+    "LINE・SMS": {
+     "value": "LINE連携・SMSに対応",
+     "evidence": "反響管理 自動追客 LINE連携 SMS チャット",
+     "url": "https://grung.co.jp/core"
+    },
+    "来店予約・接客": {
+     "value": "接客用の画面とカレンダー",
+     "evidence": "マスタ管理 接客用画面 マイソク作成",
+     "url": "https://grung.co.jp/core"
+    },
+    "申込管理": null,
+    "売上管理": {
+     "value": "売上管理・情報分析、入出金管理",
+     "evidence": "追客リマインド 売上管理・情報分析",
+     "url": "https://grung.co.jp/core"
+    },
+    "契約書類・電子契約": {
+     "value": "帳票の作成と契約状況の一覧（電子契約は記載なし）",
+     "evidence": "契約状況一覧 入出金管理 帳票作成 仕訳登録",
+     "url": "https://grung.co.jp/core"
+    },
+    "物件の入稿・コンバーター": {
+     "value": "ポータルサイト連動（連動先の数は記載なし）",
+     "evidence": "間取り図作成 ポータルサイト連動 マスタ管理",
+     "url": "https://grung.co.jp/core"
+    },
+    "反響分析": {
+     "value": "営業成績の分析（媒体別などの内訳は記載なし）",
+     "evidence": "ポータル掲載・入金管理・契約書作成・営業成績の分析など",
+     "url": "https://grung.co.jp/core"
+    },
+    "スマホ・アプリ": null,
+    "サポート": {
+     "value": "メールまたは電話",
+     "evidence": "メールまたは電話でのサポートが基本となります",
+     "url": "https://grung.co.jp/faq"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://grung.co.jp/faq"
+   },
+   "trial": {
+    "value": "デモ画面を見られる（問い合わせ）",
+    "evidence": "デモ画面をご覧いただくことが可能です",
+    "url": "https://grung.co.jp/faq"
+   },
+   "good_for": "物件の入力から売上の集計までを、1つの画面でまとめたい賃貸仲介の店"
+  },
+  {
+   "id": "sp-r",
+   "name": "賃貸仲介システム SP-R",
+   "company": "株式会社ビジュアルリサーチ",
+   "official": "https://www.visualresearch.jp/product/tyukai/rent/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "仲介の業務全体",
+   "summary": "他社物件の取り込み、ポータルへの入稿、反響と追客、申込から成約後の手数料の管理までを扱う賃貸仲介向けのクラウドです。",
+   "about": {
+    "value": "物件の取り込みから成約までをまとめた賃貸仲介システム",
+    "evidence": "物件取込から成約まで、賃貸仲介に必要な機能をオールインワンで提供",
+    "url": "https://www.visualresearch.jp/product/tyukai/rent/"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "ポータルの反響メールを自動取込（媒体の数は記載なし）",
+     "evidence": "ポータルからの反響メールをSP-Rで自動取込し",
+     "url": "https://www.visualresearch.jp/product/tyukai/rent/"
+    },
+    "自動返信・自動追客": {
+     "value": "サンクスメールの自動送信、希望に合う物件のマッチングメール",
+     "evidence": "希望条件に合致した物件のマッチングメール自動送信",
+     "url": "https://www.visualresearch.jp/product/tyukai/rent/"
+    },
+    "LINE・SMS": {
+     "value": "LINE連携（別途オプション費用。SMSは記載なし）",
+     "evidence": "お友達追加することで貴社とLINEでのやり取りが可能",
+     "url": "https://www.visualresearch.jp/product/tyukai/hankyokanri/"
+    },
+    "来店予約・接客": {
+     "value": "来店したお客様が希望条件を入力する「お客様カルテ」",
+     "evidence": "希望条件を入力してもらう「お客様カルテ」機能",
+     "url": "https://www.visualresearch.jp/product/tyukai/tento/"
+    },
+    "申込管理": {
+     "value": "WEB申込に対応",
+     "evidence": "「WEB申込」によるオンライン完結や",
+     "url": "https://www.visualresearch.jp/product/tyukai/rent/"
+    },
+    "売上管理": {
+     "value": "成約までの進み具合と手数料の配分などの金銭管理",
+     "evidence": "成約までのステータス管理から手数料配分といった金銭の管理まで行います",
+     "url": "https://www.visualresearch.jp/product/tyukai/rent/"
+    },
+    "契約書類・電子契約": {
+     "value": "契約書・重要事項説明書の発行",
+     "evidence": "契約書や重要事項説明書の発行が可能です",
+     "url": "https://www.visualresearch.jp/product/tyukai/hankyokanri/"
+    },
+    "物件の入稿・コンバーター": {
+     "value": "複数のポータルサイトへ一括入稿",
+     "evidence": "複数の不動産ポータルサイトに空室データを一括入稿できる",
+     "url": "https://www.visualresearch.jp/product/tyukai/portal/"
+    },
+    "反響分析": {
+     "value": "お客様のマイページの閲覧日や動きの確認（媒体別などの集計は記載なし）",
+     "evidence": "マイページアクセス日の表示やマイページでのアクション時間の確認",
+     "url": "https://www.visualresearch.jp/product/tyukai/hankyokanri/"
+    },
+    "スマホ・アプリ": {
+     "value": "スマホで物件の確認と反響メールの返信",
+     "evidence": "外出時にスマホから反響メールの返信等が可能となります",
+     "url": "https://www.visualresearch.jp/product/tyukai/hankyokanri/"
+    },
+    "サポート": {
+     "value": "各エリアのサポートチームが対応",
+     "evidence": "各エリアサポートチームにより、日本全国",
+     "url": "https://www.visualresearch.jp/company/access/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.visualresearch.jp/product/tyukai/rent/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.visualresearch.jp/product/tyukai/rent/"
+   },
+   "good_for": "他社の物件を多く扱い、入稿から手数料の管理まで一続きにしたい賃貸仲介の店"
+  },
+  {
+   "id": "facilo-chintai-cloud",
+   "name": "Facilo 賃貸クラウド",
+   "company": "株式会社Facilo",
+   "official": "https://www.facilo.jp/product/renter-agent/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "物件提案・追客に特化",
+   "summary": "物件探しから帯替え、お客様専用ページでの提案と追客までを支える賃貸仲介向けのサービスです。売買や事業用は別の製品です。",
+   "about": {
+    "value": "物件探し・帯替え・物件提案・追客を支援",
+    "evidence": "物件探しから帯替え、物件提案、追客までを支援します",
+    "url": "https://www.facilo.jp/product/renter-agent/"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "別製品「AI駆動CRM」で反響の取り込みに対応",
+     "evidence": "反響取込から追客管理までをAIが自動化",
+     "url": "https://www.facilo.jp/product/renter-agent/"
+    },
+    "自動返信・自動追客": {
+     "value": "別製品「AI駆動CRM」で、反響へのお礼のメール・SMSを自動で送る（自動追客は、機能一覧で「開発中」の表示）",
+     "evidence": "各ポータルサイトから反響を自動連携し、サンクスメール/SMSの送信まで完了します",
+     "url": "https://www.facilo.jp/product/crm/"
+    },
+    "LINE・SMS": {
+     "value": "別製品「AI駆動CRM」でLINE・メール・SMSをまとめて扱う",
+     "evidence": "LINE・メール・SMSを一画面",
+     "url": "https://www.facilo.jp/product/renter-agent/"
+    },
+    "来店予約・接客": {
+     "value": "お客様がマイページから内見予約を依頼できる",
+     "evidence": "マイページから内見予約のリクエストが可能",
+     "url": "https://www.facilo.jp/product/renter-agent/"
+    },
+    "申込管理": null,
+    "売上管理": null,
+    "契約書類・電子契約": null,
+    "物件の入稿・コンバーター": {
+     "value": "別製品「AI駆動コンバーター」で主要ポータルへ一括入稿（基本の入稿機能は無料）",
+     "evidence": "基本的な入稿機能は無料でご利用いただけます",
+     "url": "https://www.facilo.jp/product/converter/"
+    },
+    "反響分析": null,
+    "スマホ・アプリ": {
+     "value": "お客様のマイページがスマホに対応",
+     "evidence": "スマホでも見やすい、顧客専用のマイページ",
+     "url": "https://www.facilo.jp/product/renter-agent/"
+    },
+    "サポート": {
+     "value": "導入時に対面・オンラインで複数回の研修",
+     "evidence": "導入時には対面・オンラインでフォロー研修を複数回実施",
+     "url": "https://www.facilo.jp/product/renter-agent/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.facilo.jp/price/"
+   },
+   "trial": {
+    "value": "サービス資料のダウンロード",
+    "evidence": "サービス資料をダウンロードする",
+    "url": "https://www.facilo.jp/product/renter-agent/"
+   },
+   "good_for": "複数の業者間サイトで物件を探し、提案の準備に時間がかかっている賃貸仲介の店"
+  },
+  {
+   "id": "miraie-customer",
+   "name": "みらいえ 顧客管理システム",
+   "company": "DataBee株式会社",
+   "official": "https://miraie-net.com/customer/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介"
+   ],
+   "type": "反響管理・追客に特化（物件管理と入稿は別のシステム）",
+   "summary": "反響の取り込み、お礼メール、物件の提案、来店予約までを自動化する顧客管理システムです。物件管理やホームページとも組めます。",
+   "about": {
+    "value": "反響の取り込みから来店予約までを自動化する顧客管理システム",
+    "evidence": "反響の取り込みから、お礼の連絡、物件の提案、来店予約まで",
+    "url": "https://miraie-net.com/customer/"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "30サイト以上の反響に対応（借りたい・貸したい・買いたい・売りたい）",
+     "evidence": "30サイト以上の反響に対応し、面倒な入力作業を大幅に軽減",
+     "url": "https://miraie-net.com/customer/"
+    },
+    "自動返信・自動追客": {
+     "value": "反響の取り込みと同時にお礼のメールを自動送信",
+     "evidence": "反響の取り込みと同時に、お客様へお礼のメールを自動で送信",
+     "url": "https://miraie-net.com/customer/"
+    },
+    "LINE・SMS": {
+     "value": "LINEに対応。SMSは有償オプション",
+     "evidence": "マッチングメールは、LINEでも送れます。SMSは有償オプションです",
+     "url": "https://miraie-net.com/customer/"
+    },
+    "来店予約・接客": {
+     "value": "来店予約の管理。お客様はマイページからも予約できる",
+     "evidence": "来店予約機能 顧客の来店予約状況を管理",
+     "url": "https://miraie-net.com/customer/"
+    },
+    "申込管理": null,
+    "売上管理": null,
+    "契約書類・電子契約": null,
+    "物件の入稿・コンバーター": {
+     "value": "1回の登録で主要なポータルへ一括入稿（物件管理のシステム）",
+     "evidence": "1回の物件登録で各主要不動産ポータルサイトへ連動・一括入稿",
+     "url": "https://miraie-net.com/converter-portal-linkage/"
+    },
+    "反響分析": {
+     "value": "担当別・媒体別・物件別の集計",
+     "evidence": "担当別・媒体別・物件別の集計も、みらいえの中で確認できます",
+     "url": "https://miraie-net.com/customer/"
+    },
+    "スマホ・アプリ": {
+     "value": "顧客管理の機能をスマホで確認できる",
+     "evidence": "顧客管理機能はスマートフォンでも確認出来るので",
+     "url": "https://miraie-net.com/customer/"
+    },
+    "サポート": {
+     "value": "電話とメール",
+     "evidence": "導入後も、電話とメールでサポートします",
+     "url": "https://miraie-net.com/customer/"
+    }
+   },
+   "price": {
+    "value": "顧客管理：1店舗につき初期5万円・月額3万円（税抜）。賃貸の物件管理は初期5万円・月額2万円（税抜）。契約期間は12か月、その後は1か月単位で更新",
+    "evidence": "顧客システム利用（1店舗につき） 初期費用 5万円（税抜） 月額費用 3万円（税抜）",
+    "url": "https://miraie-net.com/price/"
+   },
+   "trial": {
+    "value": "資料・相談・オンラインデモ（いずれも無料）",
+    "evidence": "資料・ご相談・オンラインデモ、いずれも無料でご案内します",
+    "url": "https://miraie-net.com/customer/"
+   },
+   "good_for": "料金を先に知ったうえで、反響の取り込みと追客を自動にしたい仲介会社"
+  },
+  {
+   "id": "kimaroom-crm",
+   "name": "キマルーム CRM",
+   "company": "株式会社キマルーム",
+   "official": "https://service.kimaroom.co.jp/service/crm",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "反響管理・追客に特化（電子申込・入稿は別製品）",
+   "summary": "反響の自動取り込みと自動返信、物件の提案、Web接客を行う賃貸仲介向けの顧客管理です。電子申込や入稿の製品もあります。",
+   "about": {
+    "value": "反響から契約までの賃貸仲介の営業を支えるツール",
+    "evidence": "反響から契約締結まで一気通貫の営業支援ツール",
+    "url": "https://service.kimaroom.co.jp/service/crm"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "主要なポータルサイトと自社ホームページの反響を自動取込",
+     "evidence": "主要なポータルサイトや自社ホームページからの反響は全て",
+     "url": "https://service.kimaroom.co.jp/service/crm"
+    },
+    "自動返信・自動追客": {
+     "value": "自動返信メールと継続的な追客",
+     "evidence": "「自動返信メール」の設定による早期1次対応が実現",
+     "url": "https://service.kimaroom.co.jp/service/crm"
+    },
+    "LINE・SMS": {
+     "value": "LINE連携とSMS送信が標準（追加料金なし）",
+     "evidence": "LINE連携とSMS送信が標準実装（オプション料金なし）されています",
+     "url": "https://service.kimaroom.co.jp/service/crm"
+    },
+    "来店予約・接客": {
+     "value": "来店予約への案内とWeb接客",
+     "evidence": "スピーディにLINEや来店予約へ誘導できる",
+     "url": "https://service.kimaroom.co.jp/service/crm"
+    },
+    "申込管理": {
+     "value": "反響から契約までの段階で管理。電子申込は別製品「キマルーム 電子申込・契約」",
+     "evidence": "「反響→来店→案内→申込→契約」のそれぞれのステータスに振り分けて",
+     "url": "https://service.kimaroom.co.jp/service/crm"
+    },
+    "売上管理": null,
+    "契約書類・電子契約": {
+     "value": "別製品「キマルーム 電子申込・契約」で対応",
+     "evidence": "賃貸不動産業界に特化した、オンライン型の電子申込・契約システムです",
+     "url": "https://service.kimaroom.co.jp/service/sign"
+    },
+    "物件の入稿・コンバーター": {
+     "value": "別製品「キマルーム Convert」でポータルや自社ホームページへ掲載",
+     "evidence": "各種ポータルサイト･HPへの物件掲載がワンクリックで掲載可能",
+     "url": "https://service.kimaroom.co.jp/service/convert"
+    },
+    "反響分析": {
+     "value": "反響分析あり（見られる項目の詳細は記載なし）",
+     "evidence": "反響分析で課題点も洗い出せます",
+     "url": "https://service.kimaroom.co.jp/service/crm"
+    },
+    "スマホ・アプリ": null,
+    "サポート": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://service.kimaroom.co.jp/service/crm"
+   },
+   "trial": {
+    "value": "資料請求",
+    "evidence": "お問い合わせ 資料請求",
+    "url": "https://service.kimaroom.co.jp/service/crm"
+   },
+   "good_for": "LINEとSMSを追加料金なしで使い、電子申込までつなげたい賃貸仲介の店"
+  },
+  {
+   "id": "chintai-hankyo-fa",
+   "name": "CHINTAI 反響管理FA",
+   "company": "株式会社CHINTAI",
+   "official": "https://solution.chintai.net/service/fa/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "反響管理・追客に特化",
+   "summary": "反響の整理、返信、希望に合う物件の提案までの反響対応をまとめて効率化する、賃貸仲介会社向けの業務支援システムです。",
+   "about": {
+    "value": "賃貸仲介会社向けの反響管理・顧客管理の業務支援システム",
+    "evidence": "反響管理・顧客管理の効率化をサポートする業務支援システム",
+    "url": "https://www.chintai.jp/service/"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "反響情報を1か所に集めて管理（自動取込の媒体は記載なし）",
+     "evidence": "反響情報を一元化 顧客との全てのやり取りを集約し、管理します",
+     "url": "https://solution.chintai.net/service/fa/",
+     "no": true
+    },
+    "自動返信・自動追客": {
+     "value": "シナリオ別の自動返信、希望に合う物件の自動提案",
+     "evidence": "希望条件に合う物件を自動で選定・提案する",
+     "url": "https://solution.chintai.net/service/fa/"
+    },
+    "LINE・SMS": null,
+    "来店予約・接客": null,
+    "申込管理": null,
+    "売上管理": null,
+    "契約書類・電子契約": null,
+    "物件の入稿・コンバーター": null,
+    "反響分析": null,
+    "スマホ・アプリ": {
+     "value": "外出先での履歴の確認を案内（メッセージの一元管理は「Coming soon」の表示）",
+     "evidence": "内見前など外出中でも送信内容や過去の履歴を確認できます",
+     "url": "https://solution.chintai.net/service/fa/",
+     "no": true
+    },
+    "サポート": {
+     "value": "テレビ電話やメールなどで操作を説明",
+     "evidence": "経験豊富なスタッフがテレビ電話やメールなどで丁寧に説明します",
+     "url": "https://solution.chintai.net/service/fa/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://solution.chintai.net/introduce/"
+   },
+   "trial": {
+    "value": "製品デモ",
+    "evidence": "製品デモをご確認いただき、ご要望をお伺いした後",
+    "url": "https://solution.chintai.net/introduce/"
+   },
+   "good_for": "まず反響への返信と物件を提案する手間から減らしたい賃貸仲介の店"
+  },
+  {
+   "id": "t-up-crm",
+   "name": "ティーアップCRM（T-UP CRM）",
+   "company": "株式会社ティーアップ",
+   "official": "https://t-up.work/crm",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "反響管理・追客に特化",
+   "summary": "反響の自動取り込み、自動返信とステップメール、LINEのやり取り、契約書類の作成まで扱う賃貸仲介専用の顧客管理です。",
+   "about": {
+    "value": "賃貸仲介業者専用の顧客管理・営業支援システム",
+    "evidence": "賃貸仲介業者専用の顧客管理・営業支援システムです",
+    "url": "https://t-up.work/crm"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "反響の内容を自動で取り込み（媒体の数は記載なし）",
+     "evidence": "自動で問い合わせ内容を取り込み顧客詳細が完成",
+     "url": "https://t-up.work/crm"
+    },
+    "自動返信・自動追客": {
+     "value": "自動返信メールとステップメール",
+     "evidence": "事前に設定しているメールを自動で顧客へ返信する機能",
+     "url": "https://t-up.work/crm"
+    },
+    "LINE・SMS": {
+     "value": "LINE公式アカウントと連動（SMSは記載なし）",
+     "evidence": "顧客とのやり取りをLINEで顧客管理システム内で完結",
+     "url": "https://t-up.work/crm"
+    },
+    "来店予約・接客": {
+     "value": "チャットボットで来店予定を聞き取り、予約をスケジュールへ自動反映",
+     "evidence": "来店予約の内容はスケジュールに自動で取り込み",
+     "url": "https://t-up.work/crm"
+    },
+    "申込管理": null,
+    "売上管理": null,
+    "契約書類・電子契約": {
+     "value": "重要事項説明・契約書類の作成と保管（電子契約は記載なし）",
+     "evidence": "クラウド上で重要事項説明、契約書類の作成、管理保管が可能",
+     "url": "https://t-up.work/crm"
+    },
+    "物件の入稿・コンバーター": null,
+    "反響分析": {
+     "value": "追客の結果や反響内容などを自動で集計",
+     "evidence": "追客結果、反響内容等のデータの集計を自動で行い",
+     "url": "https://t-up.work/crm"
+    },
+    "スマホ・アプリ": null,
+    "サポート": {
+     "value": "電話・メール・LINE",
+     "evidence": "サポートセンターをTEL、メール、LINEでご利用ください",
+     "url": "https://t-up.work/crm"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://t-up.work/crm"
+   },
+   "trial": {
+    "value": "導入の提案と見積もりまで無料",
+    "evidence": "ここまでは無料でご対応いたします",
+    "url": "https://t-up.work/crm"
+   },
+   "good_for": "LINEとメールの追客をまとめ、契約書類の作成まで続けて行いたい賃貸仲介の店"
+  },
+  {
+   "id": "lifull-homes-crm",
+   "name": "LIFULL HOME'S 顧客管理CRM",
+   "company": "株式会社LIFULL",
+   "official": "https://biz.homes.jp/lists/customer-management/customer-management-00001",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "反響メールの追客に特化",
+   "summary": "メール反響への自動返信と2種類の自動追客、店舗別・個人別の集計で、来店につなげる賃貸会社向けの顧客管理システムです。",
+   "about": {
+    "value": "メール反響からの来店につなげる賃貸会社専用の顧客管理システム",
+    "evidence": "来店率を高める賃貸不動産会社専用の顧客管理システムです",
+    "url": "https://biz.homes.jp/lists/customer-management/customer-management-00001"
+   },
+   "facts": {
+    "反響の自動取込": null,
+    "自動返信・自動追客": {
+     "value": "サンクスメールの自動返送と2種類の自動追客",
+     "evidence": "反響受信時にサンクスメールを自動返送することができます",
+     "url": "https://biz.homes.jp/lists/customer-management/customer-management-00001"
+    },
+    "LINE・SMS": null,
+    "来店予約・接客": null,
+    "申込管理": null,
+    "売上管理": null,
+    "契約書類・電子契約": null,
+    "物件の入稿・コンバーター": null,
+    "反響分析": {
+     "value": "ポータル別の反響数、担当者別の返信率・来店率、店舗別・個人別の追客量",
+     "evidence": "店舗別・個人別に、対応した反響数、接客数やメール・電話の追客量などが自動集計",
+     "url": "https://biz.homes.jp/lists/customer-management/customer-management-00001"
+    },
+    "スマホ・アプリ": null,
+    "サポート": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://biz.homes.jp/lists/customer-management/customer-management-00001"
+   },
+   "trial": {
+    "value": "資料ダウンロード（無料）",
+    "evidence": "「顧客管理CRM」の資料を無料でダウンロードいただけます",
+    "url": "https://biz.homes.jp/lists/customer-management/customer-management-00001"
+   },
+   "good_for": "メールの反響が多く、返信の速さと追客の量を数字で見たい賃貸仲介の店"
+  },
+  {
+   "id": "atbb-kokyaku-kanri",
+   "name": "ATBB顧客管理",
+   "company": "アットホーム株式会社",
+   "official": "https://business.athome.jp/service/kokyaku_kanri/",
+   "target": [
+    "賃貸仲介",
+    "売買仲介"
+   ],
+   "type": "反響管理・追客に特化（ATBBの機能の1つ）",
+   "summary": "アットホームの業務支援サイト「ATBB」の中で、反響の取り込み、自動返信、物件の自動配信を行う顧客管理システムです。",
+   "about": {
+    "value": "不動産会社向けの顧客管理システム",
+    "evidence": "不動産会社向け顧客管理システム（CRM)です",
+    "url": "https://business.athome.jp/service/kokyaku_kanri/"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "ポータルサイトの反響を自動取込（媒体の数は記載なし）",
+     "evidence": "ポータルサイトからの反響自動取込",
+     "url": "https://business.athome.jp/service/atbb/"
+    },
+    "自動返信・自動追客": {
+     "value": "自動返信メールと、希望に合う物件情報の自動配信",
+     "evidence": "自動返信メール（サンキューメール）で早期対応が行えます",
+     "url": "https://business.athome.jp/service/kokyaku_kanri/"
+    },
+    "LINE・SMS": null,
+    "来店予約・接客": {
+     "value": "来店時・Web接客時に使うお客さま専用ページ",
+     "evidence": "来店時やWeb接客時にお客さま専用ページで支援します",
+     "url": "https://business.athome.jp/service/atbb/"
+    },
+    "申込管理": {
+     "value": "ATBB賃貸の「スマート申込」で入居申込をWeb受付",
+     "evidence": "賃貸居住用物件の入居申込から受付までを、 Web上で完結できるサービスです",
+     "url": "https://business.athome.jp/service/atbb/"
+    },
+    "売上管理": null,
+    "契約書類・電子契約": {
+     "value": "ATBB賃貸の「スマート契約」で電子契約（従量課金）",
+     "evidence": "電子契約システムで、契約業務を電子化するサービスです",
+     "url": "https://business.athome.jp/service/atbb/"
+    },
+    "物件の入稿・コンバーター": {
+     "value": "ATBB賃貸の「マルチポータル出稿」で各種ポータルへ出稿（別途契約のオプション）",
+     "evidence": "物件情報の出稿可能な範囲を拡大し、各種ポータルサイトとの連携を強化",
+     "url": "https://business.athome.jp/service/atbb/"
+    },
+    "反響分析": {
+     "value": "担当者別の対応状況（媒体別などの集計は記載なし）",
+     "evidence": "担当者別にお客さまの対応状況を管理できる",
+     "url": "https://business.athome.jp/service/kokyaku_kanri/"
+    },
+    "スマホ・アプリ": null,
+    "サポート": {
+     "value": "カスタマーセンターと営業担当が対応",
+     "evidence": "「アットホームカスタマーセンター」「営業担当」が承ります",
+     "url": "https://business.athome.jp/service/kokyaku_kanri/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/kokyaku_kanri/"
+   },
+   "trial": {
+    "value": "資料ダウンロード（無料）",
+    "evidence": "詳しい資料（無料）を ご覧ください 資料ダウンロード",
+    "url": "https://business.athome.jp/service/atbb/"
+   },
+   "good_for": "すでにATBBで物件を探していて、反響への対応も同じ場所で行いたい店"
+  },
+  {
+   "id": "mikomikyaku-kanri",
+   "name": "見込客管理（CRM）",
+   "company": "日本情報クリエイト株式会社",
+   "official": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "反響管理・追客に特化",
+   "summary": "反響の自動取り込みと自動追客、ポータル別やスタッフ別の集計を行う、賃貸仲介専用の見込客管理システムです。",
+   "about": {
+    "value": "賃貸仲介専用の見込客管理システム",
+    "evidence": "成約率の向上が見込める賃貸仲介業専用の見込客管理システム",
+    "url": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "ポータルサイトと自社ホームページの反響を自動取込（媒体の数は記載なし）",
+     "evidence": "自社ホームページなどからの反響を自動で取り込み",
+     "url": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/"
+    },
+    "自動返信・自動追客": {
+     "value": "メールの自動追客、ステップメール",
+     "evidence": "メールで即自動追客を開始します",
+     "url": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/"
+    },
+    "LINE・SMS": {
+     "value": "メール・SMS・LINEに対応（LINEはメッセージの送信のみ）",
+     "evidence": "メールだけでなく、SMS、LINEといった方法で歩留まりをあげられます",
+     "url": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/"
+    },
+    "来店予約・接客": {
+     "value": "来店・内見の予定を管理",
+     "evidence": "来店や内見などのスケジュール管理が行えます",
+     "url": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/"
+    },
+    "申込管理": null,
+    "売上管理": null,
+    "契約書類・電子契約": null,
+    "物件の入稿・コンバーター": {
+     "value": "別製品のポータルサイト一括掲載システムで対応",
+     "evidence": "複数のポータルサイトに一括で掲載できます",
+     "url": "https://www.n-create.co.jp/pr/product/"
+    },
+    "反響分析": {
+     "value": "ポータル別の反響数・来店数・成約数。物件別・営業スタッフ別も",
+     "evidence": "ポータルサイトごとの反響数・来店数・成約数を自動で集計しグラフ化",
+     "url": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/"
+    },
+    "スマホ・アプリ": null,
+    "サポート": {
+     "value": "全国28拠点の担当アドバイザー",
+     "evidence": "全国28拠点に在籍の貴社専属のシステムアドバイザー",
+     "url": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/"
+   },
+   "trial": {
+    "value": "無料デモ",
+    "evidence": "資料ダウンロード 無料デモ依頼",
+    "url": "https://www.n-create.co.jp/pr/product/mikomikyaku-kanri/"
+   },
+   "good_for": "ポータルごとの反響と成約の数を見ながら、追客を自動にしたい賃貸仲介の店"
+  },
+  {
+   "id": "chintai-kakumei",
+   "name": "賃貸革命",
+   "company": "日本情報クリエイト株式会社",
+   "official": "https://www.n-create.co.jp/pr/product/kakumei-chintai/",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "賃貸管理が中心（仲介の機能もあり）",
+   "summary": "契約・更新・解約、家賃の入金や送金、修繕までを扱う賃貸管理のシステムです。物件広告や接客など仲介の機能も備えています。",
+   "about": {
+    "value": "仲介から管理・経理・建物管理までを扱う賃貸管理システム",
+    "evidence": "仲介から管理・経理・建物管理まで、 賃貸管理業務を一元化",
+    "url": "https://www.n-create.co.jp/pr/product/kakumei-chintai/"
+   },
+   "facts": {
+    "反響の自動取込": null,
+    "自動返信・自動追客": null,
+    "LINE・SMS": null,
+    "来店予約・接客": {
+     "value": "2画面を使い、来店客に希望に合う物件を見せられる",
+     "evidence": "来店客の希望条件に見合う物件を選択して見せることができます",
+     "url": "https://www.n-create.co.jp/pr/product/kakumei-chintai/brokerage/"
+    },
+    "申込管理": {
+     "value": "入居申込から契約・更新・解約まで一元管理",
+     "evidence": "入居申込から契約・更新・解約まで一元管理",
+     "url": "https://www.n-create.co.jp/pr/product/kakumei-chintai/"
+    },
+    "売上管理": null,
+    "契約書類・電子契約": {
+     "value": "入居申込書類・契約書類の作成",
+     "evidence": "ポータルサイト連動による物件公開、入居申込・契約書類作成",
+     "url": "https://www.n-create.co.jp/pr/product/kakumei-chintai/"
+    },
+    "物件の入稿・コンバーター": {
+     "value": "各種ポータルサイトへ一括掲載（オプション）",
+     "evidence": "各種ポータルサイトに一括で掲載することができるオプションサービスです",
+     "url": "https://www.n-create.co.jp/pr/product/kakumei-chintai/brokerage/"
+    },
+    "反響分析": null,
+    "スマホ・アプリ": null,
+    "サポート": {
+     "value": "全国28か所のサポート拠点",
+     "evidence": "全国28か所にサポート拠点を設置",
+     "url": "https://www.n-create.co.jp/pr/product/kakumei-chintai/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.n-create.co.jp/pr/product/kakumei-chintai/"
+   },
+   "trial": {
+    "value": "無料デモ",
+    "evidence": "資料ダウンロード 無料デモ依頼",
+    "url": "https://www.n-create.co.jp/pr/product/kakumei-chintai/"
+   },
+   "good_for": "自社で管理する部屋が多く、家賃管理を軸に仲介の業務もつなげたい会社"
+  },
+  {
+   "id": "fourth",
+   "name": "FOURTH",
+   "company": "株式会社ユニテディア",
+   "official": "https://www.fourth.jp/crm",
+   "target": [
+    "賃貸仲介",
+    "賃貸管理"
+   ],
+   "type": "仲介の追客・物件管理・契約書類（管理の機能はオプション）",
+   "summary": "反響の管理と自動の追客メール、物件管理、契約書類の一括作成を行う賃貸仲介向けのシステムです。料金表が公開されています。",
+   "about": {
+    "value": "賃貸仲介に特化した顧客管理・追客システム",
+    "evidence": "賃貸仲介の現場に特化した不動産CRM・追客システムです",
+    "url": "https://www.fourth.jp/crm"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "ポータルサイトと自社ホームページの反響を一元管理（媒体の数は記載なし）",
+     "evidence": "ポータルサイトや自社HPの反響を一元管理し",
+     "url": "https://www.fourth.jp/crm",
+     "no": true
+    },
+    "自動返信・自動追客": {
+     "value": "やり取りが止まったお客様への自動フォローメール、物件のマッチングメール",
+     "evidence": "一定期間やり取りのないお客様にも自動でフォローメールを送信",
+     "url": "https://www.fourth.jp/crm"
+    },
+    "LINE・SMS": {
+     "value": "LINEでの物件提案に対応（SMSは記載なし）",
+     "evidence": "スマホユーザ向けにLINEでの提案にも対応しました",
+     "url": "https://www.fourth.jp/crm"
+    },
+    "来店予約・接客": null,
+    "申込管理": null,
+    "売上管理": null,
+    "契約書類・電子契約": {
+     "value": "契約書・重要事項説明書・契約金の案内などを一括作成（電子契約は記載なし）",
+     "evidence": "契約書、重要事項説明書、契約金案内など複数の書類を一括して作成",
+     "url": "https://www.fourth.jp/"
+    },
+    "物件の入稿・コンバーター": {
+     "value": "物件コンバート機能はオプション",
+     "evidence": "管理物件機能と物件コンバート機能はオプションとし",
+     "url": "https://www.fourth.jp/plan"
+    },
+    "反響分析": null,
+    "スマホ・アプリ": {
+     "value": "外出先からの確認に対応",
+     "evidence": "外出先からの確認にも対応できます",
+     "url": "https://www.fourth.jp/crm"
+    },
+    "サポート": null
+   },
+   "price": {
+    "value": "初期30,000円。登録物件5,000件まで月額20,000円、10,000件まで25,000円、20,000件まで30,000円（税別）。管理物件機能と物件コンバートは別料金のオプション",
+    "evidence": "登録物件数 5,000件まで 月額 20,000円",
+    "url": "https://www.fourth.jp/plan"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.fourth.jp/plan"
+   },
+   "good_for": "登録する物件の数に合わせて、費用を抑えて始めたい小さめの賃貸仲介の店"
+  },
+  {
+   "id": "kakushin-cloud",
+   "name": "カクシンクラウド",
+   "company": "株式会社ワークデザイン",
+   "official": "https://kakushin-cloud.com/",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "賃貸管理が中心の顧客管理（反響・来店・申込の機能あり）",
+   "summary": "入居者やオーナーへの対応と修繕をチームで共有する賃貸管理のシステムです。反響、来店、申込みの機能もそろえています。",
+   "about": {
+    "value": "不動産会社が開発した賃貸管理の顧客管理システム",
+    "evidence": "不動産業のためのクラウド型賃貸管理CRM",
+    "url": "https://kakushin-cloud.com/"
+   },
+   "facts": {
+    "反響の自動取込": {
+     "value": "ポータルサイトのメールを自動取込（別途オプション）",
+     "evidence": "ポータルサイトのメールを 自動で取込み",
+     "url": "https://kakushin-cloud.com/"
+    },
+    "自動返信・自動追客": {
+     "value": "AIが内容を判断して自動返信（別途オプション）",
+     "evidence": "AIが内容を 判断して自動返信",
+     "url": "https://kakushin-cloud.com/"
+    },
+    "LINE・SMS": null,
+    "来店予約・接客": {
+     "value": "来店アンケートをタブレット・スマホで入力",
+     "evidence": "来店アンケートのタブレット、 スマホ化",
+     "url": "https://kakushin-cloud.com/"
+    },
+    "申込管理": {
+     "value": "申込みのタブレット・スマホ入力と、申込みを並べて管理するボード",
+     "evidence": "申込み管理のカンバンボード",
+     "url": "https://kakushin-cloud.com/"
+    },
+    "売上管理": {
+     "value": "売上管理と営業日報の自動グラフ化",
+     "evidence": "売上管理 営業日報の自動グラフ化",
+     "url": "https://kakushin-cloud.com/"
+    },
+    "契約書類・電子契約": {
+     "value": "外部の電子サインと連携",
+     "evidence": "社宅代行会社、家財保険、電子サイン",
+     "url": "https://kakushin-cloud.com/"
+    },
+    "物件の入稿・コンバーター": null,
+    "反響分析": null,
+    "スマホ・アプリ": {
+     "value": "来店アンケートと申込みがタブレット・スマホに対応",
+     "evidence": "申込みのタブレット、スマホ化",
+     "url": "https://kakushin-cloud.com/"
+    },
+    "サポート": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://kakushin-cloud.com/"
+   },
+   "trial": {
+    "value": "資料ダウンロード",
+    "evidence": "資料ダウンロード お問い合わせ",
+    "url": "https://kakushin-cloud.com/"
+   },
+   "good_for": "賃貸管理の対応をチームで共有し、来店や申込みの記録も一緒に残したい会社"
+  }
+ ]
+}

@@ -2398,6 +2398,23 @@
       "status": "todo"
     },
     {
+      "id": "m253",
+      "category": "DX",
+      "keyword": "不動産業務支援システム とは",
+      "sub": [
+        "不動産 業務支援システム 種類",
+        "不動産 業務システム 比較 仲介"
+      ],
+      "title": "不動産業務支援システムとは｜種類の見分け方と、仲介の店舗が最初に入れる1つの決め方",
+      "intent": "「業務支援システム」で調べると、賃貸管理・売買・広告のシステムが混ざって出てきて、何を選べばよいか分からない店舗。仕事の順（物件を探す・載せる・反響・来店・申込・入金）に当てはめて種類を整理し、最初の1つの決め方を書く（まとめるか分けるかは chintai-ichigen-kanri-system、見直しの表は fudosan-gyomu-tool-minaoshi にあるので、種類の見分け方にしぼる。製品名は出さない。製品を見比べたい人は、最後に比較のページへ案内する）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../hikaku/",
+      "related": [
+        "chintai-ichigen-kanri-system",
+        "fudosan-gyomu-tool-minaoshi"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "m238",
       "category": "業務効率化",
       "keyword": "賃貸仲介 業務フロー",
@@ -2428,6 +2445,23 @@
       "related": [
         "tsuikyaku-system-erabikata",
         "hankyo-jido-henshin-tsukurikata"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m254",
+      "category": "DX",
+      "keyword": "賃貸管理システム 小規模",
+      "sub": [
+        "賃貸管理システム 個人 小規模",
+        "賃貸仲介 管理 始める システム"
+      ],
+      "title": "賃貸管理システムは小規模でも必要か｜仲介の店舗が管理を始めるときの考え方",
+      "intent": "仲介が中心で、オーナーから少しだけ管理を頼まれ始めた店舗。仲介のシステムと賃貸管理のシステムの役目の違い、表で足りる間にやっておくこと、替える合図を書く（戸数の目安や金額は書かない。製品名は出さない。製品を見比べたい人は、最後に比較のページへ案内する）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../compare.html",
+      "related": [
+        "chintai-ichigen-kanri-system",
+        "kyakuzuke-hokoku"
       ],
       "status": "todo"
     },
@@ -2466,6 +2500,23 @@
       "status": "todo"
     },
     {
+      "id": "m255",
+      "category": "業務効率化",
+      "keyword": "マイソク 作成 無料",
+      "sub": [
+        "マイソク エクセル テンプレート",
+        "募集図面 作り方 無料"
+      ],
+      "title": "マイソクを無料で作る方法｜エクセル・パワーポイント・専用ソフトの使い分け",
+      "intent": "お金をかけずに募集図面（マイソク）を作りたい店舗。手持ちの道具で作る手順、載せる項目、専用のソフトに替える合図を書く（帯の付け替えは boshu-zumen-obigae、間取り図のソフト選びは madorizu-sakusei-soft-erabikata にあるので、図面1枚を無料で作る手順にしぼる。広告に必ず書く項目は公的な決まりで確かめてから書く。製品名は出さない。製品を見比べたい人は、最後に比較のページへ案内する）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../hikaku/madorizu-maisoku.html",
+      "related": [
+        "boshu-zumen-obigae",
+        "madorizu-sakusei-soft-erabikata"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "m242",
       "category": "DX",
       "keyword": "賃貸仲介 スプレッドシート 管理",
@@ -2496,6 +2547,23 @@
       "related": [
         "shokihiyo-uchiwake-setsumei",
         "joken-kousho-susumekata"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m256",
+      "category": "業務効率化",
+      "keyword": "間取り図 スマホ 作成 不動産",
+      "sub": [
+        "間取り図 アプリ 不動産 仕事",
+        "間取り図 写真から 作成"
+      ],
+      "title": "スマホで間取り図を作る方法｜仲介の仕事で使う前に確かめること",
+      "intent": "現地でスマホだけで間取り図を作りたい店舗。撮って作る・なぞって作るの違い、募集に使う前の見直し、商用で使えるかの確かめ方を書く（パソコンでの手順は madorizu-tsukurikata にあるので、スマホにしぼる。製品名は出さない。製品を見比べたい人は、最後に比較のページへ案内する）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../hikaku/madorizu-maisoku.html",
+      "related": [
+        "madorizu-tsukurikata",
+        "bukken-shashin-torikata"
       ],
       "status": "todo"
     },
@@ -2534,6 +2602,23 @@
       "status": "todo"
     },
     {
+      "id": "m257",
+      "category": "DX",
+      "keyword": "賃貸 電子申込 とは",
+      "sub": [
+        "電子申込 仲介会社",
+        "入居申込 オンライン 不動産"
+      ],
+      "title": "賃貸の電子申込とは｜仲介の店頭で変わる手順と、紙が残る場面",
+      "intent": "管理会社から電子申込を求められることが増え、店頭でどう案内すればよいか分からない店舗。お客様への説明、入力の手伝い方、紙の申込と混ざるときの記録の残し方を書く（電子契約は denshi-keiyaku-donyu、申込書の不備は moushikomisho-fubi-herasu にあるので、申込の受け方にしぼる。製品名は出さない。製品を見比べたい人は、最後に比較のページへ案内する）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../hikaku/denshi-moushikomi-keiyaku.html",
+      "related": [
+        "moushikomisho-fubi-herasu",
+        "denshi-keiyaku-donyu"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "m246",
       "category": "DX",
       "keyword": "追客システム 乗り換え",
@@ -2543,7 +2628,7 @@
       ],
       "title": "追客システムを乗り換える前に確かめること｜配信の止め方とデータの持ち出し",
       "intent": "今の追客・反響管理のシステムを替えたいが、配信が止まる・履歴が消えることが心配な店舗。契約の確認・データの持ち出し・二重の配信を防ぐ切り替えの順番を書く（移行の全体の手順は system-norikae-data-ikou にあるので、追客にしぼる。特定の会社名・サービス名は出さない）（料金は書かない・数字は書かない・他社を批判しない）",
-      "pillar": "../compare.html",
+      "pillar": "../hikaku/kokyaku-tsuikyaku.html",
       "related": [
         "system-norikae-data-ikou",
         "tsuikyaku-system-erabikata"
@@ -2564,6 +2649,23 @@
       "related": [
         "keiyakukin-nyukin-kakunin",
         "uriage-mikomi-kanri"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m258",
+      "category": "集客・広告",
+      "keyword": "不動産 SMS 送信",
+      "sub": [
+        "賃貸仲介 SMS 例文",
+        "電話に出ないお客様 SMS"
+      ],
+      "title": "不動産会社のSMS送信｜電話に出ないお客様へ送る場面と、短い文面の例",
+      "intent": "電話もメールも返事が無いお客様に、SMSで連絡したい店舗。送ってよい相手（同意）、送る場面、短い文面の例、配信を止める方法を書く（LINEとの組み合わせは chintai-tsuikyaku-line-jidoka にあるので、SMSにしぼる。広告のメッセージの決まりは公的なページで確かめてから書く。製品名は出さない。製品を見比べたい人は、最後に比較のページへ案内する）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../hikaku/kokyaku-tsuikyaku.html",
+      "related": [
+        "chintai-tsuikyaku-line-jidoka",
+        "tsuikyaku-mail-reibun"
       ],
       "status": "todo"
     },
@@ -2602,6 +2704,23 @@
       "status": "todo"
     },
     {
+      "id": "m259",
+      "category": "DX",
+      "keyword": "ChatGPT 不動産 プロンプト",
+      "sub": [
+        "不動産 AI 指示文",
+        "物件コメント ChatGPT"
+      ],
+      "title": "不動産の仕事で使えるChatGPTの指示文｜物件コメント・返信・打ち合わせの記録",
+      "intent": "ChatGPTを開いてみたが、何と頼めばよいか分からない店舗。そのまま貼れる指示文の例、出てきた文の見直し方、入れてはいけない情報を書く（使える場面の全体は fudosan-ai-katsuyo-bamen、提案文は ai-bukken-teianbun にあるので、指示文の例にしぼる。製品名は出さない。製品を見比べたい人は、最後に比較のページへ案内する）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../hikaku/ai-tool.html",
+      "related": [
+        "fudosan-ai-katsuyo-bamen",
+        "ai-bukken-teianbun"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "m250",
       "category": "集客・広告",
       "keyword": "来店予約フォーム 作り方 不動産",
@@ -2636,6 +2755,23 @@
       "status": "todo"
     },
     {
+      "id": "m260",
+      "category": "DX",
+      "keyword": "業務システム 比較表 作り方",
+      "sub": [
+        "不動産 システム 比較 項目",
+        "システム 選定 比較シート"
+      ],
+      "title": "業務システムの比較表の作り方｜賃貸仲介の店舗が並べる項目と、点の付け方",
+      "intent": "2つか3つまで候補をしぼったが、決め手が無い店舗。並べる項目、点の付け方、スタッフの意見の集め方、説明を受けた直後に埋めるこつを書く（デモの見方は gyomu-system-demo-kakunin、費用は chintai-gyomu-system-hiyo-kangaekata にあるので、比較表の作り方にしぼる。製品名は出さない。製品を見比べたい人は、最後に比較のページへ案内する）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../compare.html",
+      "related": [
+        "gyomu-system-demo-kakunin",
+        "chintai-gyomu-system-hiyo-kangaekata"
+      ],
+      "status": "todo"
+    },
+    {
       "id": "m252",
       "category": "組織・育成",
       "keyword": "不動産 開業後 管理表",
@@ -2649,6 +2785,23 @@
       "related": [
         "kaigyo-ichinenme-yarukoto",
         "hitori-fudosan-kaigyo-tool"
+      ],
+      "status": "todo"
+    },
+    {
+      "id": "m261",
+      "category": "業務効率化",
+      "keyword": "内見予約 システム 不動産",
+      "sub": [
+        "内見予約 仲介会社 使い方",
+        "内覧予約 オンライン 管理会社"
+      ],
+      "title": "内見予約システムとは｜仲介の店舗が管理会社ごとの予約をまとめて管理するこつ",
+      "intent": "管理会社ごとに内見の予約方法が違い、鍵の受け取りの確認に時間がかかる店舗。予約の種類、予約の控えの残し方、当日の行き違いを防ぐ確認を書く（当日の段取りは naiken-junbi-annai、来店の予約は raiten-yoyaku-kanri-hoho にあるので、管理会社への内見予約にしぼる。製品名は出さない。製品を見比べたい人は、最後に比較のページへ案内する）（料金は書かない・数字は書かない・他社を批判しない）",
+      "pillar": "../hikaku/gyoshakan-site.html",
+      "related": [
+        "naiken-junbi-annai",
+        "raiten-yoyaku-kanri-hoho"
       ],
       "status": "todo"
     }

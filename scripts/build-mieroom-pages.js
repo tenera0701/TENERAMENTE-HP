@@ -334,7 +334,7 @@ ${steps(a.rules)}
   <p>${og('反響・接客・申込・入金・売上から、契約書類、物確、LINE・SMSの追客、経理・勤怠・給与まで、賃貸仲介の仕事をひとつの画面にまとめた業務管理システムです。1店舗から使えます。')}</p>
   <div class="tprows">
     <a class="tprow" href="features.html"><b>機能一覧</b><span>${og('実際の画面で、できることを確かめる')}</span></a>
-    <a class="tprow" href="compare.html"><b>ほかのシステムとの比較</b><span>${og('8つのサービスを、公式サイトの情報で並べた表')}</span></a>
+    <a class="tprow" href="hikaku/"><b>不動産ツール比較</b><span>${og('業務管理・追客・業者間サイトなどを、公式サイトの情報で並べた表')}</span></a>
     <a class="tprow" href="template/"><b>無料のひな形</b><span>${og('申込・売上・反響の管理表と、来店アンケート')}</span></a>
   </div>
 </div>

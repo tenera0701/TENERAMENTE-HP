@@ -446,7 +446,7 @@ function main() {
     'excel-system-nagoya.html', 'ai-app-shiage.html',
     'lp-milpage.html', 'lp-ldash.html', 'lp-igdash.html', 'mieroom/',
     'mieroom/features.html', 'mieroom/compare.html', 'mieroom/blog.html',
-    'mieroom/request.html', 'mieroom/kaigyo.html', 'mieroom/about.html', 'mieroom/template/', 'privacy.html',
+    'mieroom/request.html', 'mieroom/kaigyo.html', 'mieroom/about.html', 'mieroom/template/', 'mieroom/hikaku/', 'privacy.html',
   ];
   // ミエルームのブログ記事（mieroom/articles/*.html）も列挙する
   const mieroomArticles = fs.readdirSync(path.join(ROOT, 'mieroom', 'articles'))
@@ -463,14 +463,22 @@ function main() {
   const mieroomTemplates = fs.existsSync(TPL_DIR)
     ? fs.readdirSync(TPL_DIR).filter(f => f.endsWith('.html') && f !== 'index.html').sort().map(f => `mieroom/template/${f}`)
     : [];
+  // ミエルームの「不動産ツール比較」（mieroom/hikaku/*.html。scripts/build-mieroom-hikaku.js が作る。入口は staticUrls の 'mieroom/hikaku/'）
+  const HK_DIR = path.join(ROOT, 'mieroom', 'hikaku');
+  const mieroomHikaku = fs.existsSync(HK_DIR)
+    ? fs.readdirSync(HK_DIR).filter(f => f.endsWith('.html') && f !== 'index.html').sort().map(f => `mieroom/hikaku/${f}`)
+    : [];
   const postUrls = posts.map(p => `${p.slug}.html`);
-  const all = [...staticUrls, ...mieroomTemplates, ...mieroomGuides, ...mieroomArticles, ...postUrls];
+  const all = [...staticUrls, ...mieroomHikaku, ...mieroomTemplates, ...mieroomGuides, ...mieroomArticles, ...postUrls];
 
   // URL → 更新日。記事は直した日（無ければ公開日）を使う（ミエルームは元の .md から拾う）
   const lastmod = {};
   // ミエルームの記事以外のページは、中身を直した日をここに書く（直したら日付を変える。変えていない日に動かさない）
   const MIEROOM_REVISED = '2026-12-23';
   [...staticUrls, ...mieroomTemplates, ...mieroomGuides].filter(u => u.startsWith('mieroom/') && u !== 'mieroom/blog.html').forEach(u => { lastmod[u] = MIEROOM_REVISED; });
+  // 比較ページは3か月ごとに見直すので、更新日は別に持つ（scripts/mieroom-hikaku-data.js の MODIFIED）
+  const HK_MODIFIED = require('./mieroom-hikaku-data').MODIFIED;
+  ['mieroom/hikaku/', 'mieroom/compare.html', ...mieroomHikaku].forEach(u => { lastmod[u] = HK_MODIFIED; });
   posts.forEach(p => { lastmod[`${p.slug}.html`] = p.updated || p.date; });
   const MR_POSTS = path.join(ROOT, 'mieroom', 'posts');
   if (fs.existsSync(MR_POSTS)) {

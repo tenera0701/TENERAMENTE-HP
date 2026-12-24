@@ -2,12 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mieroom.cloud/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://mieroom.cloud/features.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://mieroom.cloud/compare.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://mieroom.cloud/compare.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://mieroom.cloud/blog.html</loc></url>
   <url><loc>https://mieroom.cloud/request.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://mieroom.cloud/kaigyo.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://mieroom.cloud/about.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://mieroom.cloud/template/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://mieroom.cloud/hikaku/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mieroom.cloud/hikaku/ai-tool.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mieroom.cloud/hikaku/denshi-moushikomi-keiyaku.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mieroom.cloud/hikaku/gyoshakan-site.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mieroom.cloud/hikaku/hankyo-kanri.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mieroom.cloud/hikaku/ierabu-itandi-iiseikatsu-chintaikakumei.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mieroom.cloud/hikaku/kokyaku-tsuikyaku.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://mieroom.cloud/hikaku/madorizu-maisoku.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://mieroom.cloud/template/ato-ad-nyukinhyo.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://mieroom.cloud/template/hankyo-kanrihyo.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://mieroom.cloud/template/moushikomi-kanrihyo.html</loc><lastmod>2026-12-23</lastmod></url>
@@ -34,7 +42,7 @@
   <url><loc>https://mieroom.cloud/articles/boshu-zumen-obigae.html</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/buai-kyu-kimekata.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/bukkaku-denwa-herasu.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://mieroom.cloud/articles/bukken-converter-hikaku.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://mieroom.cloud/articles/bukken-converter-hikaku.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/bukken-data-torikomi.html</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/bukken-nyuko-tejun.html</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/bukken-shashin-torikata.html</loc><lastmod>2026-09-24</lastmod></url>
@@ -149,7 +157,7 @@
   <url><loc>https://mieroom.cloud/articles/tencho-shigoto-dandori.html</loc><lastmod>2026-10-11</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/tenpo-muke-tool-hitsuyo-kino.html</loc><lastmod>2026-09-04</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/tenpo-soneki-arari-handan.html</loc><lastmod>2026-09-28</lastmod></url>
-  <url><loc>https://mieroom.cloud/articles/tsuikyaku-mail-reibun.html</loc><lastmod>2026-11-04</lastmod></url>
+  <url><loc>https://mieroom.cloud/articles/tsuikyaku-mail-reibun.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/tsuikyaku-system-erabikata.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/uriage-kanri-soft-erabikata.html</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://mieroom.cloud/articles/uriage-mikomi-kanri.html</loc><lastmod>2026-12-09</lastmod></url>

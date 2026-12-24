@@ -12,7 +12,7 @@ const LINE = 'https://line-harness.teneramente0701.workers.dev/r/lp';
 // [見出し, mieroom/ からの場所, 現在地の印に使う名前]
 const NAV = [
   ['機能一覧', 'features.html', 'features'],
-  ['比較', 'compare.html', 'compare'],
+  ['ツール比較', 'hikaku/', 'compare'],
   ['無料ひな形', 'template/', 'template'],
   ['開業する方へ', 'kaigyo.html', 'kaigyo'],
   ['ブログ', 'blog.html', 'blog'],
@@ -21,14 +21,27 @@ const NAV = [
 
 // [フッターに出す短い名前, mieroom/ からの場所]
 const LIST = [
-  ['業務管理システム比較8選', 'compare.html'],
-  ['物件コンバーター比較15選', 'articles/bukken-converter-hikaku.html'],
+  ['追客メールの例文', 'articles/tsuikyaku-mail-reibun.html'],
+  ['業者間サイトの使い分け', 'articles/gyoshakan-site-tsukaiwake.html'],
   ['一元管理システムの選び方', 'articles/chintai-ichigen-kanri-system.html'],
   ['申込管理システムの選び方', 'articles/moushikomi-kanri-system-erabikata.html'],
   ['反響管理システムの選び方', 'articles/hankyo-kanri-system-erabikata.html'],
   ['売上管理ソフトの選び方', 'articles/uriage-kanri-soft-erabikata.html'],
   ['追客システムの選び方', 'articles/tsuikyaku-system-erabikata.html'],
   ['後ADの未入金を防ぐ管理表', 'articles/go-ad-nyukin-kanrihyo.html'],
+];
+
+// 「不動産ツール比較」の列（2026-12-24〜。中身は scripts/mieroom-hikaku-data.js）
+const HIKAKU = [
+  ['比較の一覧', 'hikaku/'],
+  ['業務管理システム', 'compare.html'],
+  ['顧客管理・追客システム', 'hikaku/kokyaku-tsuikyaku.html'],
+  ['反響管理システム', 'hikaku/hankyo-kanri.html'],
+  ['業者間サイト・物確', 'hikaku/gyoshakan-site.html'],
+  ['物件コンバーター', 'articles/bukken-converter-hikaku.html'],
+  ['電子申込・電子契約', 'hikaku/denshi-moushikomi-keiyaku.html'],
+  ['間取り図・マイソク作成', 'hikaku/madorizu-maisoku.html'],
+  ['不動産のAIツール', 'hikaku/ai-tool.html'],
 ];
 
 const FEATURES = [
@@ -52,7 +65,7 @@ const TEMPLATES = [
   ['開業する方へ', 'kaigyo.html'],
 ];
 
-// prefix: そのページから mieroom/ の直下への道のり（直下のページは ''、articles/・guide/・template/ は '../'）
+// prefix: そのページから mieroom/ の直下への道のり（直下のページは ''、articles/・guide/・template/・hikaku/ は '../'）
 function link(prefix, isTop) {
   return (label, href, cls) => {
     let url, extra = '';
@@ -79,13 +92,13 @@ ${items.filter(([, href]) => has(href)).map(([label, href]) => `          ${a(la
         </div>`;
   return `<div class="foot-cols">
 ${col('機能', FEATURES)}
+${col('不動産ツール比較', HIKAKU)}
 ${col('無料ひな形・開業', TEMPLATES)}
 ${col('おすすめの記事', LIST, 'foot-pop')}
 ${col('ご検討中の方', [
     ['資料請求・お問い合わせ', 'request.html'],
     ['オンライン説明の予約', 'reserve.html'],
     ['LINEで相談', LINE],
-    ['システムの比較', 'compare.html'],
     ['よくある質問', 'index.html#faq'],
     ['ブログ', 'blog.html'],
   ])}
@@ -119,6 +132,7 @@ function keyOf(html) {
   if (/^(guide\/|features\.html)/.test(p)) return 'features';
   if (/^(articles\/|blog\.html)/.test(p)) return 'blog';
   if (/^template\//.test(p)) return 'template';
+  if (/^hikaku\//.test(p)) return 'compare';
   return (p.match(/^(compare|kaigyo)\.html/) || [])[1] || '';
 }
 
@@ -142,7 +156,7 @@ function applyAll(root) {
     if (!fs.existsSync(d)) return;
     fs.readdirSync(d).filter(f => /^[a-z0-9-]+\.html$/.test(f)).forEach(f => targets.push([path.join(d, f), prefix]));
   };
-  add('', ''); add('articles', '../'); add('guide', '../'); add('template', '../');
+  add('', ''); add('articles', '../'); add('guide', '../'); add('template', '../'); add('hikaku', '../');
   let n = 0;
   targets.forEach(([file, prefix]) => {
     const html = fs.readFileSync(file, 'utf8');

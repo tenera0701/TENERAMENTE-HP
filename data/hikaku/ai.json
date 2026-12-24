@@ -1,0 +1,985 @@
+{
+ "category": "ai",
+ "checked": "2026-12-24",
+ "services": [
+  {
+   "id": "e-seikatsu-ad",
+   "name": "いい生活賃貸クラウド 物件広告",
+   "company": "株式会社いい生活",
+   "official": "https://www.es-service.net/service/eb-rent",
+   "target": [
+    "賃貸仲介",
+    "賃貸管理"
+   ],
+   "type": "文章",
+   "summary": "賃貸物件の情報を複数のポータルサイトへまとめて載せるシステム。物件のセールスポイントの文章をAIが作る機能があります。",
+   "about": {
+    "value": "賃貸物件の情報を複数のポータルサイトへまとめて掲載するシステム",
+    "evidence": "複数の不動産ポータルサイトに一括で掲載することができます。",
+    "url": "https://www.es-service.net/service/eb-rent"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "物件のセールスポイントの文章を自動で作る・入力の補助",
+     "evidence": "【AI】セールスポイントを自動生成",
+     "url": "https://www.es-service.net/service/eb-rent"
+    },
+    "入れる物・出てくる物": {
+     "value": "物件情報と写真を入れると、複数のポータルサイトに載せられる",
+     "evidence": "物件情報の入力や写真をアップロードをするだけで",
+     "url": "https://www.es-service.net/service/eb-rent"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "物件情報の登録とポータルサイトへの掲載",
+     "evidence": "複数の不動産ポータルサイトに一括で掲載することができます。",
+     "url": "https://www.es-service.net/service/eb-rent"
+    },
+    "料金の仕組み": {
+     "value": "月額制。別に初期費用がかかる",
+     "evidence": "※別途初期費用が必要です。",
+     "url": "https://www.es-service.net/service/eb-rent"
+    },
+    "データの扱い": null,
+    "外部連携": {
+     "value": "業者間サイト「いい生活Square」から自動で取り込み・更新",
+     "evidence": "いい生活Square連携による全自動取込・自動更新",
+     "url": "https://www.es-service.net/service/eb-rent"
+    },
+    "スマホ": {
+     "value": "スマホやタブレットで写真の撮影・登録・加工ができる",
+     "evidence": "スマホやタブレットを利用し現地で写真の撮影",
+     "url": "https://www.es-service.net/service/eb-rent"
+    }
+   },
+   "price": {
+    "value": "月額15,000円〜・初期費用150,000円（プラン500の場合）。税の表記なし",
+    "evidence": "150,000円(プラン500の場合)",
+    "url": "https://www.es-service.net/price/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.es-service.net/service/eb-rent"
+   },
+   "good_for": "ポータルサイトへの掲載と紹介文作りの手間を、まとめて減らしたい店"
+  },
+  {
+   "id": "spacely",
+   "name": "スペースリー",
+   "company": "株式会社スペースリー",
+   "official": "https://info.spacely.co.jp/vr-function/",
+   "target": [
+    "共通"
+   ],
+   "type": "写真・家具配置",
+   "summary": "360度のパノラマVRを作るサービス。写真の空の色や家具をAIで加工したり、VRの部屋に家具を置いたりできます。",
+   "about": {
+    "value": "パノラマVRの作成と、AIによる画像の加工ができるサービス",
+    "evidence": "360°パノラマVR上にお好きなインテリアや",
+    "url": "https://info.spacely.co.jp/vr-function/"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "空の加工・家具を消す・家具を置く・画像の明るさや傾きの補正",
+     "evidence": "AIによる空加工、家具消し、家具置きなどの画像加工が、ワンクリックで実行できます。",
+     "url": "https://info.spacely.co.jp/vr-function/"
+    },
+    "入れる物・出てくる物": {
+     "value": "360度の画像や写真を入れると、VRや加工した画像ができる",
+     "evidence": "弊社撮影アプリを使うと撮影と同時にコンテンツが完成。",
+     "url": "https://info.spacely.co.jp/vr-function/"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "作ったVRを、別の会社（賃貸仲介の会社など）と共有できる",
+     "evidence": "チャンネルに参加している別会社（賃貸仲介企業様など）と自社で",
+     "url": "https://info.spacely.co.jp/vr-function/"
+    },
+    "料金の仕組み": {
+     "value": "基本料金（月額）＋オプション。別に初期費用",
+     "evidence": "※ 初期費用は発生いたします。",
+     "url": "https://info.spacely.co.jp/plan"
+    },
+    "データの扱い": {
+     "value": "預かった空間データや個人情報をAIの学習に使うときは、契約と法令に基づいて扱うと記載",
+     "evidence": "お客様からお預かりした空間データや個人情報をAIの学習に利用する際は",
+     "url": "https://info.spacely.co.jp/ai_policy/"
+    },
+    "外部連携": {
+     "value": "API連携（プレミアムプランから）",
+     "evidence": "プレミアムプランから利用可能。入稿や情報取得のシステム連携での自動化が可能です。",
+     "url": "https://info.spacely.co.jp/vr-function/"
+    },
+    "スマホ": {
+     "value": "スマホの撮影アプリあり",
+     "evidence": "弊社撮影アプリを使うと撮影と同時にコンテンツが完成。",
+     "url": "https://info.spacely.co.jp/vr-function/"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://info.spacely.co.jp/plan"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://info.spacely.co.jp/plan"
+   },
+   "good_for": "写真の加工だけでなく、パノラマVRを使った内見の案内もしたい店"
+  },
+  {
+   "id": "room-ai",
+   "name": "ルームAI",
+   "company": "株式会社クロスエッジ",
+   "official": "https://roomai.jp/",
+   "target": [
+    "共通"
+   ],
+   "type": "写真・家具配置",
+   "summary": "空室の写真に家具を置いた画像をAIで作るサービス。前の住人の家具を消す加工や、粗い写真をきれいにする加工もできます。",
+   "about": {
+    "value": "空室の写真に家具を置いた画像をAIで作るサービス",
+    "evidence": "空室写真に高品質な3D家具を配置し",
+    "url": "https://roomai.jp/"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "家具を置く・家具や残置物を消す・パースを作る・高画質にする",
+     "evidence": "前の住人の家具や、リフォーム前の残置物をAIがきれいに消去。",
+     "url": "https://roomai.jp/"
+    },
+    "入れる物・出てくる物": {
+     "value": "部屋の写真を入れると、家具を置いた画像ができる",
+     "evidence": "AIが家具を自動配置した画像を生成。",
+     "url": "https://roomai.jp/"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "ポータルサイトに載せる空室写真の加工。「CGイメージ」の注記も入れられる",
+     "evidence": "CG注記を付けて、そのままポータルサイトに掲載できます。",
+     "url": "https://roomai.jp/"
+    },
+    "料金の仕組み": {
+     "value": "月額制（月の枚数で決まる）と、15枚の買い切り",
+     "evidence": "月100枚の画像生成",
+     "url": "https://roomai.jp/"
+    },
+    "データの扱い": {
+     "value": "登録せずに試した写真は、72時間後に削除と記載",
+     "evidence": "写真は試用のために一時保存し、72 時間後に削除します",
+     "url": "https://roomai.jp/"
+    },
+    "外部連携": null,
+    "スマホ": {
+     "value": "スマホで撮った写真を使える。スマホからの利用も可",
+     "evidence": "スマホで撮った写真でもそのまま使えます。",
+     "url": "https://roomai.jp/"
+    }
+   },
+   "price": {
+    "value": "フリー0円（月6枚）／買い切り2,000円（税別・15枚）／ベーシック月9,800円（税別・100枚）／スタンダード月19,800円（税別・250枚）",
+    "evidence": "9,800 /月 (税別) 税込 10,780/月",
+    "url": "https://roomai.jp/"
+   },
+   "trial": {
+    "value": "無料プランあり（月6枚・カードの登録不要）",
+    "evidence": "クレジットカードの登録は不要です",
+    "url": "https://roomai.jp/"
+   },
+   "good_for": "空室の写真に家具を置いた画像を、まずは無料の範囲で試したい店"
+  },
+  {
+   "id": "athome-ai-staging",
+   "name": "AIバーチャルホームステージングセルフ",
+   "company": "アットホーム株式会社",
+   "official": "https://business.athome.jp/service/homestaging/",
+   "target": [
+    "共通"
+   ],
+   "type": "写真・家具配置",
+   "summary": "アットホームの家具配置サービス。居室の画像を入れてスタイルを選ぶと、AIが家具を置いた物件画像を作ります。",
+   "about": {
+    "value": "居室の画像に、AIが家具を置いた物件画像を作るサービス",
+    "evidence": "AIが家具を配置した物件画像を生成するサービスです。",
+    "url": "https://business.athome.jp/service/homestaging/"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "家具を置く・家具を消す（スタイルは9種類）",
+     "evidence": "AIが家具を配置した物件画像を生成するサービスです。",
+     "url": "https://business.athome.jp/service/homestaging/"
+    },
+    "入れる物・出てくる物": {
+     "value": "居室の画像を入れ、部屋の種類とスタイルを選ぶと画像ができる",
+     "evidence": "居室画像をアップロードし、インテリアのスタイルや部屋タイプを選択するだけで",
+     "url": "https://business.athome.jp/service/homestaging/"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "不動産広告に載せる物件画像作り",
+     "evidence": "不動産広告利用を前提としているため、幅広い媒体で活用が可能です。",
+     "url": "https://business.athome.jp/service/homestaging/"
+    },
+    "料金の仕組み": {
+     "value": "1回ごとの単発と、月額のプラン",
+     "evidence": "1枚から気軽に使える単発プランに加え、",
+     "url": "https://business.athome.jp/service/homestaging/"
+    },
+    "データの扱い": null,
+    "外部連携": null,
+    "スマホ": null
+   },
+   "price": {
+    "value": "1回300円／50回プラン月額10,000円／100回プラン月額18,000円（いずれも税別）",
+    "evidence": "税別料金は、1回生成が300円、50回プランが月額10,000円、",
+    "url": "https://faq.athome.jp/faq/show/35626?category_id=1466&site_domain=atbb"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://business.athome.jp/service/homestaging/"
+   },
+   "good_for": "必要なときに1枚から、空室の写真に家具を置いた画像を作りたい店"
+  },
+  {
+   "id": "ielove-ai-agent",
+   "name": "いえらぶAIエージェント",
+   "company": "株式会社いえらぶGROUP",
+   "official": "https://ielove-cloud.jp/news/entry-1288/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "反響・追客",
+   "summary": "いえらぶCLOUDの顧客管理で使うAI。お客様とLINEでやりとりし、初めの対応から来店予約の日程調整までを行います。",
+   "about": {
+    "value": "業務の流れをAIが自分で判断して進める、いえらぶCLOUDの機能",
+    "evidence": "一連の業務フロー（線）を、AIが自律的に判断して遂行します。",
+    "url": "https://ielove-cloud.jp/news/entry-1288/"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "LINEでお客様と会話し、来店予約の日程を決める",
+     "evidence": "初期対応から来店予約の日程調整までをAIが自動で完結させることが可能",
+     "url": "https://www.ielove-group.jp/news/detail-1287"
+    },
+    "入れる物・出てくる物": {
+     "value": "お客様のLINEのメッセージに返信し、対応の履歴が残る",
+     "evidence": "AIが対応した履歴はすべてクラウド上で可視化されます。",
+     "url": "https://ielove-cloud.jp/news/entry-1288/"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "LINEに来たお客様への初めの対応と来店予約",
+     "evidence": "来店予約の確定までを自律的に行います。",
+     "url": "https://www.ielove-group.jp/news/detail-1287"
+    },
+    "料金の仕組み": null,
+    "データの扱い": null,
+    "外部連携": {
+     "value": "LINE（いえらぶCLOUDの顧客管理のLINE連携で使う）",
+     "evidence": "顧客管理システム（CRM）のLINE連携機能に",
+     "url": "https://www.ielove-group.jp/news/detail-1287"
+    },
+    "スマホ": {
+     "value": "顧客管理は、スマホからメッセージの送受信ができる",
+     "evidence": "スマホからメッセージの送受信やスケジュール確認ができるため",
+     "url": "https://www.ielove-group.jp/news/detail-1287"
+    }
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://ielove-cloud.jp/news/entry-1288/"
+   },
+   "trial": {
+    "value": "資料ダウンロード（いえらぶCLOUD）",
+    "evidence": "簡単１分！サービス資料ダウンロード",
+    "url": "https://ielove-cloud.jp/service/flyer/"
+   },
+   "good_for": "夜や定休日にLINEで問い合わせてくるお客様へ、早く返事をしたい店"
+  },
+  {
+   "id": "canary-crm",
+   "name": "カナリークラウド 顧客管理（CRM）",
+   "company": "株式会社カナリー",
+   "official": "https://biz.canary-app.jp/cloud/crm",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "反響・追客",
+   "summary": "反響から来店・成約までを1つの画面で管理するシステム。お客様の情報を読み取り、AIが返信文の案を作ります。",
+   "about": {
+    "value": "反響対応から成約までを一元管理するシステム",
+    "evidence": "反響対応から成約までを一元管理できます。返信文はAIが用意します。",
+    "url": "https://biz.canary-app.jp/cloud"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "お客様の情報を読み取って返信文を作る・来店中の会話から接客の助言を出す",
+     "evidence": "顧客情報を読み取って、AIが返信文を作成",
+     "url": "https://biz.canary-app.jp/cloud"
+    },
+    "入れる物・出てくる物": {
+     "value": "ポータルサイトの反響が自動で入り、返信文の案が出る",
+     "evidence": "ポータルサイトからの反響は自動で取り込まれます。",
+     "url": "https://biz.canary-app.jp/cloud/crm"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "反響への返信・追客・来店予約の案内",
+     "evidence": "反響取り込み後、顧客にあわせてカスタマイズされた追客シナリオを",
+     "url": "https://biz.canary-app.jp/cloud/crm"
+    },
+    "料金の仕組み": {
+     "value": "初期費用＋月額の基本料＋オプション",
+     "evidence": "料金体系は「初期費用＋月額基本料＋オプション利用料」です。",
+     "url": "https://biz.canary-app.jp/cloud"
+    },
+    "データの扱い": null,
+    "外部連携": {
+     "value": "メール・LINE・電話の記録・SMS",
+     "evidence": "メール・LINE・電話記録・SMSに対応しているため",
+     "url": "https://biz.canary-app.jp/cloud/crm"
+    },
+    "スマホ": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://biz.canary-app.jp/cloud"
+   },
+   "trial": {
+    "value": "資料ダウンロード（無料）",
+    "evidence": "資料をダウンロード（無料）",
+    "url": "https://biz.canary-app.jp/cloud"
+   },
+   "good_for": "反響への返信に時間がかかっていて、追客のもれも減らしたい仲介の店"
+  },
+  {
+   "id": "hankyo-ai",
+   "name": "ハンキョウAI",
+   "company": "株式会社ScaleAgent",
+   "official": "https://www.scale-agent.co.jp/hankyoai/",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "電話",
+   "summary": "賃貸の反響に、AIが電話をかけるサービス。希望の条件を聞き取って来店予約を取り、結果を顧客管理に記録します。",
+   "about": {
+    "value": "反響を検知してAIが電話をかけ、来店予約まで行うサービス",
+    "evidence": "引越し時期や希望条件を伺い、来店のご予約までお取りします。",
+    "url": "https://www.scale-agent.co.jp/hankyoai/"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "反響のあったお客様に電話をかけ、条件を聞いて来店予約を取る",
+     "evidence": "引越し時期や希望条件を伺い、来店のご予約までお取りします。",
+     "url": "https://www.scale-agent.co.jp/hankyoai/"
+    },
+    "入れる物・出てくる物": {
+     "value": "ポータルの反響の通知を受けて電話し、結果を顧客管理に記録",
+     "evidence": "SUUMO・HOME'Sなどポータルの反響通知を受け取り",
+     "url": "https://www.scale-agent.co.jp/hankyoai/"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "営業時間の外に来た反響への初めの対応",
+     "evidence": "汎用のAI電話ではなく、賃貸仲介の反響対応のためだけに設計しています。",
+     "url": "https://www.scale-agent.co.jp/hankyoai/"
+    },
+    "料金の仕組み": null,
+    "データの扱い": null,
+    "外部連携": {
+     "value": "使用中の不動産向けの顧客管理に合わせて連携",
+     "evidence": "ご利用中の各種不動産CRM・業務フローに合わせて連携します。",
+     "url": "https://www.scale-agent.co.jp/hankyoai/"
+    },
+    "スマホ": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.scale-agent.co.jp/hankyoai/"
+   },
+   "trial": {
+    "value": "AIとの会話のお試しあり（申込制）",
+    "evidence": "実際にAIと話せるお試し環境をお渡しします。",
+    "url": "https://www.scale-agent.co.jp/hankyoai/"
+   },
+   "good_for": "夜間や定休日に来た反響にも、電話ですぐに対応したい仲介の会社"
+  },
+  {
+   "id": "ivry",
+   "name": "アイブリー（IVRy）",
+   "company": "株式会社IVRy",
+   "official": "https://ivry.jp/use-case/real-estate/",
+   "target": [
+    "共通"
+   ],
+   "type": "電話",
+   "summary": "お店にかかってきた電話にAIが出るサービス。用件を聞き取って文字にまとめ、LINEやSlackなどで担当者へ知らせます。",
+   "about": {
+    "value": "AIが物件の問い合わせの電話に出て、内見の予約も受け付ける",
+    "evidence": "アイブリーのAIが物件問い合わせを一次対応し、内見予約もAIが受付。",
+    "url": "https://ivry.jp/use-case/real-estate/"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "電話に出て用件を聞き取り、記録・要約・通知をする",
+     "evidence": "用件を自動で記録・要約・通知",
+     "url": "https://ivry.jp/pricing/"
+    },
+    "入れる物・出てくる物": {
+     "value": "お客様の電話を受けると、通話の文字起こしと要約ができる",
+     "evidence": "通話の文字起こし・要約",
+     "url": "https://ivry.jp/pricing/"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "内見中や営業時間の外の電話の受付、内見予約の受付",
+     "evidence": "営業時間外もAIが内見予約を受付し、SMSでWebフォームを自動送信。",
+     "url": "https://ivry.jp/use-case/real-estate/"
+    },
+    "料金の仕組み": {
+     "value": "月額の基本料＋電話番号の維持費＋使った分の料金",
+     "evidence": "基本プラン料金のほか、電話番号維持費、従量利用料金が別途かかります。",
+     "url": "https://ivry.jp/pricing/"
+    },
+    "データの扱い": null,
+    "外部連携": {
+     "value": "Slack・Chatwork・Teams・LINE WORKSなどに通知",
+     "evidence": "Teams / LINE WORKSなどチャットツールへの通知",
+     "url": "https://ivry.jp/pricing/"
+    },
+    "スマホ": {
+     "value": "転送された着信をスマホのアプリに通知",
+     "evidence": "転送された着信をPCブラウザやスマホアプリへ即座に通知。",
+     "url": "https://ivry.jp/function/"
+    }
+   },
+   "price": {
+    "value": "フリー0円（月30着電まで）／スターター月3,980円〜／スタンダード月6,480円〜／アドバンス月10,480円〜（税別・月払い。電話番号の維持費と従量料金は別）",
+    "evidence": "月払い¥3,980~/月 年払い¥3,317~/月",
+    "url": "https://ivry.jp/pricing/"
+   },
+   "trial": {
+    "value": "無料プランあり（30着電まで）",
+    "evidence": "着信30件までAI機能すべてを利用可能。",
+    "url": "https://ivry.jp/pricing/"
+   },
+   "good_for": "内見や接客をしている間に、事務所の電話に出られないことが多い店"
+  },
+  {
+   "id": "plaud",
+   "name": "Plaud（プラウド）",
+   "company": "PLAUD株式会社",
+   "official": "https://jp.plaud.ai/pages/real-estate-solution",
+   "target": [
+    "共通"
+   ],
+   "type": "記録・文字起こし",
+   "summary": "身に着けて使える録音機とアプリで、会話を文字にして要約するサービス。不動産の内見や商談での使い方を公式に案内しています。",
+   "about": {
+    "value": "内見中や電話の会話を記録し、文字起こしするAIボイスレコーダー",
+    "evidence": "内見中も電話でも、お客様との会話を自動で記録・文字起こし。",
+    "url": "https://jp.plaud.ai/pages/real-estate-solution"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "会話の文字起こしと要約。希望の条件や次にすることを抜き出す",
+     "evidence": "お客様の希望条件や物件への感想、次のアクションを自動で抽出します。",
+     "url": "https://jp.plaud.ai/pages/real-estate-solution"
+    },
+    "入れる物・出てくる物": {
+     "value": "録音した会話が、文字起こしと要約になる",
+     "evidence": "すべての会話が文字起こしされ、整理され、すぐに活用できる状態になります。",
+     "url": "https://jp.plaud.ai/pages/real-estate-solution"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "内見や商談の会話の記録",
+     "evidence": "内見中も電話でも、お客様との会話を自動で記録・文字起こし。",
+     "url": "https://jp.plaud.ai/pages/real-estate-solution"
+    },
+    "料金の仕組み": {
+     "value": "録音機の代金＋文字起こしの時間で決まるプラン",
+     "evidence": "毎月1,200分の文字起こし時間",
+     "url": "https://jp.plaud.ai/pages/plaud-ai-plan-pricing"
+    },
+    "データの扱い": {
+     "value": "無断でAIモデルの学習に使わないと記載",
+     "evidence": "無断でデータをAIモデルの学習、製品改善、その他の目的に利用することもありません。",
+     "url": "https://jp.plaud.ai/pages/japan-privacy-security"
+    },
+    "外部連携": {
+     "value": "Googleカレンダー・Notion・Slack・Salesforceなど（プレビュー版）",
+     "evidence": "Salesforce連携 (Preview)",
+     "url": "https://jp.plaud.ai/pages/plaud-ai-plan-pricing"
+    },
+    "スマホ": {
+     "value": "記録をスマホで確認できる",
+     "evidence": "記録はスマホですぐに確認。",
+     "url": "https://jp.plaud.ai/pages/real-estate-solution"
+    }
+   },
+   "price": {
+    "value": "録音機22,000円〜（税込）。プランはStarter無料（月300分）／Pro月1,400円／Unlimited月3,333.33円／Team 1人あたり月4,216.67円（年額一括払いの場合）",
+    "evidence": "¥1,400/月額 （年額一括払いの場合）",
+    "url": "https://jp.plaud.ai/pages/plaud-ai-plan-pricing"
+   },
+   "trial": {
+    "value": "無料プランあり（月300分・録音機の代金は別）",
+    "evidence": "毎月300分の文字起こし時間",
+    "url": "https://jp.plaud.ai/pages/plaud-ai-plan-pricing"
+   },
+   "good_for": "内見や接客の会話を記録し、お客様の希望の条件を後から見直したい店"
+  },
+  {
+   "id": "lineworks-ainote",
+   "name": "LINE WORKS AiNote",
+   "company": "LINE WORKS株式会社",
+   "official": "https://line-works.com/ainote/",
+   "target": [
+    "共通"
+   ],
+   "type": "記録・文字起こし",
+   "summary": "会議や商談の音声を文字にし、要約まで行うAIの議事録サービス。会社の全員で文字起こしの時間を分け合って使えます。",
+   "about": {
+    "value": "会話を文字起こしし、要約して共有できるAI議事録サービス",
+    "evidence": "議事録・要約はもちろん、組織での共有も簡単。",
+    "url": "https://line-works.com/ainote/"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "文字起こし・話した人の見分け・要約",
+     "evidence": "1時間の会議を1分で文字起こし。要約もワンクリックで完了。",
+     "url": "https://line-works.com/ainote/"
+    },
+    "入れる物・出てくる物": {
+     "value": "録音した音声が、文字起こしと要約になる",
+     "evidence": "即座に文字起こしと要約完了",
+     "url": "https://line-works.com/ainote/"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "お客様との会話を文字で残し、言った言わないを防ぐ",
+     "evidence": "お客様との重要な会話内容も一言一句残すことで言った言わないのトラブルも防ぎます。",
+     "url": "https://lp.line-works.com/usage-real-estate/"
+    },
+    "料金の仕組み": {
+     "value": "月ごとの文字起こし時間で決まる。利用人数は無制限",
+     "evidence": "共有文字起こし時間/1サービス環境/月",
+     "url": "https://line-works.com/ainote/"
+    },
+    "データの扱い": {
+     "value": "有償プランでは、文字起こしした内容をAIの学習に使わないと記載",
+     "evidence": "文字起こしした内容はAIの学習データとして利用しません。",
+     "url": "https://line-works.com/ainote/"
+    },
+    "外部連携": {
+     "value": "Zoom・Teams・Google Meetなどの録音、LINE WORKSカレンダー・Outlookとの連携",
+     "evidence": "LINE WORKSカレンダーとMicrosoft Outlookに対応しています。",
+     "url": "https://line-works.com/ainote/"
+    },
+    "スマホ": {
+     "value": "モバイルアプリあり",
+     "evidence": "モバイルアプリ向け機能制限",
+     "url": "https://line-works.com/ainote/"
+    }
+   },
+   "price": {
+    "value": "チーム月19,800円（月100時間）／ビジネス月54,000円（月300時間）／エンタープライズ月162,000円（月1,000時間）。いずれも税別・年額契約の場合",
+    "evidence": "¥19,800 /月（年額契約） 月額契約の場合は¥22,000/月",
+    "url": "https://line-works.com/ainote/"
+   },
+   "trial": {
+    "value": "無償トライアルあり。フリープランもあり",
+    "evidence": "無償トライアル実施中！",
+    "url": "https://line-works.com/ainote/"
+   },
+   "good_for": "社内の打ち合わせや商談の記録を、スタッフ全員で共有したい会社"
+  },
+  {
+   "id": "sumasate",
+   "name": "スマサテ",
+   "company": "スマサテ株式会社",
+   "official": "https://sumasate.jp/",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "賃料査定",
+   "summary": "賃貸の不動産会社向けに、AIで賃料を査定するシステム。査定の報告書をエクセルの形で作れて、自由に直せます。",
+   "about": {
+    "value": "賃貸の不動産会社向けの、AIによる賃料査定システム",
+    "evidence": "スマサテは、数秒で高精度な査定ができる賃料査定システムです。",
+    "url": "https://sumasate.jp/"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "賃料の査定と、査定の報告書作り",
+     "evidence": "スマサテは、数秒で高精度な査定ができる賃料査定システムです。",
+     "url": "https://sumasate.jp/"
+    },
+    "入れる物・出てくる物": {
+     "value": "査定の報告書がエクセルの形で出る",
+     "evidence": "エクセル形式なので自由に編集も可能です。",
+     "url": "https://sumasate.jp/"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "賃貸の不動産会社が行う賃料の査定",
+     "evidence": "スマサテは賃貸不動産会社向けSaaSです。",
+     "url": "https://sumasate.jp/"
+    },
+    "料金の仕組み": {
+     "value": "月の査定の回数で決まる月額制。初期費用は無料",
+     "evidence": "※全て月額料金・税抜の金額です。",
+     "url": "https://sumasate.jp/"
+    },
+    "データの扱い": null,
+    "外部連携": null,
+    "スマホ": null
+   },
+   "price": {
+    "value": "フリー0円（月5回）／スーパーライト月19,800円（月10回）／スタンダード月69,800円（月60回）／無制限 月150,000円（いずれも税別）",
+    "evidence": "スーパーライト 19,800 円 /月 スタンダード 69,800 円 /月",
+    "url": "https://sumasate.jp/"
+   },
+   "trial": {
+    "value": "無料プランあり（月5回まで）",
+    "evidence": "月5回までのご利用はずっと無料！",
+    "url": "https://sumasate.jp/"
+   },
+   "good_for": "オーナーへ賃料を提案するときに、根拠になる資料を付けたい会社"
+  },
+  {
+   "id": "chinsate-kun",
+   "name": "AI賃料査定のちんさてくん",
+   "company": "株式会社住宅テックラボ",
+   "official": "https://www.j-techlab.com/chinsate-kun",
+   "target": [
+    "賃貸管理",
+    "賃貸仲介"
+   ],
+   "type": "賃料査定",
+   "summary": "募集事例とAIを使って賃料を査定するサービス。似た物件との比較や周辺のデータが入った報告書も作れます。",
+   "about": {
+    "value": "AIと募集事例を使って賃料を査定するサービス",
+    "evidence": "AIと多数の募集事例を活用し、正確な賃料査定額を算出！",
+    "url": "https://www.j-techlab.com/chinsate-kun"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "似た募集事例をもとにした賃料の査定と、報告書作り",
+     "evidence": "AIと多数の募集事例を活用し、正確な賃料査定額を算出！",
+     "url": "https://www.j-techlab.com/chinsate-kun"
+    },
+    "入れる物・出てくる物": {
+     "value": "物件名や住所で探して査定し、報告書ができる。事例はExcelやPDFで出せる",
+     "evidence": "査定に利用した事例だけをExcelやPDFで出力可能。",
+     "url": "https://www.j-techlab.com/chinsate-kun"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "管理する物件を増やす提案や、空室対策での賃料の見直し",
+     "evidence": "管理戸数拡大や空室対策に使える！",
+     "url": "https://www.j-techlab.com/chinsate-kun"
+    },
+    "料金の仕組み": null,
+    "データの扱い": null,
+    "外部連携": null,
+    "スマホ": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://www.j-techlab.com/chinsate-kun"
+   },
+   "trial": {
+    "value": "無料トライアルあり（申込制）",
+    "evidence": "ちんさてくんを無料でお試しください。",
+    "url": "https://www.j-techlab.com/chinsate-kun"
+   },
+   "good_for": "賃料査定の条件を社内でそろえ、担当者による差を小さくしたい会社"
+  },
+  {
+   "id": "canary-converter",
+   "name": "カナリークラウド AIコンバーター",
+   "company": "株式会社カナリー",
+   "official": "https://biz.canary-app.jp/cloud/converter",
+   "target": [
+    "賃貸仲介"
+   ],
+   "type": "書類の読み取り",
+   "summary": "図面や資料をAIが読み取り、物件の情報を入力するシステム。入力した物件は、ポータルサイトへまとめて出せます。",
+   "about": {
+    "value": "AIが図面などを読み取って物件を入力し、ポータルに出すシステム",
+    "evidence": "お手元の図面や資料をアップロードすると、AIが内容を読み取って入力します。",
+    "url": "https://biz.canary-app.jp/cloud/converter"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "図面の読み取りと入力・入力もれの確認・紹介文の下書き・写真の分類",
+     "evidence": "お手元の図面や資料をアップロードすると、AIが内容を読み取って入力します。",
+     "url": "https://biz.canary-app.jp/cloud/converter"
+    },
+    "入れる物・出てくる物": {
+     "value": "マイソクや業者間サイトの物件が、物件データの下書きになる",
+     "evidence": "AIが入力した内容は、まず下書きとして保存されます。",
+     "url": "https://biz.canary-app.jp/cloud/converter"
+    },
+    "賃貸仲介での使いどころ": {
+     "value": "業者間サイトで見つけた物件を、ポータルサイトへ載せる作業",
+     "evidence": "業者間サイトで見つけた物件を、そのまま物件データに。",
+     "url": "https://biz.canary-app.jp/cloud/converter"
+    },
+    "料金の仕組み": {
+     "value": "会社ごとに見積もり",
+     "evidence": "個社にお見積りをしております。",
+     "url": "https://biz.canary-app.jp/cloud/converter"
+    },
+    "データの扱い": null,
+    "外部連携": {
+     "value": "同じシリーズの物件検索・間取り図作成・顧客管理とつながる",
+     "evidence": "物件検索エージェント・間取り図作成・顧客管理（CRM）とつなぐと",
+     "url": "https://biz.canary-app.jp/cloud/converter"
+    },
+    "スマホ": null
+   },
+   "price": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://biz.canary-app.jp/cloud/converter"
+   },
+   "trial": {
+    "value": "資料ダウンロード（無料）",
+    "evidence": "資料をダウンロード（無料）",
+    "url": "https://biz.canary-app.jp/cloud/converter"
+   },
+   "good_for": "マイソクを見ながらの物件の入力に、毎日長い時間がかかっている店"
+  },
+  {
+   "id": "chatgpt-business",
+   "name": "ChatGPT Business",
+   "company": "OpenAI",
+   "official": "https://openai.com/ja-JP/business/chatgpt-pricing/",
+   "target": [
+    "共通"
+   ],
+   "type": "汎用の生成AI",
+   "summary": "文章の作成や調べものなどに使える生成AI「ChatGPT」の、会社向けのプラン。ファイルや画像の読み取りにも対応します。",
+   "about": {
+    "value": "ChatGPTを会社のチームで使うためのプラン",
+    "evidence": "従業員 1～200 人のチーム向けです。",
+    "url": "https://openai.com/ja-JP/business/chatgpt-pricing/"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "文章の作成・ファイルや画像の読み取り・画像の作成など",
+     "evidence": "プラン：Business、機能：ファイルのアップロード、Yes",
+     "url": "https://openai.com/ja-JP/business/chatgpt-pricing/"
+    },
+    "入れる物・出てくる物": {
+     "value": "文章・ファイル・画像を入れると、文章や画像ができる",
+     "evidence": "プラン：Business、機能：画像生成、Yes",
+     "url": "https://openai.com/ja-JP/business/chatgpt-pricing/"
+    },
+    "賃貸仲介での使いどころ": null,
+    "料金の仕組み": {
+     "value": "1人あたりの月額。月払いと年払いがある",
+     "evidence": "年払いの場合、月額 ￥3,050。月払いの場合、月額 ￥3,850。",
+     "url": "https://openai.com/ja-JP/business/chatgpt-pricing/"
+    },
+    "データの扱い": {
+     "value": "仕事のデータは、初めの設定で学習に使わないと記載",
+     "evidence": "デフォルトでは、お客様のビジネスデータをモデルの学習に使用することはありません。",
+     "url": "https://openai.com/ja-JP/enterprise-privacy/"
+    },
+    "外部連携": {
+     "value": "Google Workspace・Slack・Microsoft 365など",
+     "evidence": "Slack、GitHub、Microsoft 365 などと連携",
+     "url": "https://openai.com/ja-JP/business/chatgpt-pricing/"
+    },
+    "スマホ": {
+     "value": "スマホなどのモバイルでも使える",
+     "evidence": "デスクトップ、ウェブ、モバイルからアクセス",
+     "url": "https://openai.com/ja-JP/business/chatgpt-pricing/"
+    }
+   },
+   "price": {
+    "value": "Standardシート 1人あたり月3,850円（月払い）・月3,050円（年払い）。税の区分は記載なし",
+    "evidence": "年払いの場合、月額 ￥3,050。月払いの場合、月額 ￥3,850。",
+    "url": "https://openai.com/ja-JP/business/chatgpt-pricing/"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://openai.com/ja-JP/business/chatgpt-pricing/"
+   },
+   "good_for": "物件の紹介文やメールの下書きなど、いろいろな文章作りに使いたい店"
+  },
+  {
+   "id": "google-workspace-gemini",
+   "name": "Gemini（Google Workspace）",
+   "company": "Google",
+   "official": "https://workspace.google.com/intl/ja/pricing",
+   "target": [
+    "共通"
+   ],
+   "type": "汎用の生成AI",
+   "summary": "GmailやGoogleドキュメントなどの仕事用サービスに、生成AI「Gemini」が入ったプラン。メールや文書の下書きを作れます。",
+   "about": {
+    "value": "GmailやドキュメントなどでGeminiを使える、会社向けのサービス",
+    "evidence": "Google Meet などの Gemini AI アシスタント",
+    "url": "https://workspace.google.com/intl/ja/pricing"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "メールの検索・要約・作成、文書の下書き、会議のメモなど",
+     "evidence": "AI を活用してすばやくメールを検索、要約、作成します",
+     "url": "https://workspace.google.com/intl/ja/pricing"
+    },
+    "入れる物・出てくる物": {
+     "value": "メール・文書・会議の内容から、要約や下書きができる",
+     "evidence": "AI を活用して会議の要約や翻訳を行ったり、会議メモを作成したりします",
+     "url": "https://workspace.google.com/intl/ja/pricing"
+    },
+    "賃貸仲介での使いどころ": null,
+    "料金の仕組み": {
+     "value": "1人あたりの月額。使えるAIの機能はプランで変わる",
+     "evidence": "年間プラン（1 年契約なら 16% お得）",
+     "url": "https://workspace.google.com/intl/ja/pricing"
+    },
+    "データの扱い": {
+     "value": "会社のデータをモデルのトレーニングに使わないと記載",
+     "evidence": "企業のデータがモデルのトレーニングに使用されることはありません",
+     "url": "https://workspace.google.com/intl/ja/pricing"
+    },
+    "外部連携": {
+     "value": "Gmail・ドキュメント・スプレッドシート・Meetなど、Googleのサービスの中で使える",
+     "evidence": "Google Meet などの Gemini AI アシスタント",
+     "url": "https://workspace.google.com/intl/ja/pricing"
+    },
+    "スマホ": {
+     "value": "モバイルでもGeminiと会話できる",
+     "evidence": "ウェブまたはモバイルで Gemini とチャット",
+     "url": "https://workspace.google.com/intl/ja/pricing"
+    }
+   },
+   "price": {
+    "value": "Starter月800円／Standard月1,600円／Plus月2,500円（1人あたり・年間契約の通常額。税の区分は記載なし）",
+    "evidence": "￥800￥1,600**",
+    "url": "https://workspace.google.com/intl/ja/pricing"
+   },
+   "trial": {
+    "value": "14日間のお試し",
+    "evidence": "Google Workspace を 14 日間お試しいただけます",
+    "url": "https://workspace.google.com/intl/ja/pricing"
+   },
+   "good_for": "GmailやGoogleドライブを、すでに毎日の仕事で使っている店"
+  },
+  {
+   "id": "claude-team",
+   "name": "Claude（Team プラン）",
+   "company": "Anthropic",
+   "official": "https://claude.com/ja/pricing",
+   "target": [
+    "共通"
+   ],
+   "type": "汎用の生成AI",
+   "summary": "文章の作成や資料の読み取りなどに使える生成AI「Claude」の、チーム向けのプラン。2人から契約できます。",
+   "about": {
+    "value": "Claudeをチームで使うための有料プラン",
+    "evidence": "2〜150名のチーム向け",
+    "url": "https://claude.com/ja/pricing"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "長い文書の処理・資料の検索・文章の作成など",
+     "evidence": "長いドキュメントの処理、複雑なトピックの議論",
+     "url": "https://support.claude.com/ja/articles/9266767"
+    },
+    "入れる物・出てくる物": null,
+    "賃貸仲介での使いどころ": null,
+    "料金の仕組み": {
+     "value": "1人あたりの月額。月払いと年払いがあり、2人から",
+     "evidence": "Team プランには最低 2 人のメンバーが必要です。",
+     "url": "https://support.claude.com/ja/articles/9266767"
+    },
+    "データの扱い": {
+     "value": "会社向けのサービスでは、入力と出力を訓練に使わないと記載",
+     "evidence": "ご入力またはご出力をモデルの訓練に使用することはありません。",
+     "url": "https://privacy.claude.com/ja/articles/7996868"
+    },
+    "外部連携": {
+     "value": "Google Drive・Gmail・Microsoft 365・Slackなど",
+     "evidence": "GitHub、Microsoft 365、Slack に接続して",
+     "url": "https://support.claude.com/ja/articles/9266767"
+    },
+    "スマホ": {
+     "value": "モバイルでも使える",
+     "evidence": "Web・デスクトップ・モバイルでチャット",
+     "url": "https://claude.com/ja/pricing"
+    }
+   },
+   "price": {
+    "value": "スタンダードシート 1人あたり月27.50ドル（月払い）・月22ドル（年払い）",
+    "evidence": "$22年払い時のシートあたり月額。月払いの場合は$27.50。",
+    "url": "https://claude.com/ja/pricing"
+   },
+   "trial": {
+    "value": "記載なし",
+    "evidence": "",
+    "url": "https://claude.com/ja/pricing"
+   },
+   "good_for": "長い書類の読み取りや文章作りを、2人以上のチームで使いたい店"
+  },
+  {
+   "id": "microsoft-365-copilot",
+   "name": "Microsoft 365 Copilot Business",
+   "company": "Microsoft",
+   "official": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing",
+   "target": [
+    "共通"
+   ],
+   "type": "汎用の生成AI",
+   "summary": "WordやExcel、Outlook、Teamsなどのアプリの中で使える、一般法人向けの生成AI。アプリの契約とは別に申し込みます。",
+   "about": {
+    "value": "WordやExcelなどのアプリの中で使える生成AI",
+    "evidence": "Teams などのアプリ内で使える Microsoft Copilot",
+    "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing"
+   },
+   "facts": {
+    "AIがする仕事": {
+     "value": "Word・Excel・PowerPoint・Outlook・Teamsの中での作業の手伝い",
+     "evidence": "Teams などのアプリ内で使える Microsoft Copilot",
+     "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing"
+    },
+    "入れる物・出てくる物": null,
+    "賃貸仲介での使いどころ": null,
+    "料金の仕組み": {
+     "value": "1人あたりの月額・年払い。Microsoft 365のアプリは別",
+     "evidence": "Microsoft 365 アプリは含まれません。",
+     "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing"
+    },
+    "データの扱い": {
+     "value": "入力した内容や応答を、基礎となるAIのトレーニングに使わないと記載",
+     "evidence": "基礎 LLM のトレーニングには使用されません。",
+     "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/microsoft-365-copilot-privacy"
+    },
+    "外部連携": {
+     "value": "Word・Excel・Outlook・TeamsなどのMicrosoft 365のアプリ",
+     "evidence": "Teams などのアプリ内で使える Microsoft Copilot",
+     "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing"
+    },
+    "スマホ": {
+     "value": "モバイルでも音声で使える",
+     "evidence": "モバイル、デスクトップ、Web での Voice",
+     "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing"
+    }
+   },
+   "price": {
+    "value": "1人あたり月2,698円相当（税別・年払い。2026年12月31日までの割引価格で、通常は月3,148円）",
+    "evidence": "¥3,148 ¥2,698 ユーザー/月相当、年払い",
+    "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing"
+   },
+   "trial": {
+    "value": "1か月の無料試用あり（条件あり）",
+    "evidence": "1 か月の無料試用期間終了後",
+    "url": "https://www.microsoft.com/ja-jp/microsoft-365-copilot/pricing"
+   },
+   "good_for": "WordやExcel、Outlookを、毎日の仕事で使っている店"
+  }
+ ]
+}
