@@ -103,7 +103,7 @@
 .ji { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(26px, 4vw, 68px); align-items: center; }
 .ji:nth-child(even) .sh { order: 2; } .ji:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
 .ji .sh { position: relative; display: block; } .ji .sh .pc { width: 100%; height: auto; border-radius: 6px; display: block; }
-.ji .sh .sp { position: absolute; right: -2%; bottom: -8%; width: 19%; height: auto; border-radius: 12px; border: 4px solid #121317; }
+.ji .sh .sp { position: absolute; right: -2%; bottom: -8%; width: 19%; height: auto; border-radius: 12px; border: 4px solid #121317; box-shadow: 0 0 0 1px rgba(255,255,255,.3), 0 10px 34px rgba(0,0,0,.35); }
 .ji h3 { font-weight: 900; font-size: clamp(26px, 2.8vw, 42px); line-height: 1.3; } .ji .gy { font-size: 15px; font-weight: 700; color: var(--ac); }
 .ji dl { margin-top: 18px; border-top: 1px solid var(--line-2); } .ji dl div { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; line-height: 1.9; }
 .ji dt { font-weight: 900; } .ji dd { color: var(--fg-2); } .ji .go { display: inline-block; margin-top: 18px; font-weight: 700; font-size: 15.5px; }

@@ -19,7 +19,7 @@
 - [名古屋のシステム開発・業務アプリ開発](https://teneramente.jp/system-kaihatsu-nagoya.html): 愛知・岐阜・三重は訪問対応。AIを組み込んだ御社専用の業務システム・業務アプリを、試作から保守まで受託開発
 - [名古屋のホームページ制作](https://teneramente.jp/homepage-seisaku-nagoya.html): 名古屋市西区の会社による完全オリジナルのホームページ制作。月額1万円（税別）から、最低契約6か月。打ち合わせはオンライン
 - [ホームページの見本（6業種）](https://teneramente.jp/homepage-mihon.html): 工務店・焼鳥店・美容室・町工場・歯科・焼き菓子店の制作見本を、開いてさわれる形で公開。お店と会社は架空で、受注実績ではない
-- [工務店・外構・リフォームのホームページ制作](https://teneramente.jp/homepage-koumuten.html): 施工事例の書き方、費用の目安と対応エリアの見せ方。外構会社の実例あり
+- [工務店・外構・リフォームのホームページ制作](https://teneramente.jp/homepage-koumuten.html): 施工事例の書き方、費用の目安と対応エリアの見せ方。開いてさわれる見本あり
 - [町工場・製造業のホームページ制作](https://teneramente.jp/homepage-seizougyou.html): 寸法・材質・個数・設備を、発注の担当者が探しやすい表で見せる作り方
 - [美容室・サロンのホームページ制作](https://teneramente.jp/homepage-biyoushitsu.html): 予約サイト・Instagram・Googleマップとの役割の分け方
 - [飲食店・菓子店のホームページ制作](https://teneramente.jp/homepage-inshokuten.html): メニューの載せ方、席・予約・取り置きの見せ方
