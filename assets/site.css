@@ -632,3 +632,9 @@ a.card:hover { border-color: var(--line-2); }
 .mz .t i { flex: none; font-style: normal; font-weight: 700; font-size: 14px; background: #fff; color: var(--ink); border-radius: 4px; padding: 10px 14px; line-height: 1.2; }
 .mz:hover .t i { background: var(--accent); color: #fff; }
 @media (max-width: 760px) { .mozaik { gap: 10px; } .mz, .mz:nth-child(4n+1), .mz:nth-child(4n) { grid-column: 1 / -1; } .mz .mv { height: auto; aspect-ratio: 16 / 11; } .mz .t { left: 16px; right: 16px; bottom: 14px; } }
+
+/* 開いた直後だけ、画面の外の部分を並べる計算を後回しにする（最初の文字が早く出る）。
+   html.saki は各ページの頭の1行が付け、最初の表示が出たら assets/chrome.js が外す＝ふだんの見た目には関わらない */
+.saki body > section:nth-of-type(n+2), .saki .biz-block:nth-child(n+2), .saki .site-footer { content-visibility: auto; contain-intrinsic-size: auto 1000px; }
+.saki .post-body > *:nth-child(n+6) { content-visibility: auto; contain-intrinsic-size: auto 160px; }
+.saki .ato { content-visibility: visible !important; }

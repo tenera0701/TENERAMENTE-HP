@@ -9,6 +9,28 @@
   document.head.appendChild(s);
 })();
 
+/* 開いた直後の後回し（html.saki。assets/site.css の末尾）を、最初の表示が出てから少しずつ外す。
+   一度に外すと画面が一瞬止まるので、短く区切って並べ、全部終わったら印ごと消す */
+(function () {
+  var h = document.documentElement;
+  if (!h.classList.contains('saki')) return;
+  var done = false;
+  function start() {
+    if (done) return; done = true;
+    var els = Array.prototype.slice.call(document.querySelectorAll('body > section, .biz-block, .site-footer, .post-body > *')), i = 0;
+    (function next() {
+      var t = performance.now();
+      while (i < els.length && performance.now() - t < 12) { els[i].classList.add('ato'); void els[i].offsetHeight; i++; }
+      if (i < els.length) return void setTimeout(next, 0);
+      h.classList.remove('saki');
+      els.forEach(function (e) { e.classList.remove('ato'); });
+    })();
+  }
+  requestAnimationFrame(function () { requestAnimationFrame(function () { setTimeout(start, 0); }); });
+  setTimeout(start, 2500);   /* 裏のタブで開いたとき（描かれない間は上の合図が来ない） */
+  window.addEventListener('hashchange', start);
+})();
+
 /* TENERAMENTE — shared site chrome (header / mobile menu / footer / floating CTA)
    Usage: put <div data-chrome="header"></div> and <div data-chrome="footer"></div>
    in the page, set <body data-active="services"> to mark the current nav item.
