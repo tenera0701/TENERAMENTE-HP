@@ -8,7 +8,7 @@
    ============================================================ */
 
 .mf { position: relative; height: 546vh; padding: 0 !important; --mf-head: 77px; --mf-bot: 0px; --mf-fog: #090b0b; --mint: #3ee6a8;
-  --ink: #f3f5f3; --ink-2: #c5cfcb; --ink-3: #8f9b96; --line: rgba(255,255,255,.16); --bp-ac: var(--mint);
+  --ink: #f3f5f3; --ink-2: #c5cfcb; --ink-3: #8f9b96; --bp-ac: var(--mint);
   color: var(--ink); margin-top: calc(-1 * var(--mf-head)); }   /* ヘッダー（sticky）の下まで舞台を潜り込ませる。section 共通の上下余白は外す */
 .mf .mf-stage {
   position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate;
@@ -37,21 +37,26 @@
 .mf-copy { max-width: min(440px, 31vw); }
 .mf-panel--intro .mf-copy { max-width: none; }
 
-/* 最初の画面: 小さな1行 → 巨大な2行 → 中くらいの1行 → ボタン → 数字の列 */
+/* 最初の画面: 小さな1行 → 見出し2行 → 中くらいの1行 → ボタン → 数字の列
+   見出しは「1行目は細く小さめ・2行目は太く巨大」で、2行の左右の端がそろう組み（--f は2行目の大きさ。1行目は --f の .516 倍で、ちょうど同じ幅になる。
+   字間か文言を変えたら、この倍率も測り直す）。上限の 118px は、右の板に文字がかからない大きさ */
 .mf h1 { margin: 0; font-weight: 500; color: var(--ink) !important; -webkit-text-fill-color: currentColor !important; }
 .mf h1 span { color: inherit !important; -webkit-text-fill-color: currentColor !important; }
-.mf-eye { display: block; font: 500 14px/1.5 "Zen Kaku Gothic New", sans-serif; letter-spacing: .06em; color: var(--ink-2) !important; }
+.mf { --f: min(6.9vw, 15vh, 118px); }
+.mf-eye { display: flex; align-items: center; gap: 12px; font: 700 14px/1.5 "Zen Kaku Gothic New", sans-serif; letter-spacing: .1em; color: var(--ink) !important; }
+.mf-eye::before { content: ""; flex: none; width: 7px; height: 7px; background: var(--mint); }
 .mf-big {
-  display: block; width: max-content; margin-top: 14px; margin-left: -.03em;
-  font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 500; font-size: clamp(40px, min(5.6vw, 11.4vh), 108px); line-height: 1.17; letter-spacing: -.035em;
-  font-feature-settings: "palt" 1; white-space: nowrap; text-shadow: 0 2px 30px rgba(0,0,0,.55), 0 0 3px rgba(0,0,0,.35);
+  display: block; font-family: "Zen Kaku Gothic New", sans-serif; font-feature-settings: "palt" 1; white-space: nowrap; text-shadow: 0 2px 30px rgba(0,0,0,.55), 0 0 3px rgba(0,0,0,.35);
 }
+.mf-big .l1 { display: block; margin-top: 24px; font-weight: 500; font-size: calc(var(--f) * .516); line-height: 1.3; letter-spacing: .01em; }
+.mf-big .l2 { display: block; margin: .02em 0 0 -.045em; font-weight: 700; font-size: var(--f); line-height: 1.15; letter-spacing: -.03em; }
 .mf .ph { display: inline-block; }
 .mf-sub {
-  margin-top: 26px; font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 700; font-size: clamp(17px, min(1.85vw, 3.9vh), 32px); line-height: 1.5; letter-spacing: .01em;
+  margin-top: 22px; font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 700; font-size: max(17px, calc(var(--f) * .255)); line-height: 1.5; letter-spacing: .03em; font-feature-settings: "palt" 1; white-space: nowrap;
   color: var(--ink); text-shadow: 0 1px 16px rgba(0,0,0,.6);
 }
-.mf .cta-row { display: flex; align-items: center; gap: 12px; margin-top: 30px; flex-wrap: wrap; }
+.mf-sub em { font-style: normal; color: var(--mint); }
+.mf .cta-row { display: flex; align-items: center; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
 .mf .cta-row .btn-line-sub { background: rgba(8,11,11,.55); color: #fff; border: 1.5px solid rgba(255,255,255,.34); }
 .mf .cta-row .btn-line-sub .ico { color: #06c755; }
 .mf .cta-row .btn-line-sub:hover { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.7); }
@@ -62,14 +67,13 @@
 .mf .cta-row .btn-ghost:hover .hero-badge { border-color: var(--mint); }
 .mf .cta-row .btn-ghost .sub { color: var(--ink-3); }
 
-/* 数字の列（細い数字と、縦の細い線で区切る） */
-.mf-stats { display: flex; margin: 40px 0 0; }
-.mf-stats > div { padding: 0 30px; border-left: 1px solid var(--line); }
-.mf-stats > div:first-child { padding-left: 0; border-left: 0; }
-.mf-stats dt { font-size: 12px; line-height: 1.5; font-weight: 500; letter-spacing: .02em; color: var(--ink-3); white-space: nowrap; }
-.mf-stats dd { margin: 3px 0 0; font: 500 13px/1 "Zen Kaku Gothic New", sans-serif; color: var(--ink-2); white-space: nowrap; }
-.mf-stats b { font: italic 300 32px/1.1 "Inter Tight", "Zen Kaku Gothic New", sans-serif; letter-spacing: -.02em; color: var(--ink); margin-right: 4px; }
-.mf-stats .ja b { font: 400 25px/1.4 "Zen Kaku Gothic New", sans-serif; letter-spacing: 0; }
+/* 数字の列（数字が上・説明が下。線は引かず、すき間で分ける） */
+.mf-stats { display: flex; gap: 44px; margin: 46px 0 0; }
+.mf-stats > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 6px; }
+.mf-stats dt { font-size: 12px; line-height: 1.5; font-weight: 500; letter-spacing: .04em; color: var(--ink-3); white-space: nowrap; }
+.mf-stats dd { margin: 0; font: 500 13px/1 "Zen Kaku Gothic New", sans-serif; color: var(--ink-2); white-space: nowrap; }
+.mf-stats b { font: italic 300 38px/1.1 "Inter Tight", "Zen Kaku Gothic New", sans-serif; letter-spacing: -.02em; color: var(--ink); margin-right: 4px; }
+.mf-stats .ja b { font: 400 28px/1.49 "Zen Kaku Gothic New", sans-serif; letter-spacing: 0; }
 .mf .micro { display: flex; gap: 22px; margin-top: 20px; flex-wrap: wrap; color: var(--ink-3); font-size: 12.5px; font-weight: 500; }
 
 /* 場面1〜5: 大きな番号 → 名前 → 見出し → 説明 */
@@ -140,11 +144,11 @@ html.cta-dark .mobile-cta { background: #0a0c0c; border-top-color: rgba(255,255,
   .mf { --mf-head: 61px; --mf-bot: 74px; }
   .mf-panel .cta-row { display: none; }   /* 画面下に固定のボタンがあるので重ねない */
 }
-@media (max-width: 1180px) { .mf-nav { gap: 20px; } .mf-stats > div { padding-inline: 20px; } }
+@media (max-width: 1180px) { .mf-nav { gap: 20px; } .mf-stats { gap: 32px; } }
 @media (max-height: 800px) { .mf .micro { display: none; } .mf-stats { margin-top: 32px; } }
-@media (max-height: 700px) { .mf-sub { margin-top: 18px; } .mf .cta-row { margin-top: 20px; } .mf-stats { margin-top: 22px; } .mf-stats b { font-size: 26px; } }
+@media (max-height: 700px) { .mf-sub { margin-top: 18px; } .mf .cta-row { margin-top: 20px; } .mf-stats { margin-top: 22px; } .mf-stats b { font-size: 26px; } .mf-stats .ja b { font-size: 19px; } }
 @media (max-height: 600px) {
-  .mf-big { margin-top: 8px; font-size: clamp(26px, min(5.4vw, 12vh), 60px); }
+  .mf-big .l1 { margin-top: 8px; }
   .mf-sub { margin-top: 10px; font-size: clamp(14px, 3.9vh, 20px); }
   .mf .cta-row { margin-top: 14px; }
   .mf .cta-row .btn-lg { padding: 10px 16px; font-size: 13.5px; }
@@ -166,17 +170,17 @@ html.cta-dark .mobile-cta { background: #0a0c0c; border-top-color: rgba(255,255,
   .mf-veil { background: linear-gradient(0deg, rgba(6,8,8,.94) 0, rgba(6,8,8,.82) calc(var(--veil-h, 58%) - 60px), rgba(6,8,8,.62) var(--veil-h, 58%), rgba(6,8,8,0) calc(var(--veil-h, 58%) + 90px)); }
   .mf-panel { top: auto; bottom: calc(20px + var(--mf-bot)); transform: translateY(var(--hy, 0px)); padding-inline: 20px; }
   .mf-copy { max-width: 600px; }
-  .mf-eye { font-size: 12px; letter-spacing: .04em; }
-  .mf-big { margin-top: 8px; font-size: clamp(40px, min(13.6vw, 7.4vh), 92px); line-height: 1.14; }
-  .mf-big br { display: none; }
-  .mf-big .ph { display: block; }
-  .mf-sub { margin-top: 14px; font-size: clamp(16px, 4.7vw, 28px); line-height: 1.5; }
-  .mf-stats { margin-top: 18px; justify-content: space-between; }
-  .mf-stats > div { padding-inline: 0 0; border-left: 0; }
+  .mf { --f: min(calc((100vw - 40px) / 5.86), 13vh, 118px); }   /* 見出しの2行が、画面の幅いっぱいにちょうど収まる大きさ */
+  .mf-eye { font-size: 12px; letter-spacing: .08em; gap: 9px; }
+  .mf-eye::before { width: 6px; height: 6px; }
+  .mf-big .l1 { margin-top: 12px; }
+  .mf-sub { margin-top: 12px; font-size: calc(var(--f) * .352); line-height: 1.5; letter-spacing: .02em; }
+  .mf-stats { margin-top: 22px; gap: 8px; justify-content: space-between; }
+  .mf-stats > div { gap: 3px; }
   .mf-stats dt { font-size: 10.5px; }
   .mf-stats dd { font-size: 11px; }
-  .mf-stats b { font-size: 25px; margin-right: 2px; }
-  .mf-stats .ja b { font-size: 19px; }
+  .mf-stats b { font-size: 27px; margin-right: 2px; }
+  .mf-stats .ja b { font-size: 20px; }
   .mf .micro, .mf-nav { display: none; }
   .mf-no { font-size: 14px; gap: 12px; } .mf-no i { font-size: 58px; } .mf-no small { font-size: 11px; }
   .mf-h { margin-top: 16px; font-size: clamp(23px, 6.6vw, 34px); }

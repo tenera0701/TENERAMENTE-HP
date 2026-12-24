@@ -6,13 +6,14 @@
 // ・狭い画面で開くメニュー（右上の2本線）は assets/fx.js が、ここで入れた <nav class="nav-links"> から作る
 const fs = require('fs');
 const path = require('path');
+const { HIKAKU_OPEN } = require('./mieroom-hikaku-switch');   // 不動産ツール比較を出すか（今は非公開）
 
 const LINE = 'https://line-harness.teneramente0701.workers.dev/r/lp';
 
 // [見出し, mieroom/ からの場所, 現在地の印に使う名前]
 const NAV = [
   ['機能一覧', 'features.html', 'features'],
-  ['ツール比較', 'hikaku/', 'compare'],
+  ...(HIKAKU_OPEN ? [['ツール比較', 'hikaku/', 'compare']] : []),
   ['無料ひな形', 'template/', 'template'],
   ['開業する方へ', 'kaigyo.html', 'kaigyo'],
   ['ブログ', 'blog.html', 'blog'],
@@ -29,6 +30,7 @@ const LIST = [
   ['売上管理ソフトの選び方', 'articles/uriage-kanri-soft-erabikata.html'],
   ['追客システムの選び方', 'articles/tsuikyaku-system-erabikata.html'],
   ['後ADの未入金を防ぐ管理表', 'articles/go-ad-nyukin-kanrihyo.html'],
+  ...(HIKAKU_OPEN ? [] : [['物件コンバーター比較15選', 'articles/bukken-converter-hikaku.html']]),   // 比較を出しているあいだは、下の HIKAKU の列に載る。他社を並べた記事なので、いちばん後ろに置く（2026-12-24）
 ];
 
 // 「不動産ツール比較」の列（2026-12-24〜。中身は scripts/mieroom-hikaku-data.js）
@@ -90,10 +92,9 @@ function footCols(prefix, key, root) {
           <h4>${title}</h4>
 ${items.filter(([, href]) => has(href)).map(([label, href]) => `          ${a(label, href)}`).join('\n')}
         </div>`;
-  return `<div class="foot-cols">
+  return `<div class="foot-cols${HIKAKU_OPEN ? ' six' : ''}">
 ${col('機能', FEATURES)}
-${col('不動産ツール比較', HIKAKU)}
-${col('無料ひな形・開業', TEMPLATES)}
+${HIKAKU_OPEN ? col('不動産ツール比較', HIKAKU) + '\n' : ''}${col('無料ひな形・開業', TEMPLATES)}
 ${col('おすすめの記事', LIST, 'foot-pop')}
 ${col('ご検討中の方', [
     ['資料請求・お問い合わせ', 'request.html'],
@@ -140,7 +141,7 @@ function keyOf(html) {
 function inject(html, prefix, root) {
   const key = keyOf(html);
   let out = html.replace(/<nav class="nav-links"[^>]*>[\s\S]*?<\/nav>/, () => navHtml(prefix, key));
-  const open = out.indexOf('<div class="foot-cols">');
+  const open = out.search(/<div class="foot-cols[^"]*">/);
   if (open >= 0) {
     const end = endOfDiv(out, open);
     if (end > 0) out = out.slice(0, open) + footCols(prefix, key, root) + out.slice(end);
@@ -160,7 +161,7 @@ function applyAll(root) {
   let n = 0;
   targets.forEach(([file, prefix]) => {
     const html = fs.readFileSync(file, 'utf8');
-    if (!html.includes('<div class="foot-cols">')) return;
+    if (!html.includes('<div class="foot-cols')) return;
     const out = inject(html, prefix, root);
     if (out !== html) { fs.writeFileSync(file, out, 'utf8'); }
     n++;

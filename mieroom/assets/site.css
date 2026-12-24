@@ -701,11 +701,12 @@ article:not(.g-page)+footer{margin-top:72px}   /* 自動で作る記事: 黒い�
 .foot-brand{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;margin-bottom:34px}
 .foot-brand .foot-logo{margin-bottom:0}
 .foot-brand p{margin-top:0;max-width:600px;flex:1 1 320px}
-.foot-cols{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px 22px}
+.foot-cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 24px}
+.foot-cols.six{grid-template-columns:repeat(6,minmax(0,1fr));gap:30px 22px}   /* 「不動産ツール比較」の列を出すとき */
 .foot-cols a{margin-bottom:0;padding:4px 0;line-height:1.55}
 .foot-cols a:hover{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:1000px){.foot-cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:640px){.foot-cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}.foot-cols a{padding:6px 0}}
+@media(max-width:1000px){.foot-cols,.foot-cols.six{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.foot-cols,.foot-cols.six{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}.foot-cols a{padding:6px 0}}
 /* メニューが並びきらない幅では、右上の2本線のボタン（assets/fx.js）から開く */
 @media(max-width:1080px){.nav-links{display:none}}
 

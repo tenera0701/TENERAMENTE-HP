@@ -7,20 +7,9 @@
 - [機能一覧](https://mieroom.cloud/features.html): 主要機能を、実際の画面つきで紹介
 - [会社情報と記事の作り方](https://mieroom.cloud/about.html): 開発・提供している会社と、記事を書くときの決まり
 - [ブログ](https://mieroom.cloud/blog.html): 賃貸仲介の業務・売上管理・集客・組織づくりの記事
+- [物件コンバーター比較](https://mieroom.cloud/articles/bukken-converter-hikaku.html): 連動先・料金・入稿の後の仕事
 - [資料請求・お問い合わせ](https://mieroom.cloud/request.html): 概要資料（PDF）をメールでお届け
 - [オンライン説明の予約](https://mieroom.cloud/reserve.html): 画面を見ながらの説明
-
-## 不動産ツール比較（各社の公式サイトに書いてあることだけを並べた比較。運営はミエルームの提供会社で、自社サービスを含む。比較表に順位は付けていない（物件コンバーターの記事だけは、運営会社であることを断ったうえで自社サービスをすすめている）。2026年12月24日に確認）
-- [不動産ツール比較の入口](https://mieroom.cloud/hikaku/): 賃貸仲介の仕事の順に、ツールの種類と選び方
-- [賃貸仲介の業務管理システム比較](https://mieroom.cloud/compare.html): 反響・申込・入金・売上。賃貸仲介と賃貸管理のシステムの違い
-- [顧客管理・追客システム比較](https://mieroom.cloud/hikaku/kokyaku-tsuikyaku.html): 賃貸と売買の追客の違い、自動追客・LINE・SMS
-- [反響管理システム（問い合わせ管理システム）比較](https://mieroom.cloud/hikaku/hankyo-kanri.html): 反響の自動取込と媒体別の分析
-- [業者間サイト・物確ツール比較](https://mieroom.cloud/hikaku/gyoshakan-site.html): 使える会社の条件、仲介会社の利用料、内見予約
-- [賃貸の電子申込・電子契約システム比較](https://mieroom.cloud/hikaku/denshi-moushikomi-keiyaku.html): 保証会社との連携、IT重説、仲介会社の利用料
-- [間取り図・マイソク作成ソフト比較](https://mieroom.cloud/hikaku/madorizu-maisoku.html): 作り方、帯替え、仕事での利用条件、料金
-- [不動産のAIツール比較](https://mieroom.cloud/hikaku/ai-tool.html): 文章・写真・返信・電話・査定、データの扱い
-- [いえらぶ・イタンジ・いい生活・賃貸革命の違い](https://mieroom.cloud/hikaku/ierabu-itandi-iiseikatsu-chintaikakumei.html): 2つずつの違い
-- [物件コンバーター比較](https://mieroom.cloud/articles/bukken-converter-hikaku.html): 連動先・料金・入稿の後の仕事
 
 ## 無料のExcelひな形（登録なしでダウンロード）
 - [ひな形の一覧](https://mieroom.cloud/template/)

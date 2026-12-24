@@ -17,6 +17,7 @@ const shell = require('./mieroom-shell');
 const { inject } = require('./mieroom-popular');
 const { PAGES: ALL, HUB, PAIR, MIEROOM, MODIFIED, CHECKED_JA, YM } = require('./mieroom-hikaku-data');
 const PAGES = ALL.filter(p => p.order.length);
+const { HIKAKU_OPEN } = require('./mieroom-hikaku-switch');
 
 const ROOT = path.join(__dirname, '..');
 const SITE = path.join(ROOT, 'mieroom');
@@ -25,6 +26,25 @@ const OGDIR = path.join(SITE, 'assets', 'hikaku');
 const URL0 = 'https://mieroom.cloud';
 const PUBLISHED = '2026-12-24';
 const NONE = '記載なし';
+
+/* ---------- 非公開のあいだ（mieroom-hikaku-switch.js が false）: 同じURLに「機能一覧へ送るだけのページ」を置いて終わる ---------- */
+if (!HIKAKU_OPEN) {
+  const files = ['compare.html', 'hikaku/index.html', ...PAGES.filter(p => !p.out).map(p => `hikaku/${p.slug}.html`), `hikaku/${PAIR.slug}.html`];
+  files.forEach(f => {
+    const to = `${f.includes('/') ? '../' : ''}features.html`;
+    fs.mkdirSync(path.dirname(path.join(SITE, f)), { recursive: true });
+    fs.writeFileSync(path.join(SITE, f), `<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>ミエルーム</title>
+<meta http-equiv="refresh" content="0; url=${to}">
+<script>location.replace('${to}');</script>
+</head><body><a href="${to}">ミエルームの機能一覧へ</a></body></html>
+`, 'utf8');
+  });
+  console.log(`✓ 不動産ツール比較は非公開です。${files.length}ページを「機能一覧」へ送る形にしました（戻すときは scripts/mieroom-hikaku-switch.js）`);
+  process.exit(0);
+}
 
 const ph = list => list.map(t => `<span class="ph">${esc(t)}</span>`).join('');
 const DOC = '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>';

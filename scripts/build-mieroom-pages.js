@@ -15,6 +15,7 @@ const { execFileSync } = require('child_process');
 const { esc, og } = require('./mieroom-text');
 const shell = require('./mieroom-shell');
 const { inject } = require('./mieroom-popular');
+const { HIKAKU_OPEN } = require('./mieroom-hikaku-switch');   // 不動産ツール比較を出すか（今は非公開）
 const { templates, templateFaq, templateIndex, kaigyo, about, SOURCES } = require('./mieroom-pages-data');
 
 const ROOT = path.join(__dirname, '..');
@@ -327,15 +328,14 @@ ${a.company.map(([k, v]) => `    <tr><th scope="row">${esc(k)}</th><td>${og(v)}<
   <h2><span class="ph">なぜ、賃貸仲介の会社が</span><span class="ph">作っているのか</span></h2>
 ${checks(a.why)}
 
-  <h2 id="rules"><span class="ph">ブログと比較ページの</span><span class="ph">作り方</span></h2>
+  <h2 id="rules"><span class="ph">ブログの作り方</span></h2>
 ${steps(a.rules)}
 
   <h2>ミエルームについて</h2>
   <p>${og('反響・接客・申込・入金・売上から、契約書類、物確、LINE・SMSの追客、経理・勤怠・給与まで、賃貸仲介の仕事をひとつの画面にまとめた業務管理システムです。1店舗から使えます。')}</p>
   <div class="tprows">
     <a class="tprow" href="features.html"><b>機能一覧</b><span>${og('実際の画面で、できることを確かめる')}</span></a>
-    <a class="tprow" href="hikaku/"><b>不動産ツール比較</b><span>${og('業務管理・追客・業者間サイトなどを、公式サイトの情報で並べた表')}</span></a>
-    <a class="tprow" href="template/"><b>無料のひな形</b><span>${og('申込・売上・反響の管理表と、来店アンケート')}</span></a>
+${HIKAKU_OPEN ? `    <a class="tprow" href="hikaku/"><b>不動産ツール比較</b><span>${og('業務管理・追客・業者間サイトなどを、公式サイトの情報で並べた表')}</span></a>\n` : ''}    <a class="tprow" href="template/"><b>無料のひな形</b><span>${og('申込・売上・反響の管理表と、来店アンケート')}</span></a>
   </div>
 </div>
 ${ctaBox(P, 'ご質問は、資料請求のフォームから。', '「ご質問・ご要望」の欄に、いま困っていることをお書きください。資料は、メールでお送りします。')}

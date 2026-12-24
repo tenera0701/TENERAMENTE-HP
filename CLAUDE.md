@@ -14,7 +14,7 @@
 |---|---|
 | **記事を書く**（どちらのブログでも。毎朝の自動投稿も） | `docs/blog-style.md`（3 章） |
 | **ミエルームの記事を書く・ミエルームHPを直す** | 上に加えて `docs/mieroom-blog.md`（10 章） |
-| ミエルームの「不動産ツール比較」を直す・見直す（3か月に1回） | `docs/mieroom-blog.md` の 12 章 |
+| ミエルームの「不動産ツール比較」（2026-12-24 から**非公開**）を戻す・直す | `docs/mieroom-blog.md` の 12 章 |
 | カバー画像を作る・差し替える | `docs/blog-covers.md` |
 | ページの見た目・トップの3D・表示の速さ・アクセス解析 | `docs/site-design.md`（8 章） |
 
@@ -233,4 +233,4 @@ python3 -m http.server 8000
 
 - 公開先は https://mieroom.cloud/ 。直す場所はこのリポジトリの `mieroom/`（`mieroom-site` は自動で上書きされるので直さない）
 - 記事は `mieroom/posts/<slug>.md`（日付なしの slug）。`node scripts/build-mieroom.js` → `node scripts/build-index.js` の順に実行
-- 書いてよい製品の事実は `docs/mieroom-blog.md` の一覧だけ。**無料お試し期間は無い。料金の金額はどのページにも書かない（2026-12-23 社長）。毎朝の自動投稿では、`pinned` を付けない／外さない・`mieroom/drafts/`・`mieroom/guide/`・比較ページ（`mieroom/hikaku/`・`mieroom/compare.html`・`data/hikaku/`）を触らない**
+- 書いてよい製品の事実は `docs/mieroom-blog.md` の一覧だけ。**無料お試し期間は無い。料金の金額はどのページにも書かない（2026-12-23 社長）。毎朝の自動投稿では、`pinned` を付けない／外さない・`mieroom/drafts/`・`mieroom/guide/`・比較ページ（`mieroom/hikaku/`・`mieroom/compare.html`・`data/hikaku/`）を触らない。比較ページは 2026-12-24 から非公開なので、記事からリンクしない・他社のサービスを並べる記事を新しく作らない**

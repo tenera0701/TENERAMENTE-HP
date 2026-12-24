@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { esc } = require('./mieroom-text');
 const { templates } = require('./mieroom-pages-data');
+const { HIKAKU_OPEN } = require('./mieroom-hikaku-switch');
 
 const DIR = path.join(__dirname, '..', 'mieroom', 'assets', 'templates');
 const RULES = [
@@ -28,6 +29,7 @@ const HIKAKU = [
   [/system|tool|ichigen|excel|dx|uriage|kpi|kaigyo|fukusu|month-end|staff-visualization|keiri|kyuyo|gyomu|nyukin|go-ad|buai|soneki|tencho|zokujinka|seiseki|anken-status/, 'compare.html', '賃貸仲介の業務管理システムを比べる'],
 ];
 function hikakuBand(prefix, articleSlug) {
+  if (!HIKAKU_OPEN) return '';   // 比較を非公開にしているあいだは、帯も出さない
   const hit = HIKAKU.find(([re]) => re.test(articleSlug));
   if (!hit || !hit[1]) return '';
   return `  <a class="g-tpl g-tpl--hk" href="${prefix}${hit[1]}"><span><small>不動産ツール比較（各社の公式サイトで確認）</small><b>${esc(hit[2])}</b></span></a>\n`;

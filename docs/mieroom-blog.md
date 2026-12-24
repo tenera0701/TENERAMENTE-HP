@@ -33,14 +33,14 @@
   - **FAQ** を末尾のまとめの前に4〜5問: `<details class="faq"><summary>質問</summary><div class="faq-a">回答</div></details>`
   - 補足は `<div class="callout"><div class="ct"><span class="ci">✓</span>見出し</div><p>本文</p></div>`、注意は `<div class="callout warn">…</div>`
 - **読者**: 賃貸仲介・不動産仲介の店舗オーナー、店長、これから開業する人。「です・ます」調。一人称は「ミエルーム」または「当社」
-- **最後の訴求**は 3 章「CTA」の「最後の訴求段落は具体的に書く」に従う（「ミエルームなら〜」→ 楽になること → 「資料のご請求やデモアカウントの発行は、この下のボタンからお気軽にどうぞ」）。待ち行列の `pillar` が `../template/…` `../kaigyo.html` `../guide/…` `../hikaku/…` のときも、リンクは同じくこの段落で1回だけ。ひな形なら「この記事の項目を入れたExcelのひな形を、[無料で配っています](../template/….html)。件数が増えてきたら、ミエルームなら〜」の順で書く（ひな形を先、製品をあと）。比較ページなら「どのサービスが店に合うかは、[公式サイトの情報だけで並べた比較](../hikaku/….html)で確かめられます。」と書いてから、ミエルームの1文につなぐ（比較ページの運営が当社であることは、ページの中に書いてある）。ひな形に実際に入っている項目だけを書く
+- **最後の訴求**は 3 章「CTA」の「最後の訴求段落は具体的に書く」に従う（「ミエルームなら〜」→ 楽になること → 「資料のご請求やデモアカウントの発行は、この下のボタンからお気軽にどうぞ」）。待ち行列の `pillar` が `../template/…` `../kaigyo.html` `../guide/…` のときも、リンクは同じくこの段落で1回だけ。ひな形なら「この記事の項目を入れたExcelのひな形を、[無料で配っています](../template/….html)。件数が増えてきたら、ミエルームなら〜」の順で書く（ひな形を先、製品をあと）。ひな形に実際に入っている項目だけを書く
 - **内部リンク**（記事は `mieroom/articles/` に置かれるので相対パスに注意）: 製品トップ `../index.html`、機能一覧 `../features.html`、無料ひな形 `../template/`、開業する方へ `../kaigyo.html`、他の記事 `./<slug>.html`、TENERAMENTE 側のページ `../../lp-ai.html` など
 - **書いてよい製品の事実**: 申込管理表／売上管理／反響管理／接客管理／申込・入金管理（後ADを案件ごとに記録、一部入金・分割入金、確定売上と見込みの分離）／接客・反響成績の可視化／反響分析／フォーム自動取込・メール自動取込／メールの自動返信と自動追客（AIの追客は、決めた回数まで自動で送り、返信が来たら止まる）／来店予約・来店アンケートのフォーム／社内チャット／経理・勤怠・給与／デモアカウント発行／最短即日スタート／初期設定の代行。**オプションの機能**（「オプション」と添えて書く）: LINE連携・SMSの送信／業者間サイト連携（拡張機能）／初期費用の見積／間取り作成・マイソク作成／契約書類の作成／領収書の読み取り／MEO・AIO対策。くわしい動きとオプションかどうかは `scripts/mieroom-guide-data.js` が正。**Excel からの移し方は「表の形を見てご案内」まで**（取り込めるのは決まった形の表だけ。「そのまま取り込める」と書かない）。**「物件コンバータ」は提供中**（2026-12-24 社長「提供している・残す」）。書くときは「オプション」と添える。**無料お試し期間は無い**（FAQ に明記。「無料で試せる」と書かない）。**料金は、記事にもページにも金額を書かない**（2026-12-23 社長「金額は出さない」。書くなら「使う機能によって変わるため、お見積りでご案内」まで。11-03 にピン留めの比較記事 `bukken-converter-hikaku` へ載せていた金額もこの日に外した。戻さない）。`bukken-converter-hikaku` ではミエルームを「当社」と書かない（社長の指示。公式ブログの記事であることは冒頭の注記で示す）。
 - **機能の使い方ページ**（2026-09-24〜）: `mieroom/guide/<slug>.html` の16枚（トップの「主要機能」カードから開く）は `node scripts/build-mieroom-guide.js` が作る**生成ページ**。手で直さない。中身は `scripts/mieroom-guide-data.js`（出典はアプリ本体の使い方ガイド `templates/guide.html` だけ。オプションかどうかは `app.py` の NAV_PERM_OPTION_KEYS・PLAN_OPTION_DEFS も見て、option に明記）、実画面は `scripts/make-mieroom-guide-shots.py` がアプリの `static/manual/*.png`（一部は LP 用の実画面 `mieroom/assets/app-*.webp` と、アプリのフォルダ内の営業資料・営業LPの素材 `app:`）から切り出す。開発用URL・QR・電話番号・メールアドレス・住所（番地）・免許番号・実在の企業名はぼかす（位置は元画像の座標で決め打ち。元画像が撮り直されるとスクリプトが止まるので、ぼかし位置を確かめてから `--accept` で作り直す）。毎朝の自動投稿では触らない（sitemap への掲載だけ build-index.js が行う）
-- **比較ページ**（2026-12-24〜）: `mieroom/compare.html` と `mieroom/hikaku/` は**生成ページ**。決まりと直し方は 12 章。毎朝の自動投稿では触らない
+- **比較ページ**（`mieroom/compare.html` と `mieroom/hikaku/`）: **2026-12-24 から非公開。記事からリンクしない。他社のサービス名を並べて紹介する記事も、新しく作らない**（12 章）。生成ページなので手で直さない。毎朝の自動投稿では触らない
 - **`seoTitle`**（META・2026-12-24〜）: 検索結果に出す題名だけを、画面の題名と変えたいときに足す（ブラウザのタブと検索向け。画面の題名・一覧・表紙は `title` のまま）
 - **例文の箱**: `<div class="callout rei">…</div>` にすると、右上に「コピー」のボタンが付く（文例集の記事用。`tsuikyaku-mail-reibun` が見本）
-- **狙いキーワード**: `data/seo-keywords-mieroom.json`（`node scripts/seo-queue.js next --site=mieroom` / `done <id> <slug> --site=mieroom`）。足すときの決まり（2026-12-24 直し）: 「賃貸仲介 業務管理システム」「追客システム 比較」のような**大きい言葉は、比較ページ（12 章）で取りに行く**。記事はそれと食い合わないように、**現場の人が打つ細かい言葉**（〇〇 エクセル・テンプレート・例文・やり方・仕事内容）を選ぶ。「後AD」「AD」は広告の意味の検索に埋もれるので「賃貸仲介」を必ず添える。今ある記事と近いときは、intent に「〇〇は <slug> にあるので、△△にしぼる」と書いて食い合いを防ぐ
+- **狙いキーワード**: `data/seo-keywords-mieroom.json`（`node scripts/seo-queue.js next --site=mieroom` / `done <id> <slug> --site=mieroom`）。足すときの決まり（2026-12-24 直し）: 「賃貸仲介 業務管理システム」「追客システム 比較」のような**大きい言葉は、今ある「選び方」の記事と機能一覧に任せる**（受け持つはずだった比較ページは非公開・12 章）。新しい記事はそれと食い合わないように、**現場の人が打つ細かい言葉**（〇〇 エクセル・テンプレート・例文・やり方・仕事内容）を選ぶ。「後AD」「AD」は広告の意味の検索に埋もれるので「賃貸仲介」を必ず添える。今ある記事と近いときは、intent に「〇〇は <slug> にあるので、△△にしぼる」と書いて食い合いを防ぐ
 - 数値・事例・実績の捏造禁止、競合批判なし、連絡先を書かない、は TENERAMENTE ブログと同じ
 
 ## 11. ミエルームHPのページの作り方（2026-12-23〜）
@@ -52,8 +52,8 @@
 | 全ページのメニュー・フッター・おすすめの記事 | `scripts/mieroom-popular.js`（NAV・footCols・LIST。1か所だけ） | `node scripts/build-mieroom.js` |
 | ひな形の一覧と5枚（`template/`）・開業（`kaigyo.html`）・会社情報（`about.html`） | `scripts/mieroom-pages-data.js`（文章）・`scripts/build-mieroom-pages.js`（形）・`mieroom/assets/pages.css`（見た目） | `node scripts/build-mieroom-pages.js` → `build-mieroom.js` → `build-index.js` |
 | 機能16ページの題名・説明・「選ぶときに確かめること」・関連記事 | `scripts/mieroom-guide-seo.js`（使い方の中身は `mieroom-guide-data.js`） | `node scripts/build-mieroom-guide.js` → `build-mieroom.js` |
-| 記事の下の「ひな形・開業」の帯と「不動産ツール比較」の帯 | `scripts/mieroom-tpl-card.js` の RULES・HIKAKU | `node scripts/build-mieroom.js` |
-| 不動産ツール比較（`hikaku/` と `compare.html`） | 12 章 | `node scripts/build-mieroom-hikaku.js` → `build-mieroom.js` → `build-index.js` |
+| 記事の下の「ひな形・開業」の帯と「不動産ツール比較」の帯（比較の帯は今は非公開） | `scripts/mieroom-tpl-card.js` の RULES・HIKAKU | `node scripts/build-mieroom.js` |
+| 不動産ツール比較（`hikaku/` と `compare.html`。今は非公開） | 12 章 | `node scripts/build-mieroom-hikaku.js` → `build-mieroom.js` → `build-index.js` |
 | ひな形のExcel | `scripts/make-mieroom-templates.py` → `scripts/finish-mieroom-templates.ps1` → `scripts/finish-mieroom-templates.py` | 下の手順 |
 
 - 骨格（head・ヘッダー・フッター）は `scripts/mieroom-shell.js`、文字の折り返しなどの小道具は `scripts/mieroom-text.js`。`mieroom/template/`・`guide/`・`kaigyo.html`・`about.html` は**生成ページなので手で直さない**
@@ -65,7 +65,13 @@
 - 資料請求フォーム（`request.html`）の電話番号は任意（2026-12-23。ATLAS は お名前＋メールか本文 があれば受け付ける）。項目を必須に戻さない
 - `sitemap.xml` の更新日は、記事は META の日付、記事以外のページは `scripts/build-index.js` の `MIEROOM_REVISED`（1つの日付が、記事以外の全ページに付く）。まとめて直したときだけ変え、小さな直しでは変えない
 
-## 12. 不動産ツール比較（`mieroom/hikaku/`・`mieroom/compare.html`。2026-12-24〜）
+## 12. 不動産ツール比較（`mieroom/hikaku/`・`mieroom/compare.html`。**2026-12-24 から非公開**）
+
+> **今は公開していない。** 2026-12-24 社長「比較ページ一旦けしてほしい。他社のためにもなっちゃってるよね？」
+> - 9つのURLは「機能一覧」（`features.html`）へ送るだけの小さなページにしてある。メニュー・フッター・記事の下の帯・サイトマップ・`llms.txt` からも外した
+> - **公開していないあいだは、比較ページへのリンクを記事に書かない。他社のサービス名を並べて紹介するページや記事を新しく作らない**（他社の宣伝になるため）。すでにある物件コンバーターの記事（`bukken-converter-hikaku`）は残している
+> - 3か月に1回の見直しも、公開していないあいだはしない
+> - **戻し方**: まず下の「3か月に1回の見直し」をして、確認日を新しくする。次に `scripts/mieroom-hikaku-switch.js` の `HIKAKU_OPEN` を `true` にして、`node scripts/build-mieroom-hikaku.js` → `build-mieroom-pages.js` → `build-mieroom.js` → `build-index.js`。手で消した所は、非公開にしたコミット（題名に「不動産ツール比較を非公開に」）の差分から戻す：記事21本の本文の案内／トップのよくある質問の1文（画面と構造化データの2か所）／`llms.txt`／会社情報ページの文（`scripts/mieroom-pages-data.js` と `build-mieroom-pages.js`）／待ち行列の `pillar` と `intent`／説明書（このファイルの「最後の訴求」の `../hikaku/…` の書き方・「比較ページ」・「狙いキーワード」、リポジトリの `CLAUDE.md`）
 
 狙いは「賃貸仲介 業務管理システム」「追客システム 比較」「業者間サイト 比較」のような、**ツールを探している人の言葉**で見つけてもらうこと（社長の依頼 2026-12-24）。置き場所は mieroom.cloud の中（社長が選択）。
 

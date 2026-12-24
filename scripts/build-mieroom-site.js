@@ -14,6 +14,8 @@
 const fs = require('fs');
 const path = require('path');
 
+const { HIKAKU_OPEN } = require('./mieroom-hikaku-switch');
+
 const ROOT = path.join(__dirname, '..');
 const SRC = path.join(ROOT, 'mieroom');
 const NEW = 'https://mieroom.cloud';
@@ -56,6 +58,7 @@ function copyTree(from, to, dir) {
   fs.mkdirSync(to, { recursive: true });
   for (const name of fs.readdirSync(from)) {
     if (SKIP.has(name)) continue;
+    if (!HIKAKU_OPEN && dir === 'mieroom/assets' && /^hikaku(\.|$)/.test(name)) continue;   // 非公開の比較ページだけで使う画像・CSS・JS
     const a = path.join(from, name);
     const b = path.join(to, name);
     if (fs.statSync(a).isDirectory()) { copyTree(a, b, `${dir}/${name}`); continue; }

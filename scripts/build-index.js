@@ -448,6 +448,9 @@ function main() {
     'mieroom/features.html', 'mieroom/compare.html', 'mieroom/blog.html',
     'mieroom/request.html', 'mieroom/kaigyo.html', 'mieroom/about.html', 'mieroom/template/', 'mieroom/hikaku/', 'privacy.html',
   ];
+  // 「不動産ツール比較」を非公開にしているあいだは、サイトマップに載せない（scripts/mieroom-hikaku-switch.js）
+  const { HIKAKU_OPEN } = require('./mieroom-hikaku-switch');
+  if (!HIKAKU_OPEN) ['mieroom/compare.html', 'mieroom/hikaku/'].forEach(u => staticUrls.splice(staticUrls.indexOf(u), 1));
   // ミエルームのブログ記事（mieroom/articles/*.html）も列挙する
   const mieroomArticles = fs.readdirSync(path.join(ROOT, 'mieroom', 'articles'))
     .filter(f => f.endsWith('.html'))
@@ -465,7 +468,7 @@ function main() {
     : [];
   // ミエルームの「不動産ツール比較」（mieroom/hikaku/*.html。scripts/build-mieroom-hikaku.js が作る。入口は staticUrls の 'mieroom/hikaku/'）
   const HK_DIR = path.join(ROOT, 'mieroom', 'hikaku');
-  const mieroomHikaku = fs.existsSync(HK_DIR)
+  const mieroomHikaku = HIKAKU_OPEN && fs.existsSync(HK_DIR)
     ? fs.readdirSync(HK_DIR).filter(f => f.endsWith('.html') && f !== 'index.html').sort().map(f => `mieroom/hikaku/${f}`)
     : [];
   const postUrls = posts.map(p => `${p.slug}.html`);
