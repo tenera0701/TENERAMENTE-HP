@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">MEO運用代行の選び方｜契約前に確認する10項目と、見積もりの比べ方 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="MEO運用代行を頼むときの判断基準を、契約前に確認する10項目として整理しました。任せられる作業と手元に残る作業の線引き、見積もりを作業の単位でそろえて比べる方法、オーナー権限や解約条件の見落としまでまとめています。" />

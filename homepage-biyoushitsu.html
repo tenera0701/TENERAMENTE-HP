@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>美容室・サロンのホームページ制作｜さわれる見本あり・月額1万円〜</title>
 <meta name="description" content="美容室・サロンのホームページ制作。予約サイト・インスタ・Googleマップとの役割の分け方と、悩みや担当者で選ばれるページの作り方。さわれる見本つき。月額1万円（税別）から、名古屋のTENERAMENTEが完全オリジナルで作ります。" />

@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">AIで議事録を自動化する方法｜録音から要約・共有までの流れ — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="AIで議事録を自動化する手順を、録音・文字起こし・要約・確認・共有の5工程に分けて整理しました。録音の取り方で精度が決まる理由、会議の種類ごとに要約の指示を固定する方法、人が必ず確認する3か所、社内で回す前に決めておく情報の扱いまでまとめています。" />

@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">業務アプリの開発期間の目安｜長くなる理由と発注側ができる短縮策 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="業務アプリの開発期間は、画面の数よりも「依頼の時点で何が決まっているか」で大きく変わります。工程ごとの時間のかかり方、期間が延びる理由、見積もりの読み方、発注側が期間を短くするためにできる準備をチェックリストつきで整理しました。" />

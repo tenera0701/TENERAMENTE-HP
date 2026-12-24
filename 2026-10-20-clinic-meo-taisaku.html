@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">クリニック・医院のMEO対策｜広告規制に配慮した情報整備と口コミ対応 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="クリニックや医院のMEO対策を、医療広告の規制に配慮しながら進める手順をまとめました。診療時間・診療科目・自由診療の書き方・写真・口コミ返信の順番と、返信で個人の診療内容に触れないための線引きまで整理しています。" />

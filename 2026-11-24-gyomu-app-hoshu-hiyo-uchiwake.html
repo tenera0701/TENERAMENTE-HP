@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">業務アプリの保守・運用費に何が含まれるか｜月額で見るべきポイント — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="業務アプリの保守・運用費が何に使われているのかを5つに分けて整理し、月額に入りやすいものと別途になりやすいもの、クラウド利用料との切り分け、見積書と契約書で確認する項目、よくある失敗までをまとめました。月額の金額だけで比べないための判断材料です。" />

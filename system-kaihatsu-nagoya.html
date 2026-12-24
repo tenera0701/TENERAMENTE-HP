@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>名古屋のシステム開発・業務アプリ開発｜東海3県は訪問対応 - 株式会社TENERAMENTE</title>
 <meta name="description" content="名古屋のシステム開発・業務アプリ開発なら株式会社TENERAMENTE。Excel・紙・既製のツールでは回りきらない業務を、AIを組み込んだ御社専用の業務システムとして開発します。愛知・岐阜・三重は訪問対応。画面で触れる試作から始め、公開後の保守・改修まで同じチームが担当します。初回相談は無料です。" />

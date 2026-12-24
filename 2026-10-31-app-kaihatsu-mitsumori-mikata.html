@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">アプリ開発の見積書の見方｜項目ごとの意味と、2社を比べるときの注意点 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="アプリ開発の見積書に並ぶ項目の意味と、2社の見積もりを同じ条件にそろえて比べる手順を整理しました。金額が大きく違うときに何が起きているか、書かれていないと後で揉めるところ、依頼前に発注側で決めておくことまでまとめています。" />

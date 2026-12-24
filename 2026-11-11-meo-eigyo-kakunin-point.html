@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">MEO対策の営業を受けたときの確認ポイント｜契約前に聞くべき7つの質問 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="MEO対策の営業を受けたときに、その場で判断せずに持ち帰るための確認の手順をまとめました。契約前に聞くべき7つの質問、回答の読み分け方、資料と見積もりで確かめる箇所、断るときの言い方まで整理しています。" />

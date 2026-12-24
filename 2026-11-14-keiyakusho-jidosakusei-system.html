@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">契約書の作成を自動化する方法｜ひな形の管理からシステム化までの段階 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="契約書を毎回手で作っている状態から自動化へ進むまでを、ひな形の洗い出し・差し込みの作り方・データの入口・保管ルールの4段階に分けて整理しました。3つの作り方の違い、導入前のチェックリスト、よくある失敗の避け方まで具体的にまとめています。" />

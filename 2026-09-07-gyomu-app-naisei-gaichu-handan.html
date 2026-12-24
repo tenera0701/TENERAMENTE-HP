@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">業務アプリは内製か外注か｜小さな会社の判断基準と切り替えの目安 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="業務アプリを内製するか外注するかは、「作れるか」ではなく「作った人がいなくなっても続けられるか」で決まります。内製が向く業務と外注が向く業務、ノーコードの限界が出る場所、切り替えを考える5つの目安を整理しました。" />

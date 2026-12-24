@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">業務マニュアルの作り方｜属人化を外す手順と、更新が続く仕組み — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="業務マニュアルは、書く前に読み手と範囲を決め、判断の基準まで書き出すと属人化が外れます。作る順番、1本あたりの項目、更新が止まらない仕組みまで、明日から着手できる形でまとめました。" />

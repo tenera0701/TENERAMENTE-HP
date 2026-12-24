@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">MEO対策の“見える化”とは｜順位計測ツールで確認すべき指標と使い方 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="MEO対策の成果を数字で確認するための順位計測ツールの使い方をまとめました。1つの順位だけを見ても判断できない理由、地点を分けて測るジオグリッドの考え方、計測で確認すべき指標、測る語と地点の決め方、動いた数字の読み方までを整理しています。" />

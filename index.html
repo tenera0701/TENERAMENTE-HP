@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>業務改善AIアプリ開発・AI導入支援・AI研修の株式会社TENERAMENTE｜名古屋</title>
 <meta name="description" content="名古屋のAI開発企業、株式会社TENERAMENTE。中小企業のAI導入支援・AI研修（生成AI研修）から、Claude CodeなどのAI支援開発による業務アプリ開発・AIツール開発まで、相談から定着・仕組みづくりまで一つのチームで伴走します。HP/LP制作・MEO/AIO運用も。" />

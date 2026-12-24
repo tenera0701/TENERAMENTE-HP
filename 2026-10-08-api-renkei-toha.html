@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">API連携とは｜業務システムをつなぐ仕組みと、依頼前に確認すること — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="API連携とは何かを、業務システムをつなぐ仕組みの話として整理しました。手作業のデータ移しとの違い、CSVやRPAとの使い分け、できること・できないこと、依頼前に確認する6項目までまとめています。" />

@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">受発注管理システムを中小企業が小さく始める手順と費用の考え方 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="受発注管理をFAX・電話・Excelのまま回している中小企業が、どこから手を付ければいいのかを手順で整理しました。6つの工程への棚卸し、着手順の決め方、受注の入口のそろえ方、費用の見方、導入前のチェックリストとよくある失敗までまとめています。" />

@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">ブログの更新頻度はどれくらい必要か｜続けるための現実的な設計 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="ブログの更新頻度をどう決めるかを、SEOに効く部分と効かない部分の切り分け、自社に必要な本数の出し方、週1・月2・月1それぞれの目安、更新が止まる原因と対処までまとめました。本数を決める前に読んでいただきたい設計の話です。" />

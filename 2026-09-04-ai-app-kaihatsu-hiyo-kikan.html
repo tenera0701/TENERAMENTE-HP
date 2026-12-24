@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">業務改善AIアプリ開発の費用と期間｜初期費用30万円〜の内訳と進め方 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="業務改善AIアプリの開発費用は「初期費用」と「月額」に分けて読むと判断がぶれません。初期費用30万円〜に何が含まれ何が月額なのか、期間の目安の考え方、費用を左右する要因、見積もりの読み方、3回のミーティングで小さく始める進め方を解説します。" />

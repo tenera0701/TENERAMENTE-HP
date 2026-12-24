@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>名古屋のAI導入支援｜愛知・岐阜・三重の中小企業へ訪問対応 - 株式会社TENERAMENTE</title>
 <meta name="description" content="名古屋のAI導入支援なら株式会社TENERAMENTE。愛知・岐阜・三重は訪問、それ以外はオンラインで、生成AI（ChatGPT・Claude・Gemini）の社内導入を、最初に試す1業務の選定から利用ルール・試行・社内研修・定着まで伴走します。初回相談（60分）は無料です。" />

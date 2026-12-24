@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">Claude Codeでのアプリ開発は何が違う？｜進め方・品質・費用 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="Claude Codeでのアプリ開発は、触れる試作が早く出て、仕様の擦り合わせが画面ベースになり、修正の往復が軽くなります。発注側が確認すべきテスト・レビュー・保守の体制、費用と期間への影響の考え方、向く案件と向かない案件を整理しました。" />

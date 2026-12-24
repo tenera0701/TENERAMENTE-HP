@@ -10,7 +10,8 @@
 })();
 
 /* 開いた直後の後回し（html.saki。assets/site.css の末尾）を、最初の表示が出てから少しずつ外す。
-   一度に外すと画面が一瞬止まるので、短く区切って並べ、全部終わったら印ごと消す */
+   一度に外すと画面が一瞬止まるので、短く区切って並べ、全部終わったら印ごと消す。
+   途中で押されたとき・キーを打たれたときは、頭の1行がその瞬間に印を消す（ページ内リンクの行き先がずれないように） */
 (function () {
   var h = document.documentElement;
   if (!h.classList.contains('saki')) return;
@@ -28,7 +29,6 @@
   }
   requestAnimationFrame(function () { requestAnimationFrame(function () { setTimeout(start, 0); }); });
   setTimeout(start, 2500);   /* 裏のタブで開いたとき（描かれない間は上の合図が来ない） */
-  window.addEventListener('hashchange', start);
 })();
 
 /* TENERAMENTE — shared site chrome (header / mobile menu / footer / floating CTA)

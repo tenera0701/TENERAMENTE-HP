@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">AI業務改善の進め方｜定型業務の棚卸しから自動化・アプリ化までの5段階 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="AI業務改善は「棚卸し→標準化→AIで下書き・判断支援→自動化→専用アプリ化」の5段階で進めると失敗しにくくなります。各段階でやること、次へ進む判断基準、やめどきを、定型業務を多く抱える中小企業向けに整理します。" />

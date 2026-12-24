@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">ホームページのリニューアルのタイミング｜作り直す7つのサインと判断基準 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="ホームページのリニューアルのタイミングは、見た目の古さではなく「今のサイトが機会を落としているか」で判断します。作り直しを検討すべき7つのサイン、まだ全面改修が不要な場合の見分け方、着手前に決めておくことを整理しました。" />

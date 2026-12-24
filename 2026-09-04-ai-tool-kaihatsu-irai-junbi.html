@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">AIツール開発を依頼する前に決めておく7つのこと｜要件の伝え方と相談準備 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="AIツール開発を外注する前に、対象業務・入力と出力・AIに任せる範囲・使う人・データの所在・失敗時の扱い・完成の定義の7項目を決めておくと、見積もりのブレと手戻りが減ります。相談に持っていくものと、見積もりで確認する点も整理しました。" />

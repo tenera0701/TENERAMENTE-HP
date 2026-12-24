@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">生成AIの情報漏えい対策｜入力してよい情報の線引きと、会社で決めること — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="生成AIを社員に使わせたいけれど情報漏えいが心配、という会社に向けて、漏えいが起きる経路、入力してよい情報を見分ける3つの質問、業務別の線引き表、契約と設定の確認点、誤って入力したときの動き方までを整理しました。" />

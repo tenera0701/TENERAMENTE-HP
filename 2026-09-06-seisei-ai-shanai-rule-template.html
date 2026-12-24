@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">生成AIの社内ルールをテンプレートで作る｜最低限決める10項目 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="生成AIの社内ルールは、長い規程を作るより「入力してよい情報の線引き」「使ってよいツール」「出力物の確認責任」を1枚に収めたほうが守られます。テンプレートに載せる10項目と、それぞれの決め方を具体例つきで整理しました。" />

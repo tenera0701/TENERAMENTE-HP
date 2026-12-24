@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>名古屋のホームページ制作｜完全オリジナル・月額1万円〜 - 株式会社TENERAMENTE</title>
 <meta name="description" content="名古屋のホームページ制作なら株式会社TENERAMENTE。テンプレートを使わない完全オリジナルを、月額1万円（税別）から。サーバー・保守・毎月1回までの差し替え代行込み。地域の検索で見つけてもらい、問い合わせにつながる流れから設計します。打ち合わせはオンラインで完結。" />

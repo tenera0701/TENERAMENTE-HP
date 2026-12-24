@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">企業向けChatGPT研修の進め方｜受けて終わりにしない準備と研修後の動き — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="社員向けにChatGPTの研修を行う企業のための、進め方のガイドです。研修前の題材集めと対象者の分け方、当日の運営、研修の翌日から1か月の動きまでを順番に整理し、チェックリストとよくある失敗もまとめました。" />

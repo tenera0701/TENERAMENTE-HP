@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>開発事例・制作実績｜業務システムとホームページ - 株式会社TENERAMENTE（名古屋）</title>
 <meta name="description" content="株式会社TENERAMENTEが自社で開発し、毎日の業務や販売に使っているシステムの事例です。業務管理ポータル「ATLAS」、賃貸仲介の業務管理「ミエルーム」、LINE運用の「LDash」、Instagram運用の「IGDash」、MEOツールなどの実画面と、制作したホームページ、開いてさわれる6業種の制作見本をご紹介します。" />

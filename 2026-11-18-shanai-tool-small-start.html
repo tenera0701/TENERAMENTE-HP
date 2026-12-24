@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">社内ツールを小さく作って試す方法｜最初の1画面から始める頼み方 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="いきなり大きなシステムを作るのが不安なとき、最初の1画面から小さく作って試す進め方をまとめました。小さくする単位の決め方、最初に作る画面を選ぶ基準、依頼時に渡すもの、試した後に広げる・やめる・置き換えるの判断、よくある失敗までを順番に整理しています。" />

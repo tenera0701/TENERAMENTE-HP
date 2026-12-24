@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">Excelの共有・同時編集の限界｜壊れる前に移行を判断する基準 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="Excelの共有・同時編集で起きるトラブルを、原因と移行の判断基準から整理しました。共有方法ごとにできることの違い、移行を考えはじめる5つのサイン、Excelのままで改善できる範囲、移行の順番までをまとめています。" />

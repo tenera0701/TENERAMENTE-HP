@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">ChatGPT・Claude・Geminiの違いと業務での使い分け — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="ChatGPT・Claude・Geminiの違いを、性能の優劣ではなく業務での使い分けの観点から整理しました。3つに共通していること、一般的な傾向としての違い、選ぶときに確認する項目、社内で使う前に決めること、2週間で試す手順までをまとめています。" />

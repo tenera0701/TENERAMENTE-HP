@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">RPAとは｜中小企業での使いどころと、AIとの使い分けを整理 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="RPAとは何か、中小企業でどの業務に向くのかを、AIとの違いと使い分けの基準まで含めて整理しました。入れる前に決めておくこと、止まったときに誰も直せない状態を避ける進め方までまとめています。" />

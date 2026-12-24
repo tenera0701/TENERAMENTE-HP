@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">ホームページ制作の費用相場｜依頼先4つの早見表と、月額制の総額の比べ方 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="ホームページ制作の費用相場は、自作で無料〜数万円、フリーランスで数万〜数十万円、中小の制作会社で数十万〜百数十万円、大手で数百万円規模が目安です。月額制を1年・3年・5年の総額で比べる計算と、見積もりで確かめる項目もまとめました。" />

@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>AI活用支援｜RAG構築・業務の自動化から社内導入・研修まで - 株式会社TENERAMENTE（名古屋）</title>
 <meta name="description" content="中小企業のAI活用をまとめて支援します。RAG（社内データ検索）の構築、問い合わせ対応や日報集約などの業務の自動化から、社内へのAI導入・社員研修まで、「どこから始める？」の相談から伴走。自社の開発・運用で毎日AIを使う、名古屋のAI開発企業TENERAMENTE。初回相談は無料です。" />

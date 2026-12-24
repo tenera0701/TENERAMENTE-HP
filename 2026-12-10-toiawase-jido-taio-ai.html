@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">問い合わせの自動対応をAIに任せる設計｜人が対応すべき境界線 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="問い合わせの一次対応をAIで自動化したい会社に向けて、AIに任せる問い合わせと人が受けるべき問い合わせの境界線、設計の手順、人への引き継ぎ方、公開前のチェックリストとよくある失敗を整理しました。" />

@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8" />
-<script>(function(d,n){d.classList.add('js');if(!location.hash&&(!n||n.type==='navigate'))d.classList.add('saki')})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title data-meta="title">MEO対策の費用相場と料金の内訳｜自社運用と代行の分かれ目 — TENERAMENTE Blog</title>
 <meta name="description" data-meta="description" content="MEO対策の費用相場を調べても金額の幅が広く、判断しづらいのは、月額に含まれる作業が会社ごとに違うためです。料金を初期設定・投稿・口コミ返信・順位計測といった作業単位に分解し、自社運用と代行の分かれ目、見積書の読み方を整理します。" />
