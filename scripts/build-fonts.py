@@ -35,7 +35,7 @@ def japanese(k,fam,wt,f,core):
         if s: R.append(s)
     cmap=set(TTFont(SRC+'/'+f).getBestCmap()); cnt=collections.Counter(c for s in R for c in s if c in cmap)
     # 本文と太字（400・700）の共通には、かな・英数字・よく使う記号をいつも入れる。ほかの太さは使った字だけ
-    base=set() if wt not in (400,700) else {c for c in set(range(0x20,0x7F))|set(range(0x3041,0x3097))|set(range(0x30A1,0x30FD))|set(map(ord,'、。・「」『』（）！？〜％￥…—→↗×＋－／：'))if c in cmap}
+    base={c for c in (0x20,0xA0,0x3000) if c in cmap} if wt not in (400,700) else {0x20,0xA0,0x3000}&cmap|{c for c in set(range(0x20,0x7F))|set(range(0x3041,0x3097))|set(range(0x30A1,0x30FD))|set(map(ord,'、。・「」『』（）！？〜％￥…—→↗×＋－／：'))if c in cmap}
     A={c for c in cnt if cnt[c]>=core*len(R)}|base
     pg={c:tuple(i for i,s in enumerate(R) if c in s) for c in cnt}
     rest=sorted((c for c in cnt if c not in A),key=lambda c:(cnt[c]<=6,-cnt[c] if cnt[c]>6 else 0,pg[c],c)); css=[]; n=0
