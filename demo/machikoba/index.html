@@ -8,10 +8,8 @@
 <meta name="robots" content="noindex, follow" />
 <meta name="theme-color" content="#d9dcde" />
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;600&family=Murecho:wght@400;500;700;900&display=swap" />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@900&display=swap&text=%E6%9C%94%E7%B2%BE%E5%B7%A5%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE" />
+<link rel="preload" href="fonts/murecho-900.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="fonts.css" />
 <link rel="stylesheet" href="../common/demo.css" />
 <style>
 :root{--bg:#d9dcde;--ink:#0d0f10;--lime:#d6ff1c;--mid:#c6cacd}
@@ -131,7 +129,7 @@ h1,h2,h3{font-weight:900;letter-spacing:-.01em}.n{font-family:"Chivo Mono",ui-mo
 </main>
 
 <script src="../common/demo.js"></script>
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script defer src="../../assets/vendor/three-r128.min.js"></script>
 <script>
 (function () {
   var D = window.Demo, $ = function (s) { return document.querySelector(s); }, sec = $('#lathe'), ops = document.querySelectorAll('.op'), G = null;
