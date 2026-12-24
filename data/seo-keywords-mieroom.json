@@ -2378,7 +2378,9 @@
         "raiten-hearing-koumoku",
         "kojin-joho-toriatsukai"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "raiten-enquete-tsukurikata",
+      "doneAt": "2026-12-24"
     },
     {
       "id": "m237",
