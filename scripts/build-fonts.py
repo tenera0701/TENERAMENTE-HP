@@ -3,7 +3,7 @@
 #   元の書体: Google Fonts の公開置き場（github.com/google/fonts の ofl/）の ttf。リポジトリには入れない
 #   ji.json : {ページ: {"書体名|…#太さ": "使っている字"}}。無ければ今ある assets/fonts をそのまま使えばよい
 #             （新しい記事に珍しい字が出ても、控えの組から自動で読まれるので、毎回作り直す必要は無い）
-# 分け方: 1) 控え = JIS の漢字を文字番号の順に区切った物（珍しい字が出たときだけ読まれる）
+# 分け方: 1) 控え = 書体に入っている残りの字を文字番号の順に区切った物（珍しい字が出たときだけ読まれる）
 #         2) 追加 = このHPで使ったことのある字   3) 共通 = 多くのページに出る字（先読みする）
 #   後に書いた物が優先されるので、CSS は 控え → 追加 → 共通 の順に書く
 import sys,json,collections,os,io
@@ -11,8 +11,8 @@ from fontTools import subset
 from fontTools.ttLib import TTFont
 SRC=sys.argv[1]; JI=json.load(open(sys.argv[2],encoding='utf-8')); ONLY=sys.argv[3] if len(sys.argv)>3 else None
 OUT=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'assets','fonts','v1'); os.makedirs(OUT,exist_ok=True)
-# 記号, 書体名, 太さ, 元のファイル, 共通に入れる割合, 控えに第2水準まで入れるか
-W=[('z4','Zen Kaku Gothic New',400,'ZenKakuGothicNew-Regular.ttf',.08,1),('z7','Zen Kaku Gothic New',700,'ZenKakuGothicNew-Bold.ttf',.08,1),('z5','Zen Kaku Gothic New',500,'ZenKakuGothicNew-Medium.ttf',.08,0),('z9','Zen Kaku Gothic New',900,'ZenKakuGothicNew-Black.ttf',.15,0),('m6','Shippori Mincho',600,'ShipporiMincho-SemiBold.ttf',.35,0)]
+# 記号, 書体名, 太さ, 元のファイル, 共通に入れる割合
+W=[('z4','Zen Kaku Gothic New',400,'ZenKakuGothicNew-Regular.ttf',.08),('z7','Zen Kaku Gothic New',700,'ZenKakuGothicNew-Bold.ttf',.08),('z5','Zen Kaku Gothic New',500,'ZenKakuGothicNew-Medium.ttf',.08),('z9','Zen Kaku Gothic New',900,'ZenKakuGothicNew-Black.ttf',.15),('m6','Shippori Mincho',600,'ShipporiMincho-SemiBold.ttf',.35)]
 LATIN='U+0-FF,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD'
 L=[('is','Instrument Sans','400 700','normal','InstrumentSans_wdth-wght.ttf'),('ir','Instrument Serif','400','normal','InstrumentSerif-Regular.ttf'),('ii','Instrument Serif','400','italic','InstrumentSerif-Italic.ttf'),('p4','TNR Mono','400','normal','IBMPlexMono-Regular.ttf'),('p5','TNR Mono','500','normal','IBMPlexMono-Medium.ttf')]
 def cut(font,codes,name):
@@ -25,17 +25,8 @@ def rng(cs):
         if c==b+1 if c else False: b=c; continue
         r.append(f'U+{a:X}' if a==b else f'U+{a:X}-{b:X}'); a=b=c
     return ','.join(r)
-def jis(level2):
-    s=set(range(0x20,0x7F))
-    for hi in list(range(0x81,0xA0))+list(range(0xE0,0xEB)):
-        for lo in list(range(0x40,0x7F))+list(range(0x80,0xFD)):
-            v=hi<<8|lo
-            if not level2 and v>0x9872: continue
-            try: s.add(ord(bytes([hi,lo]).decode('cp932')))
-            except Exception: pass
-    return {c for c in s if c<0xE000 or c>0xF8FF}
 def face(fam,wt,name,ur,style='normal'): return f"@font-face{{font-family:'{fam}';font-style:{style};font-weight:{wt};font-display:swap;src:url(fonts/v1/{name}.woff2) format('woff2');unicode-range:{ur}}}"
-def japanese(k,fam,wt,f,core,l2):
+def japanese(k,fam,wt,f,core):
     R=[]
     for p,m in JI.items():
         s=set()
@@ -48,8 +39,9 @@ def japanese(k,fam,wt,f,core,l2):
     A={c for c in cnt if cnt[c]>=core*len(R)}|base
     pg={c:tuple(i for i,s in enumerate(R) if c in s) for c in cnt}
     rest=sorted((c for c in cnt if c not in A),key=lambda c:(cnt[c]<=6,-cnt[c] if cnt[c]>6 else 0,pg[c],c)); css=[]; n=0
-    rare=sorted(c for c in jis(l2) if c in cmap and c not in A and c not in cnt)
-    N=200; sym=[c for c in rare if c<0x3400 or c>0x9FFF]; kan=[c for c in rare if 0x3400<=c<=0x9FFF]
+    # 控えは、元の書体に入っている字を全部（人名の漢字・第2水準・記号まで。Google の配り方と同じだけ出せる）
+    rare=sorted(c for c in cmap if c>=0x20 and not 0xE000<=c<=0xF8FF and c not in A and c not in cnt)
+    N=200 if len(rare)<8000 else 500; sym=[c for c in rare if c<0x3400 or c>0x9FFF]; kan=[c for c in rare if 0x3400<=c<=0x9FFF]
     B=[sym[i:i+N] for i in range(0,len(sym),N)]+[kan[i:i+N] for i in range(0,len(kan),N)]
     for i,b in enumerate(B):
         # 漢字の控えは、文字番号の範囲をまとめて書く（中に無い字があっても、後に書いた組か次の書体が使われる）。
