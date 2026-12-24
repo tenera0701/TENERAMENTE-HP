@@ -2250,7 +2250,10 @@
         "2026-11-21-homepage-renewal-irai-nagare",
         "2026-12-06-homepage-koushin-tomaru"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-25-homepage-seisaku-gaisha-henkou",
+      "doneAt": "2026-12-24",
+      "coverTitle": "ホームページの制作会社を変更する手順｜ドメインとデータの引き継ぎ"
     },
     {
       "id": "k153",

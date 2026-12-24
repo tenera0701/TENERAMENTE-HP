@@ -2378,7 +2378,10 @@
         "raiten-hearing-koumoku",
         "kojin-joho-toriatsukai"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "raiten-enquete-tsukurikata",
+      "doneAt": "2026-12-24",
+      "coverTitle": "賃貸の来店アンケートの作り方｜書いてもらう項目と、書きやすい順番"
     },
     {
       "id": "m237",
