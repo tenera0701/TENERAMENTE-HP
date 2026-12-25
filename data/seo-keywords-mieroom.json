@@ -2398,7 +2398,9 @@
         "go-ad-nyukin-kanrihyo",
         "kanri-gaisha-yaritori-kanri"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "chintai-ad-seikyusho-kakikata",
+      "doneAt": "2026-12-25"
     },
     {
       "id": "m253",

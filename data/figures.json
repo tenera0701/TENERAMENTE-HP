@@ -8027,6 +8027,71 @@
           "sub": "方法と時間、使い道"
         }
       ]
+    },
+    {
+      "id": "2026-12-26-machikoba-homepage-noseru-koto",
+      "site": "teneramente",
+      "article": "posts/2026-12-26-machikoba-homepage-noseru-koto.md",
+      "anchor": "製品を載せられないときは、形・材質・工程で見せる",
+      "type": "compare",
+      "label": "WHAT TO SHOW",
+      "title": "製品を載せられないときの、見せ方の分け方",
+      "alt": "載せないものは製品名と用途、取引先の名前、写真に写り込んだ図面。見せられるものは形の説明、材質と加工の順番、難しかった点と解決の方法、自社で作った見本の部品、という対比の図",
+      "caption": "製品名を出さなくても、形・材質・工程と見本の部品で、できることは伝えられます。",
+      "columns": [
+        {
+          "head": "載せないもの",
+          "tone": "bad",
+          "items": [
+            "製品名と用途",
+            "取引先の名前",
+            "写真に写り込んだ図面"
+          ]
+        },
+        {
+          "head": "見せられるもの",
+          "tone": "good",
+          "items": [
+            "形の説明",
+            "材質と加工の順番",
+            "難しかった点と解決の方法",
+            "自社で作った見本の部品"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chintai-ad-seikyusho-kakikata",
+      "site": "mieroom",
+      "article": "mieroom/posts/chintai-ad-seikyusho-kakikata.md",
+      "anchor": "送る時期は、起点・締め日・送る日の順で決める",
+      "type": "pipeline",
+      "label": "BILLING SCHEDULE",
+      "title": "ADの請求書を送る日の決め方",
+      "alt": "起点を確かめる、相手の締め日を確かめる、送る日を決める、送る人を決める、入金の予定日を書く、という契約した日のうちに決める5つの段を流れで表した図",
+      "caption": "5つとも、契約した日のうちに案件の記録へ書き込みます。",
+      "stages": [
+        {
+          "name": "起点",
+          "sub": "請求してよくなる日"
+        },
+        {
+          "name": "締め日",
+          "sub": "相手が受け付ける期限"
+        },
+        {
+          "name": "送る日",
+          "sub": "締め日に余裕をもって"
+        },
+        {
+          "name": "送る人",
+          "sub": "担当者か事務の1人"
+        },
+        {
+          "name": "入金予定日",
+          "sub": "相手の決まりから日付で"
+        }
+      ]
     }
   ]
 }
