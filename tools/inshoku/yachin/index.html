@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>家賃の時給 計算シート｜飲食店の無料ツール</title>
+<meta name="description" content="家賃を1時間あたりに直して、足りない時間帯を見つけます。">
+<meta property="og:title" content="家賃の時給 計算シート"><meta property="og:description" content="家賃を1時間あたりに直して、足りない時間帯を見つけます。">
+<style>
+:root { --ink:#1d1a16; --sub:#6f675b; --line:#e4dccd; --bg:#F6F1E7; --acc:#E2602A; --acc2:#FFF0E6; --ok:#1F8A57; --ok2:#E6F5EC; --ng:#C93A2B; --ng2:#FCEBE8; }
+* { box-sizing:border-box; } html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:"Hiragino Sans","ヒラギノ角ゴシック","Noto Sans JP",sans-serif; font-size:16px; line-height:1.65; word-break:auto-phrase; }
+header { background:var(--ink); color:#fff; padding:18px 16px 20px; } header div { max-width:720px; margin:0 auto; }
+header .b { font-size:12px; opacity:.75; } h1 { margin:2px 0 6px; font-size:24px; line-height:1.35; } header p { margin:0; font-size:14px; opacity:.9; }
+main { max-width:720px; margin:0 auto; padding:14px; }
+.card { background:#fff; border:1.5px solid var(--line); border-radius:18px; padding:16px; margin-bottom:14px; }
+h2 { font-size:18px; margin:0 0 4px; line-height:1.4; } .lead { margin:0 0 12px; color:var(--sub); font-size:14px; }
+label { display:block; font-weight:800; font-size:14px; margin:12px 0 4px; } label small { font-weight:600; color:var(--sub); }
+input, textarea, select { width:100%; padding:11px 12px; border:1.5px solid var(--line); border-radius:12px; font:inherit; font-size:16px; background:#fff; color:var(--ink); }
+input:focus, textarea:focus, select:focus { outline:3px solid #f7c6ae; border-color:var(--acc); }
+.unit { position:relative; } .unit i { position:absolute; right:13px; top:50%; transform:translateY(-50%); font-style:normal; color:var(--sub); font-size:14px; pointer-events:none; } .unit input { padding-right:52px; }
+button { font:inherit; font-weight:800; font-size:14px; border:1.5px solid var(--ink); background:#fff; color:var(--ink); border-radius:12px; padding:9px 13px; cursor:pointer; min-height:42px; }
+button.p { background:var(--acc); border-color:var(--acc); color:#fff; } button.s { font-size:13px; padding:5px 10px; min-height:36px; border-color:var(--line); } button.x { border:none; color:var(--sub); padding:4px 8px; min-height:36px; }
+.row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; } .mt { margin-top:12px; } .sp { flex:1; }
+.today { background:var(--ink); color:#fff; border-radius:16px; padding:16px; margin-bottom:14px; } .today .k { font-size:12px; opacity:.8; } .today .v { font-size:24px; font-weight:900; line-height:1.4; margin:4px 0 12px; } .today button { background:transparent; border-color:#fff; color:#fff; } .today button.p { background:var(--acc); border-color:var(--acc); }
+.today + .row { margin-bottom:12px; } .ph { border-top:1.5px solid var(--line); padding:12px 0; } .ph .w { display:inline-block; font-size:12px; font-weight:800; background:var(--acc2); color:#9c3a10; border-radius:8px; padding:2px 8px; }
+.ph .ng { color:var(--sub); text-decoration:line-through; font-size:14px; margin-top:4px; } .ph .ok { font-size:18px; font-weight:900; line-height:1.45; margin:2px 0 8px; } .ph .ok.hide { color:transparent; background:var(--acc2); border-radius:10px; position:relative; cursor:pointer; } .ph .ok.hide::after { content:"タップで答え"; color:#9c3a10; font-size:14px; position:absolute; left:12px; top:50%; transform:translateY(-50%); }
+.it { display:flex; gap:10px; align-items:center; border-top:1.5px solid var(--line); padding:10px 0; } .it .t { flex:1; font-weight:700; line-height:1.5; } .it .t input { margin-top:4px; padding:5px 9px; font-size:14px; border-radius:9px; font-weight:500; }
+.mk { display:flex; gap:6px; } .mk button { width:46px; height:46px; padding:0; border-radius:50%; font-size:20px; border-color:var(--line); color:#a79f92; } .mk .o.on { background:var(--ok); border-color:var(--ok); color:#fff; } .mk .n.on { background:var(--ng); border-color:var(--ng); color:#fff; }
+.cb { width:32px; height:32px; min-height:32px; border-radius:10px; border:2px solid var(--ink); padding:0; flex:none; font-size:18px; line-height:1; } .cb.on { background:var(--ok); border-color:var(--ok); color:#fff; } .it.done .t { color:var(--sub); }
+.grp { font-weight:900; margin:16px 0 4px; color:var(--acc); }
+.score { display:flex; align-items:baseline; gap:8px; margin:10px 0 6px; } .score b { font-size:34px; line-height:1; } .bar { height:12px; border-radius:99px; background:var(--line); overflow:hidden; } .bar i { display:block; height:100%; background:var(--ok); transition:width .25s; }
+.msg { background:var(--acc2); border-radius:12px; padding:11px 13px; margin-top:12px; font-size:15px; } .msg.ok { background:var(--ok2); } .msg.ng { background:var(--ng2); }
+.big { text-align:center; padding:16px 10px; border-radius:16px; background:var(--ink); color:#fff; margin-top:14px; } .big .k { font-size:13px; opacity:.85; } .big .v { font-size:38px; font-weight:900; line-height:1.25; } .big .n { font-size:13px; opacity:.85; }
+.outs { display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin-top:8px; } .outs > div { border:1.5px solid var(--line); border-radius:14px; padding:10px; text-align:center; } .outs .k { font-size:12px; color:var(--sub); font-weight:700; line-height:1.4; } .outs .v { font-size:21px; font-weight:900; } .outs .ng .v { color:var(--ng); } .outs .ok .v { color:var(--ok); }
+.rw { border:1.5px solid var(--line); border-radius:14px; padding:10px 12px 12px; margin-bottom:10px; } .rw .g { display:grid; grid-template-columns:repeat(2,1fr); gap:0 10px; } .rw .g.c3 { grid-template-columns:repeat(3,1fr); } .rw .g.c3 input { padding:11px 9px; } .rw .g > div.full { grid-column:1/-1; } .rw label { margin:6px 0 2px; font-size:12px; color:var(--sub); } .rw .r { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:8px; font-weight:800; font-size:14px; } .rw .r b { font-size:19px; }
+.rk { counter-reset:n; margin:8px 0 0; padding:0; list-style:none; } .rk li { counter-increment:n; display:flex; gap:10px; align-items:center; border-top:1.5px solid var(--line); padding:9px 0; font-weight:700; } .rk li::before { content:counter(n); width:28px; height:28px; border-radius:50%; background:var(--ink); color:#fff; display:grid; place-items:center; font-size:14px; flex:none; } .rk li:first-child::before { background:var(--acc); } .rk li span { flex:1; } .rk li.bad b { color:var(--ng); }
+.board { background:#23302b; color:#fff; border:9px solid #8a5f3b; border-radius:12px; padding:20px 14px; text-align:center; font-weight:900; font-size:21px; line-height:1.6; white-space:pre-wrap; margin-top:14px; } .board::first-line { font-size:32px; color:#FFD98A; }
+.out { white-space:pre-wrap; background:var(--acc2); border-radius:14px; padding:14px; margin:8px 0 10px; font-size:16px; } 
+.st { display:flex; gap:12px; border-top:1.5px solid var(--line); padding:14px 0; } .st > b { width:36px; height:36px; border-radius:50%; background:var(--acc); color:#fff; display:grid; place-items:center; flex:none; font-size:18px; } .st h3 { margin:3px 0 2px; font-size:18px; line-height:1.4; } .st p { margin:0; font-size:14px; color:var(--sub); } .st .say { background:var(--ok2); border-radius:12px; padding:9px 12px; font-weight:800; margin-top:8px; }
+.chips { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px; } .chips button { border-radius:99px; border-color:var(--line); } .chips .on { background:var(--ink); color:#fff; border-color:var(--ink); }
+table { width:100%; border-collapse:collapse; font-size:14px; } td, th { border-top:1.5px solid var(--line); padding:7px 4px; text-align:left; } th { color:var(--sub); font-size:12px; border:none; } td:last-child { text-align:right; font-weight:800; }
+.note { font-size:13px; color:var(--sub); } footer { max-width:720px; margin:0 auto; padding:4px 16px 44px; color:var(--sub); font-size:13px; } footer a { color:var(--acc); }
+#toast { position:fixed; left:50%; bottom:26px; transform:translate(-50%,20px); background:var(--ink); color:#fff; border-radius:99px; padding:10px 18px; font-weight:800; font-size:14px; opacity:0; transition:.2s; pointer-events:none; white-space:nowrap; } #toast.on { opacity:1; transform:translate(-50%,0); }
+@media print { header { background:#fff; color:#000; padding:0 0 8px; } body { background:#fff; font-size:13px; } button, .noprint, #toast, input[type=date] { display:none !important; } .mk button, .cb { display:inline-block !important; } .card { border:none; padding:0; break-inside:avoid; } }
+</style>
+</head>
+<body>
+<header><div><div class="b">飲食店で使える無料ツール</div><h1>家賃の時給 計算シート</h1><p>家賃を1時間あたりに直して、足りない時間帯を見つけます。</p></div></header>
+<main id="m"></main>
+<footer>
+  <p>入れた内容は、この端末のブラウザの中だけに残ります（どこにも送りません）。登録もいりません。</p>
+  <div class="row noprint"><button class="s" onclick="print()">印刷する</button><button class="s" onclick="copy(location.href)">このページのURLをコピー</button></div>
+  <p>インスタ <a href="https://www.instagram.com/misemawasi/" target="_blank" rel="noopener">@misemawasi</a> の動画「家賃25万円のお店、1時間いくら払ってる？」に合わせて作りました。</p>
+</footer>
+<div id="toast"></div>
+<script>
+const T = {"slug": "yachin", "blocks": [{"type": "calc", "title": "家賃は、1時間いくら？", "lead": "", "inputs": [{"k": "r", "label": "家賃（共益費も）", "ex": 250000, "unit": "円", "hint": ""}, {"k": "d", "label": "1か月の営業日", "ex": 25, "unit": "日", "hint": ""}, {"k": "h", "label": "1日の営業時間", "ex": 10, "unit": "時間", "hint": ""}], "outs": [{"label": "1時間の家賃", "f": "r/(d*h)", "fmt": "yen", "main": true, "k": "rentH"}, {"label": "1日の家賃", "f": "r/d", "fmt": "yen"}], "msgs": []}, {"type": "rows", "title": "時間帯ごとに、くらべる", "lead": "上の家賃を入れてから使ってください。", "cols": [{"k": "n", "label": "時間帯", "ex": "14〜17時", "text": true}, {"k": "s", "label": "売上", "ex": "9000", "text": false}, {"k": "g", "label": "原価率（%）", "ex": "30", "text": false}, {"k": "t", "label": "時間", "ex": "3", "text": false}], "f": "s*(1-g/100)/t", "fmt": "yen", "out": "1時間に残るお金", "rank": "残るお金が多い順", "bad": "v<rentH", "tip": "いちばん少ないのは「{最後}」。赤い数字は、家賃に届いていない時間です。持ち帰り・小さなメニュー・仕込みに使えないか見てみましょう。", "ex": [["11〜14時", "60000", "32", "3"], ["14〜17時", "3000", "30", "3"], ["17〜21時", "90000", "35", "4"]]}, {"type": "note", "t": "ここでくらべているのは家賃だけです。人件費や光熱費は、別に考えてください。"}]};
+const KEY = 'mise_tool_' + T.slug, ST = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } })();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) {} };
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const num = (v) => { const n = parseFloat(String(v ?? '').replace(/[０-９．]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xFEE0)).replace(/[,，円%\s]/g, '')); return isFinite(n) ? n : NaN; };
+const F = { yen: (n) => (n < 0 ? '−' : '') + Math.round(Math.abs(n)).toLocaleString('ja-JP') + '円', pct: (n) => (Math.round(n * 1000) / 10).toFixed(1) + '%', int: (n) => Math.round(n).toLocaleString('ja-JP'), up: (n) => Math.ceil(n - 1e-9).toLocaleString('ja-JP'), one: (n) => (Math.round(n * 10) / 10).toLocaleString('ja-JP') };
+const fmt = (n, f) => { if (!isFinite(n)) return '-'; const [k, u] = String(f || 'int').split(':'); return F[k](n) + (u || ''); };
+const toast = (t) => { const e = document.getElementById('toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('on'), 1400); };
+async function copy(t) { try { await navigator.clipboard.writeText(t); } catch (e) { const a = document.createElement('textarea'); a.value = t; document.body.append(a); a.select(); document.execCommand('copy'); a.remove(); } toast('コピーしました'); }
+const el = (h) => { const d = document.createElement('div'); d.innerHTML = h.trim(); return d.firstElementChild; };
+const on = (r, q, f, ev = 'click') => r.querySelectorAll(q).forEach((e) => e.addEventListener(ev, (x) => f(e, x)));
+const G = {};                                   // 計算の入力。ほかの計算からも使える
+const ev = (f, o) => { const v = Object.assign({}, G, o); try { return Function(...Object.keys(v), 'sum', 'return (' + f + ')')(...Object.values(v), (a) => a.reduce((x, y) => x + (isFinite(y) ? y : 0), 0)); } catch (e) { return NaN; } };
+const fill = (t, o) => esc(t).replace(/\{([^{}|]+)(?:\|([^{}]+))?\}/g, (_, f, k) => '<b>' + fmt(ev(f.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'), o), k) + '</b>');
+const after = [];                                // 計算の入力が変わったら呼ぶ
+const head = (b) => (b.title ? `<h2>${esc(b.title)}</h2>` : '') + (b.lead ? `<p class="lead">${esc(b.lead)}</p>` : '');
+const day = (d = new Date()) => new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+
+const B = {
+  phrases(b, s) {
+    s.own ??= []; s.today ??= 0; const c = el('<div class="card"></div>'); let hide = false;
+    const all = () => b.items.concat(s.own);
+    const draw = () => {
+      const a = all(), t = a[Math.min(s.today, a.length - 1)];
+      c.innerHTML = head(b) + `<div class="today"><div class="k">今日の1つ・${esc(t.w)}</div><div class="v">${esc(t.ok)}</div><div class="row noprint"><button class="p" data-a="kuji">くじで選ぶ</button><button data-a="ct">コピー</button></div></div>`
+        + (b.items.some((x) => x.ng) ? `<div class="row noprint"><button class="s" data-a="ren">${hide ? '答えを全部見る' : '答えをかくして練習する'}</button></div>` : '')
+        + a.map((x, i) => `<div class="ph"><span class="w">${esc(x.w)}</span>${x.ng ? `<div class="ng">${esc(x.ng)}</div>` : ''}<div class="ok ${hide && x.ng ? 'hide' : ''}">${esc(x.ok)}</div><div class="row noprint"><button class="s" data-c="${i}">コピー</button><button class="s" data-t="${i}">今日の1つにする</button>${i >= b.items.length ? `<button class="x" data-d="${i - b.items.length}">消す</button>` : ''}</div></div>`).join('')
+        + `<div class="noprint"><label>自分のお店の言葉を足す</label><input data-n="w" placeholder="場面（例: ${esc(b.items[0].w)}）"><input class="mt" data-n="ok" placeholder="言う言葉"><button class="p mt" data-a="add">足す</button></div>`;
+      on(c, '[data-a=kuji]', () => { s.today = Math.floor(Math.random() * a.length); save(); draw(); }); on(c, '[data-a=ct]', () => copy(t.ok)); on(c, '[data-a=ren]', () => { hide = !hide; draw(); }); on(c, '.ok.hide', (e) => e.classList.remove('hide'));
+      on(c, '[data-c]', (e) => copy(a[+e.dataset.c].ok)); on(c, '[data-t]', (e) => { s.today = +e.dataset.t; save(); draw(); c.scrollIntoView({ behavior: 'smooth' }); }); on(c, '[data-d]', (e) => { s.own.splice(+e.dataset.d, 1); s.today = 0; save(); draw(); });
+      on(c, '[data-a=add]', () => { const w = c.querySelector('[data-n=w]').value.trim(), ok = c.querySelector('[data-n=ok]').value.trim(); if (!ok) return toast('言う言葉を入れてください'); s.own.push({ w: w || '自分のお店', ok }); save(); draw(); toast('足しました'); });
+    }; draw(); return c;
+  },
+  check(b, s) {
+    s.own ??= []; s.off ??= []; s.days ??= {}; s.who ??= {}; s.people ??= []; s.p ??= 0; s.ppl ??= {}; let d = day(), edit = false; const c = el('<div class="card"></div>');
+    const items = () => b.items.map((x) => (typeof x === 'string' ? { t: x } : x)).filter((x) => !s.off.includes(x.t)).concat(s.own.map((t) => ({ t, g: b.items.some((x) => x.g) ? '自分のお店' : undefined })));
+    const box = () => (b.daily ? (s.days[d] ??= {}) : (s.ppl[b.people ? s.people[s.p] ?? '' : ''] ??= {}));
+    const draw = () => {
+      const a = items(), st = box(), o = a.filter((x) => st[x.t] === 1).length, n = a.filter((x) => st[x.t] != null).length; let g = '';
+      let h = head(b);
+      if (b.daily) h += `<input type="date" value="${d}" data-day>`;
+      if (b.people) h += `<div class="chips">${s.people.map((p, i) => `<button class="s ${i === s.p ? 'on' : ''}" data-p="${i}">${esc(p)}</button>`).join('')}<button class="s noprint" data-a="pa">＋ ${esc(b.people)}を足す</button></div>`;
+      h += `<div class="score"><b>${o}</b><span>/ ${a.length} ${b.daily ? '○' : 'できた'}</span></div><div class="bar"><i style="width:${a.length ? o / a.length * 100 : 0}%"></i></div>`;
+      h += a.map((x, i) => (x.g && x.g !== g ? `<div class="grp">${esc(g = x.g)}</div>` : '') + `<div class="it ${st[x.t] === 1 && !b.daily ? 'done' : ''}">${b.daily ? '' : `<button class="cb ${st[x.t] === 1 ? 'on' : ''}" data-k="${i}" aria-label="できた">${st[x.t] === 1 ? '✓' : ''}</button>`}<div class="t">${esc(x.t)}${b.who ? `<input data-w="${i}" placeholder="担当の人" value="${esc(s.who[x.t] || '')}">` : ''}</div>${edit ? `<button class="x" data-del="${i}">消す</button>` : b.daily ? `<div class="mk"><button class="o ${st[x.t] === 1 ? 'on' : ''}" data-o="${i}" aria-label="できた">○</button><button class="n ${st[x.t] === 0 ? 'on' : ''}" data-x="${i}" aria-label="できなかった">×</button></div>` : ''}</div>`).join('');
+      if (n && (b.daily ? n === a.length : o === a.length)) { const bad = a.filter((x) => st[x.t] === 0); h += `<div class="msg ${bad.length ? '' : 'ok'}">${bad.length ? `次は「${esc(bad[0].t)}」を1つだけ、みんなで。` : '全部○です。おつかれさまでした！'}</div>`; }
+      h += `<div class="row mt noprint"><button class="p" data-a="line">結果をコピー（LINE用）</button><button class="s" data-a="ed">${edit ? '直すのを終わる' : '項目を直す'}</button></div>`;
+      if (edit) h += `<div class="noprint"><label>項目を足す</label><input data-n="i" placeholder="例: ${esc(a[0]?.t || '')}"><div class="row mt"><button class="p" data-a="ia">足す</button><button class="s" data-a="rs">最初の項目に戻す</button></div></div>`;
+      if (b.daily) { const ds = Object.keys(s.days).filter((k) => Object.keys(s.days[k]).length).sort().reverse(); if (ds.length > 1) { const cnt = {}; ds.slice(0, 14).forEach((k) => Object.entries(s.days[k]).forEach(([t, v]) => { if (v === 0) cnt[t] = (cnt[t] || 0) + 1; })); const w = Object.entries(cnt).sort((p, q) => q[1] - p[1])[0]; h += `<h2 class="mt">これまでの記録</h2>${w ? `<div class="msg">×がいちばん多いのは「${esc(w[0])}」（${w[1]}回）</div>` : ''}<table><tr><th>日</th><th></th></tr>${ds.slice(0, 14).map((k) => { const v = Object.values(s.days[k]); return `<tr><td>${esc(k)}</td><td>${v.filter((z) => z === 1).length} / ${v.length} ○</td></tr>`; }).join('')}</table>`; } }
+      c.innerHTML = h; const set = (i, v) => { const q = box(), t = a[i].t; if (q[t] === v) delete q[t]; else q[t] = v; save(); draw(); };
+      on(c, '[data-o]', (e) => set(+e.dataset.o, 1)); on(c, '[data-x]', (e) => set(+e.dataset.x, 0)); on(c, '[data-k]', (e) => set(+e.dataset.k, 1)); on(c, '[data-day]', (e) => { d = e.value || day(); draw(); }, 'change');
+      on(c, '[data-w]', (e) => { s.who[a[+e.dataset.w].t] = e.value; save(); }, 'input'); on(c, '[data-p]', (e) => { s.p = +e.dataset.p; save(); draw(); });
+      on(c, '[data-a=pa]', () => { const p = prompt(b.people + 'の名前'); if (p && p.trim()) { s.people.push(p.trim()); s.p = s.people.length - 1; save(); draw(); } });
+      on(c, '[data-a=ed]', () => { edit = !edit; draw(); }); on(c, '[data-del]', (e) => { const t = a[+e.dataset.del].t, i = s.own.indexOf(t); if (i >= 0) s.own.splice(i, 1); else s.off.push(t); save(); draw(); });
+      on(c, '[data-a=ia]', () => { const v = c.querySelector('[data-n=i]').value.trim(); if (v) { s.own.push(v); save(); draw(); } }); on(c, '[data-a=rs]', () => { s.own = []; s.off = []; save(); draw(); });
+      on(c, '[data-a=line]', () => copy(`【${b.title}】${b.daily ? d : b.people ? s.people[s.p] || '' : ''}\n` + a.map((x) => (st[x.t] === 1 ? '○ ' : st[x.t] === 0 ? '× ' : '・ ') + x.t + (b.who && s.who[x.t] ? `（${s.who[x.t]}）` : '')).join('\n') + `\n${o} / ${a.length} ○`));
+    }; draw(); return c;
+  },
+  calc(b, s) {
+    s.v ??= {}; const c = el(`<div class="card">${head(b)}${b.inputs.map((x) => `<label>${esc(x.label)} ${x.hint ? `<small>${esc(x.hint)}</small>` : ''}</label><div class="unit"><input inputmode="decimal" data-k="${x.k}" placeholder="例: ${Number(x.ex).toLocaleString('ja-JP')}" value="${esc(s.v[x.k] ?? '')}"><i>${esc(x.unit || '円')}</i></div>`).join('')}<div class="row mt noprint"><button class="s" data-a="ex">例を入れる</button><button class="s" data-a="cl">まっさらにする</button></div><div data-r></div></div>`), R = c.querySelector('[data-r]');
+    const run = () => {
+      b.inputs.forEach((x) => { G[x.k] = num(s.v[x.k]); if (isNaN(G[x.k]) && x.opt) G[x.k] = 0; }); const ok = b.inputs.every((x) => !isNaN(G[x.k]));
+      if (!ok) { R.innerHTML = '<div class="msg">数字を全部入れると、答えが出ます。</div>'; after.forEach((f) => f()); return; }
+      const o = {}; b.outs.forEach((x, i) => { o['r' + i] = x.val = ev(x.f, o); if (x.k) o[x.k] = G[x.k] = x.val; });
+      R.innerHTML = b.outs.filter((x) => x.main).map((x) => `<div class="big"><div class="k">${esc(x.label)}</div><div class="v">${fmt(x.val, x.fmt)}</div>${x.note ? `<div class="n">${esc(x.note)}</div>` : ''}</div>`).join('') + `<div class="outs">${b.outs.filter((x) => !x.main && x.label).map((x) => `<div class="${x.ng && ev(x.ng, o) ? 'ng' : x.good && ev(x.good, o) ? 'ok' : ''}"><div class="k">${esc(x.label)}</div><div class="v">${fmt(x.val, x.fmt)}</div></div>`).join('')}</div>` + (b.msgs || []).filter((m) => !m.if || ev(m.if, o)).map((m) => `<div class="msg ${m.c || ''}">${fill(m.t, o)}</div>`).join(''); after.forEach((f) => f());
+    };
+    on(c, '[data-k]', (e) => { s.v[e.dataset.k] = e.value; save(); run(); }, 'input'); on(c, '[data-a=ex]', () => { b.inputs.forEach((x) => { s.v[x.k] = String(x.ex); }); sync(); }); on(c, '[data-a=cl]', () => { s.v = {}; sync(); });
+    const sync = () => { c.querySelectorAll('[data-k]').forEach((e) => { e.value = s.v[e.dataset.k] ?? ''; }); save(); run(); }; run(); return c;
+  },
+  rows(b, s) {
+    s.r ??= [{}, {}, {}]; const c = el(`<div class="card">${head(b)}<div data-l></div><div class="row noprint"><button class="p" data-a="add">＋ 行を足す</button><button class="s" data-a="ex">例を入れる</button><button class="s" data-a="cl">まっさらにする</button></div><div data-r></div></div>`), L = c.querySelector('[data-l]'), R = c.querySelector('[data-r]'), P = b.cols[0].k, nums = b.cols.filter((x) => !x.text);
+    const val = (r) => { const o = {}; b.cols.forEach((x) => { o[x.k] = x.text ? r[x.k] || '' : num(r[x.k]); }); return nums.every((x) => !isNaN(o[x.k])) ? ev(b.f, o) : NaN; };
+    const res = () => { L.querySelectorAll('[data-v]').forEach((e) => { e.textContent = fmt(val(s.r[+e.dataset.v]), b.fmt); }); const a = s.r.map((r) => ({ n: r[P] || '（名前なし）', v: val(r), r })).filter((x) => isFinite(x.v)).sort((p, q) => (b.asc ? p.v - q.v : q.v - p.v)); if (!a.length) { R.innerHTML = ''; return; }
+      const tot = a.reduce((x, y) => x + y.v, 0); R.innerHTML = `<h2 class="mt">${esc(b.rank)}</h2><ol class="rk">${a.map((x) => `<li class="${b.bad && ev(b.bad, { v: x.v }) ? 'bad' : ''}"><span>${esc(x.n)}</span><b>${fmt(x.v, b.fmt)}</b></li>`).join('')}</ol>` + (b.total ? `<div class="msg">${esc(b.total)} <b>${fmt(tot, b.fmt)}</b></div>` : '') + `<div class="msg ok">${fill(b.tip.replace('{1位}', a[0].n).replace('{最後}', a[a.length - 1].n), { tot, top: a[0].v, low: a[a.length - 1].v })}</div>`; };
+    const draw = () => { L.innerHTML = s.r.map((r, i) => `<div class="rw"><div class="g ${nums.length === 3 ? 'c3' : ''}">${b.cols.map((x) => `<div class="${x.text ? 'full' : ''}"><label>${esc(x.label)}</label><input ${x.text ? '' : 'inputmode="decimal"'} data-i="${i}" data-c="${x.k}" value="${esc(r[x.k] ?? '')}" placeholder="例: ${esc(x.ex)}"></div>`).join('')}</div><div class="r"><span>${esc(b.out)}</span><b data-v="${i}">-</b><button class="x noprint" data-d="${i}">消す</button></div></div>`).join(''); on(L, '[data-i]', (e) => { s.r[+e.dataset.i][e.dataset.c] = e.value; save(); res(); }, 'input'); on(L, '[data-d]', (e) => { s.r.splice(+e.dataset.d, 1); if (!s.r.length) s.r.push({}); save(); draw(); }); res(); };
+    on(c, '[data-a=add]', () => { s.r.push({}); save(); draw(); }); on(c, '[data-a=ex]', () => { s.r = b.ex.map((r) => Object.fromEntries(b.cols.map((x, i) => [x.k, r[i]]))); save(); draw(); }); on(c, '[data-a=cl]', () => { s.r = [{}, {}, {}]; save(); draw(); }); after.push(res); draw(); return c;
+  },
+  compose(b, s) {
+    s.v ??= {}; const c = el(`<div class="card">${head(b)}${b.fields.map((x) => `<label>${esc(x.label)}</label>${x.opts ? `<select data-k="${x.k}">${x.opts.map((o) => `<option ${s.v[x.k] === o ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>` : `<input data-k="${x.k}" value="${esc(s.v[x.k] ?? '')}" placeholder="例: ${esc(x.ex)}">`}`).join('')}<div data-r></div></div>`), R = c.querySelector('[data-r]');
+    const run = () => { const get = (k) => { const x = b.fields.find((q) => q.k === k); return (s.v[k] || (x?.opts ? x.opts[0] : x?.ex) || '').trim(); }; const o = b.templates.map((t) => t.t.replace(/\{(\w+)\}/g, (_, k) => get(k)));
+      R.innerHTML = o.map((t, i) => `<h2 class="mt">${esc(b.templates[i].name)}</h2><div class="${b.board ? 'board' : 'out'}">${esc(t)}</div><div class="row mt noprint"><button class="p" data-c="${i}">コピー</button></div>`).join(''); on(R, '[data-c]', (e) => copy(o[+e.dataset.c])); };
+    on(c, '[data-k]', (e) => { s.v[e.dataset.k] = e.value; save(); run(); }, 'input'); run(); return c;
+  },
+  cards(b) { const c = el(`<div class="card">${head(b)}${b.items.map((x, i) => `<div class="st"><b>${i + 1}</b><div><h3>${esc(x.h)}</h3>${x.p ? `<p>${esc(x.p)}</p>` : ''}${x.say ? `<div class="say">「${esc(x.say)}」</div>` : ''}</div></div>`).join('')}</div>`); return c; },
+  note(b) { return el(`<div class="card note">${esc(b.t).replace(/\n/g, '<br>')}</div>`); },
+};
+T.blocks.forEach((b, i) => document.getElementById('m').append(B[b.type](b, ST['b' + i] ??= {})));
+</script>
+</body>
+</html>
