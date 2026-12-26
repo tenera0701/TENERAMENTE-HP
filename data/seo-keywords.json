@@ -2289,7 +2289,9 @@
         "2026-09-04-claude-code-app-kaihatsu-chigai",
         "2026-09-07-gyomu-app-naisei-gaichu-handan"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-27-ai-tsukutta-app-gyomu-chui",
+      "doneAt": "2026-12-26"
     },
     {
       "id": "k145",

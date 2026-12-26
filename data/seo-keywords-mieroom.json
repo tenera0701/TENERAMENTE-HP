@@ -2418,7 +2418,9 @@
         "chintai-ichigen-kanri-system",
         "fudosan-gyomu-tool-minaoshi"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "fudosan-gyomu-shien-system-toha",
+      "doneAt": "2026-12-26"
     },
     {
       "id": "m238",
