@@ -2309,7 +2309,9 @@
         "2026-06-05-homepage-seisaku-hiyo-guide",
         "2026-11-01-tenpo-homepage-hitsuyo-ka"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-28-kojin-jigyonushi-homepage-hiyo",
+      "doneAt": "2026-12-27"
     },
     {
       "id": "k155",
