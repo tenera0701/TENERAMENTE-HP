@@ -29,7 +29,7 @@ header.gh{position:fixed;inset:0 0 auto 0;z-index:50;transition:transform .45s c
 .hikou canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0}.hikou.on canvas{opacity:1}
 .hikou .pin::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 72% 96% at 8% 12%,rgba(5,13,12,.74),rgba(5,13,12,.5) 45%,rgba(5,13,12,0));opacity:var(--h,1);pointer-events:none}
 .hero{position:absolute;z-index:3;left:max(22px,calc(50vw - 680px));right:22px;top:clamp(84px,11.5svh,140px);opacity:var(--h,1);transform:translateY(calc((1 - var(--h,1))*-60px))}
-.hero h1{font-size:min(10.2vw,20.5svh,188px);line-height:1.08;letter-spacing:-.055em;margin-left:-.05em}
+.hero p .hk{display:inline-block}.hero h1{font-size:min(10.2vw,20.5svh,188px);line-height:1.08;letter-spacing:-.055em;margin-left:-.05em}
 .hero h1 span{display:block}
 .hero p{margin-top:2.6svh;font-weight:700;font-size:clamp(16.5px,1.42vw,20px);line-height:1.8;max-width:41em;text-shadow:0 0 18px rgba(5,13,12,.95),0 0 5px rgba(5,13,12,.7)}
 .hero .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:3.2svh}
