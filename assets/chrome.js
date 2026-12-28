@@ -123,6 +123,7 @@
           <a href="homepage-inshokuten.html">飲食店・菓子店のHP</a>
           <a href="homepage-clinic.html">歯科・クリニックのHP</a>
           <a href="homepage-fudousan.html">不動産会社のHP</a>
+          <a href="golf-hp/">ゴルフのHP</a>
           <a href="homepage-renewal.html">HPの作り直し・乗り換え</a>
         </div>
         <div class="fcol"><h4>Company</h4>

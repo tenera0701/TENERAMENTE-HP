@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>一点ゴルフ｜制作見本（架空のゴルフレッスン）- 株式会社TENERAMENTE</title>
+<meta name="description" content="ゴルフレッスンプロのホームページの制作見本です。架空の教室で、写真はAIで作った画像、料金や経歴は例です。" />
+<meta name="robots" content="noindex, follow" />
+<meta name="theme-color" content="#bdbdbc" />
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="fonts/mplus1p-900.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="fonts.css" />
+<link rel="preload" as="image" href="img/swing.webp" media="(min-width:701px)" />
+<link rel="preload" as="image" href="img/swing-900.webp" media="(max-width:700px)" />
+<link rel="stylesheet" href="../common/demo.css" />
+<style>
+:root{--g:#bdbdbc;--k:#121212;--shu:#e4280f;--w:#f1f1ef;--sub:#3a3a3a}
+body{background:var(--g);color:var(--k);font-family:"M PLUS 1p","Hiragino Sans",sans-serif;font-weight:500;font-size:16.5px;line-height:1.95}
+b,strong,h1,h2,h3,.f9{font-weight:900}
+.w{width:min(100% - 44px,1360px);margin-inline:auto}
+.sp{display:none}
+
+/* 主役：句点。いる場所を変えながら、最後まで付いてくる */
+#dot{position:fixed;left:0;top:0;width:100px;height:100px;margin:-50px 0 0 -50px;border-radius:50%;background:var(--shu);z-index:20;pointer-events:none;display:none}
+.js #dot{display:block}
+.pt{display:inline-block;width:.27em;height:.27em;border-radius:50%;background:var(--shu);margin-left:.06em;vertical-align:.02em}
+.js .pt,.js .ten{background:none}
+#ito{position:fixed;left:0;top:0;height:2px;width:100px;transform-origin:0 50%;background:var(--shu);z-index:19;pointer-events:none;opacity:0;transition:opacity .3s}
+
+header{position:absolute;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:22px max(22px,calc(50vw - 680px))}
+header .nm{font-size:25px;font-weight:900;letter-spacing:.02em;line-height:1}
+header nav{display:flex;align-items:center;gap:32px;font-weight:700;font-size:15px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;background:var(--k);color:#fff;font-weight:700;font-size:16px;line-height:1.3;transition:background .25s}
+.bt:hover{background:var(--shu)}
+
+.hero{position:relative;min-height:max(100svh,660px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;padding-bottom:7svh}
+.hero .ph{position:absolute;left:50%;top:-8vw;width:max(100%,1150px);transform:translateX(-50%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent 4%,#000 18%,#000 44%,transparent 66%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent 4%,#000 18%,#000 44%,transparent 66%);mask-composite:intersect}
+.hero .ph img{width:100%;height:auto}
+.hero h1{position:relative;font-size:clamp(50px,min(10.6vw,19svh),176px);line-height:1.06;letter-spacing:-.055em;margin-left:-.05em}
+.hero h1 span{display:block;clip-path:inset(0 0 -10% 0);animation:up 1s cubic-bezier(.16,.8,.2,1) both}
+.hero h1 span+span{animation-delay:.14s}
+@keyframes up{from{transform:translateY(.5em);clip-path:inset(0 0 100% 0)}to{transform:none;clip-path:inset(0 -20% -10% 0)}}
+.hero .ld{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:26px}
+.hero .ld p{font-weight:700;font-size:clamp(16px,1.3vw,19px);line-height:1.9;max-width:33em}
+
+/* 直す所を、写真の上で指す */
+.naosu{height:520svh;position:relative}
+.naosu .pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.naosu .im{position:absolute;right:max(3vw,calc(50vw - 680px));top:0;height:calc(100svh - 48px);aspect-ratio:1024/1536;-webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(transparent,#000 9%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(transparent,#000 9%,#000 88%,transparent);mask-composite:intersect}
+.naosu .im img{width:100%;height:100%;object-fit:cover}
+.ten{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%}
+.naosu ol{position:absolute;left:max(22px,calc(50vw - 680px));top:47%;width:min(660px,48vw)}
+.naosu li{position:absolute;left:0;right:0;top:0;opacity:0;visibility:hidden;transform:translateY(-44%);transition:opacity .35s,transform .7s cubic-bezier(.16,.8,.2,1),visibility 0s .35s}
+.naosu li.on{opacity:1;visibility:visible;transform:translateY(-50%);transition-delay:0s}
+.naosu .na{font-size:clamp(20px,1.9vw,28px);font-weight:700;color:var(--sub)}
+.naosu h2{width:fit-content;font-size:clamp(36px,5.5vw,88px);line-height:1.13;letter-spacing:-.045em;margin-top:8px}
+.naosu li p{margin-top:22px;font-size:clamp(16px,1.25vw,18.5px);font-weight:700;max-width:26em}
+.naosu .pk{position:absolute;left:max(22px,calc(50vw - 680px));bottom:72px;display:flex;flex-wrap:wrap;gap:8px}
+.naosu .pk button{min-height:46px;padding:0 16px;font-weight:700;font-size:15px;box-shadow:inset 0 0 0 2px var(--k);transition:background .2s,color .2s}
+.naosu .pk button[aria-pressed=true]{background:var(--k);color:#fff}
+
+/* 60分の物差し */
+.roku{height:360svh;position:relative;background:var(--k);color:var(--w)}
+.roku .pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.roku .bg{position:absolute;inset:0;opacity:.5}.roku .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.roku .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(#121212cc,#12121299 40%,#121212f2 78%)}
+.roku .hd{position:absolute;left:max(22px,calc(50vw - 680px));top:12svh}
+.roku h2{font-size:clamp(34px,4.6vw,74px);line-height:1.2;letter-spacing:-.04em}
+.roku .num{position:absolute;right:max(22px,calc(50vw - 680px));top:8svh;font-weight:900;font-size:clamp(110px,23vw,380px);line-height:.86;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.roku .num small{font-size:.2em;letter-spacing:0;margin-left:.1em}
+.sun{position:absolute;left:max(40px,calc(50vw - 660px));right:max(40px,calc(50vw - 660px));top:66%;height:2px;background:rgba(241,241,239,.42)}
+.sun i{position:absolute;top:-9px;width:2px;height:20px;background:rgba(241,241,239,.8)}
+.sun .mk{position:absolute;top:1px;left:calc(var(--k60,0)*100%);width:44px;height:44px;margin:-22px 0 0 -22px}
+.roku ul{position:absolute;left:max(40px,calc(50vw - 660px));right:max(40px,calc(50vw - 660px));top:calc(66% + 40px)}
+.roku li{position:absolute;left:min(var(--x),calc(100% - 380px));width:380px;opacity:0;transform:translateY(14px);transition:.45s}
+.roku li.on{opacity:1;transform:none}
+.roku li h3{font-size:clamp(20px,1.8vw,26px);line-height:1.5}.roku li p{font-size:16px;line-height:1.85;color:#d3d3d0}
+
+.sen{position:relative;padding:clamp(90px,12vw,190px) 0 0;overflow:hidden}
+.sen .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,5vw,80px);align-items:end}
+.sen h2{font-size:clamp(38px,6.1vw,100px);line-height:1.1;letter-spacing:-.05em}
+.sen .tx{padding-bottom:clamp(60px,8vw,130px)}
+.sen .tx p{margin-top:28px;max-width:29em;font-weight:700}
+.sen dl{margin-top:34px;border-top:3px solid var(--k);max-width:520px}
+.sen dl div{display:grid;grid-template-columns:7em 1fr;padding:12px 0;border-bottom:1px solid rgba(18,18,18,.4)}
+.sen dt{font-weight:900}
+.sen .im{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(transparent,#000 12%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(transparent,#000 12%);mask-composite:intersect}
+
+.yoyaku{background:var(--w);padding:clamp(80px,10vw,160px) 0}
+.yoyaku .w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(36px,6vw,100px)}
+.yoyaku h2{font-size:clamp(34px,4.7vw,76px);line-height:1.16;letter-spacing:-.045em}
+.cal{margin-top:36px;display:grid;grid-template-columns:62px repeat(7,minmax(0,1fr));text-align:center}
+.cal .h{font-weight:700;font-size:14px;line-height:1.35;padding-bottom:10px}.cal .h b{display:block;font-size:clamp(18px,1.7vw,24px)}
+.cal .t{font-weight:700;font-size:14.5px;display:flex;align-items:center}
+.cal button,.cal .x{height:54px;display:grid;place-items:center;border-top:1px solid rgba(18,18,18,.22)}
+.cal .t{border-top:1px solid rgba(18,18,18,.22)}
+.cal button::before{content:"";width:24px;height:24px;border-radius:50%;border:3px solid var(--k);transition:.2s}
+.cal button:hover::before{background:var(--k)}.cal button[aria-pressed=true]::before{border-color:var(--shu);width:32px;height:32px}
+.cal .x::before{content:"";width:12px;height:2px;background:#8b8b88}
+.pick{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+.pick p{font-weight:900;font-size:clamp(19px,1.7vw,25px);line-height:1.6;min-height:1.6em}
+.ne{border-top:3px solid var(--k);margin-top:14px}
+.ne div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 20px;padding:18px 0;border-bottom:1px solid rgba(18,18,18,.3)}
+.ne dt{font-weight:900;font-size:19px}.ne dd{font-weight:900;font-size:clamp(26px,2.4vw,36px);letter-spacing:-.03em;line-height:1.2}.ne dd small{font-size:.5em;letter-spacing:0}.ne p{flex:1 0 100%;font-size:15px;line-height:1.8;color:var(--sub)}
+.grip{margin-top:44px}.grip img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:50% 40%}
+
+/* 最後：点が画面いっぱいになる */
+.owari{height:230svh;position:relative;z-index:21}
+.owari .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center;text-align:center;color:#fff}
+.owari .ten{left:50%;top:46%;width:60px;height:60px;margin:-30px 0 0 -30px}
+.owari .in{position:relative;z-index:25;opacity:var(--o,0);transform:translateY(calc((1 - var(--o,0))*30px));padding:0 22px}
+.owari h2{font-size:clamp(46px,9vw,150px);line-height:1.1;letter-spacing:-.055em}
+.owari p{margin-top:22px;font-weight:700;font-size:17px}
+.owari .bt{margin-top:30px;background:#fff;color:var(--k)}.owari .bt:hover{background:var(--k);color:#fff}
+.owari address{font-style:normal;margin-top:34px;font-size:15px;font-weight:700;line-height:1.9}
+
+@media(max-width:820px){
+ .sp{display:inline}
+ header nav a:not(.bt){display:none}header .bt{min-height:46px;padding:0 18px;font-size:15px}
+ .hero .ph{top:-3svh;width:200vw;left:0;transform:none;margin-left:-34vw;-webkit-mask-image:linear-gradient(transparent 6%,#000 20%,#000 52%,transparent 76%);mask-image:linear-gradient(transparent 6%,#000 20%,#000 52%,transparent 76%)}
+ .hero h1{font-size:17.6vw}.hero .ld{margin-top:18px}.hero .ld .bt{width:100%}
+ .naosu .im{right:auto;left:50%;top:-1svh;height:74svh;transform:translate(-50%,var(--iy,0));transition:transform .8s cubic-bezier(.3,.7,.2,1)}
+ .naosu ol{top:auto;bottom:236px;width:auto;right:22px}.naosu li,.naosu li.on{top:auto;bottom:0;transform:none}
+ .naosu li{transform:translateY(20px)}
+ .naosu::before{content:none}.naosu .pin::after{content:"";position:absolute;inset:38% 0 0 0;background:linear-gradient(rgba(189,189,188,0),var(--g) 20%)}
+ .naosu ol,.naosu .pk{z-index:3}.naosu h2{font-size:11.2vw}.naosu .na{font-size:18px}.naosu li p{margin-top:12px;font-size:16px;line-height:1.8}
+ .naosu .pk{right:22px;bottom:66px;display:grid;grid-template-columns:1fr 1fr}.naosu .pk button{font-size:14.5px;padding:0 8px}
+ .naosu li{position:absolute}
+ .roku .num{top:27svh;right:22px;font-size:44vw}.roku .hd{top:9svh}
+ .sun{left:34px;right:34px;top:60%}.roku ul{left:22px;right:22px;top:calc(60% + 40px)}.roku li{left:0;width:auto;right:0}
+ .sen .w,.yoyaku .w{grid-template-columns:minmax(0,1fr)}.sen .im{order:-1;margin:0 -22px}.sen{padding-top:40px}.sen h2{font-size:13vw}
+ .cal{grid-template-columns:48px repeat(7,minmax(0,1fr));margin-inline:-6px}.cal .h{font-size:13px}.cal .t{font-size:13.5px}.cal button,.cal .x{height:50px}
+ .pick .bt{width:100%}.owari h2{font-size:10.7vw}
+}
+@media(max-height:640px) and (max-width:820px){.naosu li p{display:none}}
+@media(prefers-reduced-motion:reduce){.naosu li{transition:none}}
+@media(max-width:350px){.yoyaku h2{font-size:30px}}
+</style>
+</head>
+<body data-mihon="golf-lesson" data-mihon-name="一点ゴルフ">
+<div id="dot" aria-hidden="true"></div><div id="ito" aria-hidden="true"></div>
+<header><a class="nm" href="#top">一点ゴルフ</a><nav aria-label="メニュー"><a href="#naosu">直し方</a><a href="#roku">六十分</a><a href="#sensei">先生</a><a href="#yoyaku">料金</a><a class="bt" href="#yoyaku">体験を予約</a></nav></header>
+<main id="top">
+<section class="hero">
+  <div class="ph"><picture><source media="(max-width:700px)" srcset="img/swing-900.webp" /><img src="img/swing.webp" width="1536" height="1024" alt="構えてから振り終わるまでを並べた、レッスンプロの分解写真" fetchpriority="high" /></picture></div>
+  <div class="w"><h1><span>一度に<br class="sp" />直すのは、</span><span>一点だけ<i class="pt" data-dot></i></span></h1>
+  <div class="ld"><p>あれもこれも言われて、振れなくなった方へ。<br />一回の六十分で直す所を、一つに決めるゴルフ教室です。</p><a class="bt" href="#yoyaku">体験レッスンを予約する</a></div></div>
+</section>
+
+<section class="naosu" id="naosu"><div class="pin">
+  <div class="im"><picture><source media="(max-width:700px)" srcset="img/kamae-600.webp" /><img src="img/kamae.webp" width="1024" height="1536" alt="アイアンを構えたレッスンプロの正面の写真" loading="lazy" /></picture>
+    <i class="ten" data-dot style="left:52.6%;top:52.6%"></i><i class="ten" data-dot style="left:70%;top:88%"></i><i class="ten" data-dot style="left:52%;top:16.1%"></i><i class="ten" data-dot style="left:52%;top:93.9%"></i></div>
+  <ol>
+    <li class="on"><p class="na">右へ、曲がる</p><h2>左手の<br />握りだけ</h2><p>構えたとき、左手のこぶしの山が二つ見えるか。見えなければ、そこだけを直します。振り方には触りません。</p></li>
+    <li><p class="na">手前の地面を、叩く</p><h2>左足に<br />かける重さ</h2><p>打つ前から、重さの六割を左足へ。それだけで、クラブの落ちる場所が球の先へ移ります。</p></li>
+    <li><p class="na">球の頭を、叩く</p><h2>目の高さを<br />変えない</h2><p>上げようとして伸び上がるほど、球は上がりません。振り終わるまで、目の高さだけを守ります。</p></li>
+    <li><p class="na">番手どおりに、飛ばない</p><h2>球を置く<br />場所ひとつ</h2><p>七番は、両足の真ん中。番手が長くなるほど、球ひとつぶんずつ左へ。力は変えません。</p></li>
+  </ol>
+  <div class="pk" role="group" aria-label="お悩みを選ぶ"><button type="button" aria-pressed="true">右へ曲がる</button><button type="button" aria-pressed="false">手前を叩く</button><button type="button" aria-pressed="false">頭を叩く</button><button type="button" aria-pressed="false">飛ばない</button></div>
+</div></section>
+
+<section class="roku" id="roku"><div class="pin">
+  <div class="bg"><picture><source media="(max-width:700px)" srcset="img/oshie-800.webp" /><img src="img/oshie.webp" width="1400" height="933" alt="女性の生徒の横で、構えを教えているレッスンプロ" loading="lazy" /></picture></div>
+  <div class="hd"><h2>六十分で、<br />すること。</h2></div>
+  <div class="num" aria-hidden="true"><span id="mn">0</span><small>分</small></div>
+  <div class="sun"><i style="left:0"></i><i style="left:16.66%"></i><i style="left:25%"></i><i style="left:83.33%"></i><i style="left:100%"></i><span class="mk" data-dot></span></div>
+  <ul><li class="on" style="--x:0%"><h3>何も言わずに、十球見ます</h3><p>いつもの振り方を、横と後ろから動画に撮ります。</p></li><li style="--x:16.66%"><h3>直す一点を、二人で決めます</h3><p>気になる所がいくつあっても、今日はひとつです。</p></li><li style="--x:25%"><h3>くり返します</h3><p>ほかの所が崩れても、止めません。一点だけを見ています。</p></li><li style="--x:83.33%"><h3>最初の十球と、見比べます</h3><p>何が変わったかを、ご自分の目で確かめてください。</p></li><li style="--x:100%"><h3>宿題も、一点だけ</h3><p>家でできる練習をひとつ。動画と一緒にお送りします。</p></li></ul>
+</div></section>
+
+<section class="sen" id="sensei"><div class="w">
+  <div class="tx"><h2 class="rv">今日は、<br />ここだけ<i class="pt" data-dot></i></h2><p>先生の口ぐせです。研修生のころ、五人の先輩に五つのことを言われて、球に当たらなくなりました。だから自分は、一つしか言わないと決めています。</p>
+  <dl><div><dt>名前</dt><dd>矢倉 拓（やぐら たく）</dd></div><div><dt>教えた年数</dt><dd>十六年</dd></div><div><dt>得意な相手</dt><dd>百を切りたい人、久しぶりの人</dd></div><div><dt>苦手なこと</dt><dd>長い説明</dd></div></dl></div>
+  <div class="im"><img src="img/pro.webp" width="900" height="1350" alt="腕を組んで立つ、一点ゴルフのレッスンプロ" loading="lazy" /></div>
+</div></section>
+
+<section class="yoyaku" id="yoyaku"><div class="w">
+  <div><h2>空いている所から、<br />一点を選ぶ</h2>
+    <div class="cal" id="cal" role="group" aria-label="体験レッスンの空き状況"></div>
+    <div class="pick"><p id="pick" aria-live="polite"></p><button class="bt" type="button" data-mihon-act="これは見本です。実際のHPでは、選んだ日時がそのまま先生に届きます。">この日時で申し込む</button></div></div>
+  <div><h2 style="font-size:clamp(28px,2.6vw,42px)">料金</h2>
+    <dl class="ne"><div><dt>体験レッスン</dt><dd>4,400<small>円</small></dd><p>六十分。クラブと手袋は無料でお貸しします。</p></div><div><dt>月に二回</dt><dd>13,200<small>円</small></dd><p>六十分を二回。間の週は、動画での見直しがつきます。</p></div><div><dt>月に四回</dt><dd>24,200<small>円</small></dd><p>六十分を四回。曜日は毎回変えられます。</p></div><div><dt>コースで教わる</dt><dd>16,500<small>円</small></dd><p>九ホール。プレー代は別にかかります。</p></div></dl>
+    <div class="grip"><img src="img/grip.webp" width="820" height="1230" alt="生徒の左手の握り方を直している手元" loading="lazy" /></div></div>
+</div></section>
+
+<section class="owari"><div class="pin"><i class="ten" data-dot></i>
+  <div class="in"><h2>次の一球の前に、<br />一点だけ</h2><p>体験は、手ぶらでどうぞ。</p><button class="bt" type="button" data-mihon-act="これは見本です。実際のHPでは、ここから電話・LINE・予約フォームにつながります。">体験レッスンを申し込む</button><address>一点ゴルフ　名古屋市〇〇区〇〇町1-2-3 二階　電話 000-0000-0000<br />九時から二十二時　月曜休み</address></div>
+</div></section>
+</main>
+<script src="../common/demo.js"></script>
+<script>
+(function(){
+  var D=window.Demo,$=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+  var dot=$('#dot'),ito=$('#ito'),A=$$('[data-dot]'),na=$('.naosu'),ro=$('.roku'),ow=$('.owari'),li=$$('.naosu li'),pk=$$('.naosu .pk button'),pts=$$('.naosu .ten'),st=0,grow=0;
+  /* 直し方：4つの悩み */
+  var im=$('.naosu .im');function setSt(i){st=i;im.style.setProperty('--iy',i%2?'-33svh':'0');kick();idle=-60;li.forEach(function(e,n){e.classList.toggle('on',n===i)});pk.forEach(function(e,n){e.setAttribute('aria-pressed',n===i)})}
+  D.scrub(na,function(p){var i=Math.min(3,Math.floor(p*4));if(i!==st)setSt(i)},1);
+  pk.forEach(function(b,i){b.addEventListener('click',function(){var h=na.offsetHeight-innerHeight;scrollTo({top:na.offsetTop+h*((i+.5)/4),behavior:D.reduce?'auto':'smooth'})})});
+  /* 六十分 */
+  var rl=$$('.roku li'),T=[0,10,15,50,60],mn=$('#mn'),pin=$('.roku .pin');
+  D.scrub(ro,function(p){var q=D.clamp((p-.04)/.88),m=Math.round(q*60);mn.textContent=m;pin.style.setProperty('--k60',q);var a=0;T.forEach(function(t,i){if(m>=t)a=i});rl.forEach(function(e,i){e.classList.toggle('on',i===a)})},.3);
+  /* 最後に広がる */
+  D.scrub(ow,function(p){grow=D.seg(p,.02,.62);$('.owari .in').style.setProperty('--o',D.seg(p,.42,.7).toFixed(3))},.3);
+  /* 予約の表 */
+  var W='日月火水木金土',now=new Date(),days=[],cal=$('#cal'),ts=['9:00','10:30','13:00','14:30','18:00','19:30','21:00'],pick=$('#pick'),h='<span class="h"></span>',sel=null,calDot=document.createElement('i');
+  for(var i=1;days.length<7;i++){var d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);days.push(d);h+='<span class="h">'+W[d.getDay()]+'<b>'+d.getDate()+'</b></span>'}
+  cal.innerHTML=h;ts.forEach(function(t,r){var s=document.createElement('span');s.className='t';s.textContent=t;cal.appendChild(s);days.forEach(function(d,c){var open=d.getDay()!==1&&((r*5+c*3+d.getDate())%4!==0)&&!(r>4&&c%3===1);if(!open){var x=document.createElement('span');x.className='x';x.title='空きなし';cal.appendChild(x);return}
+    var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(d.getMonth()+1)+'月'+d.getDate()+'日 '+t+' 空いています');b.dataset.s=(d.getMonth()+1)+'月'+d.getDate()+'日（'+W[d.getDay()]+'）'+t;b.addEventListener('click',function(){choose(b)});cal.appendChild(b)})});
+  function choose(b){if(sel)sel.setAttribute('aria-pressed','false');sel=b;b.setAttribute('aria-pressed','true');pick.textContent=b.dataset.s+'から六十分';kick()}
+  var bs=cal.querySelectorAll('button');sel=null;choose(bs[Math.min(11,bs.length-1)]);
+  /* 点の居場所：[目印, その目印に移る条件] */
+  function box(e,k){var r=e.getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+r.height/2,r:Math.max(r.width,r.height)*(k||1)}}
+  function target(){
+    var H=innerHeight,a=na.getBoundingClientRect(),b=ro.getBoundingClientRect(),c=$('.sen').getBoundingClientRect(),y=$('.yoyaku').getBoundingClientRect(),o=ow.getBoundingClientRect();
+    if(o.top<H*.55){var t=box(A[A.length-1]);t.r=60+Math.pow(grow,1.7)*Math.hypot(innerWidth,H)*2.1;return{k:'o',t:t}}
+    if(cal.getBoundingClientRect().top<H*.72)return{k:'y',t:(function(){var t=box(sel);t.r=22;return t})()};
+    if(c.top<H*.55)return{k:'c',t:box(A[A.length-2])};
+    if(b.top<H*.5){var m=box(A[5]);m.r=44;return{k:'r',t:m}}
+    if(a.top<H*.5){var q=box(pts[st]);q.r=innerWidth<820?26:38;return{k:'n'+st,t:q}}
+    return{k:'h',t:box(A[0])};
+  }
+  var key='',px=0,py=0,pr=0,ox=0,oy=0,or=0,run=false,idle=0;
+  function frame(){
+    var g=target(),t=g.t;if(!key){key=g.k}else if(g.k!==key){ox=px-t.x;oy=py-t.y;or=pr-t.r;key=g.k;if(D.reduce)ox=oy=or=0}
+    ox*=.87;oy*=.87;or*=.87;px=t.x+ox;py=t.y+oy;pr=t.r+or;dot.style.transform='translate3d('+px.toFixed(1)+'px,'+py.toFixed(1)+'px,0) scale('+(pr/100).toFixed(4)+')';
+    var n=key[0]==='n'&&innerWidth>820&&Math.abs(ox)+Math.abs(oy)<30;ito.style.opacity=n?1:0;if(n){var e=li[st].querySelector('h2').getBoundingClientRect(),x0=e.left+e.width+14,y0=e.top+e.height*.72,dx=px-x0,dy=py-y0;ito.style.transform='translate('+x0+'px,'+y0+'px) rotate('+Math.atan2(dy,dx)+'rad) scaleX('+Math.max(0,(Math.hypot(dx,dy)-pr*.5)/100)+')'}
+    idle=Math.abs(ox)+Math.abs(oy)+Math.abs(or)>.4?0:idle+1;if(idle<24)requestAnimationFrame(frame);else run=false}
+  function kick(){idle=0;if(!run){run=true;requestAnimationFrame(frame)}}
+  addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);addEventListener('load',kick);if(document.fonts)document.fonts.ready.then(kick);setTimeout(kick,1200);kick();
+})();
+</script>
+</body>
+</html>

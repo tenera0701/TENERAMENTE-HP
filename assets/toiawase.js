@@ -3,7 +3,7 @@
   var URL_ = 'https://web-production-2f388.up.railway.app/api/public-inquiries';
   var BIZ = { app: 'WEBアプリ開発', hp: 'HP・LP制作', meo: 'MEO/AIO　運用代行', ai: 'AI活用支援' };
   var NAME = { app: 'AI×WEBアプリ開発', hp: 'HP / LP作成', meo: 'MEO / AIO運用ツール', ai: 'AI活用支援', other: 'その他・複合のご相談' };
-  var MIHON = { yakitori: '焼鳥店「宵ノ炉」', biyoushitsu: '美容室「ASANAGI」', koumuten: '工務店「まさめ工務店」', shika: '歯科「ひつじぐも歯科」', machikoba: '製造業「朔精工」', okashi: '菓子店「ここのつ」' };
+  var MIHON = { yakitori: '焼鳥店「宵ノ炉」', biyoushitsu: '美容室「ASANAGI」', koumuten: '工務店「まさめ工務店」', shika: '歯科「ひつじぐも歯科」', machikoba: '製造業「朔精工」', okashi: '菓子店「ここのつ」', 'golf-lesson': 'ゴルフレッスン「一点ゴルフ」', 'golf-sim': 'シミュレーションゴルフ「25時ゴルフ」', 'golf-course': 'ゴルフ場「雲居の杜カントリー倶楽部」', 'golf-range': 'ゴルフ練習場「ひので打球場」' };
   var LINE = 'https://line-harness.teneramente0701.workers.dev/r/hp';
 
   /* 営業らしい言い回し（SALES）が重なる文面には、受信側に印を付ける。ていねいな言葉（TEINEI）だけのときと、頼みたい方の言葉（KYAKU）があるときは付けない。送信は止めない（ていねいなお客様の文と見分けきれないため） */
@@ -34,8 +34,11 @@
 
   function mount(box) {
     var svc = box.dataset.svc || 'hp', gy = box.dataset.gyoshu || '', isHp = svc === 'hp', q = new URLSearchParams(location.search), mh = mihon(q), sent = false;
+    /* data-root：下の階層のページ（golf-hp/ など）から置くときの、上へ戻る道。data-gyoshu-opts：業種を選んでもらう欄（「|」区切り）。見本から来た人は、その業種を選んだ状態で始める */
+    var root = box.dataset.root || '', gys = (box.dataset.gyoshuOpts || '').split('|').filter(Boolean), gsel = gys[['golf-lesson', 'golf-sim', 'golf-course', 'golf-range'].indexOf(q.get('mihon'))] || '';
     var opt = isHp ? ['これから作る', '今のHPを作り直したい', 'まだ迷っている'] : (box.dataset.opts || '相談したい|まだ迷っている').split('|');
     box.innerHTML = '<form novalidate>' +
+      (gys.length ? '<fieldset class="tf"><legend>お仕事 <em>任意</em></legend><div class="ops">' + gys.map(function (o) { return '<label><input type="radio" name="gyoshu" value="' + o + '"' + (o === gsel ? ' checked' : '') + ' /><span class="op">' + o + '</span></label>'; }).join('') + '</div></fieldset>' : '') +
       '<fieldset class="tf"><legend>いまの状況 <em>任意</em></legend><div class="ops">' + opt.map(function (o) { return '<label><input type="radio" name="jokyo" value="' + o + '" /><span class="op">' + o + '</span></label>'; }).join('') + '</div></fieldset>' +
       '<div class="t2"><label class="tf"><span>お名前 <em class="r">必須</em></span><input name="name" autocomplete="name" required /><span class="er">お名前を入れてください</span></label>' +
       '<label class="tf"><span>会社名・店名 <em>任意</em></span><input name="company" autocomplete="organization" /></label></div>' +
@@ -45,7 +48,7 @@
       '<div class="tw-hp" aria-hidden="true"><input name="_hp" tabindex="-1" autocomplete="off" /></div>' +
       '<button class="btx tw-send" type="submit">同意して、相談を送る</button>' +
       '<p class="tw-err" role="alert">送れませんでした。時間をおいてもう一度お試しいただくか、<a href="' + LINE + '" target="_blank" rel="noopener">LINE</a>からご連絡ください。</p>' +
-      '<p class="tw-note"><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意のうえお送りください。電話番号はいただきません。営業・ご提案は<a href="contact.html?type=eigyo" target="_blank" rel="noopener">こちらの窓口</a>へ。</p></form>';
+      '<p class="tw-note"><a href="' + root + 'privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意のうえお送りください。電話番号はいただきません。営業・ご提案は<a href="' + root + 'contact.html?type=eigyo" target="_blank" rel="noopener">こちらの窓口</a>へ。</p></form>';
     var f = box.querySelector('form'), er = box.querySelector('.tw-err'), bt = box.querySelector('.tw-send');
     f.addEventListener('input', function (e) { if (e.target.closest('.tf')) mark(e.target, false); });
     f.addEventListener('submit', function (e) {
@@ -53,13 +56,14 @@
       var v = function (n) { return f.elements[n] ? String(f.elements[n].value || '').trim() : ''; }, bad = null;
       [['name', !v('name')], ['email', !mailOk(v('email'))]].forEach(function (c) { mark(f.elements[c[0]], c[1]); if (c[1] && !bad) bad = f.elements[c[0]]; });
       if (bad) { bad.focus(); return; }
+      if (gys.length) { gy = (f.querySelector('input[name=gyoshu]:checked') || {}).value || ''; if (gy.indexOf('ゴルフ') < 0) gy = 'ゴルフ' + (gy ? '・' + gy : ''); }
       var sales = looksLikeSales(v('message') + ' ' + v('company'));
       var jk = (f.querySelector('input[name=jokyo]:checked') || {}).value || '', body = [v('message'), jk && 'いまの状況：' + jk, gy && (gy === '作り直し・乗り換え' ? '相談の内容：' : '業種：') + gy, v('url') && '今のHP：' + v('url'), mh && '気になった見本：' + mh].filter(Boolean).join('\n') || '（本文なし）';
       var d = { source: 'TENERAMENTE HP', business: BIZ[svc] || '', name: v('name'), email: v('email'), phone: '', company: v('company'), subject: '無料相談：' + NAME[svc] + (gy ? '（' + gy + '）' : ''), body: body, '相談種別': NAME[svc], '送信したページ': document.title.split('｜')[0], _hp: v('_hp') };
       if (sales) d['判定メモ'] = '営業かもしれません（文面の自動判定。外れることもあります）';
       sent = true; bt.disabled = true; bt.textContent = '送っています…'; er.style.display = 'none';
       send(d).then(function () { box.innerHTML = '<div class="tw-ok" role="status" tabindex="-1"><b>送りました。<br />ありがとうございます。</b><p>1営業日以内に、代表からメールでお返事します。届かないときは、迷惑メールの箱も見てみてください。</p></div>'; box.firstChild.focus({ preventScroll: true }); box.scrollIntoView({ block: 'center' }); done('mini'); })
-        .catch(function (x) { console.error('[相談フォーム]', x); sent = false; bt.disabled = false; bt.textContent = '同意して、相談を送る'; er.style.display = 'block'; });
+        .catch(function (x) { console.error('[相談フォーム]', x); sent = false; bt.disabled = false; bt.textContent = '同意して、相談を送る'; er.style.display = 'block'; er.scrollIntoView({ block: 'nearest' }); });
     });
   }
   document.querySelectorAll('[data-mini-form]').forEach(mount);

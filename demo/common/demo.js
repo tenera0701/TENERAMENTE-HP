@@ -14,11 +14,12 @@
 
   /* 下の帯 */
   var b = document.body, key = b.dataset.mihon || '', name = b.dataset.mihonName || '';
-  var ie = { koumuten: '会社', machikoba: '会社', shika: '医院' }[key] || 'お店';
+  var golf = /^golf-/.test(key), ie = { koumuten: '会社', machikoba: '会社', shika: '医院', 'golf-lesson': '教室', 'golf-course': 'ゴルフ場', 'golf-range': '練習場' }[key] || 'お店';
   var bar = document.createElement('div');
   bar.className = 'mihon'; bar.setAttribute('role', 'note');
-  bar.innerHTML = '<b>制作見本</b><span><i class="full" style="font-style:normal">架空の' + ie + 'です。写真はAIで作った画像、料金や数字は例です。</i><i class="short" style="font-style:normal">架空の' + ie + '・写真はAI・数字は例です</i></span>' +
-    '<a href="../../homepage-mihon.html">見本の一覧</a><a class="go" href="../../contact.html?svc=hp&mihon=' + encodeURIComponent(key) + '">相談する</a>';
+  bar.innerHTML = '<b>制作見本</b><span><i class="full" style="font-style:normal">架空の' + ie + 'です。写真はAIで作った画像、料金や数字は例です。</i><i class="short" style="font-style:normal">' + (golf ? '架空・写真はAI・数字は例です' : '架空の' + ie + '・写真はAI・数字は例です') + '</i></span>' +
+    (golf ? '<a href="../../golf-hp/#mihon">見本の一覧</a><a class="go" href="../../golf-hp/?mihon=' + encodeURIComponent(key) + '#soudan">相談する</a>'
+      : '<a href="../../homepage-mihon.html">見本の一覧</a><a class="go" href="../../contact.html?svc=hp&mihon=' + encodeURIComponent(key) + '">相談する</a>');
   b.appendChild(bar);
   var toast = document.createElement('div'); toast.className = 'mihon-toast'; toast.setAttribute('role', 'status'); b.appendChild(toast);
   var tt; D.toast = function (t) { toast.textContent = t; toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove('on'); }, 4200); };

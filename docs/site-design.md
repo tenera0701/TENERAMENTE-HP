@@ -24,6 +24,13 @@
 - **業種別ページと AI側の2ページ**（`homepage-*.html`・`excel-system-nagoya.html`・`ai-app-shiage.html`）と `lp-hplp.html`・`contact.html` は、共通CSSのほかに `assets/hp.css` を使う。`<body class="hp" data-svc="hp">`（開発のページは `data-svc="app"`）で、相談ボタンの行き先と下の固定ボタンが変わる。ページの中に `#soudan`（相談フォーム）があれば「無料相談」はそこへ動く
 - **フォーム**は `assets/toiawase.js` の1か所。短い相談（`data-mini-form`）と `contact.html` が同じ送り方を使う。必須はお名前とメールだけ。送信は止めない（営業らしい文面には、届いた側に印が付くだけ）。営業・ご提案の窓口は `contact.html?type=eigyo`
 - **制作費0円のキャンペーンの文**は、`assets/hp.js` の `CAMP` が `[data-camp]` に入れる（空にすれば業種別ページと見本一覧から全部消える）。ほかに直接書いてあるのは `lp-hplp.html`・`homepage-seisaku-nagoya.html`・`lp-milpage.html`
+- **ゴルフ専用のサイト**（`golf-hp/`・2026-12-28）: `index.html`（入口）＋ `lesson`・`simulation`・`course`・`range.html`。夜のコース×芝の緑（`#5bd41f`）1色の別世界で、`site.css`・`chrome.js` は使わない（自前の `golf.css`・`golf.js`。フォームと悩みの道具だけ `assets/toiawase.js`・`assets/hp.js` を共用し、計測は `assets/milpage.js` を直接読む）。
+  入口の3Dは `scene.js`（夜の165ヤードのパー3。`GolfScene.create(canvas)` → `set(0〜1)`・`render(秒)`）。読み込みが終わるまでと、3Dを出せない端末・動きを減らす設定では `img/yoru.webp`・`yoru-sp.webp`（3Dの1コマ目を撮った物）を見せる。3Dの1コマ目を変えたら撮り直す。
+  見本は `demo/golf-lesson`・`golf-sim`・`golf-course`・`golf-range` の4つ（架空）。文を直したら `python -X utf8 scripts/build-demo-fonts.py golf-hp`（見本はその名前）で書体を作り直す。ゴルフの悩み診断（`golf/`）とは別物
+  5ページは静的な HTML なので、文はそのまま手で直す。直したら `python -X utf8 scripts/golf-kugiri.py`（見出しなどが言葉の途中で折れないように切れ目を入れる）→ `build-demo-fonts.py golf-hp` の順に動かす。
+  業態別4ページは、最初の画面の組み方（`.gt`・`.gt.yo`・`.gt.ue`・`.gt.wa`）と段の順番をわざと変えてある（「ひな形は使わない」と言うページなので、そろえない）。
+  料金の段（`.nd`）の制作費の文は `<strong data-camp></strong>`（`assets/hp.js` の `CAMP`）から出る。開いた直後は最初の画面だけ先に並べる（`html.saki`。本体の `chrome.js` と同じ考え方で、戻すのは `golf.js`）
+- フォームを下の階層に置くときは `data-root="../"`、業種を選んでもらうときは `data-gyoshu-opts="A|B|C"` を付ける（`assets/toiawase.js`）
 - 業種別ページを足すときは、`chrome.js` のフッター・`homepage-mihon.html`・`scripts/build-index.js` の `staticUrls` と `PILLAR_TO_CARD`・`llms.txt` にも足す
 
 ### トップページに出す「おすすめ記事」

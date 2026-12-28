@@ -25,6 +25,11 @@
 - [飲食店・菓子店のホームページ制作](https://teneramente.jp/homepage-inshokuten.html): メニューの載せ方、席・予約・取り置きの見せ方
 - [歯科・クリニックのホームページ制作](https://teneramente.jp/homepage-clinic.html): 症状から探せる順番と、医療広告のルールで気をつけること
 - [不動産会社のホームページ制作](https://teneramente.jp/homepage-fudousan.html): 大手の物件サイトとの役割の分け方、反響管理へのつなぎ方。賃貸仲介の実例あり
+- [ゴルフのホームページ制作](https://teneramente.jp/golf-hp/): ゴルフレッスン・シミュレーションゴルフ・ゴルフ場・練習場の運営者向け。月額1万円（税別）から。開いてさわれる見本が4つ（どれも架空の店で、受注実績ではない）
+- [ゴルフレッスン・スクールのホームページ制作](https://teneramente.jp/golf-hp/lesson.html): 体験レッスンの前に見られている所と、並べる順番
+- [シミュレーションゴルフのホームページ制作](https://teneramente.jp/golf-hp/simulation.html): 空いている打席の時間を数え、だれに向けて載せるかを決める作り方
+- [ゴルフ場のホームページ制作](https://teneramente.jp/golf-hp/course.html): 予約サイトとの役割の分け方と、月ごとの差し替えの中身
+- [ゴルフ練習場・工房・ショップのホームページ制作](https://teneramente.jp/golf-hp/range.html): 営業時間・料金・地図を最初の画面に置く作り方
 - [ホームページの作り直し・乗り換え](https://teneramente.jp/homepage-renewal.html): 制作会社と連絡が取れない・リースが残っている場合の進め方。URLを残す手順と、メールを止めないために先に確かめること
 - [作った人がいないExcel・マクロの業務システム化](https://teneramente.jp/excel-system-nagoya.html): 担当者がいなくなった台帳を読み解き、業務システムへ移す。愛知・岐阜・三重は訪問対応
 - [AIで作りかけたアプリの仕上げ](https://teneramente.jp/ai-app-shiage.html): ログイン・権限・データの控え・公開で止まったアプリを点検し、仕事で使える形にする

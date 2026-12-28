@@ -72,6 +72,7 @@ const PILLAR_TO_CARD = {
   'lp-meo.html': 'meo', 'lp-ai.html': 'ai', 'lp-ai-kenshu.html': 'kenshu', 'lp-ai-donyu.html': 'donyu', 'ai-donyu-nagoya.html': 'donyu', 'system-kaihatsu-nagoya.html': 'app', 'works.html': 'app', 'lp-ai-app.html': 'app', 'lp-ldash.html': 'app', 'lp-igdash.html': 'app',
   'lp-hplp.html': 'hp', 'homepage-seisaku-nagoya.html': 'hp', 'lp-milpage.html': 'hp',
   'homepage-mihon.html': 'hp', 'homepage-koumuten.html': 'hp', 'homepage-seizougyou.html': 'hp', 'homepage-biyoushitsu.html': 'hp', 'homepage-inshokuten.html': 'hp', 'homepage-clinic.html': 'hp', 'homepage-fudousan.html': 'hp', 'homepage-renewal.html': 'hp',
+  'golf-hp/': 'hp', 'golf-hp/lesson.html': 'hp', 'golf-hp/simulation.html': 'hp', 'golf-hp/course.html': 'hp', 'golf-hp/range.html': 'hp',
   'excel-system-nagoya.html': 'app', 'ai-app-shiage.html': 'app',
 };
 const CATEGORY_TO_CARD = { meo: 'meo', aio: 'meo', ai: 'ai', app: 'app', hp: 'hp' };
@@ -451,6 +452,7 @@ function main() {
     '', 'services.html', 'company.html', 'contact.html', 'blog.html', 'shindan.html',
     'lp-ai-app.html', 'lp-ai.html', 'lp-ai-donyu.html', 'lp-ai-kenshu.html', 'ai-donyu-nagoya.html', 'system-kaihatsu-nagoya.html', 'homepage-seisaku-nagoya.html', 'works.html', 'lp-hplp.html', 'lp-meo.html',
     'homepage-mihon.html', 'homepage-koumuten.html', 'homepage-seizougyou.html', 'homepage-biyoushitsu.html', 'homepage-inshokuten.html', 'homepage-clinic.html', 'homepage-fudousan.html', 'homepage-renewal.html',
+    'golf-hp/', 'golf-hp/lesson.html', 'golf-hp/simulation.html', 'golf-hp/course.html', 'golf-hp/range.html',
     'excel-system-nagoya.html', 'ai-app-shiage.html',
     'lp-milpage.html', 'lp-ldash.html', 'lp-igdash.html', 'mieroom/',
     'mieroom/features.html', 'mieroom/compare.html', 'mieroom/blog.html',

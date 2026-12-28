@@ -17,7 +17,9 @@
     var go = b.querySelector('[data-go]');
     if (go) go.addEventListener('click', function () {
       var m = document.querySelector('[data-mini-form] textarea'), on = ins.filter(function (i) { return i.checked; });
-      if (m && on.length && !m.value) m.value = '当てはまったもの：' + on.map(function (i) { return i.parentNode.textContent.trim(); }).join('、');
+      if (!m || !on.length) return;
+      var x = '当てはまったもの：' + on.map(function (i) { return i.parentNode.textContent.trim(); }).join('、'), mae = (m.dataset.sira ? m.value.replace(m.dataset.sira, '') : m.value).trim();
+      m.value = (mae ? mae + '\n' : '') + x; m.dataset.sira = x;
     });
   });
   document.querySelectorAll('.henkan input').forEach(function (r) { r.addEventListener('input', function () { r.parentNode.style.setProperty('--x', r.value + '%'); }); });
