@@ -2329,7 +2329,9 @@
         "2026-09-09-homepage-renewal-timing",
         "2026-11-21-homepage-renewal-irai-nagare"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-29-homepage-lease-keiyaku-kaiyaku",
+      "doneAt": "2026-12-28"
     },
     {
       "id": "k156",

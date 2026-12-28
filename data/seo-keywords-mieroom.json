@@ -2458,7 +2458,9 @@
         "tsuikyaku-system-erabikata",
         "hankyo-jido-henshin-tsukurikata"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "ai-tsuikyaku-toha",
+      "doneAt": "2026-12-28"
     },
     {
       "id": "m254",
