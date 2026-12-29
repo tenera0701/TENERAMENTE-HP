@@ -2478,7 +2478,9 @@
         "chintai-ichigen-kanri-system",
         "kyakuzuke-hokoku"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "chintai-kanri-system-shokibo",
+      "doneAt": "2026-12-29"
     },
     {
       "id": "m240",

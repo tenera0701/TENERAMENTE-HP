@@ -2349,7 +2349,9 @@
         "2026-10-10-biyoushitsu-meo-taisaku",
         "2026-11-01-tenpo-homepage-hitsuyo-ka"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2026-12-30-biyoushitsu-homepage-yoyaku-site-chigai",
+      "doneAt": "2026-12-29"
     },
     {
       "id": "k147",

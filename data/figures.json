@@ -8321,6 +8321,67 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-30-biyoushitsu-homepage-yoyaku-site-chigai",
+      "site": "teneramente",
+      "article": "posts/2026-12-30-biyoushitsu-homepage-yoyaku-site-chigai.md",
+      "anchor": "予約サイトに任せることと、ホームページに任せること",
+      "type": "compare",
+      "label": "BOOKING SITE / HOMEPAGE",
+      "title": "予約サイトとホームページの役割分け",
+      "alt": "予約サイトに任せるのは空き時間の案内、値段の見比べ、予約の受付と記録。ホームページに任せるのは髪の悩みごとの考え方、担当者の紹介、会計の総額の例、初めての日の流れ、という2つの分け方を並べた図",
+      "caption": "予約サイトは見比べる場所、ホームページは任せてよいかを確かめる場所です。",
+      "columns": [
+        {
+          "head": "予約サイト",
+          "tone": "neutral",
+          "items": [
+            "空き時間の案内",
+            "値段の見比べ",
+            "予約の受付と記録"
+          ]
+        },
+        {
+          "head": "ホームページ",
+          "tone": "good",
+          "items": [
+            "髪の悩みごとの考え方",
+            "担当者の紹介",
+            "会計の総額の例",
+            "初めての日の流れ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chintai-kanri-system-shokibo",
+      "site": "mieroom",
+      "article": "mieroom/posts/chintai-kanri-system-shokibo.md",
+      "anchor": "表で足りる間に、4つの記録を分けておく",
+      "type": "steps",
+      "label": "FOUR RECORDS",
+      "title": "管理を始めたら分けておく4つの記録",
+      "alt": "物件の記録は設備・鍵・オーナー、契約の記録は入居者・期間・家賃、入金の記録は対象の月・入金日・不足、修繕と相談の記録は内容・手配先・承認、という4つの記録を横に並べた図",
+      "caption": "4つの表は、同じ部屋の番号でつなげておきます。",
+      "items": [
+        {
+          "title": "物件",
+          "note": "設備・鍵・オーナー"
+        },
+        {
+          "title": "契約",
+          "note": "入居者・期間・家賃"
+        },
+        {
+          "title": "入金",
+          "note": "対象の月・入金日・不足"
+        },
+        {
+          "title": "修繕と相談",
+          "note": "内容・手配先・承認"
+        }
+      ]
     }
   ]
 }
