@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<script data-moved>if(location.hostname==='teneramente.jp'){var p=location.pathname;if(p.indexOf('/mieroom')===0)p=p.slice(8)||'/';location.replace('https://mieroom.cloud'+p+location.search+location.hash)}</script>
+<meta http-equiv="refresh" content="0;url=https://mieroom.cloud/articles/buai-keisan-excel.html" data-moved>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>不動産の歩合計算をエクセルでまちがえない手順｜賃貸仲介の締め作業｜ミエルーム</title>
+<meta name="description" content="賃貸仲介の歩合をエクセルで計算している店舗に向けて、やり直しを減らす表の作り方をまとめました。4枚のシートの分け方、対象の判定から集計までの式の組み方、締め日のあとに動いた案件の直し方、差し戻しの記録、締めのチェックリストまで順番に整理しています。">
+<link rel="canonical" href="https://mieroom.cloud/articles/buai-keisan-excel.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="不動産の歩合計算をエクセルでまちがえない手順｜賃貸仲介の締め作業">
+<meta property="og:description" content="賃貸仲介の歩合をエクセルで計算している店舗に向けて、やり直しを減らす表の作り方をまとめました。4枚のシートの分け方、対象の判定から集計までの式の組み方、締め日のあとに動いた案件の直し方、差し戻しの記録、締めのチェックリストまで順番に整理しています。">
+<meta property="og:url" content="https://mieroom.cloud/articles/buai-keisan-excel.html">
+<meta property="og:site_name" content="ミエルーム">
+<meta property="og:image" content="https://mieroom.cloud/assets/og-mieroom.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/bp-bg.js" defer></script>
+<script src="../assets/fx.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"不動産の歩合計算をエクセルでまちがえない手順｜賃貸仲介の締め作業","description":"賃貸仲介の歩合をエクセルで計算している店舗に向けて、やり直しを減らす表の作り方をまとめました。4枚のシートの分け方、対象の判定から集計までの式の組み方、締め日のあとに動いた案件の直し方、差し戻しの記録、締めのチェックリストまで順番に整理しています。","datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"ja","mainEntityOfPage":"https://mieroom.cloud/articles/buai-keisan-excel.html","image":"https://mieroom.cloud/assets/og-mieroom.png","articleSection":"組織・育成","author":{"@type":"Organization","name":"株式会社TENERAMENTE ミエルーム編集部","url":"https://mieroom.cloud/about.html"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"歩合給, エクセル, 給与計算, 締め作業, 賃貸仲介"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ミエルーム","item":"https://mieroom.cloud/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://mieroom.cloud/blog.html"},{"@type":"ListItem","position":3,"name":"不動産の歩合計算をエクセルでまちがえない手順｜賃貸仲介の締め作業","item":"https://mieroom.cloud/articles/buai-keisan-excel.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"歩合の計算表は、担当者ごとにファイルを分けたほうがよいですか？","acceptedAnswer":{"@type":"Answer","text":"計算のもとは1つのファイルにまとめてください。分けると、担当が替わった案件が両方に入ったり、どちらからも漏れたりします。本人に渡す一覧だけを、担当者ごとに書き出す形にすると、計算は1か所のまま、ほかの人の金額を見せずに済みます。"}},{"@type":"Question","name":"途中で担当が替わった案件は、表でどう扱えばよいですか？","acceptedAnswer":{"@type":"Answer","text":"主担当の列には、決めごとに沿って成果を付ける人を1人だけ入れ、交代した日と前の担当者は備考に残します。成果を分け合う決まりがある場合は、案件の明細に人数分の行を作ると売上が二重になるため、配分だけを扱う別の表を作って、合計が元の売上と合うかを確かめてください。"}},{"@type":"Question","name":"式を壊されないようにする方法はありますか？","acceptedAnswer":{"@type":"Answer","text":"シートの保護を使い、入力してよいセルだけを開けておく方法があります。あわせて、式のセルと入力のセルで背景の色を変えると、触ってよい場所が見て分かります。保護をかけていても、毎月の検算は続けてください。元の数字の入力まちがいは、保護では防げないためです。"}},{"@type":"Question","name":"締めたあとに計算まちがいが見つかったら、どうすればよいですか？","acceptedAnswer":{"@type":"Answer","text":"締め済みの表は直さず、まちがいの内容と差額を調整のシートに書いて、本人に説明します。支払いが足りなかった場合は、翌月まで待ってよいかを自己判断せず、早めに対応を決めてください。給与の訂正の方法や手続きは、社会保険労務士に確かめると確実です。"}}]}]}</script>
+<style id="mp-nav-fit">
+/* 狭い画面ではヘッダーのボタンを小さくして、右にはみ出さないようにする */
+@media (max-width: 640px) {
+  .nav-cta { gap: 6px; }
+  .nav-cta .btn { padding: 9px 11px; font-size: 13px; }
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html">
+      <img class="logo" src="../assets/logo-mark-sm.webp" alt="ミエルーム">
+      <span class="name"><b>ミエ</b><i>ルーム</i></span>
+    </a>
+    <nav class="nav-links" aria-label="メニュー">
+      <a href="../features.html">機能一覧</a>
+      <a href="../template/">無料ひな形</a>
+      <a href="../kaigyo.html">開業する方へ</a>
+      <a href="../blog.html" class="on" aria-current="page">ブログ</a>
+      <a href="../index.html#faq">よくある質問</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="https://app.mieroom.cloud/app-login" style="border-color:transparent;opacity:.8">ログイン</a>
+      <a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求</a>
+      <a class="btn btn-line btn-line-sub" href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 5.7 2 10.3c0 4.1 3.6 7.5 8.5 8.1.3.1.8.2.9.5.1.3.1.7 0 1l-.1.8c-.1.4-.4 1.5 1.3.8s8.9-5.2 12.1-9c2.2-2.4-1.2-10.3-12.7-10.3Z"/></svg>LINEで相談</a>
+    </div>
+  </div>
+</header>
+<article>
+<section class="post-hero">
+  <span class="blob" style="width:240px;height:240px;top:-70px;right:-40px;background:radial-gradient(circle,#74d3bd,#bdeede);opacity:.5;animation:sway 9s ease-in-out infinite"></span>
+  <div class="wrap">
+    <div class="post-narrow">
+      <div class="crumb" style="margin-bottom:16px;font-size:12.5px;color:var(--ink-3);font-weight:600;display:flex;gap:6px;flex-wrap:wrap">
+        <a href="../index.html" style="color:inherit">ホーム</a><span style="opacity:.5">/</span>
+        <a href="../blog.html" style="color:inherit">ブログ</a><span style="opacity:.5">/</span>
+        <span>組織・育成</span>
+      </div>
+      <span class="post-cat" style="background:linear-gradient(135deg,#f2a98f,#e07a5f)">組織・育成</span>
+      <h1>不動産の歩合計算をエクセルでまちがえない手順｜賃貸仲介の締め作業</h1>
+      <div class="post-meta">
+        <span class="av">ミ</span>
+        <a class="by" href="../about.html">ミエルーム編集部</a>
+        <span class="sep"></span>
+        <span>2026.12.31</span>
+        <span class="sep"></span>
+        <span>9分で読める</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="post-body">
+<p>不動産の歩合計算をエクセルで行っていて、締めのたびにやり直しが出る。原因の多くは、式の難しさよりも表の分け方にあります。<strong>案件の記録、歩合の決めごと、担当者ごとの集計、締めたあとの調整を別々のシートに置く</strong>と、まちがいの場所がすぐに分かるようになります。この記事では、毎月の歩合を手作業で計算している賃貸仲介の店長と経理の方に向けて、表の作り方と締めの手順を順番に説明します。</p>
+<div class="conclusion"><h4>この記事の結論</h4><p>歩合の計算は、「対象かどうかの判定」「案件ごとの歩合額」「担当者ごとの合計」の順に、列を分けて組みます。<strong>締めた月の行は書き換えず、あとから動いた分は調整のシートに足す</strong>。この2つを守ると、どの案件をいくらで数えたのかを、あとからでも説明できます。</p></div>
+<nav class="post-toc" aria-label="目次">
+    <div class="post-toc-t">目次</div>
+    <div class="post-toc-list">
+      <a href="#h1"><span class="n">01</span><span>歩合計算のやり直しは、同じ場所で起きている</span></a>
+      <a href="#h2"><span class="n">02</span><span>不動産の歩合計算に使うエクセルは、4枚のシートに分ける</span></a>
+      <a href="#h3"><span class="n">03</span><span>案件の明細は、1案件1行で列をそろえる</span></a>
+      <a href="#h4"><span class="n">04</span><span>式は「判定・歩合額・集計」の順に、列を分けて組む</span></a>
+      <a href="#h5"><span class="n">05</span><span>締め日のあとに動いた案件と差し戻しは、理由ごと残す</span></a>
+      <a href="#h6"><span class="n">06</span><span>締めの日のチェックリストと、よくある失敗</span></a>
+      <a href="#h7"><span class="n">07</span><span>自分で進める場合と、ツールに任せる場合の分かれ目</span></a>
+      <a href="#h8"><span class="n">08</span><span>よくある質問</span></a>
+      <a href="#h9"><span class="n">09</span><span>まとめ：表を分けて、締めた月は動かさない</span></a>
+    </div>
+  </nav>
+<h2 id="h1">歩合計算のやり直しは、同じ場所で起きている</h2>
+<p>締めの日に計算が合わないとき、間違えている場所はだいたい決まっています。先月のやり直しを思い出しながら、どれに当たるかを見てください。</p>
+<ul>
+<li><strong>対象の選びまちがい</strong>：入金前の案件が混ざった、先月も数えた案件をもう一度入れた</li>
+<li><strong>キャンセルの消し忘れ</strong>：申込の取りやめが、売上の表には反映され、歩合の表には残っていた</li>
+<li><strong>担当者の付けまちがい</strong>：途中で担当が替わった案件が、前の担当者のまま集計された</li>
+<li><strong>式のくずれ</strong>：行を足したときに合計の範囲から外れた、式の上に数字を直接打ち込んだ</li>
+<li><strong>率の取りちがえ</strong>：決めごとが変わったあとも、一部の行に前の率が残っていた</li>
+</ul>
+<p>1枚の表に、案件の記録と計算と手直しが全部入っていると、どこを触ってよいのかが見た目で分からなくなります。直した跡も残らないため、翌月に同じ場所でつまずきます。</p>
+<p>なお、申込・契約・入金のどの時点を成果と数えるかがまだ決まっていない場合は、先に<a href="./buai-kyu-kimekata.html">歩合給の決め方</a>で決めごとを固めてください。対象が決まっていないまま表だけ整えても、判断のやり直しは残ります。</p>
+<h2 id="h2">不動産の歩合計算に使うエクセルは、4枚のシートに分ける</h2>
+<p>作るシートは4枚です。1つのファイルの中に並べ、シートごとに触ってよい人を決めます。</p>
+<div class="tw"><table>
+<thead><tr><th>シート</th><th>入れるもの</th><th>触る人</th><th>触るとき</th></tr></thead>
+<tbody><tr><td>案件の明細</td><td>案件ごとの担当・日付・売上・入金</td><td>営業と店長</td><td>案件が動いたその日</td></tr>
+<tr><td>決めごと</td><td>担当者ごとの率、手当の条件、適用を始める月と終える月</td><td>経営者か店長だけ</td><td>決めごとが変わったとき</td></tr>
+<tr><td>担当別の集計</td><td>担当者ごとの件数と歩合の合計</td><td>誰も打ち込まない</td><td>式で自動</td></tr>
+<tr><td>調整</td><td>締めたあとに動いた案件と、足し引きの理由</td><td>経理</td><td>締めたあと</td></tr></tbody>
+</table></div>
+<p>大切なのは、率を案件の明細に直接打ち込まないことです。決めごとのシートに1か所だけ置き、明細からは式で呼び出します。率が変わったときは、前の行を上書きせずに「適用を終える月」を入れ、「適用を始める月」を付けた新しい行を足します。こうしておくと、過去の月を開いたときに当時の計算がそのまま残ります。</p>
+<h2 id="h3">案件の明細は、1案件1行で列をそろえる</h2>
+<p>計算のもとになるのは案件の明細です。次の列を左から順に作り、1つの案件を1行に収めます。</p>
+<div class="tw"><table>
+<thead><tr><th>列</th><th>書き方の決まり</th></tr></thead>
+<tbody><tr><td>案件の番号</td><td>重ならない番号を付け、並べ替えても変えない</td></tr>
+<tr><td>主担当</td><td>決めた名前から選ぶ形にし、手で打たない</td></tr>
+<tr><td>申込日・契約日・入金日</td><td>日付の形で入れる。未定のときは空欄にする</td></tr>
+<tr><td>キャンセル日</td><td>取りやめた日を入れる。行は消さない</td></tr>
+<tr><td>歩合の対象になる売上</td><td>対象に含める手数料や広告料だけを入れる</td></tr>
+<tr><td>歩合の対象月</td><td>締めの対象になった月。式で出す</td></tr>
+<tr><td>備考</td><td>担当の交代など、判断に使った事実を書く</td></tr></tbody>
+</table></div>
+<p>仲介手数料と、貸主側から受け取る広告料では、入金の時期がずれることがあります。1つの列にまとめず、売上の種類ごとに列を分けておくと、片方だけ入金された月も判断に困りません。入金の記録のしかたは<a href="./go-ad-nyukin-kanrihyo.html">後ADの入金管理表</a>で詳しく説明しています。</p>
+<div class="callout warn"><div class="ct"><span class="ci">!</span>日付が文字になっていないかを見る</div><p>「契約日」に「来月予定」のような文字が入っていると、日付で選ぶ式が正しく働きません。見た目は日付でも、ほかの表から貼り付けたものが文字として入っていることもあります。入力できる形を日付だけに制限しておきます。</p></div>
+<p>担当者の名前も、集計が合わなくなるもとです。名字だけの行とフルネームの行が混ざったり、名前の後ろに空白が入ったりすると、エクセルは別の人として数えます。入力規則のリストを使い、選ぶだけの形にしておきます。</p>
+<h2 id="h4">式は「判定・歩合額・集計」の順に、列を分けて組む</h2>
+<p>1つのセルに長い式を入れると、作った人にしか直せない表になります。計算の段階ごとに列を分け、途中の答えが目で見えるようにします。</p>
+<figure class="fig"><img src="../assets/figures/buai-keisan-excel.png" alt="対象かどうかの判定、率の呼び出し、案件ごとの歩合額、担当者ごとの集計、合計の検算という、エクセルで歩合を計算する5つの段階を順番に並べた図" width="1600" height="470" loading="lazy" decoding="async"><figcaption>途中の答えが見えるので、どの段階でまちがえたのかをすぐに探せます。</figcaption></figure>
+<p>最初に作るのは判定の列です。成果と数える日付が今月の締めの範囲に入っていて、キャンセル日が空欄なら「対象」と出します。<code>IF</code> と <code>AND</code> を組み合わせ、締めの開始日と終了日は、決めごとのシートのセルを見に行く形にします。式の中に日付を直接書くと、毎月書き直すことになり、直し忘れが起きます。</p>
+<p>次が率の呼び出しです。率が変わった担当者は、決めごとのシートに前の行と新しい行の両方があります。名前だけで探す <code>VLOOKUP</code> では上にある行しか拾えないため、<code>SUMIFS</code> を使い、「名前が同じ」「適用を始める月が対象月以前」「適用を終える月が対象月以降」の3つを条件にして呼び出します。今も続いている行には、終える月に十分先の日付を入れておきます。</p>
+<p>適用の期間が重なっていると、2つの率が足されてしまいます。<code>COUNTIFS</code> で同じ3つの条件に合う行を数え、1行だけになっているかを隣の列で確かめてください。</p>
+<p>歩合額の列では、判定が「対象」の行だけ、対象の売上に率を掛けます。端数をどこで処理するかも、ここで決めます。案件ごとに処理するのか、担当者の合計で処理するのかによって答えが変わるため、決めごとのシートに一文で書いておきます。</p>
+<p>最後の集計も <code>SUMIFS</code> です。担当者の名前と対象月の2つを条件にして、歩合額の列を合計します。明細を「テーブル」の形にしておくと、行を足しても範囲が自動で広がり、合計から漏れる事故を防げます。</p>
+<p>検算の列も1つ作ってください。明細にある今月の歩合額の合計と、担当別の集計の合計を並べ、差を出します。<strong>差が出たら、担当者の名前が集計側と合っていない行がある</strong>と考えて、名前の列から調べます。</p>
+<h2 id="h5">締め日のあとに動いた案件と差し戻しは、理由ごと残す</h2>
+<p>キャンセル、遅れて入った広告料、担当者の付け替え。締めたあとに案件が動くことは、賃貸仲介では珍しくありません。このとき先月の明細を書き換えると、支払った金額と表の数字が合わなくなります。</p>
+<p>締めが終わったら、その月のファイルを複製して「締め済み」と名前に入れ、書き換えられない状態で保管します。そのあとに分かったことは、すべて調整のシートに1行ずつ足します。</p>
+<div class="tw"><table>
+<thead><tr><th>動いたこと</th><th>調整のシートに書くこと</th><th>計算での扱い</th></tr></thead>
+<tbody><tr><td>締めたあとのキャンセル</td><td>案件の番号、取りやめた日、元の対象月</td><td>決めごとに沿って、今月分で調整する</td></tr>
+<tr><td>広告料があとから入った</td><td>案件の番号、入金日、入った分</td><td>入金を確かめた月の対象に足す</td></tr>
+<tr><td>担当者の付けまちがい</td><td>正しい担当者、気づいた人、理由</td><td>前の担当と新しい担当の両方に行を作る</td></tr>
+<tr><td>率の適用まちがい</td><td>正しい決めごと、適用を始める月</td><td>差の分だけを今月に足し引きする</td></tr></tbody>
+</table></div>
+<p>担当者の付けまちがいは、減らす行と足す行を必ず組で書いてください。片方だけでは二重に払うことになります。申込の取りやめが出たときの店舗全体の処理は、<a href="./moushikomi-cancel-shori.html">申込のキャンセルが出たときの処理</a>にまとめています。</p>
+<p>支払いずみの歩合を翌月以降の給与から差し引く場合は、賃金の決まりに関わります。差し引いてよい条件や、就業規則・労使の取り決めの要否は、社会保険労務士に確かめてから運用してください。歩合給は時間外の割増賃金の計算にも関わるため、給与の計算に渡す金額と内訳も、あわせて相談しておくと安心です。</p>
+<h3>差し戻しは、口頭だけで直さない</h3>
+<p>集計を担当者に見せると、「この案件が入っていない」という声が出ます。受けた日、案件の番号、指摘の中身、調べた結果を1行で残し、直さなかった場合も理由を書きます。「入金がまだなので来月の対象」と書いてあれば、本人にも経理にも同じ説明ができます。</p>
+<p>本人には、合計の金額より先に対象の案件の一覧を見せてください。ほかの担当者の歩合は見えない形で渡します。勤怠も含めた締め全体の流れは、<a href="./kyuyo-kintai-shime.html">給与計算と勤怠の締め作業を軽くする手順</a>が参考になります。</p>
+<h2 id="h6">締めの日のチェックリストと、よくある失敗</h2>
+<p>毎月の締めで、上から順に確かめてください。</p>
+<ul>
+<li>締めの開始日と終了日を、今月のものに変えたか</li>
+<li>主担当が空欄の案件が残っていないか</li>
+<li>入金日が空欄の案件は、本当に未入金か</li>
+<li>キャンセルになった案件に、キャンセル日が入っているか</li>
+<li>先月の対象になった案件が、今月も対象になっていないか</li>
+<li>担当が替わった案件の扱いは、決めごとどおりか</li>
+<li>率の決めごとが変わった人は、適用を始める月が合っているか</li>
+<li>式の列に、手で打ち込んだ数字がないか</li>
+<li>明細の合計と、担当別の集計の合計が一致しているか</li>
+<li>締め済みのファイルを保管し、見られる人を絞ったか</li>
+</ul>
+<p>よくある失敗の1つ目は、先月のファイルを上書きして使うことです。前の月の控えが消え、問い合わせに答えられなくなります。毎月、空のひな形から作るか、締め済みを複製してから始めます。</p>
+<p>2つ目は、色だけで状態を表すことです。色の約束は式で数えられず、担当者が替わると意味も伝わりません。状態は文字の列にし、色は見やすくするために添えます。</p>
+<p>3つ目は、絞り込みをかけたまま合計を見ることです。<code>SUM</code> の合計には、絞り込みで隠れた行も含まれます。見えている行の合計が必要なときは <code>SUBTOTAL</code> を使います。</p>
+<h2 id="h7">自分で進める場合と、ツールに任せる場合の分かれ目</h2>
+<p>エクセルのまま続けるか、仕組みを替えるかは、次の3つで判断できます。</p>
+<p>まず、決めごとの単純さです。担当者全員が同じ決めごとで、例外が少ない店舗なら、4枚のシートで十分に回ります。役職や達成の度合いで率が分かれ、例外の条件が増えてくると、式を直せる人が限られていきます。</p>
+<p>次に、転記の量です。売上や入金をほかの表から歩合の表へ写しているなら、写すたびにまちがいの入り口が増えます。</p>
+<p>最後に、代わりがいるかどうかです。表を作った人が休むと締めが止まる店舗では、手順書を作るか、誰でも同じ答えを出せる仕組みに移す時期に来ています。</p>
+<p>替えると決めた場合も、いきなり切り替えず、同じ月をエクセルと新しい仕組みの両方で計算して、差の理由を確かめてください。給与の決まりそのものの相談は、ツールではなく社会保険労務士の仕事です。</p>
+<h2 id="h8">よくある質問</h2>
+<details class="faq"><summary>歩合の計算表は、担当者ごとにファイルを分けたほうがよいですか？</summary><div class="faq-a">計算のもとは1つのファイルにまとめてください。分けると、担当が替わった案件が両方に入ったり、どちらからも漏れたりします。本人に渡す一覧だけを、担当者ごとに書き出す形にすると、計算は1か所のまま、ほかの人の金額を見せずに済みます。</div></details>
+<details class="faq"><summary>途中で担当が替わった案件は、表でどう扱えばよいですか？</summary><div class="faq-a">主担当の列には、決めごとに沿って成果を付ける人を1人だけ入れ、交代した日と前の担当者は備考に残します。成果を分け合う決まりがある場合は、案件の明細に人数分の行を作ると売上が二重になるため、配分だけを扱う別の表を作って、合計が元の売上と合うかを確かめてください。</div></details>
+<details class="faq"><summary>式を壊されないようにする方法はありますか？</summary><div class="faq-a">シートの保護を使い、入力してよいセルだけを開けておく方法があります。あわせて、式のセルと入力のセルで背景の色を変えると、触ってよい場所が見て分かります。保護をかけていても、毎月の検算は続けてください。元の数字の入力まちがいは、保護では防げないためです。</div></details>
+<details class="faq"><summary>締めたあとに計算まちがいが見つかったら、どうすればよいですか？</summary><div class="faq-a">締め済みの表は直さず、まちがいの内容と差額を調整のシートに書いて、本人に説明します。支払いが足りなかった場合は、翌月まで待ってよいかを自己判断せず、早めに対応を決めてください。給与の訂正の方法や手続きは、社会保険労務士に確かめると確実です。</div></details>
+<h2 id="h9">まとめ：表を分けて、締めた月は動かさない</h2>
+<p>不動産の歩合計算をエクセルでまちがえないためのこつは、表を分けることと、締めた月を動かさないことです。案件の明細、決めごと、担当別の集計、調整の4枚に分け、判定・歩合額・集計の順に式を組む。あとから動いた案件は、理由と一緒に調整のシートへ足す。まずは先月の表を開き、式の列に手で打ち込んだ数字が混ざっていないかを確かめてみてください。</p>
+<p>ミエルームなら、申込から入金、後ADまでを案件ごとに記録した申込管理表の実績と、勤怠の打刻をもとに給与を計算でき、歩合のルールも会社ごとに作れます。売上や入金を歩合の表へ写す作業がなくなるので、対象の選び直しや担当者の付けまちがいを探す時間が減り、締めの日は中身の確認に集中しやすくなります。給与計算の画面は、使う人にだけ表示する設定です。画面と使い方は<a href="../guide/keiri-kintai-kyuyo.html">経理・勤怠・給与の機能</a>でご覧いただけます。資料のご請求やデモアカウントの発行は、この下のボタンからお気軽にどうぞ。</p>
+  <a class="g-tpl" href="../template/uriage-kanrihyo.html"><img src="../assets/templates/uriage-kanrihyo-card.webp" alt="" width="880" height="549" loading="lazy" decoding="async"><span><small>この記事とあわせて使える</small><b>売上管理表のひな形（無料）</b></span></a>
+
+  <div class="post-tags"><span class="pt">#歩合給</span><span class="pt">#エクセル</span><span class="pt">#給与計算</span><span class="pt">#締め作業</span><span class="pt">#賃貸仲介</span></div>
+</div>
+<div class="inline-cta">
+  <div class="box">
+    <div>
+      <h3>記事のノウハウ、ミエルームで実践できます。</h3>
+      <p>後AD・申込管理から媒体別ROIまで。賃貸仲介の数字を、ひとつの画面に。お申し込みから最短即日でスタートできます。</p>
+    </div>
+    <div class="cta-pair"><a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求（無料）</a><a class="btn btn-ghost" href="https://app.mieroom.cloud/apply" target="_blank" rel="noopener">無料デモアカウント発行</a><a class="cta-res" href="../reserve.html">オンライン説明を予約する</a></div>
+  </div>
+</div>
+<section class="post-related" aria-labelledby="rel-h">
+  <div class="related-in">
+    <h2 id="rel-h">関連記事</h2>
+    <div class="rel-grid">
+    <a class="rel-card" href="./kyuyo-kintai-shime.html"><span class="rel-cov"><img src="../assets/covers/kyuyo-kintai-shime-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">業務効率化</span><b>賃貸仲介の給与計算と勤怠の締め作業を軽くする手順｜歩合の集計でつまずかないために</b></span></a>
+    <a class="rel-card" href="./buai-kyu-kimekata.html"><span class="rel-cov"><img src="../assets/covers/buai-kyu-kimekata-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">組織・育成</span><b>賃貸仲介の歩合給の決め方｜対象にする成果と、キャンセル時の扱い</b></span></a>
+    <a class="rel-card" href="./zokujinka-kaisho-chintai.html"><span class="rel-cov"><img src="../assets/covers/zokujinka-kaisho-chintai-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">組織・育成</span><b>業務の属人化を解消する方法｜賃貸仲介の店舗で「あの人しか分からない」をなくす</b></span></a>
+    <a class="rel-card" href="./chintai-eigyo-kaigi-susumekata.html"><span class="rel-cov"><img src="../assets/covers/chintai-eigyo-kaigi-susumekata-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">組織・育成</span><b>賃貸仲介の営業会議の進め方｜数字を見て次の一手を決める週次ミーティング</b></span></a>
+    <a class="rel-card" href="./gyomu-buntan-kimekata.html"><span class="rel-cov"><img src="../assets/covers/gyomu-buntan-kimekata-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">組織・育成</span><b>賃貸仲介の業務分担の決め方｜一貫担当と分業の分かれ目</b></span></a>
+    <a class="rel-card" href="./chintai-sekkyaku-nagare-seiyakuritsu.html"><span class="rel-cov"><img src="../assets/covers/chintai-sekkyaku-nagare-seiyakuritsu-card.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></span><span class="rel-txt"><span class="rel-cat">組織・育成</span><b>賃貸仲介の成約率を上げる接客の流れ｜来店から申込までの5つの場面</b></span></a>
+    </div>
+    <a class="rel-more" href="../blog.html">ブログの記事をすべて見る</a>
+  </div>
+</section>
+</article>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="name">ミ<b>エ</b>ルーム</div>
+        <p>賃貸仲介の店舗のための業務管理システム。申込・入金・売上・反響・顧客・広告を、ひとつに。</p>
+      </div>
+      <div class="foot-cols">
+        <div>
+          <h4>機能</h4>
+          <a href="../features.html">機能一覧</a>
+          <a href="../guide/moushikomi-nyukin.html">申込・入金管理</a>
+          <a href="../guide/uriage-kanri.html">売上管理</a>
+          <a href="../guide/hankyo-bunseki.html">反響分析</a>
+          <a href="../guide/sekkyaku-kanri.html">接客管理</a>
+          <a href="../guide/seiseki-kashika.html">成績の可視化</a>
+          <a href="../guide/sms-tsuikyaku.html">SMS・AI追客</a>
+          <a href="../guide/bukkaku.html">物確・掲載ウォッチ</a>
+          <a href="../guide/keiyaku-shorui.html">契約書類の自動作成</a>
+        </div>
+        <div>
+          <h4>無料ひな形・開業</h4>
+          <a href="../template/">ひな形の一覧</a>
+          <a href="../template/moushikomi-kanrihyo.html">申込管理表</a>
+          <a href="../template/ato-ad-nyukinhyo.html">後ADの入金表</a>
+          <a href="../template/uriage-kanrihyo.html">売上管理表</a>
+          <a href="../template/hankyo-kanrihyo.html">反響管理表</a>
+          <a href="../template/raiten-enquete.html">来店アンケート</a>
+          <a href="../kaigyo.html">開業する方へ</a>
+        </div>
+        <div class="foot-pop">
+          <h4>おすすめの記事</h4>
+          <a href="../articles/tsuikyaku-mail-reibun.html">追客メールの例文</a>
+          <a href="../articles/gyoshakan-site-tsukaiwake.html">業者間サイトの使い分け</a>
+          <a href="../articles/chintai-ichigen-kanri-system.html">一元管理システムの選び方</a>
+          <a href="../articles/moushikomi-kanri-system-erabikata.html">申込管理システムの選び方</a>
+          <a href="../articles/hankyo-kanri-system-erabikata.html">反響管理システムの選び方</a>
+          <a href="../articles/uriage-kanri-soft-erabikata.html">売上管理ソフトの選び方</a>
+          <a href="../articles/tsuikyaku-system-erabikata.html">追客システムの選び方</a>
+          <a href="../articles/go-ad-nyukin-kanrihyo.html">後ADの未入金を防ぐ管理表</a>
+          <a href="../articles/bukken-converter-hikaku.html">物件コンバーター比較15選</a>
+        </div>
+        <div>
+          <h4>ご検討中の方</h4>
+          <a href="../request.html">資料請求・お問い合わせ</a>
+          <a href="../reserve.html">オンライン説明の予約</a>
+          <a href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">LINEで相談</a>
+          <a href="../index.html#faq">よくある質問</a>
+          <a href="../blog.html">ブログ</a>
+        </div>
+        <div>
+          <h4>会社</h4>
+          <a href="../about.html">会社情報と記事の作り方</a>
+          <a href="../../index.html">運営会社 TENERAMENTE</a>
+          <a href="../../privacy.html">プライバシーポリシー</a>
+          <a href="https://app.mieroom.cloud/terms" target="_blank" rel="noopener">利用規約</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 ミエルーム. All rights reserved.</div>
+  </div>
+</footer>
+<div class="mobile-cta mobile-cta--late">
+  <a class="btn btn-line" href="https://line-harness.teneramente0701.workers.dev/r/lp" target="_blank" rel="noopener">LINEで相談</a>
+  <a class="btn btn-doc" href="../request.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>資料請求</a>
+</div>
+<script src="../assets/site.js"></script>
+<script src="../../assets/milpage.js" async></script>
+<script src="/assets/analytics.js" defer data-analytics></script>
+</body>
+</html>

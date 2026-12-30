@@ -2498,7 +2498,9 @@
         "buai-kyu-kimekata",
         "kyuyo-kintai-shime"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "buai-keisan-excel",
+      "doneAt": "2026-12-30"
     },
     {
       "id": "m241",
