@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<script>(function(d,n){d.classList.add('js');if(location.hash||n&&(n.type!=='navigate'||/:~:/.test(n.name)))return;d.classList.add('saki');function off(){d.classList.remove('saki')}addEventListener('click',off,true);addEventListener('keydown',off,true);addEventListener('load',function(){setTimeout(off,3000)})})(document.documentElement,performance.getEntriesByType('navigation')[0]);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-meta="title">スマホで見にくいホームページの直し方｜直すか作り直すかの見分け方 — TENERAMENTE Blog</title>
+<meta name="description" data-meta="description" content="スマホで見ると文字が小さい、横にはみ出す、ボタンが押しにくい。そんなホームページの症状を3つに分け、原因の見分け方、直す順番、今のまま直せる場合と作り直したほうがよい場合の判断基準をまとめました。" />
+<meta property="og:type" content="article" />
+<meta property="og:title" data-meta="og:title" content="スマホで見にくいホームページの直し方｜直すか作り直すかの見分け方" />
+<meta property="og:description" data-meta="og:description" content="スマホで見ると文字が小さい、横にはみ出す、ボタンが押しにくい。そんなホームページの症状を3つに分け、原因の見分け方、直す順番、今のまま直せる場合と作り直したほうがよい場合の判断基準をまとめました。" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:site_name" content="株式会社TENERAMENTE" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:url" data-meta="og:url" content="https://teneramente.jp/2027-01-01-homepage-sumaho-minikui-naosu.html" />
+<meta property="og:image" data-meta="og:image" content="https://teneramente.jp/assets/img/covers/2027-01-01-homepage-sumaho-minikui-naosu.png" />
+<meta name="twitter:image" data-meta="twitter:image" content="https://teneramente.jp/assets/img/covers/2027-01-01-homepage-sumaho-minikui-naosu.png" />
+<meta name="twitter:title" data-meta="twitter:title" content="スマホで見にくいホームページの直し方｜直すか作り直すかの見分け方" />
+<meta name="twitter:description" data-meta="twitter:description" content="スマホで見ると文字が小さい、横にはみ出す、ボタンが押しにくい。そんなホームページの症状を3つに分け、原因の見分け方、直す順番、今のまま直せる場合と作り直したほうがよい場合の判断基準をまとめました。" />
+<link rel="canonical" data-canonical href="https://teneramente.jp/2027-01-01-homepage-sumaho-minikui-naosu.html" />
+<link rel="preload" href="assets/fonts/v1/z4-0.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/v1/z7-0.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/v1/m6-0.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/fonts.css" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+<style>
+.post-hero { max-width: 980px; margin: 0 auto; padding: calc(var(--header-h) + clamp(36px, 5vw, 64px)) var(--gutter) 28px; position: relative; }
+.post-cat { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.post-cat::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.post-title { font-weight: 700; font-size: clamp(27px, 4.2vw, 52px); line-height: 1.32; margin-top: 20px; letter-spacing: -.005em; text-wrap: balance; }
+.post-meta { display: flex; gap: 14px; align-items: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-3); margin-top: 28px; flex-wrap: wrap; }
+.post-meta .author { display: flex; align-items: center; gap: 10px; color: var(--fg); font-family: var(--font-jp); font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 500; }
+.post-meta .avatar { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 14px; }
+.post-meta .dot { width: 3px; height: 3px; background: currentColor; }
+
+.post-cover { max-width: 1140px; margin: 32px auto 0; padding: 0 var(--gutter); }
+.post-cover-inner { aspect-ratio: 1200 / 630; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); display: grid; place-items: center; position: relative; overflow: hidden; }
+.post-cover-inner .big-glyph { font-family: var(--font-en); font-weight: 500; font-size: clamp(100px, 20vw, 300px); color: var(--fg-3); letter-spacing: -.04em; position: relative; }
+
+.post-wrap { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(20px, 4vw, 72px); max-width: 1140px; margin: clamp(40px, 5vw, 64px) auto; padding: 0 var(--gutter); align-items: start; }
+.post-aside { position: sticky; top: calc(var(--header-h) + 24px); }
+.toc-title { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+.toc { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.toc a { color: var(--fg-2); font-size: 13px; padding: 10px 0 10px 0; border-bottom: 1px solid var(--line); transition: color .2s; line-height: 1.5; display: flex; gap: 10px; align-items: baseline; }
+.toc a:hover, .toc a.active { color: var(--fg); }
+.toc a .n { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; color: var(--fg-3); flex: none; }
+.toc a.active .n { color: var(--accent); }
+
+.post-body { font-size: 17px; line-height: 2.05; color: var(--fg); max-width: 70ch; }
+.post-body h2 { font-weight: 700; font-size: clamp(22px, 2.8vw, 32px); line-height: 1.4; margin: 64px 0 20px; scroll-margin-top: calc(var(--header-h) + 24px); padding-top: 22px; border-top: 1px solid var(--line); }
+.post-body h2:first-of-type { margin-top: 40px; }
+.post-body h2 .h-num { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; color: var(--accent); letter-spacing: .16em; display: block; margin-bottom: 12px; }
+.post-body h3 { font-weight: 700; font-size: clamp(18px, 2vw, 22px); margin: 36px 0 12px; line-height: 1.5; }
+.post-body p { margin-bottom: 1.5em; }
+.post-body p strong, .post-body li strong { font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
+.post-body p em { font-family: var(--font-serif); font-style: italic; font-size: 1.04em; }
+.post-body a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--line-2); }
+.post-body a:hover { color: var(--ac); text-decoration-color: currentColor; }
+.post-body ul, .post-body ol { margin: 0 0 1.6em 1.3em; color: var(--fg-2); }
+.post-body li { margin-bottom: 8px; }
+.post-body blockquote { margin: 40px 0; padding: 6px 0 6px 28px; border-left: 2px solid var(--fg); font-family: var(--font-min); font-weight: 600; font-size: clamp(19px, 2vw, 23px); line-height: 1.8; letter-spacing: .02em; color: var(--fg); }
+.post-body blockquote p { margin: 0; }
+.post-body code { font-family: var(--font-mono); font-size: 13.5px; background: var(--bg-2); padding: 2px 7px; border-radius: 3px; color: var(--fg); }
+.post-body pre { background: var(--black); color: var(--paper); border-radius: 6px; padding: 22px; overflow-x: auto; margin: 28px 0; }
+.post-body pre code { background: transparent; padding: 0; color: inherit; font-size: 13px; line-height: 1.75; }
+.post-body hr { border: none; border-top: 1px solid var(--line); margin: 48px 0; }
+.post-body img { border-radius: 4px; border: 1px solid var(--line); }
+
+.post-body .callout { margin: 36px 0; padding: 22px 26px; border: 1px solid var(--line-2); border-radius: 4px; display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: start; background: var(--card); }
+.post-body .callout .ico { width: 28px; height: 28px; border: 1px solid var(--fg); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 500; font-size: 12px; }
+.post-body .callout h4 { font-weight: 700; font-size: 14.5px; margin-bottom: 6px; }
+.post-body .callout p { font-size: 14.5px; margin: 0; color: var(--fg-2); line-height: 1.9; }
+.post-body .callout.info .ico { border-color: var(--accent); color: var(--accent); }
+.post-body .callout.warn { border-color: rgba(217,169,58,.6); }
+.post-body .callout.warn .ico { border-color: var(--accent-yellow); color: #9a7414; }
+
+.post-body .table-wrap { overflow-x: auto; margin: 32px 0; }
+.post-body table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 14.5px; border-top: 1px solid var(--fg); }
+.post-body th, .post-body td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.7; }
+.post-body thead th { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .1em; color: var(--fg-3); white-space: nowrap; }
+.post-body tbody tr:hover td { background: var(--bg-2); }
+
+.post-body .conclusion { margin: 32px 0; padding: 24px 28px; border-radius: 4px; background: var(--bg-2); border-left: 2px solid var(--accent); }
+.post-body .conclusion h4 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.post-body .conclusion p { font-size: 15.5px; margin: 0; color: var(--fg); line-height: 1.95; }
+
+.post-body .faq { margin: 0; border-bottom: 1px solid var(--line); }
+.post-body .faq:first-of-type { border-top: 1px solid var(--line); }
+.post-body .faq summary { list-style: none; cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 15.5px; color: var(--fg); display: grid; grid-template-columns: 28px 1fr 28px; gap: 12px; align-items: start; line-height: 1.6; }
+.post-body .faq summary::-webkit-details-marker { display: none; }
+.post-body .faq summary::before { content: 'Q'; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-3); padding-top: .3em; }
+.post-body .faq summary::after { content: ''; width: 10px; height: 10px; justify-self: end; margin-top: .5em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .4s var(--ease); }
+.post-body .faq[open] summary::after { transform: rotate(-135deg); }
+.post-body .faq .faq-a { padding: 0 0 20px 40px; font-size: 14.5px; color: var(--fg-2); line-height: 1.9; position: relative; }
+.post-body .faq .faq-a::before { content: 'A'; position: absolute; left: 0; top: 2px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--accent); }
+
+.post-foot { max-width: 70ch; margin: 48px 0 0; padding-top: 26px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.post-tags span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; padding: 6px 10px; border: 1px solid var(--line-2); border-radius: 2px; color: var(--fg-2); }
+.post-share { display: flex; gap: 7px; }
+.post-share button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; cursor: pointer; font-family: var(--font-en); font-weight: 600; font-size: 12px; color: var(--fg); transition: all .2s; }
+.post-share button:hover { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+
+.author-card { max-width: 980px; margin: 0 auto clamp(48px, 6vw, 80px); padding: 0 var(--gutter); }
+.author-card-inner { display: grid; grid-template-columns: 72px 1fr; gap: 24px; padding: 28px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: start; }
+.author-card .avatar-lg { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; font-family: var(--font-min); font-weight: 600; font-size: 28px; }
+.author-card .role { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.author-card .name { font-weight: 700; font-size: 19px; margin-top: 6px; display: block; }
+.author-card .bio { font-size: 14px; color: var(--fg-2); line-height: 1.9; margin-top: 8px; }
+
+/* 記事の最後に出す「この記事に関係するサービス」（build-index.js が差し込む） */
+.post-body .svc-mid { margin: clamp(44px, 6vw, 64px) 0 0; padding: 22px 0 24px; border-top: 1px solid var(--fg); border-bottom: 1px solid var(--line-2); }
+.post-body .svc-mid-label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .12em; color: var(--fg-3); }
+.post-body .svc-mid-text { margin: 8px 0 0; font-weight: 700; font-size: 16.5px; line-height: 1.75; color: var(--fg); }
+.post-body .svc-mid-links { display: flex; flex-wrap: wrap; gap: 4px 26px; margin-top: 8px; }
+.post-body .svc-mid-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 500; }
+.svc-card { max-width: 980px; margin: 0 auto clamp(40px, 5vw, 64px); padding: 0 var(--gutter); }
+.svc-card-inner { border: 1px solid var(--fg); border-radius: 6px; padding: clamp(26px, 4vw, 44px); background: var(--card, #fff); position: relative; }
+.svc-card-inner::before { content: ''; position: absolute; left: -1px; top: -1px; width: 56px; height: 4px; background: var(--accent); border-radius: 6px 0 0 0; }
+.svc-card-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); }
+.svc-card-title { font-weight: 700; font-size: clamp(22px, 3vw, 32px); line-height: 1.4; margin-top: 12px; text-wrap: balance; }
+.svc-card-text { font-size: 15.5px; line-height: 1.95; color: var(--fg-2); margin-top: 14px; max-width: 62ch; }
+.svc-card-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.svc-card-note { font-size: 12.5px; color: var(--fg-3); margin-top: 14px; }
+@media (max-width: 560px) { .svc-card-ctas .btn { width: 100%; justify-content: center; } }
+
+.related { padding: clamp(48px, 6vw, 80px) 0; background: var(--paper-2); }
+.related .in { max-width: 1140px; margin: 0 auto; padding: 0 var(--gutter); }
+.related h3 { font-family: var(--font-mono); font-weight: 500; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+.related h3::before { content: ''; width: 6px; height: 6px; background: var(--accent); }
+.related-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.related-card { color: var(--fg); display: flex; flex-direction: column; gap: 12px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background .4s var(--ease); background: var(--paper); }
+.related-card:hover { background: var(--card); }
+.related-card .cat { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-3); }
+.related-card h4 { font-weight: 700; font-size: 15.5px; line-height: 1.55; transition: color .3s; }
+.related-card:hover h4 { color: var(--ac); }
+@media (max-width: 800px) { .related-grid { grid-template-columns: 1fr; } }
+
+@media (max-width: 900px) {
+  /* minmax(0,…) にしないと、横スクロールさせたい図版（min-width:680px）が列ごと押し広げてページ全体がはみ出す */
+  .post-wrap { grid-template-columns: minmax(0, 1fr); margin: 36px auto; }
+  .post-aside { position: static; }
+  .toc { flex-direction: row; flex-wrap: wrap; gap: 6px; border-top: 0; }
+  .toc a { border: 1px solid var(--line-2); border-radius: 2px; padding: 7px 11px; font-size: 12px; }
+}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28086413637650888');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=28086413637650888&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>window.__POST_SLUG__="2027-01-01-homepage-sumaho-minikui-naosu";</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"スマホで見にくいホームページの直し方｜直すか作り直すかの見分け方","description":"スマホで見ると文字が小さい、横にはみ出す、ボタンが押しにくい。そんなホームページの症状を3つに分け、原因の見分け方、直す順番、今のまま直せる場合と作り直したほうがよい場合の判断基準をまとめました。","datePublished":"2027-01-01","dateModified":"2027-01-01","inLanguage":"ja","mainEntityOfPage":"https://teneramente.jp/2027-01-01-homepage-sumaho-minikui-naosu.html","image":"https://teneramente.jp/assets/img/covers/2027-01-01-homepage-sumaho-minikui-naosu.png","articleSection":"HP / LP","author":{"@type":"Person","name":"加藤 聖矢"},"publisher":{"@type":"Organization","name":"株式会社TENERAMENTE","logo":{"@type":"ImageObject","url":"https://teneramente.jp/assets/img/favicon-512.png"}},"keywords":"スマホ対応, ホームページ改善, レスポンシブ, ホームページ作り直し"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://teneramente.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://teneramente.jp/blog.html"},{"@type":"ListItem","position":3,"name":"スマホで見にくいホームページの直し方｜直すか作り直すかの見分け方","item":"https://teneramente.jp/2027-01-01-homepage-sumaho-minikui-naosu.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"スマホ対応されていないと、検索に出なくなりますか？","acceptedAnswer":{"@type":"Answer","text":"それだけで検索から消えるとは言えません。ただし、Googleは主にスマホ向けの表示を見てページを評価しており、使いやすさも考慮しています。順位は内容など多くの要素で決まるため、直せば上がるとお約束できるものではありません。まずは、訪れた方が読めて、問い合わせまで進める状態にすることを目的にしてください。"}},{"@type":"Question","name":"文字の大きさだけを、すぐに直すことはできますか？","acceptedAnswer":{"@type":"Answer","text":"スマホの幅に合わせた作りになっていれば、CSSの直しだけで済むことが多くあります。ページ全体が縮んで出ている場合は、文字だけを大きくすると配置が崩れやすいので、先に画面の幅に合わせる作りにする必要があります。"}},{"@type":"Question","name":"作った会社と連絡が取れなくても、直せますか？","acceptedAnswer":{"@type":"Answer","text":"管理画面やサーバーに入るための情報が手元にあれば、別の会社でも直せる場合があります。情報が無いときは、契約書や請求書、更新の案内メールから契約先を探します。どうしても入れない場合は、作り直しを含めて考えることになります。"}},{"@type":"Question","name":"自分のスマホでは問題なく見えます。それでも確かめるべきですか？","acceptedAnswer":{"@type":"Answer","text":"ほかの人のスマホでも一度見てもらうことをおすすめします。画面の大きさや、文字を大きくする設定によって、はみ出しや重なりが出ることがあります。毎日見ている人は、使いにくさに慣れてしまっていることもあります。"}},{"@type":"Question","name":"作り直すと、今のURLや文章は使えなくなりますか？","acceptedAnswer":{"@type":"Answer","text":"URL（ドメイン）が自社の名義なら、同じURLのまま作り直せるのが一般的です。自社で書いた文章や撮った写真も使えます。制作会社やカメラマンが作った物は、使ってよい条件を先に確かめてください。"}}]}]}</script>
+</head>
+<body data-active="blog">
+
+<div data-chrome="header"></div>
+
+<section class="post-hero">
+  <div class="crumb"><a href="index.html">Home</a><i></i><a href="blog.html">Journal</a><i></i><span data-post="crumb">HP / LP</span></div>
+  <span class="post-cat" data-post="category">HP / LP</span>
+  <h1 class="post-title" data-post="title">スマホで見にくいホームページの直し方｜直すか作り直すかの見分け方</h1>
+  <div class="post-meta">
+    <div class="author"><div class="avatar">加</div><span>加藤　聖矢</span></div>
+    <span class="dot"></span>
+    <span data-post="date">Jan 1, 2027</span>
+    <span class="dot"></span>
+    <span data-post="read">10 min read</span>
+  </div>
+</section>
+
+<div class="post-cover">
+  <div class="post-cover-inner"><img src="assets/img/covers/2027-01-01-homepage-sumaho-minikui-naosu.webp" alt="スマホで見にくいホームページの直し方｜直すか作り直すかの見分け方" width="1200" height="630" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+</div>
+
+<div class="post-wrap">
+  <aside class="post-aside">
+    <div class="toc-title">On this page</div>
+    <nav class="toc" data-toc><a href="#h1" class="active"><span class="n">01</span>スマホで見にくいホームページは、症状を3つに分ける</a><a href="#h2"><span class="n">02</span>どの症状かを、自分のスマホで見分ける手順</a><a href="#h3"><span class="n">03</span>症状ごとの原因と、直す場所</a><a href="#h4"><span class="n">04</span>文字が小さい・横にはみ出すときの具体的な直し方</a><a href="#h5"><span class="n">05</span>今のまま直せる場合と、作り直したほうがよい場合</a><a href="#h6"><span class="n">06</span>直す順番と、そのまま使えるチェックリスト</a><a href="#h7"><span class="n">07</span>よくある失敗とその避け方</a><a href="#h8"><span class="n">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</a><a href="#h9"><span class="n">09</span>よくある質問</a><a href="#h10"><span class="n">10</span>まとめ：症状を分けてから、直すか作り直すかを決める</a></nav>
+  </aside>
+  <article class="post-body" data-post="body" data-prerendered="1">
+<p class="lead" style="font-size:19px;line-height:1.8;color:var(--fg-muted);margin-bottom:32px;">自社のホームページをスマホで開いたら、文字が小さくて読めない、画面が横に動いてしまう。スマホで見にくいホームページを直すとき、最初に決めたいのは予算や会社選びではなく、<strong>どの種類の見にくさなのか</strong>です。ページ全体が縮んでいるのか、一部だけがはみ出しているのか、読めるけれど使いにくいのか。ここが分かると、今のまま直せるのか、作り直したほうがよいのかも見えてきます。</p>
+<div class="conclusion">
+  <h4>📌 この記事の結論</h4>
+  <p>一部の表や画像がはみ出すだけなら、今のホームページのまま直せることが多くあります。<strong>どのページもパソコン用の画面が縮んで出る場合は、作りそのものが原因</strong>なので、直す手間と作り直す手間を比べて決めます。</p>
+</div>
+
+<h2 id="h1"><span class="h-num">01</span>スマホで見にくいホームページは、症状を3つに分ける</h2>
+<p>「スマホで見にくい」という一言には、原因の違う症状が混ざっています。まず、自社のホームページがどれに当たるかを分けてください。</p>
+<p><strong>1つ目は、全体が縮んでいる状態です</strong>。 パソコン用の画面がそのまま小さくなって表示され、指で広げないと文字が読めません。スマホの幅に合わせて並べ替える作りになっていないか、合わせるための設定が抜けています。</p>
+<p><strong>2つ目は、一部がはみ出している状態です</strong>。 文字はおおむね読めるのに、画面が左右に動く、右側が切れる、余白が空く。料金表や大きな画像、埋め込んだ地図など、幅の決まった部品が画面を押し広げています。</p>
+<p><strong>3つ目は、読めるけれど使いにくい状態です</strong>。 メニューのリンクが詰まっていて隣を押してしまう、電話番号を押しても発信できない、問い合わせフォームが入力しづらい。スマホ対応済みのホームページでも、この状態は残っていることがあります。</p>
+<p>1つのホームページに2つ以上が重なることもあります。その場合は、番号の小さいほうから考えます。全体が縮んでいるのに、表だけを直しても読みやすくはならないからです。</p>
+<h2 id="h2"><span class="h-num">02</span>どの症状かを、自分のスマホで見分ける手順</h2>
+<p>見分けるのに専門の道具は要りません。自分のスマホで、次の順に確かめます。</p>
+<ol>
+<li><strong>検索から開く</strong>：社名で検索し、お客様と同じ入り口から開きます。ブックマークから開くと、検索に出ている古いページに気づけません</li>
+<li><strong>広げずに読む</strong>：指で広げず、本文が読めるかを見ます。読めなければ「全体が縮んでいる」に当たります</li>
+<li><strong>左右に動かす</strong>：指で横になぞり、画面が左右に動くかを見ます。動いたら、下へ送りながら、はみ出している部品を探します</li>
+<li><strong>押してみる</strong>：メニュー、電話番号、地図、問い合わせのボタンを順に押します</li>
+<li><strong>フォームを最後まで入力する</strong>：名前から送信の直前まで打ってみて、入力欄が隠れたり、画面が勝手に拡大したりしないかを見ます</li>
+</ol>
+<p>確かめるのはトップだけでは足りません。サービス紹介、料金、アクセス、問い合わせのページは必ず開いてください。トップだけがスマホ用に作られ、奥のページは古いまま、というホームページもあります。</p>
+<p>気になった画面は、その場でスクリーンショットを撮り、ページの名前と一緒に残します。<strong>この画像が、そのまま直す場所の一覧になります</strong>。制作会社に相談するときも、「見にくい」と文章で伝えるより早く話が通じます。</p>
+<p>できれば、家族や社員のスマホでも見てもらいます。画面の大きさや文字の設定が違うと、見え方も変わります。</p>
+<h2 id="h3"><span class="h-num">03</span>症状ごとの原因と、直す場所</h2>
+<p>3つの症状は、直す場所が違います。先に全体を表で見ておくと、見積もりを取るときにも話がずれません。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>症状</th>
+<th>よくある原因</th>
+<th>直す場所</th>
+<th>直しの大きさ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>全ページが縮んで出る</td>
+<td>画面の幅に合わせる指定が無い。パソコンの幅で固定して作ってある</td>
+<td>ページ共通のひな形と、見た目を決めるCSS</td>
+<td>大きい。作り直しと比べる</td>
+</tr>
+<tr>
+<td>一部のページだけ縮む</td>
+<td>古いページだけ別のひな形で作られている</td>
+<td>そのページのひな形</td>
+<td>中くらい</td>
+</tr>
+<tr>
+<td>表や画像がはみ出す</td>
+<td>部品の幅が、数字で固定されている</td>
+<td>その部品のCSS、または中身の並べ方</td>
+<td>小さい</td>
+</tr>
+<tr>
+<td>文字が小さい、詰まっている</td>
+<td>文字の大きさや行の間が、パソコン向けのまま</td>
+<td>共通のCSS</td>
+<td>小さい〜中くらい</td>
+</tr>
+<tr>
+<td>ボタンが押しにくい、電話がかからない</td>
+<td>リンクの間が狭い。番号が画像か、ただの文字になっている</td>
+<td>メニューとボタンの部品</td>
+<td>小さい</td>
+</tr>
+</tbody></table></div>
+<p>CSSとは、文字の大きさや配置など、見た目を決めているファイルのことです。中身の文章とは別に管理されているので、CSSだけを直せば済むなら、文章や写真はそのまま使えます。</p>
+<p>表を見ると分かるとおり、判断の分かれ目は<strong>共通の部分に原因があるか、個別の部品に原因があるか</strong>です。共通の部分に原因があると、1か所の直しが全ページに響くため、確かめる手間も大きくなります。</p>
+<h2 id="h4"><span class="h-num">04</span>文字が小さい・横にはみ出すときの具体的な直し方</h2>
+<p>ここでは、今のホームページのまま直すときに、実際に何をするのかを説明します。</p>
+<h3>文字が小さい</h3>
+<p>最初に見るのは、ページの先頭部分（head）に、画面の幅に合わせる指定（<em>viewport</em>）があるかどうかです。<code>width=device-width</code> と書かれた1行が無いと、スマホはパソコン用の幅でページを描いてから縮めます。</p>
+<p>ただし、この1行を足すだけで直るとは限りません。もとの作りがパソコンの幅で固定されていると、縮まなくなる代わりに、今度は横へ大きくはみ出します。足したあとは必ず全ページを見直してください。</p>
+<h3>表がはみ出す</h3>
+<p>列の多い料金表は、表の部分だけを横に動かせるようにするか、1件ずつ縦に並べる形に変えます。比べて読む表なら前者、1件ずつ読む表なら後者が向いています。</p>
+<h3>画像や地図がはみ出す</h3>
+<p>画像や埋め込みの幅を、画面の幅を超えない指定に変えます。文字を画像に焼き込んだバナーは、収まっても読めないほど小さくなります。<strong>大事な文字は画像から出し、本文として書き直す</strong>のが確実です。</p>
+<p>画像を直すついでに、大きすぎる写真を軽くしておくと、開くまでの待ち時間も短くなります。手順は<a href="2026-12-21-homepage-hyoji-sokudo-kaizen.html">表示速度を改善する方法</a>にまとめています。</p>
+<section class="svc-mid" aria-label="TENERAMENTEのサービスのご案内" data-nosnippet>
+  <span class="svc-mid-label">ご案内 — ホームページ制作</span>
+  <p class="svc-mid-text">完全オリジナルのホームページを、月額1万円（税別）から作っています。</p>
+  <div class="svc-mid-links"><a href="lp-hplp.html">料金と制作実績を見る</a><a href="contact.html?svc=hp">無料で相談する</a></div>
+</section>
+<h2 id="h5"><span class="h-num">05</span>今のまま直せる場合と、作り直したほうがよい場合</h2>
+<p>直しで済むかどうかは、見た目の古さではなく、次の点で判断します。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>見る点</th>
+<th>今のまま直せる</th>
+<th>作り直しを考える</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>縮んで出る範囲</td>
+<td>一部のページや部品だけ</td>
+<td>ほぼ全ページ</td>
+</tr>
+<tr>
+<td>管理画面やデータ</td>
+<td>入れて、直すための情報もそろっている</td>
+<td>誰も入れない、作った会社と連絡が取れない</td>
+</tr>
+<tr>
+<td>ページの作り</td>
+<td>共通のひな形があり、1か所の直しが全体に届く</td>
+<td>1枚ずつ別々に作られている</td>
+</tr>
+<tr>
+<td>載せている内容</td>
+<td>今の事業と合っている</td>
+<td>事業や料金が変わり、書き直しが多い</td>
+</tr>
+<tr>
+<td>自分たちでの更新</td>
+<td>できている</td>
+<td>できず、止まっている</td>
+</tr>
+</tbody></table></div>
+<p>右の列に1つだけ当てはまる場合は、まず直しの見積もりを取ります。<strong>右の列が3つ以上並ぶなら、スマホの見え方だけを直しても、次の困りごとがすぐに出てきます</strong>。内容も更新の仕組みも合っていない状態で見た目だけを整えると、結局は二度手間になりやすいためです。</p>
+<p>反対に、見た目が少し古くても、内容が合っていて更新も続いているなら、急いで作り直す必要はありません。スマホ以外のサインも合わせて考えたい方は、<a href="2026-09-09-homepage-renewal-timing.html">ホームページを作り直すタイミングの記事</a>も参考にしてください。</p>
+<p>判断に迷うときは、直す場合と作り直す場合の両方で見積もりを頼み、「どこまで直るか」を並べて比べるのが分かりやすい方法です。</p>
+<h2 id="h6"><span class="h-num">06</span>直す順番と、そのまま使えるチェックリスト</h2>
+<p>一度に全部を直せないときは、<strong>お客様が用を足せない所から順に</strong>手を付けます。見た目の好みより、読めること、押せること、送れることが先です。</p>
+<figure class="fig"><img src="assets/img/figures/2027-01-01-homepage-sumaho-minikui-naosu.png" alt="今の状態を控える、全体の縮みを直す、はみ出す部品を直す、ボタンと電話番号を直す、フォームを最後まで試す、というスマホの見え方を直す5つの段を順に横に並べた図" width="1600" height="470" loading="lazy" decoding="async"><figcaption>読めること、押せること、送れることの順に、お客様が用を足せない所から直します。</figcaption></figure>
+
+<p>順番は、①今の状態を控える、②全体の縮みを直す、③はみ出す部品を直す、④ボタンと電話番号を直す、⑤フォームを最後まで試す、の5段です。最初に今のデータを保存しておけば、崩れたときに戻せます。</p>
+<p>直したあとは、次の項目をスマホで確かめてください。</p>
+<ul>
+<li>指で広げなくても、本文が読める</li>
+<li>どのページでも、画面が左右に動かない</li>
+<li>料金表の右端まで読める</li>
+<li>メニューを開いて、目当てのページへ迷わず行ける</li>
+<li>隣のリンクを間違えて押さない</li>
+<li>電話番号を押すと、発信の画面が出る</li>
+<li>住所や地図から、地図アプリを開ける</li>
+<li>問い合わせフォームを、最後まで入力して送れる</li>
+<li>送ったあと、会社に通知が届いている</li>
+<li>画面を下へ送っても、案内や広告が本文を隠さない</li>
+<li>パソコンで見たときに、前と変わらず表示される</li>
+</ul>
+<p>最後の項目は忘れられがちです。スマホ向けの直しがパソコンの画面を崩すこともあるので、両方を開いて終わりにします。</p>
+<h2 id="h7"><span class="h-num">07</span>よくある失敗とその避け方</h2>
+<p>スマホの見え方を直すときに起きやすい失敗を、避け方と合わせてまとめます。</p>
+<p><strong>失敗1：パソコンの画面を狭くしただけで確かめる</strong>。 幅を縮めると見え方の見当は付きますが、指での押しやすさや、入力するときの画面の動きは分かりません。最後は必ず本物のスマホで確かめます。</p>
+<p><strong>失敗2：トップだけ直して終わる</strong>。 検索から来る人は、奥のページへ直接入ることもあります。よく見られているページから順に、すべて開いて確かめてください。</p>
+<p><strong>失敗3：スマホ専用のページを別に作る</strong>。 同じ内容を2か所で管理すると、片方の更新が漏れます。料金や営業時間が食い違うと、見にくさより困った問題になります。1つのページが画面の幅に合わせて並び替わる作り（レスポンシブ）が基本です。</p>
+<p><strong>失敗4：スマホで内容を隠しすぎる</strong>。 すっきりさせようと、料金や説明を消してしまうケースです。Googleは主にスマホ向けのページを見て検索に載せるため、スマホで消した内容は検索でも伝わりにくくなります。消すのではなく、並べ方を変えます。</p>
+<p><strong>失敗5：直す前の状態を残していない</strong>。 崩れたときに戻せず、慌てることになります。作業の前にデータを保存し、日付を付けておきましょう。</p>
+<h2 id="h8"><span class="h-num">08</span>自分で進める場合と、専門家に任せる場合の分かれ目</h2>
+<p>分かれ目は、<strong>管理画面の中で直せるか、コードを触る必要があるか</strong>です。</p>
+<p>自分で進めやすいのは、次のような場合です。</p>
+<ul>
+<li>ホームページ作成サービスやCMS（ホームページの管理画面）を使っていて、スマホ用の表示を画面で確かめながら直せる</li>
+<li>はみ出しているのが、自分で貼った表や画像だけ</li>
+<li>文字を焼き込んだ画像を、本文に書き直せば済む</li>
+<li>電話番号のリンクや、ボタンの設定を変えるだけで済む</li>
+</ul>
+<p>専門家に任せたほうがよいのは、次のような場合です。</p>
+<ul>
+<li>どのページも縮んで出て、共通のひな形から直す必要がある</li>
+<li>CSSを触ったら、別のページが崩れた</li>
+<li>管理画面に入れない、またはデータの置き場所が分からない</li>
+<li>問い合わせフォームの動きまで直す必要がある</li>
+<li>直すか作り直すかを、社内で決めきれない</li>
+</ul>
+<p>任せる場合は、撮っておいたスクリーンショットと、ホームページのURLを渡します。そのうえで、直すページの範囲、どのスマホで確かめるのか、パソコンの表示も確かめるのか、直したあとに崩れが見つかったらどうするのかを、先に聞いてください。<strong>確かめる範囲まで書かれた見積もり</strong>なら、あとで話が食い違いにくくなります。</p>
+<h2 id="h9"><span class="h-num">09</span>よくある質問</h2>
+<details class="faq"><summary>スマホ対応されていないと、検索に出なくなりますか？</summary><div class="faq-a">それだけで検索から消えるとは言えません。ただし、Googleは主にスマホ向けの表示を見てページを評価しており、使いやすさも考慮しています。順位は内容など多くの要素で決まるため、直せば上がるとお約束できるものではありません。まずは、訪れた方が読めて、問い合わせまで進める状態にすることを目的にしてください。</div></details>
+
+<details class="faq"><summary>文字の大きさだけを、すぐに直すことはできますか？</summary><div class="faq-a">スマホの幅に合わせた作りになっていれば、CSSの直しだけで済むことが多くあります。ページ全体が縮んで出ている場合は、文字だけを大きくすると配置が崩れやすいので、先に画面の幅に合わせる作りにする必要があります。</div></details>
+
+<details class="faq"><summary>作った会社と連絡が取れなくても、直せますか？</summary><div class="faq-a">管理画面やサーバーに入るための情報が手元にあれば、別の会社でも直せる場合があります。情報が無いときは、契約書や請求書、更新の案内メールから契約先を探します。どうしても入れない場合は、作り直しを含めて考えることになります。</div></details>
+
+<details class="faq"><summary>自分のスマホでは問題なく見えます。それでも確かめるべきですか？</summary><div class="faq-a">ほかの人のスマホでも一度見てもらうことをおすすめします。画面の大きさや、文字を大きくする設定によって、はみ出しや重なりが出ることがあります。毎日見ている人は、使いにくさに慣れてしまっていることもあります。</div></details>
+
+<details class="faq"><summary>作り直すと、今のURLや文章は使えなくなりますか？</summary><div class="faq-a">URL（ドメイン）が自社の名義なら、同じURLのまま作り直せるのが一般的です。自社で書いた文章や撮った写真も使えます。制作会社やカメラマンが作った物は、使ってよい条件を先に確かめてください。</div></details>
+
+<h2 id="h10"><span class="h-num">10</span>まとめ：症状を分けてから、直すか作り直すかを決める</h2>
+<p>スマホで見にくいホームページは、全体が縮んでいるのか、一部がはみ出しているのか、読めるけれど使いにくいのかを分けるところから始めます。一部の部品が原因なら、今のまま直せることが多く、ほぼ全ページが縮んで出て、内容や更新の仕組みも合っていないなら、作り直しを考える時期です。まずは今日、自社のホームページをスマホで検索から開き、問い合わせの送信の直前まで進んでみてください。止まった所が、最初に直す場所です。</p>
+<p>TENERAMENTEなら、今のホームページは動かしたまま、スマホで読みやすく押しやすい新しいホームページを別に作り、準備ができてから切り替えます。ドメインが御社の名義ならURLはそのまま使え、今あるページの一覧を作って行き先を決めてから移すので、検索に出ていたページをうっかり消す心配も減らせます。サーバーや保守、毎月の差し替えの代行も含まれるため、公開したあとに社内で直し方を調べる手間もかかりません。進め方は<a href="homepage-renewal.html">ホームページの作り直し・乗り換えのページ</a>にまとめています。直せば済むのか、作り直すべきかで迷っている段階でも、<a href="contact.html">お問い合わせ</a>からお気軽にご相談ください。</p>
+
+<div class="post-foot">
+    <div class="post-tags" data-post="tags"><span>#スマホ対応</span><span>#ホームページ改善</span><span>#レスポンシブ</span><span>#ホームページ作り直し</span></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</article>
+</div>
+
+<template id="tpl-post-foot">
+  <div class="post-foot">
+    <div class="post-tags" data-post="tags"></div>
+    <div class="post-share">
+      <button data-share="x" aria-label="Xでシェア">X</button>
+      <button data-share="copy" aria-label="リンクをコピー">⌘</button>
+    </div>
+  </div>
+</template>
+
+<section class="svc-card" aria-label="この記事に関係するサービス">
+  <div class="svc-card-inner">
+    <span class="svc-card-label">Service — ホームページ制作</span>
+    <p class="svc-card-title">完全オリジナルのHPを、月額1万円（税別）から</p>
+    <p class="svc-card-text">テンプレートを使わず、問い合わせまでの流れから設計します。月額にサーバー・保守・毎月1回までの差し替え代行を含み、見られている数はGoogleの無料の計測をつないで確かめられます。最低ご契約は6か月です。</p>
+    <div class="svc-card-ctas">
+      <a href="contact.html?svc=hp" class="btn btn--primary btn--lg">この内容で無料相談する<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="lp-hplp.html" class="btn btn--ghost btn--lg">料金と制作実績を見る</a>
+    </div>
+    <p class="svc-card-note">必須はお名前とメールアドレスだけです。1営業日以内に、代表からメールでお返事します。</p>
+  </div>
+</section>
+
+<section class="author-card">
+  <div class="author-card-inner">
+    <div class="avatar-lg">加</div>
+    <div class="meta">
+      <span class="role">Author · Founder / CEO</span>
+      <span class="name">加藤　聖矢 — Seiya Kato</span>
+      <p class="bio">株式会社TENERAMENTE 代表取締役。AI×WEBアプリ開発・HP/LP制作・MEO/AIO運用・AI活用を統合した、AI時代のデジタル運用パートナーとして活動。</p>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <div class="in">
+    <h3>関連記事</h3>
+    <div class="related-grid" data-related>
+      <a class="related-card" href="2026-12-31-homepage-irai-junbi-suru-mono.html">
+        <span class="cat">HP / LP</span>
+        <h4>ホームページ制作の依頼で準備するもの｜原稿・写真・決めごと一覧</h4>
+      </a>
+      <a class="related-card" href="2026-12-30-biyoushitsu-homepage-yoyaku-site-chigai.html">
+        <span class="cat">HP / LP</span>
+        <h4>美容室のホームページは予約サイトと何が違う？｜役割の分け方と載せる中身</h4>
+      </a>
+      <a class="related-card" href="2026-12-29-homepage-lease-keiyaku-kaiyaku.html">
+        <span class="cat">HP / LP</span>
+        <h4>ホームページのリース契約を解約する前に｜満了日とデータの確かめ方</h4>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" data-screen-label="記事:CTA">
+  <div class="wrap">
+    <span class="index reveal">Contact</span>
+    <h2 class="reveal d1">この記事の実装、<br class="br-sp" />お手伝いします。</h2>
+    <p class="reveal d2">「うちの場合は？」を、そのまま無料相談へ。1営業日以内に、代表よりご返信します。</p>
+    <div class="ctas reveal d3">
+      <a href="contact.html" class="btn btn--primary btn--lg">無料相談<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      <a href="https://line-harness.teneramente0701.workers.dev/r/hp" target="_blank" rel="noopener" class="btn btn--line btn--lg"><svg viewBox="0 0 36 36" class="ico" aria-hidden="true"><path d="M18 3C9.16 3 2 8.85 2 16.1c0 6.5 5.7 11.95 13.4 12.97.52.11 1.23.34 1.41.78.16.4.1.99.05 1.4l-.22 1.36c-.07.4-.32 1.58 1.38.86 1.71-.72 9.18-5.4 12.52-9.25C32.81 21.6 34 19 34 16.1 34 8.85 26.84 3 18 3z"/></svg>LINE問合せ</a>
+      <a href="shindan.html" class="btn btn--ghost btn--lg">AI無料診断</a>
+    </div>
+  </div>
+</section>
+
+<div data-chrome="footer"></div>
+
+<script src="assets/chrome.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/blog-post.js"></script>
+</body>
+</html>

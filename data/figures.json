@@ -8446,6 +8446,72 @@
           "note": "合計の差を見る"
         }
       ]
+    },
+    {
+      "id": "2027-01-01-homepage-sumaho-minikui-naosu",
+      "site": "teneramente",
+      "article": "posts/2027-01-01-homepage-sumaho-minikui-naosu.md",
+      "anchor": "直す順番と、そのまま使えるチェックリスト",
+      "type": "steps",
+      "label": "FIX ORDER",
+      "title": "スマホの見え方を直す5つの段",
+      "alt": "今の状態を控える、全体の縮みを直す、はみ出す部品を直す、ボタンと電話番号を直す、フォームを最後まで試す、というスマホの見え方を直す5つの段を順に横に並べた図",
+      "caption": "読めること、押せること、送れることの順に、お客様が用を足せない所から直します。",
+      "items": [
+        {
+          "title": "控える",
+          "note": "今のデータを保存"
+        },
+        {
+          "title": "全体の縮み",
+          "note": "画面の幅に合わせる"
+        },
+        {
+          "title": "はみ出し",
+          "note": "表・画像・地図"
+        },
+        {
+          "title": "押しやすさ",
+          "note": "ボタンと電話番号"
+        },
+        {
+          "title": "フォーム",
+          "note": "最後まで試す"
+        }
+      ]
+    },
+    {
+      "id": "keiyakugo-tsuikyaku-koushin-jiki",
+      "site": "mieroom",
+      "article": "mieroom/posts/keiyakugo-tsuikyaku-koushin-jiki.md",
+      "anchor": "更新の時期の連絡は、契約書の日付から逆算して決める",
+      "type": "steps",
+      "label": "RENEWAL FOLLOW-UP",
+      "title": "契約の日から始める、更新の時期の連絡",
+      "alt": "契約の日に日付と同意を記録する、申し出の期限から逆算して送る日を決める、確かめることと選べる道を送る、返信が来たら担当者が続ける、退去や停止があれば止める、という更新の時期の連絡の5つの段を順に横に並べた図",
+      "caption": "送る日と止める条件は、契約した日のうちに決めておきます。",
+      "items": [
+        {
+          "title": "契約の日",
+          "note": "日付と同意を記録"
+        },
+        {
+          "title": "逆算する",
+          "note": "申し出の期限から"
+        },
+        {
+          "title": "送る",
+          "note": "選べる道を並べる"
+        },
+        {
+          "title": "返信が来る",
+          "note": "担当者が続ける"
+        },
+        {
+          "title": "止める",
+          "note": "退去・停止の申し出"
+        }
+      ]
     }
   ]
 }

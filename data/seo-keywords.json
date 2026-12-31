@@ -2389,7 +2389,9 @@
         "2026-09-09-homepage-renewal-timing",
         "2026-12-21-homepage-hyoji-sokudo-kaizen"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2027-01-01-homepage-sumaho-minikui-naosu",
+      "doneAt": "2026-12-31"
     },
     {
       "id": "k158",

@@ -2518,7 +2518,9 @@
         "chintai-shokai-repeat-fuyasu",
         "chintai-tsuikyaku-line-jidoka"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "keiyakugo-tsuikyaku-koushin-jiki",
+      "doneAt": "2026-12-31"
     },
     {
       "id": "m255",
