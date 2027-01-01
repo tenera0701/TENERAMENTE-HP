@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>安い部屋で見る所リスト｜ミエルームの部屋チェック</title>
+<meta name="description" content="申し込む前に、ここだけ見てね。">
+<meta property="og:title" content="安い部屋で見る所リスト"><meta property="og:description" content="申し込む前に、ここだけ見てね。"><meta property="og:type" content="website">
+<style>
+:root{--head:#0d3b33;--headink:#fff;--acc:#2bbfa3;--btn:#0f6b5a;--btnink:#fff;--ink:#1b1d22;--sub:#5d6370;--line:#dfe2e8;--bg:#f4f5f7;--ok:#1b8a55}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","ヒラギノ角ゴシック","Noto Sans JP",sans-serif;font-size:16px;line-height:1.6;word-break:auto-phrase;padding-bottom:84px}
+header{background:var(--head);color:var(--headink)}header>div{max-width:680px;margin:0 auto;padding:18px 16px 20px;display:flex;gap:14px;align-items:center}
+header img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:4px solid var(--acc);flex:none;background:#fff}header .tx{min-width:0}
+header .b{font-size:13px;font-weight:700;opacity:.9}h1{margin:2px 0 4px;font-size:24px;line-height:1.35}header p{margin:0;font-size:14px;line-height:1.55}
+.pg{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line)}.pg>div{max-width:680px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.pg b{font-size:22px;line-height:1}.pg span{font-size:14px;color:var(--sub);white-space:nowrap}.bar{flex:1;height:12px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .25s}
+main{max-width:680px;margin:0 auto;padding:14px}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 14px 8px;margin:0 0 14px}
+h2{font-size:18px;line-height:1.4;margin:10px 0 4px}h2 small{font-size:14px;color:var(--sub);font-weight:600;margin-left:6px}
+.it{display:flex;gap:12px;align-items:flex-start;border-top:1px solid var(--line);padding:12px 0;width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0;font:inherit;color:inherit;cursor:pointer}
+.it .c{width:30px;height:30px;border:2px solid #8b92a0;border-radius:8px;flex:none;display:grid;place-items:center;font-size:20px;font-weight:900;line-height:1;color:transparent;background:#fff}
+.it[aria-checked=true] .c{background:var(--ok);border-color:var(--ok);color:#fff}.it .t{font-weight:700;display:block}.it .d{display:block;font-size:14px;color:var(--sub);margin-top:2px}.it[aria-checked=true] .t{color:var(--sub)}
+.it:focus-visible,button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+label{display:block;font-weight:700;font-size:15px;margin:12px 0 4px}input{width:100%;padding:12px;border:1px solid #b9bfca;border-radius:10px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
+.note{font-size:14px;color:var(--sub);padding:12px 14px}.note p{margin:0 0 8px}.note p:last-child{margin:0}
+.ft{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.ft>div{max-width:652px;margin:0 auto;display:flex;gap:10px}
+.btn{font:inherit;font-weight:800;font-size:15px;min-height:46px;border-radius:12px;border:1px solid #b9bfca;background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer}.btn.p{flex:1;background:var(--btn);border-color:var(--btn);color:var(--btnink)}
+.list a{display:block;text-decoration:none;color:inherit;border-top:1px solid var(--line);padding:14px 0}.list a:first-of-type{border-top:0}.list b{display:block;font-size:18px;line-height:1.4}.list span{font-size:14px;color:var(--sub)}
+a.more{display:block;text-align:center;font-weight:800;color:var(--ink);padding:12px}
+#toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,16px);background:var(--ink);color:#fff;border-radius:99px;padding:10px 18px;font-weight:800;font-size:14px;opacity:0;transition:.2s;pointer-events:none;white-space:nowrap}#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.ft,#toast,.pg,a.more{display:none!important}body{background:#fff;padding:0;font-size:13px}header{background:#fff;color:#000}header img{display:none}section{break-inside:avoid;border:0;padding:0}.it{padding:6px 0}}
+</style>
+</head>
+<body>
+<header><div><div class="tx"><div class="b">ミエルームの部屋チェック</div><h1>安い部屋で見る所リスト</h1><p>申し込む前に、ここだけ見てね。</p></div></div></header>
+<div class="pg" id="pg"><div><b id="n">0</b><span id="all"></span><div class="bar"><i id="bar"></i></div></div></div>
+<main id="m"></main>
+<div class="ft" id="ft"><div><button class="btn p" id="cp">LINE用にコピー</button><button class="btn" id="pr">印刷</button><button class="btn" id="rs">最初から</button></div></div>
+<div id="toast" role="status"></div>
+<script>
+const T={"brand": "mieroom", "slug": "yasui", "title": "安い部屋で見る所リスト", "video": "家賃が安い部屋で見落とすと損する所5つ", "groups": [{"g": "契約", "items": [{"t": "普通借家か、定期借家か", "d": "定期借家は、期間が終わると更新されずに終わります"}, {"t": "早く出る時の違約金"}]}, {"g": "毎月のお金", "items": [{"t": "家賃＋管理費の合計"}, {"t": "ガスの種類と、料金の内訳", "d": "プロパンガスの料金の内訳は、契約の前に確かめられます"}]}, {"g": "建物", "items": [{"t": "建てた年は1981年6月より後か", "d": "前の建物は、古い耐震の基準です"}, {"t": "前の建物なら、耐震の診断や工事をしたか"}, {"t": "エレベーターがあるか", "d": "階段で運ぶと、引越し代が上がることも"}]}, {"g": "場所", "items": [{"t": "水害ハザードマップの水の深さ", "d": "川の近くの1階はとくに"}, {"t": "昼と夜の音"}]}], "memo": [{"l": "部屋の名前", "ex": ""}, {"l": "毎月の合計", "ex": "48,000円"}, {"l": "建てた年", "ex": "1995年"}], "note": ["出どころ: 国土交通省「定期建物賃貸借 Q&A」「住宅・建築物の耐震化」、消費者庁「賃貸住宅のLPガス料金」。2026年12月30日に確認", "安い部屋が全部だめ、という話ではありません。理由が分かれば、いい部屋に会えることも。"], "account": "mieroom01"},KEY='gift_'+T.brand+'_'+T.slug,$=(q)=>document.querySelector(q);
+const S=(()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}})();S.c??={};S.m??={};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const toast=(t)=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1500)};
+const items=(T.groups||[]).flatMap((g)=>g.items.map((x)=>({...x,g:g.g})));
+function count(){const n=items.filter((x)=>S.c[x.t]).length;$('#n').textContent=n;$('#all').textContent='/ '+items.length+(n===items.length?' 全部できた！':' できた');$('#bar').style.width=(items.length?n/items.length*100:0)+'%'}
+const m=$('#m');
+if(T.lists){$('#pg').remove();$('#ft').remove();document.body.style.paddingBottom='24px';const s=el('section','list');T.lists.forEach((l)=>{const a=el('a');a.href=l.slug+'/';a.append(el('b','',(l.emoji||'')+' '+l.title),el('span','',l.lead));s.append(a)});m.append(s)}
+(T.groups||[]).forEach((g)=>{const s=el('section'),h=el('h2','',g.g);if(g.s)h.append(el('small','',g.s));s.append(h);
+ g.items.forEach((x)=>{const b=el('button','it');b.type='button';b.setAttribute('role','checkbox');b.setAttribute('aria-checked',!!S.c[x.t]);const k=el('span','c','✓');k.setAttribute('aria-hidden','true');const w=el('span');w.append(el('span','t',x.t));if(x.d)w.append(el('span','d',x.d));b.append(k,w);
+  b.onclick=()=>{if(S.c[x.t])delete S.c[x.t];else S.c[x.t]=1;b.setAttribute('aria-checked',!!S.c[x.t]);save();count()};s.append(b)});m.append(s)});
+if(T.memo){const s=el('section');s.append(el('h2','',T.memoTitle||'書いておくメモ'));T.memo.forEach((x,i)=>{const l=el('label','',x.l),q=el('input');q.id='m'+i;l.htmlFor=q.id;q.placeholder=x.ex?'例: '+x.ex:'';q.value=S.m[x.l]||'';if(x.num)q.inputMode='decimal';if(x.tel)q.type='tel';q.oninput=()=>{S.m[x.l]=q.value;save()};s.append(l,q)});s.append(el('p','',''));m.append(s)}
+{const s=el('section','note');(T.note||[]).forEach((x)=>s.append(el('p','',x)));if(!T.lists)s.append(el('p','','付けたチェックとメモは、この端末の中だけに残ります（どこにも送りません）。'));const p=el('p'),a=el('a','','@'+T.account);a.href='https://www.instagram.com/'+T.account+'/';a.style.color='inherit';p.append('インスタ ',a,T.video?' の動画「'+T.video+'」に合わせて作りました。':'');s.append(p);m.append(s)}
+if(!T.lists){const a=el('a','more','ほかのチェックリストも見る');a.href='../';m.append(a);count();
+ $('#cp').onclick=async()=>{let t='【'+T.title+'】\n';(T.groups||[]).forEach((g)=>{t+='\n■ '+g.g+'\n'+g.items.map((x)=>(S.c[x.t]?'✅ ':'□ ')+x.t).join('\n')+'\n'});const mm=(T.memo||[]).filter((x)=>S.m[x.l]);if(mm.length)t+='\n■ メモ\n'+mm.map((x)=>x.l+': '+S.m[x.l]).join('\n')+'\n';t+='\n'+location.href;try{await navigator.clipboard.writeText(t)}catch(e){const q=document.createElement('textarea');q.value=t;document.body.append(q);q.select();document.execCommand('copy');q.remove()}toast('コピーしました。LINEにはれます')};
+ $('#pr').onclick=()=>print();$('#rs').onclick=()=>{if(confirm('付けたチェックとメモを全部消しますか？')){S.c={};S.m={};save();location.reload()}}}
+</script>
+</body>
+</html>
