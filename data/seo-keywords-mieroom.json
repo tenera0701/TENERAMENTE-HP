@@ -2538,7 +2538,9 @@
         "boshu-zumen-obigae",
         "madorizu-sakusei-soft-erabikata"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "maisoku-sakusei-muryo",
+      "doneAt": "2027-01-01"
     },
     {
       "id": "m242",

@@ -2408,7 +2408,9 @@
       "related": [
         "2026-10-20-clinic-meo-taisaku"
       ],
-      "status": "todo"
+      "status": "done",
+      "slug": "2027-01-02-shika-homepage-iryo-kokoku",
+      "doneAt": "2027-01-01"
     },
     {
       "id": "k136",
