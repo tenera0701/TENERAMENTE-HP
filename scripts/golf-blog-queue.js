@@ -45,6 +45,9 @@ if (cmd === 'next') {
   const d = new Date(Date.now() + 9 * 3600e3), m = d.getUTCHours() * 60 + d.getUTCMinutes(), w = [[345, 425], [755, 770]].find(([x, y]) => m >= x && m < y), s = w ? (w[1] - m) * 60 - d.getUTCSeconds() + 5 : 0;
   console.log(w ? `ほかの自動の仕事が送る時間なので、${Math.ceil(s / 60)}分待ちます` : '待たずに進みます'); if (s && a !== '--dry') setTimeout(() => {}, s * 1000);
 } else if (cmd === 'koukai') {
-  const p = posts.filter(x => x.date <= jst).sort((x, y) => x.date < y.date ? 1 : x.date > y.date ? -1 : (x.kw_id < y.kw_id ? 1 : -1))[0], u = `https://teneramente.jp/golf-hp/blog/${p.slug}.html`, owari = Date.now() + (parseFloat(a) || 6) * 6e4;
-  (async () => { for (;;) { let r = ''; try { const x = await fetch(u + '?t=' + Date.now(), { signal: AbortSignal.timeout(20000) }), t = await x.text(); r = x.status === 200 && t.includes(`<link rel="canonical" href="${u}"`) ? 'ok' : '応答 ' + x.status; } catch (e) { r = e.message; } if (r === 'ok') { console.log(`公開を確かめました：${p.date} ${p.title} ${u}`); return; } if (Date.now() > owari) { console.log(`::error::${p.date} の記事が本番で開けません（${r}）：${u}`); process.exitCode = 1; return; } await new Promise(z => setTimeout(z, 15000)); } })();
+  /* いちばん新しい日付の記事が、全部本番で開けるまで待つ（同じ日に2本以上あるとき、先に出ていた1本だけを見て「開けた」としない） */
+  const deta = posts.filter(x => x.date <= jst), hi = deta.map(x => x.date).sort().pop(), owari = Date.now() + (parseFloat(a) || 6) * 6e4, L = deta.filter(x => x.date === hi);
+  const miru = async u => { try { const x = await fetch(u + '?t=' + Date.now(), { signal: AbortSignal.timeout(20000) }), t = await x.text(); return x.status === 200 && t.includes(`<link rel="canonical" href="${u}"`) ? 'ok' : '応答 ' + x.status; } catch (e) { return e.message; } };
+  (async () => { if (!L.length) { console.log('::error::公開する日になった原稿が、1本もありません'); process.exitCode = 1; }
+    for (const p of L) { const u = `https://teneramente.jp/golf-hp/blog/${p.slug}.html`; for (;;) { const r = await miru(u); if (r === 'ok') { console.log(`公開を確かめました：${p.date} ${p.title} ${u}`); break; } if (Date.now() > owari) { console.log(`::error::${p.date} の記事が本番で開けません（${r}）：${u}`); process.exitCode = 1; break; } await new Promise(z => setTimeout(z, 15000)); } } })();
 } else console.log('使い方: next [n] ｜ done <id> <slug> ｜ ato <id> ｜ zaiko ｜ list ｜ nokori <n> ｜ matsu ｜ koukai [分]');
