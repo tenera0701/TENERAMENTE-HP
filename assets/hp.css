@@ -135,7 +135,7 @@
 .hoka { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 34px; }
 .hoka a { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 16px; align-items: center; border-top: 1px solid var(--line-2); padding-top: 14px; font-weight: 700; font-size: 16px; line-height: 1.55; } .hoka img { width: 128px; height: 80px; object-fit: cover; object-position: top; border-radius: 4px; } .hoka a:hover { color: var(--ac); }
 .hoka .nt { grid-template-columns: minmax(0, 1fr); min-height: 95px; }
-@media (max-width: 860px) { .hoka { grid-template-columns: minmax(0, 1fr); } .hoka .nt { min-height: 0; } }
+@media (min-width: 861px) { .hoka .nt:nth-child(3n+1) { grid-column: 1 / -1; min-height: 0; } } @media (max-width: 860px) { .hoka { grid-template-columns: minmax(0, 1fr); } .hoka .nt { min-height: 0; } }
 
 /* ── 短い相談フォーム ── */
 .sdn { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(30px, 5vw, 90px); align-items: start; }

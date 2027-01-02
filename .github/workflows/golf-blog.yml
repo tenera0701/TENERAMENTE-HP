@@ -1,0 +1,89 @@
+name: ゴルフの記事を公開する
+
+# golf-hp/posts/ に置いてある原稿のうち、公開する日が今日（日本時間）までの物をページにして公開する。
+# 原稿を書いて足すのは、毎日の定期タスク（golf-blog-daily）か人。ここは「その日の分を出す」だけ。
+# 書き方と点検の決まりは docs/golf-blog.md。点検に通らないときは、何も出さずに失敗にする（GitHub からメールが届く）
+#
+# 時刻：GitHub の予定は、混みぐあいで数時間遅れる（2026年11月は、まん中の値で4時間）。日付が変わってすぐから3回動かし、先に動いた回が出す。
+# もう出ていれば、あとの回は何も変えない。昼すぎになっても出ていなければ、15:40 の定期タスクが出す
+on:
+  schedule:
+    - cron: '20 15 * * *'   # 日本時間 0:20
+    - cron: '20 19 * * *'   # 日本時間 4:20
+    - cron: '50 23 * * *'   # 日本時間 8:50（今日の記事と原稿の残り、先の日付の原稿の不備も、この回で見て知らせる）
+  workflow_dispatch:         # すぐ出したいときは Actions の画面から手で動かす
+
+permissions:
+  contents: write
+
+# 1つずつ順に動かす。queue: max が無いと、待てる回は1つだけで、あとから来た回に取り消される（見張りの 8:50 の回が消えることがある）
+concurrency:
+  group: golf-blog
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  koukai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 20
+
+      # 見出しの切れ目は Node の中の辞書で決まる。手元と同じ版にそろえて、毎回ちがう切れ目にならないようにする
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24.16.0'
+
+      - name: 今日までの原稿をページにする
+        run: node scripts/build-golf-blog.js --kyou
+
+      - name: 点検する（通らなければ、ここで止まって何も出さない）
+        run: node scripts/check-golf-blog.js --kyou
+
+      - name: 変わっていればコミットして送る
+        id: okuru
+        run: |
+          git config user.name  "golf-blog"
+          git config user.email "golf-blog@users.noreply.github.com"
+          git add golf-hp
+          if git diff --cached --quiet; then echo "変わりはありません"; exit 0; fi
+          git commit -m "ゴルフの記事を公開（自動）"
+          # ほかのブログとトップ画像の係が送る時間（日本時間 5:45〜7:05・12:35〜12:50）は、過ぎるまで待つ
+          node scripts/golf-blog-queue.js matsu
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then echo "deta=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+            echo "先にほかの変更が入ったので、新しい中身から作り直す（${i}回目）"
+            sleep $((i * 6))
+            git fetch origin main
+            git reset --hard origin/main
+            node scripts/build-golf-blog.js --kyou
+            node scripts/check-golf-blog.js --kyou
+            git add golf-hp
+            if git diff --cached --quiet; then echo "ほかの変更で、もう公開ずみ"; echo "deta=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+            git commit -m "ゴルフの記事を公開（自動）"
+          done
+          echo "::error::ほかの変更とぶつかって送れませんでした"
+          exit 1
+
+      # 公開の反映が遅れているだけのことがあるので、赤にするのは 8:50 の回と、手で動かしたときだけ
+      - name: 本番で開けるかを確かめる
+        continue-on-error: ${{ github.event.schedule == '20 15 * * *' || github.event.schedule == '20 19 * * *' }}
+        run: node scripts/golf-blog-queue.js koukai 8
+
+      # 公開ずみの自社のURLだけを、Bing などへ知らせる。送れなくても記事の公開には関係ないので、失敗にしない
+      - name: 検索エンジンへ知らせる
+        if: steps.okuru.outputs.deta == '1'
+        continue-on-error: true
+        run: node scripts/indexnow-golf.js
+
+      # ここから下は、公開が済んだあとの見張り（8:50 の回と、手で動かしたときだけ）。赤になっても、今日の記事はもう出ている
+      - name: 今日の記事と、原稿の残りを見る（2本以下なら失敗にして知らせる）
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '50 23 * * *'
+        run: node scripts/golf-blog-queue.js nokori 2
+
+      - name: 先の日付の原稿も点検する
+        if: ${{ !cancelled() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '50 23 * * *') }}
+        run: node scripts/check-golf-blog.js

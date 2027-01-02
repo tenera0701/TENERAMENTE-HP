@@ -2,5 +2,8 @@ User-agent: *
 Allow: /
 # 資料請求のあとに配る PDF（mieroom/request.html から入ってもらう）
 Disallow: /mieroom/assets/docs/mieroom-overview.pdf
+# ゴルフの記事の元の原稿（公開する日の前の物もある。読む人に見せるのは golf-hp/blog/ のページ）
+Disallow: /golf-hp/posts/
 
 Sitemap: https://teneramente.jp/sitemap.xml
+Sitemap: https://teneramente.jp/golf-hp/sitemap.xml

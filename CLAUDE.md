@@ -16,6 +16,7 @@
 | **ミエルームの記事を書く・ミエルームHPを直す** | 上に加えて `docs/mieroom-blog.md`（10 章） |
 | ミエルームの「不動産ツール比較」（2026-12-24 から**非公開**）を戻す・直す | `docs/mieroom-blog.md` の 12 章 |
 | カバー画像を作る・差し替える | `docs/blog-covers.md` |
+| **ゴルフの記事・ゴルフのサイト**（`golf-hp/`。記事の原稿は `golf-hp/posts/`。公開する日の朝までに、GitHub が自動で公開する） | `docs/golf-blog.md`（書き方・出し方）・`docs/golf-blog-jijitsu.md`（使ってよい事実）。`golf-hp/blog/`・`golf-hp/sitemap.xml` は自動で作るので手で直さない |
 | ページの見た目・トップの3D・表示の速さ・アクセス解析 | `docs/site-design.md`（8 章） |
 
 このリポジトリは **main に push すると、そのまま公開される**（GitHub Pages）。`docs/` とこのファイルも公開の場所に載るので、鍵・連絡先・内部の数字を書かない。

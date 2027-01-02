@@ -23,13 +23,14 @@
 - **見本を並べる部品**は `assets/site.css` の `.mozaik > .mz`（動画つき。`assets/hp.js` が画面に入ったときだけ読み込む）。写真と動画は `assets/img/mihon/`（`<名前>.mp4`・`.webp`・`-760.webp`・`-sp.webp`、解説用の `-1`〜`-4.webp`、スマホ用の軽い動画 `-m.mp4`）。見本の文や見た目を直したら、動画と写真も撮り直す。共有用の画像は `assets/img/og/` の JPEG
 - **業種別ページと AI側の2ページ**（`homepage-*.html`・`excel-system-nagoya.html`・`ai-app-shiage.html`）と `lp-hplp.html`・`contact.html` は、共通CSSのほかに `assets/hp.css` を使う。`<body class="hp" data-svc="hp">`（開発のページは `data-svc="app"`）で、相談ボタンの行き先と下の固定ボタンが変わる。ページの中に `#soudan`（相談フォーム）があれば「無料相談」はそこへ動く
 - **フォーム**は `assets/toiawase.js` の1か所。短い相談（`data-mini-form`）と `contact.html` が同じ送り方を使う。必須はお名前とメールだけ。送信は止めない（営業らしい文面には、届いた側に印が付くだけ）。営業・ご提案の窓口は `contact.html?type=eigyo`
-- **制作費0円のキャンペーンの文**は、`assets/hp.js` の `CAMP` が `[data-camp]` に入れる（空にすれば業種別ページと見本一覧から全部消える）。ほかに直接書いてあるのは `lp-hplp.html`・`homepage-seisaku-nagoya.html`・`lp-milpage.html`
-- **ゴルフ専用のサイト**（`golf-hp/`・2026-12-28）: `index.html`（入口）＋ `lesson`・`simulation`・`course`・`range.html`。夜のコース×芝の緑（`#5bd41f`）1色の別世界で、`site.css`・`chrome.js` は使わない（自前の `golf.css`・`golf.js`。フォームと悩みの道具だけ `assets/toiawase.js`・`assets/hp.js` を共用し、計測は `assets/milpage.js` を直接読む）。
-  入口の3Dは `scene.js`（夜の165ヤードのパー3。`GolfScene.create(canvas)` → `set(0〜1)`・`render(秒)`）。読み込みが終わるまでと、3Dを出せない端末・動きを減らす設定では `img/yoru.webp`・`yoru-sp.webp`（3Dの1コマ目を撮った物）を見せる。3Dの1コマ目を変えたら撮り直す。
+- **制作費0円のキャンペーンの文**は、`assets/hp.js` の `CAMP` が `[data-camp]` に入れる（空にすれば業種別ページと見本一覧から全部消える）。ゴルフのサイト（`golf-hp/` の8ページ）は同じ文をHTMLにも直に書いてあり、翌朝の公開のときに `scripts/build-golf-blog.js` が `CAMP` に合わせる（入口の「制作費 0円」の数字も、`CAMP` が空なら消える。すぐ直すときは手元で動かして送る）。ほかに直接書いてあるのは `lp-hplp.html`・`homepage-seisaku-nagoya.html`・`lp-milpage.html`
+- **ゴルフ専用のサイト**（`golf-hp/`・2026-12-28。2027-01-02 に検索対策で作り直し）: `index.html`（入口）＋ 業態別の `lesson`・`indoor`・`simulation`・`course`・`range.html` ＋ `hiyou.html`（費用）・`renewal.html`（古いHPの作り直し）＋ `blog/`（毎日の記事。決まりは `docs/golf-blog.md`）。夜のコース×芝の緑（`#5bd41f`）1色の別世界で、`site.css`・`chrome.js` は使わない（自前の `golf.css`・`golf.js`。フォームと悩みの道具だけ `assets/toiawase.js`・`assets/hp.js` を共用し、計測は `assets/milpage.js` を直接読む）。
+  入口の3Dは `scene.js`（夜の165ヤードのパー3。`GolfScene.create(canvas)` → `set(0〜1)`・`render(秒)`）。読み込みが終わるまでと、3Dを出せない端末・動きを減らす設定では `img/yoru.webp`・`yoru-sp.webp`（3Dの1コマ目を撮った物）を見せる。3Dの1コマ目を変えたら撮り直す。場面の長さは `golf.css` の `.hikou`、場面の間だけ出る「とばす」は `.tob`。途中で3Dが止まったときは `golf.js` の `yame()` が写真と文に切り替える。
   見本は `demo/golf-lesson`・`golf-sim`・`golf-course`・`golf-range` の4つ（架空）。文を直したら `python -X utf8 scripts/build-demo-fonts.py golf-hp`（見本はその名前）で書体を作り直す。ゴルフの悩み診断（`golf/`）とは別物
-  5ページは静的な HTML なので、文はそのまま手で直す。直したら `python -X utf8 scripts/golf-kugiri.py`（見出しなどが言葉の途中で折れないように切れ目を入れる）→ `build-demo-fonts.py golf-hp` の順に動かす。
-  業態別4ページは、最初の画面の組み方（`.gt`・`.gt.yo`・`.gt.ue`・`.gt.wa`）と段の順番をわざと変えてある（「ひな形は使わない」と言うページなので、そろえない）。
-  料金の段（`.nd`）の制作費の文は `<strong data-camp></strong>`（`assets/hp.js` の `CAMP`）から出る。開いた直後は最初の画面だけ先に並べる（`html.saki`。本体の `chrome.js` と同じ考え方で、戻すのは `golf.js`）
+  8ページは静的な HTML なので、文はそのまま手で直す。直したら `python -X utf8 scripts/golf-kugiri.py`（見出しなどが言葉の途中で折れないように切れ目を入れる）→ `python -X utf8 scripts/build-demo-fonts.py golf-hp`（書体）→ `python -X utf8 scripts/golf-blog-sozai.py moji`（記事の字）→ `node scripts/build-golf-blog.js`（記事・一覧・`golf-hp/sitemap.xml`）→ `node scripts/check-golf-blog.js`（点検）の順に動かす。文の中の「1万円」「36か月」などを途中で折らない印（`<span class="nb">`）は `build-golf-blog.js` が付けるので、手で書かない。
+  業態別5ページは、最初の画面の組み方（`.gt`・`.gt.yo`・`.gt.ue`・`.gt.wa`）と段の順番をわざと変えてある（「ひな形は使わない」と言うページなので、そろえない）。スマホを横に持ったとき（高さ500px以下）だけは、どのページも「写真を後ろに敷き、見出しからボタンまで1画面」の組みにそろえる（`.gt.gt`）。
+  つまみや印を動かしても下の中身が動かないよう、いちばん長い結果の高さを `golf.css` の末尾に幅ごとに書いてある（`.o-in`・`.o-ra`・`.o-hi`・`.han`・`.sira .ans`）。道具の文を変えたら、全部の目盛りで測り直す。見出しの形をした短い文は、`h3` ではなく `<p class="hd3">`（前後の見出しの順番を崩さないため）。短い文（`p`・`dd`・`li`・`td`）は言葉の切れ目で折れる。記事の長い本文だけは、ふつうの折れ方。
+  料金の段（`.nd`）の制作費の文は `data-camp`（`assets/hp.js` の `CAMP`）から出る。開いた直後は最初の画面だけ先に並べる（`html.saki`。本体の `chrome.js` と同じ考え方で、戻すのは `golf.js`）
 - フォームを下の階層に置くときは `data-root="../"`、業種を選んでもらうときは `data-gyoshu-opts="A|B|C"` を付ける（`assets/toiawase.js`）
 - 業種別ページを足すときは、`chrome.js` のフッター・`homepage-mihon.html`・`scripts/build-index.js` の `staticUrls` と `PILLAR_TO_CARD`・`llms.txt` にも足す
 
